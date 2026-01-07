@@ -1,0 +1,75 @@
+{
+  "id": "cusco-peru-temple",
+  "name": "Cusco Peru Temple",
+  "description": "The Cusco Peru Temple is currently in the planning phase, with no groundbreaking date set. The temple will be situated on a 2.48-acre site at Avenida Arcopata 452 in Cusco, as announced on January 29, 2024. It is designed to cover approximately 9,950 square feet. President Russell M. Nelson revealed the construction plans during the April 2022 General Conference, marking it as the fifth temple in Peru. The country has around 625,000 Latter-day Saints across more than 775 congregations.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:08.913332Z",
+  "__createTime": "2025-10-17T01:24:08.913332Z",
+  "info": {
+    "rooms": {
+      "sealing": 1,
+      "baptistry": 1,
+      "instruction": 1
+    },
+    "site": "2.48 acres",
+    "elevation": "11,333 feet",
+    "totalfloorarea": "9,950 square feet"
+  },
+  "location": {
+    "postalCode": null,
+    "country": "Peru",
+    "address": "Avenida Arcopata 452",
+    "latitude": -13.51593102,
+    "state": null,
+    "officialLocation": "Peru",
+    "longitude": -71.984943,
+    "phone": null,
+    "city": "Cusco"
+  },
+  "closures": {},
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/cusco-peru-temple/",
+    "dedicatoryPrayer": null,
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/cusco-peru-temple?lang=eng"
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 3, 2022"
+    }
+  ],
+  "dedicatoryPrayer": {},
+  "services": {
+    "templeHousing": false,
+    "arrivalCenter": false,
+    "cafeteria": false,
+    "distributionCenter": false,
+    "templeClothing": false
+  },
+  "more": {
+    "flag": "🇵🇪",
+    "FHECode": "CUSCO",
+    "nativeName": "Templo de Cusco, Perú (Spanish)"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cusco-peru-temple/cusco-peru-temple-44681.jpg",
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cusco-peru-temple/cusco-peru-temple-44681.jpg",
+      "caption": "Cusco Peru Temple",
+      "subject": "cover"
+    },
+    {
+      "caption": "August 2022 Courtesy of Google",
+      "type": "photograph",
+      "credit": "August 2022 | Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cusco-peru-temple/cusco-peru-temple-44681-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cusco-peru-temple/cusco-peru-temple-44681.jpg"
+    }
+  ]
+}

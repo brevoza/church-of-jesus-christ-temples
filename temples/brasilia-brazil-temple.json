@@ -1,0 +1,1095 @@
+{
+  "id": "brasilia-brazil-temple",
+  "name": "Brasília Brazil Temple",
+  "description": "The Brasília Brazil Temple is the tenth temple in Brazil and the first in the Federal District. Announced by President Thomas S. Monson on April 2, 2017, during the 187th Annual General Conference, it aims to serve the over 1.3 million Church members in Brazil. The temple, which features a single-level design of 25,000 square feet, is located on a six-acre site near Paranoá Lake and includes a patron housing facility and meetinghouse. The temple was dedicated on September 17, 2023, by Elder Neil L. Andersen, with its design showcasing white Brazilian marble, stained glass windows, and landscaped gardens. The interior features Brazilian materials and artwork, enhancing its spiritual ambiance.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:02.471985Z",
+  "__createTime": "2025-10-17T01:24:02.471985Z",
+  "info": {
+    "rooms": {
+      "baptistry": 1,
+      "sealing": 2,
+      "instruction": 2
+    },
+    "site": "6 acres",
+    "totalfloorarea": "25,000 square feet",
+    "numberDedicated": 180,
+    "elevation": "3,387 feet"
+  },
+  "location": {
+    "state": "Distrito Federal",
+    "phone": "(+55) 61-3799-3090",
+    "city": "Brasilia",
+    "address": "SGAN 612 ? Módulo C ? Asa Norte",
+    "latitude": -15.747835,
+    "country": "Brazil",
+    "longitude": -47.880945,
+    "officialLocation": "Brasilia, Brazil",
+    "postalCode": "70.830-550"
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 17 September 2023 by Neil L. Andersen",
+    "text": "O God, our Eternal Father, in the name of Thy Beloved Son, Jesus Christ, we come before Thee this sacred day in solemn and reverent prayer. \nWe are met here in the capital of the beautiful country of Brazil to present to Thee this Thy holy house. How grateful we are that this magnificent and hallowed structure will stand as a testament to Thee and Thy Beloved Son in this city of Brazil where the leaders of the nation meet and where laws influencing the freedom and prosperity of the people are established.\nWe thank Thee, our Holy Father in Heaven, for this most precious land of Brazil. The Psalmist wrote: “The earth is the Lord’s, and the fulness thereof; the world, and they that dwell therein.” We thank Thee that here in Brazil, Thy sons and daughters have the freedom to believe and worship Thee. We express our gratefulness that here we find faith in Thy Only Begotten Son, Jesus Christ, and that Thy restored gospel has been firmly planted across the cities and towns of this nation. We thank Thee that the testimony of the Prophet Joseph Smith and of President Russell M. Nelson is deep in the hearts of the converted members of the Church here in Brazil. Please bless this choice land that those who follow Thee might have the necessities of life and increased prosperity in their honest labors. \nWe honor the pioneers of faith and devotion who established the foundation of Thy work in this region of this remarkable country. We remember with love and appreciation the missionaries both from Brazil and from other countries that have taught and testified here. \nWe pray that the power of this house will endow those who enter through its doors with a conviction and steadiness of the truth of Thy Beloved Son, our Savior Jesus Christ. We especially ask for a blessing upon our noble youth that their love for Thee and their confidence in Thy restored gospel will grow and strengthen as they come to Thy house. We pray that the influence of Thy Holy House might be a beacon of truth and light to those who govern in the buildings nearby. Because Thy house is here, let there be an added goodness, honesty, peacemaking, and prayer in the functioning of the government of this land.\nNow, Beloved Father, in the sacred name of Jesus Christ, under the direction of our beloved prophet, Russell M. Nelson, and in the authority of the holy Melchizedek Priesthood, we dedicate unto Thee this, the Brasília Brazil Temple of The Church of Jesus Christ of Latter-day Saints.\nI dedicate this sacred structure from its footings and foundation to the crown of its steeple. I dedicate the sacred baptistry, the initiatory, endowment, sealing, and celestial rooms and every part of this Holy House. I dedicate all its facilities, furnishings, auxiliary structures, and the adjacent meetinghouse. I dedicate the beautiful grounds and vegetation that add beauty and peace to the eternal ordinances that will be received here.\nFather, we pray that Thou wilt protect this sacred edifice from natural disasters, fire, vandalism, and any evil intent to deface or defile it in any way.\nWe ask Thee Father to bless all those who come to Thy Holy House. May they feel an increase of Thy love for them, and an assurance of Thy plan for them. We pray, Father, that each will treasure the ordinances he or she receives, knowing that by keeping their covenants, the promises here are bound on earth and in heaven. Please help them to feel Thy presence and the presence of Thy holy angels. Allow Thy Spirit to be here in abundance.\nDear Father, wilt Thou bless the temple presidents and matrons, the counselors and assistants, and all who are called to serve in the temple, that they will serve with close attention to Thy holy ordinances and with love, care, and kindness.\nWe bless this house that love for Thy Beloved Son, the great Jehovah, even the Savior of all mankind, might be magnified over and over again in the hearts of His disciples. May all who enter better know of Thy love that brought about the plan of redemption, and the love of Thy Son, and His sacred Atonement and resurrection that opens the door to eternal life for each of us, and for those beyond the veil whose ordinances are performed here.\nOur Beloved Heavenly Father, we praise and honor Thee and Thy Beloved Son. May we as Thy people ever love Thee and keep Thy commandments. Please forgive our sins that we may stand clean before Thee and help prepare the earth for the return of Thy Son. We pledge our lives to Thee, our Holy Father, and to Thy Son, our Redeemer and Savior, in His sacred name, even Jesus Christ, amen."
+  },
+  "closures": {
+    "2025": [
+      "Monday, September 29, 2025 - Monday, October 13, 2025"
+    ],
+    "2026": [
+      "Monday, June 1, 2026 - Monday, August 31, 2026"
+    ]
+  },
+  "more": {
+    "FHECode": "BRASI",
+    "flag": "🇧🇷",
+    "nativeName": "Templo de Brasília Brasil (Portuguese)"
+  },
+  "services": {
+    "templeHousing": true,
+    "distributionCenter": true,
+    "arrivalCenter": true,
+    "visitorsCenter": false,
+    "templeClothing": false
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 2, 2017"
+    },
+    {
+      "by": "Adilson de Paula Parrella",
+      "milestone": "Groundbreaking",
+      "date": "September 26, 2020"
+    },
+    {
+      "date": "September 17, 2023",
+      "by": "Neil L. Andersen",
+      "milestone": "Dedicated"
+    },
+    {
+      "milestone": "Open House",
+      "date": "12 August–2 September 2023"
+    }
+  ],
+  "links": {
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/brasilia-brazil-temple/2023-09-17?lang=eng",
+    "official": "https://www.churchofjesuschrist.org/temples/details/brasilia-brazil-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/brasilia-brazil-temple/",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4098471"
+  },
+  "presidents": [
+    {
+      "years": "2023–2023",
+      "president": "Raimundo Pacheco de Pinho",
+      "matron": "Beatriz de Oliveira Pradera Pinho"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Anápolis Brazil Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Goiânia Brazil North Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Goiânia Brazil South Stake"
+    },
+    {
+      "name": "Goiânia Brazil Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Rio Verde Brazil Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Valparaíso Brazil Stake"
+    }
+  ],
+  "media": [
+    {
+      "caption": "Brasília Brazil Temple",
+      "full": "https://www.churchofjesuschrist.org/imgs/95f3f3abdd4811ed920ceeeeac1e15db91037802/full/1600%2C/0/default",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/95f3f3abdd4811ed920ceeeeac1e15db91037802/full/800%2C/0/default",
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org",
+      "subject": "cover"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39173.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39173-thumb.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "caption": "© 2023, Intellectual Reserve, Inc. Sealing Room"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39174-thumb.jpg",
+      "type": "photograph",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39174.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Reflection Pool",
+      "subject": "official"
+    },
+    {
+      "caption": "© 2023, Intellectual Reserve, Inc. Bride's Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39175.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39175-thumb.jpg",
+      "subject": "official",
+      "credit": "2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "caption": "© 2023, Intellectual Reserve, Inc. Stained Glass Detail",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39176-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39176.jpg"
+    },
+    {
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39177.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39177-thumb.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Waiting Area",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2023, Intellectual Reserve, Inc. Baptistry",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39178-thumb.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39178.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39179.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2023, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39179-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39180-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2023, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39180.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2023, Intellectual Reserve, Inc. Instruction Room",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39181.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39181-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39182.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2023, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39182-thumb.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39183-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39183.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "caption": "© 2023, Intellectual Reserve, Inc. Celestial Room Chandelier",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2023, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39184.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39184-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39185-thumb.jpg",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39185.jpg",
+      "type": "photograph",
+      "caption": "© 2023, Intellectual Reserve, Inc. Celestial Room",
+      "credit": "2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39186.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39186-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2023, Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39187-thumb.jpg",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39187.jpg",
+      "type": "photograph",
+      "caption": "© 2023, Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2023, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39188-thumb.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39188.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39192-thumb.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "caption": "© 2023, Intellectual Reserve, Inc. Bride's Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39192.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2023, Intellectual Reserve, Inc. Foyer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39193-thumb.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39193.jpg"
+    },
+    {
+      "caption": "© 2023, Intellectual Reserve, Inc. Celestial Room",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39194-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39194.jpg"
+    },
+    {
+      "caption": "© 2023, Intellectual Reserve, Inc. Baptistry",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39195.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39195-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "credit": "2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39196-thumb.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Sealing Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39196.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39204-thumb.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc.",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39204.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39205-thumb.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Cornerstone",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39205.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-8399.jpg",
+      "caption": "© 2020, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-8399-thumb.jpg",
+      "subject": "official",
+      "credit": "2020 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-16214-thumb.jpg",
+      "caption": "© 2020, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "credit": "2020 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-16214.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-16213-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2020, Intellectual Reserve, Inc.",
+      "credit": "2020 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-16213.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2020, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-16212-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-16212.jpg",
+      "credit": "2020 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "18 April 2025 | Mike Petersen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-59698-thumb.jpg",
+      "caption": "© 18 April 2025, Mike Petersen.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-59698.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "credit": "18 April 2025 | Mike Petersen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-59699-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-59699.jpg",
+      "subject": "gallery",
+      "caption": "© 18 April 2025, Mike Petersen.",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 18 April 2025, Mike Petersen.",
+      "subject": "gallery",
+      "credit": "18 April 2025 | Mike Petersen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-59700.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-59700-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-59701.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-59701-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 18 April 2025, Mike Petersen.",
+      "credit": "18 April 2025 | Mike Petersen"
+    },
+    {
+      "type": "photograph",
+      "credit": "12 March 2025 | Templo de Brasília Brasil Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-58244.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-58244-thumb.jpg",
+      "caption": "© 12 March 2025, Templo de Brasília Brasil Facebook page.",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-51077.jpg",
+      "type": "photograph",
+      "caption": "© 29 September 2023, Henrique Tora. First couple to be sealed in the temple",
+      "credit": "29 September 2023 | Henrique Tora",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-51077-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-51078-thumb.jpg",
+      "subject": "gallery",
+      "credit": "29 September 2023 | Henrique Tora",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-51078.jpg",
+      "type": "photograph",
+      "caption": "© 29 September 2023, Henrique Tora. First couple to be sealed in the temple"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-51079-thumb.jpg",
+      "caption": "© 29 September 2023, Henrique Tora. First couple to be sealed in the temple",
+      "credit": "29 September 2023 | Henrique Tora",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-51079.jpg",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-40970.jpg",
+      "caption": "© 21 August 2023, Tome Siqueira.",
+      "type": "photograph",
+      "credit": "21 August 2023 | Tome Siqueira",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-40970-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "credit": "21 August 2023 | Tome Siqueira",
+      "type": "photograph",
+      "caption": "© 21 August 2023, Tome Siqueira.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-40971-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-40971.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 21 April 2023, Flavia Sousa.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-36128.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-36128-thumb.jpg",
+      "credit": "21 April 2023 | Flavia Sousa",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-34346-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 28 February 2023, Rodrigo Costa Barroso Pais.",
+      "credit": "28 February 2023 | Rodrigo Costa Barroso Pais",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-34346.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-40751.jpg",
+      "caption": "17 September 2023 Courtesy of Bruno Lima | The Church of Jesus Christ of Latter-day Saints Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-40751-thumb.jpg",
+      "credit": "17 September 2023 | Bruno Lima | The Church of Jesus Christ of Latter-day Saints",
+      "subject": "construction"
+    },
+    {
+      "caption": "17 September 2023 Courtesy of Bruno Lima | The Church of Jesus Christ of Latter-day Saints Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-40752.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-40752-thumb.jpg",
+      "credit": "17 September 2023 | Bruno Lima | The Church of Jesus Christ of Latter-day Saints",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-40753.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "17 September 2023 | Bruno Lima | The Church of Jesus Christ of Latter-day Saints",
+      "caption": "17 September 2023 Courtesy of Bruno Lima | The Church of Jesus Christ of Latter-day Saints Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-40753-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-40754.jpg",
+      "caption": "17 September 2023 Courtesy of Bruno Lima | The Church of Jesus Christ of Latter-day Saints Dedication day",
+      "credit": "17 September 2023 | Bruno Lima | The Church of Jesus Christ of Latter-day Saints",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-40754-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-40160.jpg",
+      "subject": "construction",
+      "caption": "24 August 2023 Courtesy of Rogélia Heriberta",
+      "credit": "24 August 2023 | Rogélia Heriberta",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-40160-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-40161.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-40161-thumb.jpg",
+      "type": "photograph",
+      "credit": "24 August 2023 | Rogélia Heriberta",
+      "caption": "24 August 2023 Courtesy of Rogélia Heriberta"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-40162.jpg",
+      "caption": "24 August 2023 Courtesy of Rogélia Heriberta",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-40162-thumb.jpg",
+      "credit": "24 August 2023 | Rogélia Heriberta"
+    },
+    {
+      "caption": "24 August 2023 Courtesy of Rogélia Heriberta",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-40163-thumb.jpg",
+      "credit": "24 August 2023 | Rogélia Heriberta",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-40163.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-40164-thumb.jpg",
+      "credit": "24 August 2023 | Rogélia Heriberta",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-40164.jpg",
+      "caption": "24 August 2023 Courtesy of Rogélia Heriberta",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-40165-thumb.jpg",
+      "credit": "24 August 2023 | Rogélia Heriberta",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-40165.jpg",
+      "caption": "24 August 2023 Courtesy of Rogélia Heriberta",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-40166-thumb.jpg",
+      "caption": "24 August 2023 Courtesy of Rogélia Heriberta",
+      "type": "photograph",
+      "credit": "24 August 2023 | Rogélia Heriberta",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-40166.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "caption": "24 August 2023 Courtesy of Rogélia Heriberta",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-40167-thumb.jpg",
+      "type": "photograph",
+      "credit": "24 August 2023 | Rogélia Heriberta",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-40167.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "24 August 2023 | Rogélia Heriberta",
+      "subject": "construction",
+      "caption": "24 August 2023 Courtesy of Rogélia Heriberta",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-40168-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-40168.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-40169-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-40169.jpg",
+      "caption": "24 August 2023 Courtesy of Rogélia Heriberta",
+      "credit": "24 August 2023 | Rogélia Heriberta"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-42814-thumb.jpg",
+      "caption": "August 2023 Courtesy of Nenhum",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-42814.jpg",
+      "credit": "August 2023 | Nenhum"
+    },
+    {
+      "subject": "construction",
+      "credit": "17 July 2023 | Magno Silva",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-38859-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-38859.jpg",
+      "type": "photograph",
+      "caption": "17 July 2023 Courtesy of Magno Silva"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-38860-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-38860.jpg",
+      "credit": "17 July 2023 | Magno Silva",
+      "subject": "construction",
+      "caption": "17 July 2023 Courtesy of Magno Silva",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-38861-thumb.jpg",
+      "type": "photograph",
+      "credit": "17 July 2023 | Magno Silva",
+      "caption": "17 July 2023 Courtesy of Magno Silva",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-38861.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "19 June 2023 | Marco Aurélio F F Dutra",
+      "caption": "19 June 2023 Courtesy of Marco Aurélio F F Dutra",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-38291.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-38291-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "27 March 2023 Courtesy of Francisco Coêlho",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-35096.jpg",
+      "type": "photograph",
+      "credit": "27 March 2023 | Francisco Coêlho",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-35096-thumb.jpg"
+    },
+    {
+      "caption": "26 March 2023 Courtesy of Flavia Sousa",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-35001.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-35001-thumb.jpg",
+      "credit": "26 March 2023 | Flavia Sousa"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-35002-thumb.jpg",
+      "credit": "14 March 2023 | Rodrigo Costa Barroso Pais",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "14 March 2023 Courtesy of Rodrigo Costa Barroso Pais",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-35002.jpg"
+    },
+    {
+      "credit": "2 March 2023 | Rodrigo Costa Barroso Pais",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-35003-thumb.jpg",
+      "caption": "2 March 2023 Courtesy of Rodrigo Costa Barroso Pais",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-35003.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "13 February 2023 | Rodrigo Costa Barroso Pais",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-33921.jpg",
+      "caption": "13 February 2023 Courtesy of Rodrigo Costa Barroso Pais",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-33921-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-33795-thumb.jpg",
+      "caption": "7 February 2023 Courtesy of Rodrigo Costa Barroso Pais",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-33795.jpg",
+      "credit": "7 February 2023 | Rodrigo Costa Barroso Pais",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-33796.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-33796-thumb.jpg",
+      "credit": "7 February 2023 | Rodrigo Costa Barroso Pais",
+      "type": "photograph",
+      "caption": "7 February 2023 Courtesy of Rodrigo Costa Barroso Pais",
+      "subject": "construction"
+    },
+    {
+      "caption": "7 February 2023 Courtesy of Rodrigo Costa Barroso Pais",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-33797.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-33797-thumb.jpg",
+      "subject": "construction",
+      "credit": "7 February 2023 | Rodrigo Costa Barroso Pais"
+    },
+    {
+      "credit": "27 January 2023 | Rodrigo Costa Barroso Pais",
+      "type": "photograph",
+      "caption": "27 January 2023 Courtesy of Rodrigo Costa Barroso Pais Accommodation Center",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-33603-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-33603.jpg"
+    },
+    {
+      "credit": "27 January 2023 | Rodrigo Costa Barroso Pais",
+      "caption": "27 January 2023 Courtesy of Rodrigo Costa Barroso Pais",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-33604-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-33604.jpg"
+    },
+    {
+      "credit": "25 January 2023 | Rodrigo Costa Barroso Pais",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-33539-thumb.jpg",
+      "caption": "25 January 2023 Courtesy of Rodrigo Costa Barroso Pais",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-33539.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "24 January 2023 | Rodrigo Costa Barroso Pais",
+      "type": "photograph",
+      "caption": "24 January 2023 Courtesy of Rodrigo Costa Barroso Pais",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-33540-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-33540.jpg"
+    },
+    {
+      "credit": "23 January 2023 | Rodrigo Costa Barroso Pais",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-33473-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-33473.jpg",
+      "caption": "23 January 2023 Courtesy of Rodrigo Costa Barroso Pais"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-33636-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-33636.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "16 January 2023 Courtesy of Leonardo Elias Severo",
+      "credit": "16 January 2023 | Leonardo Elias Severo"
+    },
+    {
+      "credit": "7 January 2023 | Rodrigo Costa Barroso Pais",
+      "subject": "construction",
+      "caption": "7 January 2023 Courtesy of Rodrigo Costa Barroso Pais",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-33155.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-33155-thumb.jpg"
+    },
+    {
+      "caption": "8 December 2022 Courtesy of Rodrigo Costa Barroso Pais",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-32566.jpg",
+      "credit": "8 December 2022 | Rodrigo Costa Barroso Pais",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-32566-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-32565.jpg",
+      "type": "photograph",
+      "credit": "6 December 2022 | Rodrigo Costa Barroso Pais",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-32565-thumb.jpg",
+      "caption": "6 December 2022 Courtesy of Rodrigo Costa Barroso Pais",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-32564-thumb.jpg",
+      "type": "photograph",
+      "caption": "29 November 2022 Courtesy of Rodrigo Costa Barroso Pais",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-32564.jpg",
+      "credit": "29 November 2022 | Rodrigo Costa Barroso Pais",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-32350.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-32350-thumb.jpg",
+      "caption": "27 November 2022 Courtesy of Templo de Brasília Facebook page",
+      "subject": "construction",
+      "credit": "27 November 2022 | Templo de Brasília Facebook page"
+    },
+    {
+      "credit": "27 November 2022 | Templo de Brasília Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-32351-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-32351.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "27 November 2022 Courtesy of Templo de Brasília Facebook page"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-32562.jpg",
+      "credit": "24 November 2022 | Marinalva Brito",
+      "type": "photograph",
+      "caption": "24 November 2022 Courtesy of Marinalva Brito",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-32562-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-32563.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-32563-thumb.jpg",
+      "credit": "23 November 2022 | Rodrigo Costa Barroso Pais",
+      "caption": "23 November 2022 Courtesy of Rodrigo Costa Barroso Pais",
+      "type": "photograph"
+    },
+    {
+      "credit": "20 November 2022 | Suely Naves",
+      "caption": "20 November 2022 Courtesy of Suely Naves",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-32223.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-32223-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-32224.jpg",
+      "credit": "20 November 2022 | Suely Naves",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-32224-thumb.jpg",
+      "caption": "20 November 2022 Courtesy of Suely Naves"
+    },
+    {
+      "caption": "20 November 2022 Courtesy of Suely Naves",
+      "credit": "20 November 2022 | Suely Naves",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-32225-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-32225.jpg"
+    },
+    {
+      "caption": "20 November 2022 Courtesy of Suely Naves",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-32226-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-32226.jpg",
+      "credit": "20 November 2022 | Suely Naves",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-32227.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-32227-thumb.jpg",
+      "type": "photograph",
+      "credit": "20 November 2022 | Suely Naves",
+      "subject": "construction",
+      "caption": "20 November 2022 Courtesy of Suely Naves"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-32228.jpg",
+      "subject": "construction",
+      "caption": "20 November 2022 Courtesy of Suely Naves",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-32228-thumb.jpg",
+      "type": "photograph",
+      "credit": "20 November 2022 | Suely Naves"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-31770.jpg",
+      "caption": "28 October 2022 Courtesy of Rodrigo Costa Barroso Pais",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-31770-thumb.jpg",
+      "credit": "28 October 2022 | Rodrigo Costa Barroso Pais",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-31591-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-31591.jpg",
+      "type": "photograph",
+      "credit": "9 October 2022 | Well Schwetzer Cardoso",
+      "subject": "construction",
+      "caption": "9 October 2022 Courtesy of Well Schwetzer Cardoso"
+    },
+    {
+      "caption": "9 October 2022 Courtesy of Well Schwetzer Cardoso",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-31592.jpg",
+      "credit": "9 October 2022 | Well Schwetzer Cardoso",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-31592-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "caption": "9 October 2022 Courtesy of Well Schwetzer Cardoso",
+      "credit": "9 October 2022 | Well Schwetzer Cardoso",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-31593-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-31593.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-31141.jpg",
+      "type": "photograph",
+      "caption": "6 October 2022 Courtesy of Rodrigo Costa Barroso Pais",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-31141-thumb.jpg",
+      "subject": "construction",
+      "credit": "6 October 2022 | Rodrigo Costa Barroso Pais"
+    },
+    {
+      "credit": "6 October 2022 | Rodrigo Costa Barroso Pais",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-31142.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-31142-thumb.jpg",
+      "caption": "6 October 2022 Courtesy of Rodrigo Costa Barroso Pais"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-31143-thumb.jpg",
+      "credit": "6 October 2022 | Rodrigo Costa Barroso Pais",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-31143.jpg",
+      "subject": "construction",
+      "caption": "6 October 2022 Courtesy of Rodrigo Costa Barroso Pais"
+    },
+    {
+      "caption": "6 October 2022 Courtesy of Rodrigo Costa Barroso Pais",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-31144-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "6 October 2022 | Rodrigo Costa Barroso Pais",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-31144.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-30822.jpg",
+      "credit": "29 September 2022 | Rodrigo Costa Barroso Pais",
+      "caption": "29 September 2022 Courtesy of Rodrigo Costa Barroso Pais",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-30822-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-30676-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-30676.jpg",
+      "caption": "21 September 2022 Courtesy of Rodrigo Costa Barroso Pais",
+      "subject": "construction",
+      "credit": "21 September 2022 | Rodrigo Costa Barroso Pais"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-30222.jpg",
+      "subject": "construction",
+      "caption": "7 September 2022 Courtesy of Rodrigo Costa Barroso Pais",
+      "credit": "7 September 2022 | Rodrigo Costa Barroso Pais",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-30222-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-30001.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-30001-thumb.jpg",
+      "caption": "31 August 2022 Courtesy of Rodrigo Costa Barroso Pais",
+      "type": "photograph",
+      "credit": "31 August 2022 | Rodrigo Costa Barroso Pais"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-30002-thumb.jpg",
+      "caption": "31 August 2022 Courtesy of Rodrigo Costa Barroso Pais",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-30002.jpg",
+      "credit": "31 August 2022 | Rodrigo Costa Barroso Pais"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-30003.jpg",
+      "credit": "31 August 2022 | Rodrigo Costa Barroso Pais",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-30003-thumb.jpg",
+      "subject": "construction",
+      "caption": "31 August 2022 Courtesy of Rodrigo Costa Barroso Pais"
+    },
+    {
+      "credit": "31 August 2022 | Rodrigo Costa Barroso Pais",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-30004.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-30004-thumb.jpg",
+      "caption": "31 August 2022 Courtesy of Rodrigo Costa Barroso Pais"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-30005-thumb.jpg",
+      "subject": "construction",
+      "caption": "31 August 2022 Courtesy of Rodrigo Costa Barroso Pais",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-30005.jpg",
+      "credit": "31 August 2022 | Rodrigo Costa Barroso Pais"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-30006.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-30006-thumb.jpg",
+      "subject": "construction",
+      "caption": "31 August 2022 Courtesy of Rodrigo Costa Barroso Pais",
+      "type": "photograph",
+      "credit": "31 August 2022 | Rodrigo Costa Barroso Pais"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-29824-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-29824.jpg",
+      "credit": "24 August 2022 | Rodrigo Costa Barroso Pais",
+      "caption": "24 August 2022 Courtesy of Rodrigo Costa Barroso Pais"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-29825.jpg",
+      "credit": "24 August 2022 | Rodrigo Costa Barroso Pais",
+      "caption": "24 August 2022 Courtesy of Rodrigo Costa Barroso Pais",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-29825-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "24 August 2022 Courtesy of Rodrigo Costa Barroso Pais",
+      "credit": "24 August 2022 | Rodrigo Costa Barroso Pais",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-29826.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-29826-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "19 August 2022 Courtesy of Rodrigo Costa Barroso Pais",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-29721-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-29721.jpg",
+      "credit": "19 August 2022 | Rodrigo Costa Barroso Pais",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-29587-thumb.jpg",
+      "caption": "11 August 2022 Courtesy of Rodrigo Costa Barroso Pais",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-29587.jpg",
+      "type": "photograph",
+      "credit": "11 August 2022 | Rodrigo Costa Barroso Pais"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-29588-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "11 August 2022 | Rodrigo Costa Barroso Pais",
+      "caption": "11 August 2022 Courtesy of Rodrigo Costa Barroso Pais",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-29588.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-29401.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "7 August 2022 Courtesy of Rodrigo Costa Barroso Pais",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-29401-thumb.jpg",
+      "credit": "7 August 2022 | Rodrigo Costa Barroso Pais"
+    },
+    {
+      "credit": "6 August 2022 | Bruno Santana",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-29438-thumb.jpg",
+      "subject": "construction",
+      "caption": "6 August 2022 Courtesy of Bruno Santana",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-29438.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-29308-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-29308.jpg",
+      "caption": "4 August 2022 Courtesy of Rodrigo Costa Barroso Pais",
+      "credit": "4 August 2022 | Rodrigo Costa Barroso Pais",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-29310.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-29310-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "28 July 2022 | Rodrigo Costa Barroso Pais",
+      "caption": "28 July 2022 Courtesy of Rodrigo Costa Barroso Pais"
+    },
+    {
+      "caption": "28 July 2022 Courtesy of Rodrigo Costa Barroso Pais",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-29311-thumb.jpg",
+      "type": "photograph",
+      "credit": "28 July 2022 | Rodrigo Costa Barroso Pais",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-29311.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-29312-thumb.jpg",
+      "caption": "28 July 2022 Courtesy of Rodrigo Costa Barroso Pais",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-29312.jpg",
+      "credit": "28 July 2022 | Rodrigo Costa Barroso Pais",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-28971.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-28971-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "22 July 2022 Courtesy of Ramo Paracatu Ptu",
+      "credit": "22 July 2022 | Ramo Paracatu Ptu"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-28972.jpg",
+      "caption": "22 July 2022 Courtesy of Ramo Paracatu Ptu",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-28972-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "22 July 2022 | Ramo Paracatu Ptu"
+    },
+    {
+      "subject": "construction",
+      "caption": "18 July 2022 Courtesy of Rodrigo Costa Barroso Pais",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-29313.jpg",
+      "type": "photograph",
+      "credit": "18 July 2022 | Rodrigo Costa Barroso Pais",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-29313-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-29309.jpg",
+      "subject": "construction",
+      "credit": "14 July 2022 | Rodrigo Costa Barroso Pais",
+      "type": "photograph",
+      "caption": "14 July 2022 Courtesy of Rodrigo Costa Barroso Pais",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-29309-thumb.jpg"
+    },
+    {
+      "subject": "unofficial",
+      "thumb": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brasilia-brazil-temple/brasilia-brazil-temple-39184-main.jpg",
+      "caption": null
+    },
+    {
+      "subject": "3d model",
+      "caption": "3D Model created by Brian Olson",
+      "type": "video",
+      "youtubeID": "u7Oc6Sl7AbQ"
+    },
+    {
+      "youtubeID": "YgS77LebsW4",
+      "type": "video",
+      "caption": "Groundbreaking video created by The Church of Jesus Christ of Latter-day Saints",
+      "subject": "other"
+    }
+  ]
+}

@@ -1,0 +1,741 @@
+{
+  "id": "davao-philippines-temple",
+  "name": "Davao Philippines Temple",
+  "description": "The Davao Philippines Temple is being constructed in Barangay Ma-a, with groundbreaking taking place on November 14, 2020. Elder Taniela B. Wakolo, president of the Philippines Area, emphasized the significance of the temple in his remarks during the ceremony. The two-story temple will cover approximately 18,450 square feet and will be built on a 2.7-acre site at the intersection of Ma-a Road and Anahaw Road, replacing an existing meetinghouse. This temple will be the fifth in the Philippines and the first in Mindanao, contributing to the growing presence of over 780,000 Church members in the country. Plans for the Davao Philippines Temple were announced by President Russell M. Nelson during the 188th Semiannual General Conference on October 7, 2018.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:09.243237Z",
+  "__createTime": "2025-10-17T01:24:09.243237Z",
+  "info": {
+    "elevation": "68 feet",
+    "site": "2.7 acres",
+    "totalfloorarea": "18,450 square feet"
+  },
+  "location": {
+    "country": "Philippines",
+    "state": "Davao del Sur",
+    "phone": null,
+    "address": "Ma-a Road and Anahaw Road Barangay Ma-a",
+    "latitude": 7.088597,
+    "city": "Davao City",
+    "officialLocation": "Davao, Philippines",
+    "postalCode": "8000",
+    "longitude": 125.579755
+  },
+  "closures": {},
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "October 7, 2018"
+    },
+    {
+      "by": "Taniela B. Wakolo",
+      "milestone": "Groundbreaking",
+      "date": "November 14, 2020"
+    }
+  ],
+  "links": {
+    "dedicatoryPrayer": null,
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/davao-philippines-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/davao-philippines-temple/"
+  },
+  "more": {
+    "FHECode": "DAVAO",
+    "flag": null,
+    "nativeName": "Templo de Davao, Filipinas (Spanish)"
+  },
+  "services": {
+    "arrivalCenter": false,
+    "templeClothing": false,
+    "templeHousing": false,
+    "cafeteria": false,
+    "distributionCenter": false
+  },
+  "dedicatoryPrayer": {},
+  "presidents": [
+    {
+      "matron": "Jocelyn Dulos Saromines Cabrera",
+      "years": "",
+      "president": "Edgar Cocon Cabrera"
+    }
+  ],
+  "districts": [],
+  "media": [
+    {
+      "full": "https://churchofjesuschrist.org/imgs/773e752367cb5f90dd2d203fd6d390708ce0286a/full/1600%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "caption": "Davao Philippines Temple",
+      "thumb": "https://churchofjesuschrist.org/imgs/773e752367cb5f90dd2d203fd6d390708ce0286a/full/800%2C/0/default",
+      "subject": "cover",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-11690-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2020, Intellectual Reserve, Inc.",
+      "credit": "2020 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-11690.jpg",
+      "subject": "official"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-64817-thumb.jpg",
+      "caption": "2 October 2025 Courtesy of Jeffrey Garbe Losaynon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-64817.jpg",
+      "credit": "2 October 2025 | Jeffrey Garbe Losaynon",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "credit": "26 September 2025 | Mga Pitik Ni Melcris",
+      "caption": "26 September 2025 Courtesy of Mga Pitik Ni Melcris",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-64661.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-64661-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "26 September 2025 Courtesy of Mga Pitik Ni Melcris",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-64662-thumb.jpg",
+      "credit": "26 September 2025 | Mga Pitik Ni Melcris",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-64662.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-64663.jpg",
+      "subject": "construction",
+      "credit": "26 September 2025 | Mga Pitik Ni Melcris",
+      "caption": "26 September 2025 Courtesy of Mga Pitik Ni Melcris",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-64663-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "26 September 2025 Courtesy of Mga Pitik Ni Melcris",
+      "credit": "26 September 2025 | Mga Pitik Ni Melcris",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-64664.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-64664-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-64354.jpg",
+      "caption": "14 September 2025 Courtesy of Markjoseph Tayao",
+      "credit": "14 September 2025 | Markjoseph Tayao",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-64354-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-64000.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-64000-thumb.jpg",
+      "subject": "construction",
+      "caption": "4 September 2025 Courtesy of Em Aparri",
+      "credit": "4 September 2025 | Em Aparri"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-63806.jpg",
+      "type": "photograph",
+      "caption": "31 August 2025 Courtesy of Iana Crisabel Martel",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-63806-thumb.jpg",
+      "credit": "31 August 2025 | Iana Crisabel Martel"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-63422.jpg",
+      "caption": "23 August 2025 Courtesy of Davao Philippines Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-63422-thumb.jpg",
+      "credit": "23 August 2025 | Davao Philippines Temple Facebook page",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "caption": "21 August 2025 Courtesy of John Phil",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-63381.jpg",
+      "subject": "construction",
+      "credit": "21 August 2025 | John Phil",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-63381-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "21 August 2025 Courtesy of John Phil",
+      "credit": "21 August 2025 | John Phil",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-63382-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-63382.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-63244.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-63244-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "14 August 2025 Courtesy of Rodrigo Tura",
+      "credit": "14 August 2025 | Rodrigo Tura"
+    },
+    {
+      "credit": "14 August 2025 | Rodrigo Tura",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-63245.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-63245-thumb.jpg",
+      "caption": "14 August 2025 Courtesy of Rodrigo Tura"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-63246-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "14 August 2025 Courtesy of Rodrigo Tura",
+      "credit": "14 August 2025 | Rodrigo Tura",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-63246.jpg"
+    },
+    {
+      "caption": "8 August 2025 Courtesy of Cris Ann Buday Bonhoc",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-63013-thumb.jpg",
+      "subject": "construction",
+      "credit": "8 August 2025 | Cris Ann Buday Bonhoc",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-63013.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-63014-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-63014.jpg",
+      "caption": "8 August 2025 Courtesy of Cris Ann Buday Bonhoc",
+      "credit": "8 August 2025 | Cris Ann Buday Bonhoc"
+    },
+    {
+      "caption": "3 August 2025 Courtesy of Fortunato Inocencio Lamoglia III",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-62941.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-62941-thumb.jpg",
+      "credit": "3 August 2025 | Fortunato Inocencio Lamoglia III",
+      "type": "photograph"
+    },
+    {
+      "credit": "3 August 2025 | Fortunato Inocencio Lamoglia III",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-62942.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-62942-thumb.jpg",
+      "type": "photograph",
+      "caption": "3 August 2025 Courtesy of Fortunato Inocencio Lamoglia III"
+    },
+    {
+      "caption": "3 August 2025 Courtesy of Fortunato Inocencio Lamoglia III",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-62943-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "3 August 2025 | Fortunato Inocencio Lamoglia III",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-62943.jpg"
+    },
+    {
+      "caption": "22 July 2025 Courtesy of Rogie Yangan",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-63179-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-63179.jpg",
+      "credit": "22 July 2025 | Rogie Yangan"
+    },
+    {
+      "credit": "18 July 2025 | Fortunato Inocencio Lamoglia III",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-62455-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-62455.jpg",
+      "caption": "18 July 2025 Courtesy of Fortunato Inocencio Lamoglia III",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-62232-thumb.jpg",
+      "credit": "7 July 2025 | Leonard Anthony Acevedo",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "7 July 2025 Courtesy of Leonard Anthony Acevedo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-62232.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-62069.jpg",
+      "caption": "5 July 2025 Courtesy of Glenn Dail Doringuez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-62069-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "5 July 2025 | Glenn Dail Doringuez"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-62070-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-62070.jpg",
+      "credit": "5 July 2025 | Glenn Dail Doringuez",
+      "caption": "5 July 2025 Courtesy of Glenn Dail Doringuez",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-61343.jpg",
+      "caption": "16 June 2025 Courtesy of John Phil",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-61343-thumb.jpg",
+      "credit": "16 June 2025 | John Phil"
+    },
+    {
+      "credit": "9 June 2025 | Juanito C. Lacorte",
+      "caption": "9 June 2025 Courtesy of Juanito C. Lacorte",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-61147-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-61147.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-60003-thumb.jpg",
+      "credit": "5 May 2025 | Vinz Cascabel Villame",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "5 May 2025 Courtesy of Vinz Cascabel Villame",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-60003.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-60269-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-60269.jpg",
+      "credit": "26 April 2025 | Oliver Delos Reyes",
+      "caption": "26 April 2025 Courtesy of Oliver Delos Reyes"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-60268-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-60268.jpg",
+      "caption": "20 April 2025 Courtesy of LJ Vlogs",
+      "subject": "construction",
+      "credit": "20 April 2025 | LJ Vlogs"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-58665.jpg",
+      "caption": "28 March 2025 Courtesy of Jessy Pesidas Landscaping the temple grounds into the night",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-58665-thumb.jpg",
+      "type": "photograph",
+      "credit": "28 March 2025 | Jessy Pesidas"
+    },
+    {
+      "credit": "23 March 2025 | Ninio Manialag",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-59261-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-59261.jpg",
+      "caption": "23 March 2025 Courtesy of Ninio Manialag"
+    },
+    {
+      "subject": "construction",
+      "caption": "23 March 2025 Courtesy of Ninio Manialag",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-59262-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-59262.jpg",
+      "credit": "23 March 2025 | Ninio Manialag"
+    },
+    {
+      "credit": "23 March 2025 | Ninio Manialag",
+      "subject": "construction",
+      "caption": "23 March 2025 Courtesy of Ninio Manialag",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-59263-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-59263.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-58425-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-58425.jpg",
+      "caption": "20 March 2025 Courtesy of Hannah Mae Estocado Tumarong",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "20 March 2025 | Hannah Mae Estocado Tumarong"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-58424.jpg",
+      "type": "photograph",
+      "credit": "5 March 2025 | Teng Kaon TV",
+      "subject": "construction",
+      "caption": "5 March 2025 Courtesy of Teng Kaon TV",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-58424-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "4 March 2025 Courtesy of Rio Caritan",
+      "credit": "4 March 2025 | Rio Caritan",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-58027-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-58027.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-58028.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-58028-thumb.jpg",
+      "caption": "4 March 2025 Courtesy of Rio Caritan",
+      "credit": "4 March 2025 | Rio Caritan",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-58029-thumb.jpg",
+      "credit": "4 March 2025 | Rio Caritan",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-58029.jpg",
+      "caption": "4 March 2025 Courtesy of Rio Caritan",
+      "type": "photograph"
+    },
+    {
+      "credit": "4 March 2025 | Rio Caritan",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-58030-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-58030.jpg",
+      "caption": "4 March 2025 Courtesy of Rio Caritan"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "4 March 2025 Courtesy of Rio Caritan",
+      "credit": "4 March 2025 | Rio Caritan",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-58031.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-58031-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "15 February 2025 Courtesy of Malou Policarpio",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-57580.jpg",
+      "credit": "15 February 2025 | Malou Policarpio",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-57580-thumb.jpg"
+    },
+    {
+      "caption": "21 January 2025 Courtesy of Noah Je",
+      "credit": "21 January 2025 | Noah Je",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-56983-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-56983.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-56985-thumb.jpg",
+      "type": "photograph",
+      "caption": "11 January 2025 Courtesy of Fortunato Inocencio Lamoglia III",
+      "credit": "11 January 2025 | Fortunato Inocencio Lamoglia III",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-56985.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-56404.jpg",
+      "credit": "24 December 2024 | Aris Fernandez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-56404-thumb.jpg",
+      "caption": "24 December 2024 Courtesy of Aris Fernandez",
+      "type": "photograph"
+    },
+    {
+      "credit": "24 December 2024 | Aris Fernandez",
+      "caption": "24 December 2024 Courtesy of Aris Fernandez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-56405-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-56405.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-56406-thumb.jpg",
+      "credit": "24 December 2024 | Aris Fernandez",
+      "caption": "24 December 2024 Courtesy of Aris Fernandez",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-56406.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-56548.jpg",
+      "caption": "23 December 2024 Courtesy of Ma Lourdes Lim",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-56548-thumb.jpg",
+      "credit": "23 December 2024 | Ma Lourdes Lim",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-56549-thumb.jpg",
+      "credit": "23 December 2024 | Ma Lourdes Lim",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-56549.jpg",
+      "caption": "23 December 2024 Courtesy of Ma Lourdes Lim",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": "9 December 2024 Courtesy of Sheena Perez",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-55827.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-55827-thumb.jpg",
+      "credit": "9 December 2024 | Sheena Perez",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-55828.jpg",
+      "caption": "9 December 2024 Courtesy of Sheena Perez",
+      "credit": "9 December 2024 | Sheena Perez",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-55828-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "25 November 2024 | Jessy Pesidas",
+      "caption": "25 November 2024 Courtesy of Jessy Pesidas Exterior stone cladding nearly finished; interior lights are visible at sundown",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-55357.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-55357-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "17 November 2024 Courtesy of Joel Añabieza Pojas",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-55204.jpg",
+      "credit": "17 November 2024 | Joel Añabieza Pojas",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-55204-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-54839.jpg",
+      "credit": "1 November 2024 | Diomelyn Gumalang",
+      "caption": "1 November 2024 Courtesy of Diomelyn Gumalang",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-54839-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-53944-thumb.jpg",
+      "credit": "8 October 2024 | Jonathan Garcia",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-53944.jpg",
+      "type": "photograph",
+      "caption": "8 October 2024 Courtesy of Jonathan Garcia"
+    },
+    {
+      "credit": "8 October 2024 | Jonathan Garcia",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "8 October 2024 Courtesy of Jonathan Garcia",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-53945-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-53945.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "15 September 2024 Courtesy of Weltone Jay Clave",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-52953-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-52953.jpg",
+      "credit": "15 September 2024 | Weltone Jay Clave",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-52585-thumb.jpg",
+      "caption": "7 September 2024 Courtesy of Brent Digal",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-52585.jpg",
+      "credit": "7 September 2024 | Brent Digal"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-52586.jpg",
+      "caption": "7 September 2024 Courtesy of Brent Digal",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-52586-thumb.jpg",
+      "subject": "construction",
+      "credit": "7 September 2024 | Brent Digal",
+      "type": "photograph"
+    },
+    {
+      "credit": "7 September 2024 | Brent Digal",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-52587.jpg",
+      "caption": "7 September 2024 Courtesy of Brent Digal",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-52587-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-52588-thumb.jpg",
+      "credit": "7 September 2024 | Brent Digal",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-52588.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "7 September 2024 Courtesy of Brent Digal"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-52589-thumb.jpg",
+      "caption": "7 September 2024 Courtesy of Brent Digal",
+      "type": "photograph",
+      "credit": "7 September 2024 | Brent Digal",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-52589.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-51955.jpg",
+      "caption": "12 August 2024 Courtesy of Totong Millora Vlog",
+      "credit": "12 August 2024 | Totong Millora Vlog",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-51955-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-51956.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-51956-thumb.jpg",
+      "credit": "12 August 2024 | Totong Millora Vlog",
+      "caption": "12 August 2024 Courtesy of Totong Millora Vlog",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "12 August 2024 | Totong Millora Vlog",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-51957.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-51957-thumb.jpg",
+      "caption": "12 August 2024 Courtesy of Totong Millora Vlog",
+      "type": "photograph"
+    },
+    {
+      "caption": "14 July 2024 Courtesy of Jessy Pesidas Exterior cladding continues",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-50559.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-50559-thumb.jpg",
+      "credit": "14 July 2024 | Jessy Pesidas"
+    },
+    {
+      "subject": "construction",
+      "caption": "5 June 2024 Courtesy of John Winston Berces",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-50257-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-50257.jpg",
+      "credit": "5 June 2024 | John Winston Berces",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-49369-thumb.jpg",
+      "credit": "Late May 2024 | Philippines Area-Wide Devotional",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "Late May 2024 Courtesy of Philippines Area-Wide Devotional",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-49369.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-49370-thumb.jpg",
+      "type": "photograph",
+      "credit": "Late May 2024 | Philippines Area-Wide Devotional",
+      "caption": "Late May 2024 Courtesy of Philippines Area-Wide Devotional Elder Stevenson visits the temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-49370.jpg"
+    },
+    {
+      "caption": "28 March 2024 Courtesy of Jessy Pesidas Stone cladding of the exterior walls continues",
+      "subject": "construction",
+      "credit": "28 March 2024 | Jessy Pesidas",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-46441-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-46441.jpg"
+    },
+    {
+      "caption": "14 February 2024 Courtesy of Jessy Pesidas Working into the night on the temple",
+      "credit": "14 February 2024 | Jessy Pesidas",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-45072.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-45072-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "22 January 2024 Courtesy of Jaylourd Lopez",
+      "credit": "22 January 2024 | Jaylourd Lopez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-44689-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-44689.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "11 January 2024 Courtesy of Jessica Sajol Pineda",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-44337-thumb.jpg",
+      "type": "photograph",
+      "credit": "11 January 2024 | Jessica Sajol Pineda",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-44337.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-43775.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-43775-thumb.jpg",
+      "type": "photograph",
+      "credit": "21 December 2023 | Jessy Pesidas",
+      "subject": "construction",
+      "caption": "21 December 2023 Courtesy of Jessy Pesidas Exterior plastering underway"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-42410.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-42410-thumb.jpg",
+      "credit": "5 October 2023 | Jessy Pesidas",
+      "caption": "5 October 2023 Courtesy of Jessy Pesidas"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-40305.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-40305-thumb.jpg",
+      "credit": "2 September 2023 | Floyd Macaspac",
+      "type": "photograph",
+      "caption": "2 September 2023 Courtesy of Floyd Macaspac Front view of temple"
+    },
+    {
+      "type": "photograph",
+      "credit": "2 September 2023 | Floyd Macaspac",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-40306-thumb.jpg",
+      "caption": "2 September 2023 Courtesy of Floyd Macaspac Front view of temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-40306.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "31 August 2023",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-40270-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-40270.jpg",
+      "caption": "31 August 2023 Celebration of three million safe man-hours without lost-time injury"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "31 August 2023",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-40271.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-40271-thumb.jpg",
+      "caption": "31 August 2023 Celebration of three million safe man-hours without lost-time injury"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-40296-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-40296.jpg",
+      "caption": "31 August 2023 Celebration of three million safe man-hours without lost-time injury",
+      "credit": "31 August 2023",
+      "type": "photograph"
+    },
+    {
+      "caption": "31 August 2023 Celebration of three million safe man-hours without lost-time injury",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-40297-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-40297.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "31 August 2023"
+    },
+    {
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/davao-philippines-temple/davao-philippines-temple-11690-main.jpg",
+      "caption": null,
+      "subject": "unofficial",
+      "thumb": null,
+      "type": "photograph"
+    },
+    {
+      "type": "video",
+      "caption": "3D Model created by Brian Olson",
+      "youtubeID": "ZB9vgMWiXG4",
+      "subject": "3d model"
+    },
+    {
+      "type": "video",
+      "subject": "other",
+      "caption": "Groundbreaking video created by The Church of Jesus Christ of Latter-day Saints",
+      "youtubeID": "3wzcc5ORyBU"
+    }
+  ]
+}

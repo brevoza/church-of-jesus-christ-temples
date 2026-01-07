@@ -1,0 +1,976 @@
+{
+  "id": "porto-alegre-brazil-temple",
+  "name": "Porto Alegre Brazil Temple",
+  "description": "The Porto Alegre Brazil Temple is the third temple established in Brazil. It is situated on a hillside that provides a view of the city and the river for which it is named. During the groundbreaking ceremony, President Faust initiated the digging and was joined by a young boy and girl, the latter of whom later expressed her gratitude at a regional conference. He highlighted the importance of sacrifice in temple construction, sharing how members in Argentina contributed gold from dental work for the São Paulo Brazil Temple. The Porto Alegre Brazil Temple, the 102nd dedicated temple, features a cotton white granite exterior from Ceará State and includes a single spire topped with an angel Moroni statue.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:27.282129Z",
+  "__createTime": "2025-10-17T01:24:27.282129Z",
+  "info": {
+    "totalfloorarea": "13,325 square feet",
+    "site": "2 acres",
+    "rooms": {
+      "baptistry": 1,
+      "instruction": 2,
+      "sealing": 2
+    },
+    "elevation": "307 feet",
+    "numberDedicated": 102
+  },
+  "location": {
+    "postalCode": "91320-240",
+    "longitude": -51.157868,
+    "country": "Brazil",
+    "officialLocation": "Porto Alegre, Rio Grande do Sul, Brazil",
+    "latitude": -30.034047,
+    "phone": "(+55) 51-2104-2700",
+    "state": "Rio Grande do Sul",
+    "address": "Rua General Salvador Pinheiro 50 Vila Jardim",
+    "city": "Porto Alegre"
+  },
+  "services": {
+    "arrivalCenter": true,
+    "templeClothing": false,
+    "templeHousing": true,
+    "distributionCenter": true,
+    "visitorsCenter": false
+  },
+  "more": {
+    "flag": "🇧🇷",
+    "nativeName": "Templo de Porto Alegre (Portuguese)",
+    "FHECode": "PALEG"
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 17 December 2000 by Gordon B. Hinckley",
+    "text": "Our beloved Father in heaven, Thou great Elohim, we bow before Thee at this sacred hour when we dedicate Thy holy house. Our hearts are filled with gratitude for this wonderful occasion. We thank Thee for this temple constructed in our midst as the House of the Lord to which we may come as Thy guests. Here we will serve Thee. Here we will be privileged to receive those precious ordinances which are timeless in their nature and which seal us to one another as families, including the generations who have gone before us, all according to Thy plan for the salvation and exaltation of Thy children.\nWe thank Thee and praise Thy holy name for Thy marvelous blessings.\nAnd now, in the authority of Thy divine priesthood, and in the name of Jesus Christ, Thy Son and our Redeemer, we dedicate unto Thee and unto Him this the Porto Alegre Brazil Temple of The Church of Jesus Christ of Latter-day Saints. \"Wilt Thou accept it as our offering. May Thy Holy Spirit abide in this sacred edifice and give comfort and testimony to all who serve here. May the witness of the Spirit confirm the reality of Thy divine Son to all who labor within these walls, whether as workers or as patrons. May the ordinances revealed to the Prophet Joseph Smith, and administered here in Thy house, become an eternal covenant between Thee and Thy faithful children.\nMay this house ever be holy to those who enter it. May \"no unclean thing . . . be permitted to come into thy house to pollute it\" (D&amp;C 109:20). May even those not of the faith who pass this way be constrained to look upon this as a place of holiness.\nWe dedicate the grounds which have been beautified with trees, flowers, and the grass. We dedicate the footings on which it stands, the foundation, the walls, the roof, and the steeple with its crowning figure of Moroni. We dedicate the interior halls and miscellaneous spaces, the Baptistry, the ordinance rooms, the beautiful celestial room, the sealing rooms with their sacred altars, and every other facility of this hallowed structure. May all work together efficiently and well for the purposes for which they are designed.\nProtect this Thy house from the ravages of the elements. May all who enter the portals of this temple be worthy to do so. May a spirit of kindness and love prevail at all times.\nLet blessings of strength and vitality rest upon the temple president and his counselors, and upon the matron and her assistants. May a spirit of love be felt among them at all times. May Thy Spirit influence all who work here in any capacity. May they rejoice in the great opportunity that is theirs. Let Thy peaceful influence come upon the patrons that all may rejoice in that which they do. Bless in ever increasing numbers the Saints of this temple district that they may qualify and keep themselves worthy to serve in Thy house.\nWe invoke Thy blessings on this great nation of Brazil that it may always be hospitable toward the missionaries who are assigned here. May the people reach out with friendly hands and have ears to listen, that Thy work may continue to grow in this part of the earth.\nWe pray for Thy work wherever it may be established that it may strengthen and grow. We pray that faith may increase in the hearts of Thy people, and that Thou wilt open the windows of heaven and shower blessings upon them.\nWe pray Thy blessings upon those who have been called to lead Thy kingdom. Inspire them in all that they do. Shield them from those who would injure them. Sustain them in their labors and give them joy in their service.\nO Lord God of Israel, accept of our thanks. Accept of our love. Favor us with Thine approving smile. Help us to walk in Thy paths, to be found always as true disciples of Thy Beloved Son, even our Lord and Savior, Jesus Christ, amen."
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025 - Sunday, October 5, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Tuesday, December 30, 2025 - Thursday, January 1, 2026"
+    ]
+  },
+  "links": {
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/porto-alegre-brazil-temple/2000-12-17?lang=eng",
+    "official": "https://www.churchofjesuschrist.org/temples/details/porto-alegre-brazil-temple?lang=eng",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=36566",
+    "unofficial": "https://churchofjesuschristtemples.org/porto-alegre-brazil-temple/"
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "September 30, 1997"
+    },
+    {
+      "milestone": "Groundbreaking",
+      "date": "May 2, 1998",
+      "by": "James E. Faust"
+    },
+    {
+      "date": "December 17, 2000",
+      "milestone": "Dedicated",
+      "by": "Gordon B. Hinckley"
+    },
+    {
+      "date": "2–9 December 2000",
+      "milestone": "Open House"
+    }
+  ],
+  "presidents": [
+    {
+      "president": "Jorge Homero Justin Brehm",
+      "matron": "Gloria Maria Justo Brehm",
+      "years": "2024–2024"
+    },
+    {
+      "matron": "Clara Rosane Rodrigues Da Silva",
+      "years": "2021–2024",
+      "president": "Pedro Alberto Machado Da Silva"
+    },
+    {
+      "president": "João Roberto Grahl",
+      "years": "2018–2021",
+      "matron": "Jussara Mara da Costa Grahl"
+    },
+    {
+      "president": "Aldo Francesconi",
+      "matron": "Francily Parronchi Francesconi",
+      "years": "2015–2018"
+    },
+    {
+      "years": "2012–2015",
+      "matron": "Janice Kay Johnson Warthen",
+      "president": "John Merrill Warthen"
+    },
+    {
+      "years": "2009–2012",
+      "matron": "Peggy Lee Thayne Knighton",
+      "president": "Lennis Morland Knighton"
+    },
+    {
+      "years": "2006–2009",
+      "president": "Pedro Brassanini",
+      "matron": "Betty Carol Norris Brassanini"
+    },
+    {
+      "matron": "Neide Satico Ito de Queiroz",
+      "president": "Walter Guedes de Queiroz",
+      "years": "2003–2006"
+    },
+    {
+      "president": "Lynn Andrew Sorensen",
+      "years": "2000–2003",
+      "matron": "Sara Broadbent Paulsen Sorensen"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Alegrete Brazil Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Bagé Brazil Stake"
+    },
+    {
+      "name": "Bento Gonçalves Brazil Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Canoas Brazil North Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Canoas Brazil Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Caxias do Sul Brazil Stake"
+    },
+    {
+      "name": "Cruz Alta Brazil Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Gramado Brazil Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Gravataí Brazil Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Livramento Brazil Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Novo Hamburgo Brazil Stake"
+    },
+    {
+      "name": "Osório Brazil District",
+      "type": "district"
+    },
+    {
+      "name": "Passo Fundo Brazil South Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Passo Fundo Brazil Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Pelotas Brazil North Stake"
+    },
+    {
+      "name": "Pelotas Brazil Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Porto Alegre Brazil Moinhos de Vento Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Porto Alegre Brazil North Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Porto Alegre Brazil Partenon Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Porto Alegre Brazil South Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Porto Alegre Brazil Stake"
+    },
+    {
+      "name": "Rio Grande Brazil Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Santa Cruz do Sul Brazil Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Santa Maria Brazil Stake"
+    },
+    {
+      "name": "Santa Maria Brazil West Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Santo Ângelo Brazil Stake",
+      "type": "stake"
+    },
+    {
+      "name": "São Borja Brazil District",
+      "type": "district"
+    },
+    {
+      "type": "district",
+      "name": "São Jerônimo Brazil District"
+    },
+    {
+      "type": "stake",
+      "name": "São Leopoldo Brazil Stake"
+    },
+    {
+      "type": "district",
+      "name": "São Lourenço do Sul Brazil District"
+    },
+    {
+      "name": "Uruguaiana Brazil Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Viamão Brazil Stake"
+    }
+  ],
+  "media": [
+    {
+      "type": "photograph",
+      "subject": "cover",
+      "caption": "Porto Alegre Brazil Temple",
+      "thumb": "https://churchofjesuschrist.org/imgs/8b7f7031cc837345a3638255f73ad8df9b9ed693/full/800%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "full": "https://churchofjesuschrist.org/imgs/8b7f7031cc837345a3638255f73ad8df9b9ed693/full/1600%2C/0/default"
+    },
+    {
+      "credit": "22 April 2025 | Mike Petersen",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-59766.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-59766-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 22 April 2025, Mike Petersen."
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 22 April 2025, Mike Petersen.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-59767-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-59767.jpg",
+      "credit": "22 April 2025 | Mike Petersen",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-59768.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-59768-thumb.jpg",
+      "credit": "22 April 2025 | Mike Petersen",
+      "caption": "© 22 April 2025, Mike Petersen.",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 22 April 2025, Mike Petersen.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-59769.jpg",
+      "type": "photograph",
+      "credit": "22 April 2025 | Mike Petersen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-59769-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-33779-thumb.jpg",
+      "caption": "© 4 January 2023, Edenilton Agostinho.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-33779.jpg",
+      "credit": "4 January 2023 | Edenilton Agostinho",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-60459.jpg",
+      "type": "photograph",
+      "caption": "© 27 September 2022, Guilherme Mourao.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-60459-thumb.jpg",
+      "credit": "27 September 2022 | Guilherme Mourao",
+      "subject": "gallery"
+    },
+    {
+      "credit": "30 October 2021 | Rosaura Elen Dias",
+      "caption": "© 30 October 2021, Rosaura Elen Dias.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-23203-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-23203.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-6697.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-6697-thumb.jpg",
+      "credit": "4 September 2019 | Wellington L. Siqueira",
+      "subject": "gallery",
+      "caption": "© 4 September 2019, Wellington L. Siqueira."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-6699-thumb.jpg",
+      "caption": "© 4 September 2019, Wellington L. Siqueira.",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "4 September 2019 | Wellington L. Siqueira",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-6699.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-6695-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-6695.jpg",
+      "type": "photograph",
+      "credit": "4 September 2019 | Wellington L. Siqueira",
+      "caption": "© 4 September 2019, Wellington L. Siqueira."
+    },
+    {
+      "type": "photograph",
+      "credit": "4 September 2019 | Wellington L. Siqueira",
+      "caption": "© 4 September 2019, Wellington L. Siqueira.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-6698-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-6698.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-6700.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-6700-thumb.jpg",
+      "credit": "4 September 2019 | Wellington L. Siqueira",
+      "caption": "© 4 September 2019, Wellington L. Siqueira."
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-6702-thumb.jpg",
+      "credit": "4 September 2019 | Wellington L. Siqueira",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-6702.jpg",
+      "caption": "© 4 September 2019, Wellington L. Siqueira.",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 4 September 2019, Wellington L. Siqueira.",
+      "credit": "4 September 2019 | Wellington L. Siqueira",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-6703-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-6703.jpg"
+    },
+    {
+      "credit": "4 September 2019 | Wellington L. Siqueira",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-6696-thumb.jpg",
+      "caption": "© 4 September 2019, Wellington L. Siqueira.",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-6696.jpg"
+    },
+    {
+      "credit": "19 July 2017 | Wellington Luiz Siqueira",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-368.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-368-thumb.jpg",
+      "caption": "© 19 July 2017, Wellington Luiz Siqueira.",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 19 July 2017, Wellington Luiz Siqueira.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1202.jpg",
+      "credit": "19 July 2017 | Wellington Luiz Siqueira",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1202-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 19 July 2017, Wellington Luiz Siqueira.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1203.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1203-thumb.jpg",
+      "credit": "19 July 2017 | Wellington Luiz Siqueira"
+    },
+    {
+      "type": "photograph",
+      "credit": "19 July 2017 | Wellington Luiz Siqueira",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1204-thumb.jpg",
+      "caption": "© 19 July 2017, Wellington Luiz Siqueira.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1204.jpg"
+    },
+    {
+      "credit": "19 July 2017 | Wellington Luiz Siqueira",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1205-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1205.jpg",
+      "caption": "© 19 July 2017, Wellington Luiz Siqueira."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1206-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 19 July 2017, Wellington Luiz Siqueira.",
+      "credit": "19 July 2017 | Wellington Luiz Siqueira",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1206.jpg",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1207-thumb.jpg",
+      "caption": "© 19 July 2017, Wellington Luiz Siqueira.",
+      "subject": "gallery",
+      "credit": "19 July 2017 | Wellington Luiz Siqueira",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1207.jpg"
+    },
+    {
+      "credit": "19 July 2017 | Wellington Luiz Siqueira",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1208.jpg",
+      "caption": "© 19 July 2017, Wellington Luiz Siqueira.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1208-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "credit": "19 July 2017 | Wellington Luiz Siqueira",
+      "subject": "gallery",
+      "caption": "© 19 July 2017, Wellington Luiz Siqueira.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1209-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1209.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1210-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1210.jpg",
+      "credit": "19 July 2017 | Wellington Luiz Siqueira",
+      "caption": "© 19 July 2017, Wellington Luiz Siqueira."
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1211-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1211.jpg",
+      "subject": "gallery",
+      "credit": "19 July 2017 | Wellington Luiz Siqueira",
+      "caption": "© 19 July 2017, Wellington Luiz Siqueira."
+    },
+    {
+      "caption": "© 19 July 2017, Wellington Luiz Siqueira.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1212.jpg",
+      "credit": "19 July 2017 | Wellington Luiz Siqueira",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1212-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "credit": "19 July 2017 | Wellington Luiz Siqueira",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1213.jpg",
+      "caption": "© 19 July 2017, Wellington Luiz Siqueira.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1213-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 19 July 2017, Wellington Luiz Siqueira.",
+      "credit": "19 July 2017 | Wellington Luiz Siqueira",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1214.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1214-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "credit": "19 July 2017 | Wellington Luiz Siqueira",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1215-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1215.jpg",
+      "caption": "© 19 July 2017, Wellington Luiz Siqueira."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1216-thumb.jpg",
+      "subject": "gallery",
+      "credit": "19 July 2017 | Wellington Luiz Siqueira",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1216.jpg",
+      "caption": "© 19 July 2017, Wellington Luiz Siqueira."
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1217-thumb.jpg",
+      "caption": "© 19 July 2017, Wellington Luiz Siqueira.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1217.jpg",
+      "subject": "gallery",
+      "credit": "19 July 2017 | Wellington Luiz Siqueira"
+    },
+    {
+      "caption": "© 19 July 2017, Wellington Luiz Siqueira.",
+      "credit": "19 July 2017 | Wellington Luiz Siqueira",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1218-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1218.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "19 July 2017 | Wellington Luiz Siqueira",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1219.jpg",
+      "caption": "© 19 July 2017, Wellington Luiz Siqueira.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1219-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "19 July 2017 | Wellington Luiz Siqueira",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1220.jpg",
+      "caption": "© 19 July 2017, Wellington Luiz Siqueira.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1220-thumb.jpg"
+    },
+    {
+      "caption": "© 19 July 2017, Wellington Luiz Siqueira.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1221.jpg",
+      "credit": "19 July 2017 | Wellington Luiz Siqueira",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1221-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1222-thumb.jpg",
+      "credit": "19 July 2017 | Wellington Luiz Siqueira",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1222.jpg",
+      "caption": "© 19 July 2017, Wellington Luiz Siqueira."
+    },
+    {
+      "credit": "19 July 2017 | Wellington Luiz Siqueira",
+      "caption": "© 19 July 2017, Wellington Luiz Siqueira.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1223-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1223.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 19 July 2017, Wellington Luiz Siqueira.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1224-thumb.jpg",
+      "subject": "gallery",
+      "credit": "19 July 2017 | Wellington Luiz Siqueira",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1224.jpg"
+    },
+    {
+      "caption": "© 19 July 2017, Wellington Luiz Siqueira.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1225-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1225.jpg",
+      "credit": "19 July 2017 | Wellington Luiz Siqueira",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1226.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1226-thumb.jpg",
+      "credit": "19 July 2017 | Wellington Luiz Siqueira",
+      "caption": "© 19 July 2017, Wellington Luiz Siqueira."
+    },
+    {
+      "credit": "19 July 2017 | Wellington Luiz Siqueira",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1227.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1227-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 19 July 2017, Wellington Luiz Siqueira."
+    },
+    {
+      "subject": "gallery",
+      "credit": "19 July 2017 | Wellington Luiz Siqueira",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1228-thumb.jpg",
+      "caption": "© 19 July 2017, Wellington Luiz Siqueira.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1228.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "19 July 2017 | Wellington Luiz Siqueira",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1229.jpg",
+      "type": "photograph",
+      "caption": "© 19 July 2017, Wellington Luiz Siqueira.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-1229-thumb.jpg"
+    },
+    {
+      "credit": "21 July 2016 | Mike Petersen",
+      "caption": "© 21 July 2016, Mike Petersen.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-55952-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-55952.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14271-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14271.jpg",
+      "credit": "25 June 2016 | Lucas Vargas",
+      "type": "photograph",
+      "caption": "© 25 June 2016, Lucas Vargas."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14268.jpg",
+      "caption": "© 13 June 2014, Andy Kelly Nelson.",
+      "subject": "gallery",
+      "credit": "13 June 2014 | Andy Kelly Nelson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14268-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "13 June 2014 | Andy Kelly Nelson",
+      "caption": "© 13 June 2014, Andy Kelly Nelson.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14269-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14269.jpg"
+    },
+    {
+      "caption": "© 20 December 2013, Marcos R. Bittencourt.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14263-thumb.jpg",
+      "credit": "20 December 2013 | Marcos R. Bittencourt",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14263.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 20 December 2013, Marcos R. Bittencourt.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14264-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "20 December 2013 | Marcos R. Bittencourt",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14264.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14265.jpg",
+      "caption": "© 20 December 2013, Marcos R. Bittencourt.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14265-thumb.jpg",
+      "type": "photograph",
+      "credit": "20 December 2013 | Marcos R. Bittencourt"
+    },
+    {
+      "credit": "20 December 2013 | Marcos R. Bittencourt",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14266.jpg",
+      "subject": "gallery",
+      "caption": "© 20 December 2013, Marcos R. Bittencourt.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14266-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14267.jpg",
+      "caption": "© 20 December 2013, Marcos R. Bittencourt.",
+      "credit": "20 December 2013 | Marcos R. Bittencourt",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14267-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14255-thumb.jpg",
+      "credit": "29 June 2013 | Beatriz Terra Duarte",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14255.jpg",
+      "caption": "© 29 June 2013, Beatriz Terra Duarte."
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14256-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14256.jpg",
+      "credit": "29 June 2013 | Beatriz Terra Duarte",
+      "caption": "© 29 June 2013, Beatriz Terra Duarte."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14292.jpg",
+      "credit": "14 December 2012 | Ingrid Bittencourt",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 14 December 2012, Ingrid Bittencourt.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14292-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14270-thumb.jpg",
+      "credit": "3 January 2012 | Jason George",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14270.jpg",
+      "caption": "© 3 January 2012, Jason George."
+    },
+    {
+      "credit": "2012 | Beatriz Terra Duarte",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14254-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14254.jpg",
+      "caption": "© 2012, Beatriz Terra Duarte.",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14219.jpg",
+      "credit": "15 December 2011 | Bruno Cardoso",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14219-thumb.jpg",
+      "caption": "© 15 December 2011, Bruno Cardoso.",
+      "type": "photograph"
+    },
+    {
+      "credit": "10 December 2011 | Hellen Paim Lima",
+      "type": "photograph",
+      "caption": "© 10 December 2011, Hellen Paim Lima.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14284.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14284-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14286-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 10 December 2011, Hellen Paim Lima.",
+      "credit": "10 December 2011 | Hellen Paim Lima",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14286.jpg"
+    },
+    {
+      "credit": "10 December 2011 | Hellen Paim Lima",
+      "caption": "© 10 December 2011, Hellen Paim Lima.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14295-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14295.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14296.jpg",
+      "type": "photograph",
+      "caption": "© 10 December 2011, Hellen Paim Lima.",
+      "credit": "10 December 2011 | Hellen Paim Lima",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14296-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 10 December 2011, Hellen Paim Lima.",
+      "credit": "10 December 2011 | Hellen Paim Lima",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14297.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14297-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14298.jpg",
+      "caption": "© 10 December 2011, Hellen Paim Lima.",
+      "credit": "10 December 2011 | Hellen Paim Lima",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14298-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 22 October 2011, Bruno Cardoso.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14211-thumb.jpg",
+      "type": "photograph",
+      "credit": "22 October 2011 | Bruno Cardoso",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14211.jpg"
+    },
+    {
+      "credit": "22 October 2011 | Bruno Cardoso",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 22 October 2011, Bruno Cardoso.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14212-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14212.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14213-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14213.jpg",
+      "credit": "22 October 2011 | Bruno Cardoso",
+      "caption": "© 22 October 2011, Bruno Cardoso.",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14214-thumb.jpg",
+      "caption": "© 22 October 2011, Bruno Cardoso.",
+      "credit": "22 October 2011 | Bruno Cardoso",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14214.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14215-thumb.jpg",
+      "caption": "© 22 October 2011, Bruno Cardoso.",
+      "credit": "22 October 2011 | Bruno Cardoso",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14215.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14216.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14216-thumb.jpg",
+      "caption": "© 22 October 2011, Bruno Cardoso.",
+      "subject": "gallery",
+      "credit": "22 October 2011 | Bruno Cardoso"
+    },
+    {
+      "caption": "© 22 October 2011, Bruno Cardoso.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14217.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14217-thumb.jpg",
+      "credit": "22 October 2011 | Bruno Cardoso",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14218.jpg",
+      "caption": "© 22 October 2011, Bruno Cardoso.",
+      "credit": "22 October 2011 | Bruno Cardoso",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14218-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14280.jpg",
+      "credit": "15 October 2011 | Hellen Paim Lima",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14280-thumb.jpg",
+      "caption": "© 15 October 2011, Hellen Paim Lima.",
+      "type": "photograph"
+    },
+    {
+      "credit": "15 October 2011 | Hellen Paim Lima",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 15 October 2011, Hellen Paim Lima.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14281-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14281.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14282.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14282-thumb.jpg",
+      "credit": "15 October 2011 | Hellen Paim Lima",
+      "caption": "© 15 October 2011, Hellen Paim Lima.",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14283.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 15 October 2011, Hellen Paim Lima.",
+      "credit": "15 October 2011 | Hellen Paim Lima",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14283-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14261-thumb.jpg",
+      "credit": "3 September 2011 | Marcos R. Bittencourt",
+      "type": "photograph",
+      "caption": "© 3 September 2011, Marcos R. Bittencourt.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14261.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 9 April 2011, Hellen Paim Lima.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14294.jpg",
+      "credit": "9 April 2011 | Hellen Paim Lima",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14294-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14257.jpg",
+      "credit": "5 January 2011 | Bruna Athayde",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-14257-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 5 January 2011, Bruna Athayde."
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-6686.jpg",
+      "credit": "4 September 2019 | Wellington L. Siqueira",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-6686-thumb.jpg",
+      "caption": "4 September 2019 Courtesy of Wellington L. Siqueira Parking lot expansion"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-6687-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-6687.jpg",
+      "caption": "4 September 2019 Courtesy of Wellington L. Siqueira Parking lot expansion",
+      "credit": "4 September 2019 | Wellington L. Siqueira"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "4 September 2019 | Wellington L. Siqueira",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-6688-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-6688.jpg",
+      "caption": "4 September 2019 Courtesy of Wellington L. Siqueira Parking lot expansion"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-6689-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "4 September 2019 Courtesy of Wellington L. Siqueira Parking lot expansion",
+      "credit": "4 September 2019 | Wellington L. Siqueira",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-6689.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-6690.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "4 September 2019 Courtesy of Wellington L. Siqueira Parking lot expansion",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-6690-thumb.jpg",
+      "credit": "4 September 2019 | Wellington L. Siqueira"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-6691-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-6691.jpg",
+      "caption": "4 September 2019 Courtesy of Wellington L. Siqueira Parking lot expansion",
+      "credit": "4 September 2019 | Wellington L. Siqueira"
+    },
+    {
+      "credit": "4 September 2019 | Wellington L. Siqueira",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-6692-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-6692.jpg",
+      "caption": "4 September 2019 Courtesy of Wellington L. Siqueira Parking lot expansion",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-alegre-brazil-temple/porto-alegre-brazil-temple-60459-main.jpg",
+      "subject": "unofficial",
+      "type": "photograph",
+      "caption": null,
+      "credit": "© Guilherme Mourao. All rights reserved.",
+      "thumb": null
+    },
+    {
+      "type": "video",
+      "youtubeID": "NVcJ0cNeN2o",
+      "caption": "3D Model created by Brian Olson",
+      "subject": "3d model"
+    }
+  ]
+}

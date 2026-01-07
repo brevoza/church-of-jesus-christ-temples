@@ -1,0 +1,216 @@
+{
+  "id": "wellington-new-zealand-temple",
+  "name": "Wellington New Zealand Temple",
+  "description": "The Wellington New Zealand Temple will have its groundbreaking ceremony presided over by Elder Taniela B. Wakolo, First Counselor in the Pacific Area Presidency, on August 2, 2025. It will be built on a 3.35-acre site near Okowai Road and Whitford Brown Avenue in Porirua's Aotea neighborhood. The temple will feature a two-story design, covering approximately 14,900 square feet, along with an ancillary building for arrival facilities and patron housing. The official exterior rendering was made public on June 17, 2024, following the announcement of the temple's location on November 28, 2022. This will be the third temple in New Zealand and the southernmost temple of the Church of Jesus Christ of Latter-day Saints.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:38.456061Z",
+  "__createTime": "2025-10-17T01:24:38.456061Z",
+  "info": {
+    "elevation": "70 feet",
+    "totalfloorarea": "14,900 square feet",
+    "site": "3.35 acres",
+    "rooms": {
+      "sealing": 1,
+      "instruction": 1,
+      "baptistry": 1
+    }
+  },
+  "location": {
+    "phone": null,
+    "country": "New Zealand",
+    "longitude": 174.85459,
+    "city": "Porirua",
+    "latitude": -41.12326075,
+    "address": "Near Okowai Road and Whitford Brown Avenue Aotea",
+    "officialLocation": "New Zealand",
+    "state": null,
+    "postalCode": null
+  },
+  "more": {
+    "nativeName": "Wellington New Zealand Temple (English)",
+    "FHECode": "WELLI",
+    "flag": "🇳🇿"
+  },
+  "timeline": [
+    {
+      "date": "April 3, 2022",
+      "milestone": "Announced"
+    },
+    {
+      "by": "Taniela B. Wakolo",
+      "date": "August 2, 2025",
+      "milestone": "Groundbreaking"
+    }
+  ],
+  "services": {
+    "templeClothing": false,
+    "arrivalCenter": false,
+    "distributionCenter": false,
+    "templeHousing": false,
+    "cafeteria": false
+  },
+  "closures": {},
+  "dedicatoryPrayer": {},
+  "links": {
+    "dedicatoryPrayer": null,
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/wellington-new-zealand-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/wellington-new-zealand-temple/"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "subject": "cover",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/7ae0b52f2db211ef83e3eeeeac1ed6b6345a1718/full/800%2C/0/default",
+      "full": "https://www.churchofjesuschrist.org/imgs/7ae0b52f2db211ef83e3eeeeac1ed6b6345a1718/full/1600%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "caption": "Wellington New Zealand Temple",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc. Concept site plan",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-56278-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-56278.jpg",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-49746.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-49746-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Exterior rendering"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-62812-thumb.jpg",
+      "credit": "2 August 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-62812.jpg",
+      "caption": "2 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-62813-thumb.jpg",
+      "caption": "2 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "2 August 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-62813.jpg"
+    },
+    {
+      "credit": "2 August 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-62814.jpg",
+      "caption": "2 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-62814-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "caption": "2 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-62835-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-62835.jpg",
+      "subject": "construction",
+      "credit": "2 August 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2 August 2025 | Intellectual Reserve, Inc.",
+      "caption": "2 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-62836.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-62836-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-62837.jpg",
+      "credit": "2 August 2025 | Intellectual Reserve, Inc.",
+      "caption": "2 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-62837-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-62838-thumb.jpg",
+      "type": "photograph",
+      "credit": "2 August 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-62838.jpg",
+      "caption": "2 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "2 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-62839-thumb.jpg",
+      "credit": "2 August 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-62839.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "2 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "2 August 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-62840.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-62840-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "15 February 2025 | Hal Jenson",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-62811.jpg",
+      "caption": "15 February 2025 Courtesy of Hal Jenson View of the New Zealand Wellington Temple site as seen looking north from Colonial Knob; the site is on the far side of the Adrenalin Forest and close to Porirua Harbor",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-62811-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "11 May 2024 Courtesy of Sarah Johnston",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-48731-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-48731.jpg",
+      "credit": "11 May 2024 | Sarah Johnston"
+    },
+    {
+      "type": "photograph",
+      "caption": "11 May 2024 Courtesy of Sarah Johnston",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-48732-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-48732.jpg",
+      "credit": "11 May 2024 | Sarah Johnston"
+    },
+    {
+      "credit": "11 May 2024 | Sarah Johnston",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-48733.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-48733-thumb.jpg",
+      "caption": "11 May 2024 Courtesy of Sarah Johnston",
+      "subject": "construction"
+    },
+    {
+      "caption": "16 March 2022 Courtesy of Lei Chen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-33170-thumb.jpg",
+      "subject": "construction",
+      "credit": "16 March 2022 | Lei Chen",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-33170.jpg"
+    },
+    {
+      "credit": "June 2021 | Google",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-32395-thumb.jpg",
+      "caption": "June 2021 Courtesy of Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-32395.jpg"
+    },
+    {
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "caption": null,
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wellington-new-zealand-temple/wellington-new-zealand-temple-49746-main.jpg",
+      "thumb": null,
+      "subject": "unofficial"
+    }
+  ]
+}

@@ -1,0 +1,318 @@
+{
+  "id": "lehi-utah-temple",
+  "name": "Lehi Utah Temple",
+  "description": "The Lehi Utah Temple is in the planning phase, with no groundbreaking date set yet. The official rendering, showcasing a multi-level design with a central spire, was made public on February 24, 2025. The temple will be located on a 22.48-acre site northwest of the intersection of 3950 North and Center Street in Lehi, as announced on April 22, 2024. Plans include a temple of approximately 85,000 square feet and a new meetinghouse. This temple will be the 30th in Utah, situated in northern Utah County, an area known for its technology sector, Silicon Slopes.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:17.747686Z",
+  "__createTime": "2025-10-17T01:24:17.747686Z",
+  "info": {
+    "totalfloorarea": "85,000 square feet",
+    "elevation": "4,985 feet",
+    "site": "22.48 acres"
+  },
+  "location": {
+    "address": "3950 N Center St",
+    "country": "United States",
+    "latitude": 40.43932614,
+    "postalCode": "84043",
+    "phone": null,
+    "state": "Utah",
+    "city": "Lehi",
+    "longitude": -111.85131,
+    "officialLocation": "Utah, United States"
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/lehi-utah-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/lehi-utah-temple/",
+    "dedicatoryPrayer": null,
+    "appointment": null
+  },
+  "dedicatoryPrayer": {},
+  "timeline": [
+    {
+      "date": "April 7, 2024",
+      "milestone": "Announced"
+    }
+  ],
+  "services": {
+    "distributionCenter": false,
+    "templeHousing": false,
+    "templeClothing": false,
+    "cafeteria": false,
+    "arrivalCenter": false
+  },
+  "more": {
+    "nativeName": "Lehi Utah Temple (English)",
+    "FHECode": "LEHI",
+    "flag": "🇺🇸"
+  },
+  "closures": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-60474.jpg",
+      "caption": "Lehi Utah Temple",
+      "subject": "cover",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-60474.jpg",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-60474.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-60474-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2025, Intellectual Reserve, Inc. Concept site plan"
+    },
+    {
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-57826.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-57826-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-64669.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-64669-thumb.jpg",
+      "caption": "16 September 2025 Courtesy of Kel Brown",
+      "type": "photograph",
+      "credit": "16 September 2025 | Kel Brown"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-64342.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "15 September 2025 | Joseph Brems",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-64342-thumb.jpg",
+      "caption": "15 September 2025 Courtesy of Joseph Brems Preliminary site work"
+    },
+    {
+      "type": "photograph",
+      "caption": "15 September 2025 Courtesy of Joseph Brems Preliminary site work",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-64343.jpg",
+      "credit": "15 September 2025 | Joseph Brems",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-64343-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-64670-thumb.jpg",
+      "caption": "10 September 2025 Courtesy of Kel Brown",
+      "type": "photograph",
+      "credit": "10 September 2025 | Kel Brown",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-64670.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "10 September 2025 Courtesy of Kel Brown",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-64671.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-64671-thumb.jpg",
+      "subject": "construction",
+      "credit": "10 September 2025 | Kel Brown"
+    },
+    {
+      "subject": "construction",
+      "caption": "7 August 2025 Courtesy of Brayden Barney Lehi Utah Temple site against a serene mountain landscape",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-62991-thumb.jpg",
+      "credit": "7 August 2025 | Brayden Barney",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-62991.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-62992.jpg",
+      "type": "photograph",
+      "caption": "7 August 2025 Courtesy of Brayden Barney Lehi Utah Temple site against a serene mountain landscape",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-62992-thumb.jpg",
+      "credit": "7 August 2025 | Brayden Barney"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-62993.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-62993-thumb.jpg",
+      "subject": "construction",
+      "credit": "7 August 2025 | Brayden Barney",
+      "caption": "7 August 2025 Courtesy of Brayden Barney Lehi Utah Temple site against a serene mountain landscape",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-63516-thumb.jpg",
+      "type": "photograph",
+      "caption": "7 August 2025 Courtesy of Brayden Barney Electrical pad-mounted transformer on the temple site",
+      "credit": "7 August 2025 | Brayden Barney",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-63516.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": "3 June 2025 Courtesy of Ryan Keim View of the temple site from Inverness development",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-60905.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-60905-thumb.jpg",
+      "credit": "3 June 2025 | Ryan Keim"
+    },
+    {
+      "credit": "28 May 2025 | Ryan Keim",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-60803.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-60803-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "28 May 2025 Courtesy of Ryan Keim An aerial view of the temple site"
+    },
+    {
+      "credit": "26 February 2025 | Joseph Brems",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-57865.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-57865-thumb.jpg",
+      "caption": "26 February 2025 Courtesy of Joseph Brems Lehi Utah Temple site as seen from Viewpoint Middle School's hill"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "15 December 2024 | Matthew Rittner",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-56039.jpg",
+      "caption": "15 December 2024 Courtesy of Matthew Rittner",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-56039-thumb.jpg"
+    },
+    {
+      "credit": "17 August 2024 | Erin Ethington",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-51588.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-51588-thumb.jpg",
+      "caption": "17 August 2024 Courtesy of Erin Ethington The temple site as seen from a trail in the hills above, providing a view of the lot size size (the entire block between the two roads) and the beautiful valley below",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "17 August 2024 Courtesy of Erin Ethington The temple site as seen from a trail in the hills above, providing a view of the lot size size (the entire block between the two roads) and the beautiful valley below",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-51589-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-51589.jpg",
+      "subject": "construction",
+      "credit": "17 August 2024 | Erin Ethington"
+    },
+    {
+      "credit": "8 May 2024 | Matthew Rittner",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-48618.jpg",
+      "type": "photograph",
+      "caption": "8 May 2024 Courtesy of Matthew Rittner Breathtaking view from the temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-48618-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-48619-thumb.jpg",
+      "caption": "8 May 2024 Courtesy of Matthew Rittner Breathtaking view from the temple site",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "8 May 2024 | Matthew Rittner",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-48619.jpg"
+    },
+    {
+      "caption": "8 May 2024 Courtesy of Matthew Rittner Breathtaking view from the temple site",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-48620.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-48620-thumb.jpg",
+      "credit": "8 May 2024 | Matthew Rittner"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "8 May 2024 | Matthew Rittner",
+      "caption": "8 May 2024 Courtesy of Matthew Rittner Breathtaking view from the temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-48621-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-48621.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-48574-thumb.jpg",
+      "credit": "6 May 2024 | Honorio Rodriguez",
+      "subject": "construction",
+      "caption": "6 May 2024 Courtesy of Honorio Rodriguez Temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-48574.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-48569.jpg",
+      "credit": "6 May 2024 | Honorio Rodriguez",
+      "caption": "6 May 2024 Courtesy of Honorio Rodriguez View of Utah Lake from temple site",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-48569-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "6 May 2024 Courtesy of Honorio Rodriguez View of Orem Utah Temple from temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-48570.jpg",
+      "credit": "6 May 2024 | Honorio Rodriguez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-48570-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "credit": "6 May 2024 | Honorio Rodriguez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-48571-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-48571.jpg",
+      "subject": "construction",
+      "caption": "6 May 2024 Courtesy of Honorio Rodriguez View of Mount Timpanogos Utah Temple from temple site",
+      "type": "photograph"
+    },
+    {
+      "caption": "6 May 2024 Courtesy of Honorio Rodriguez View of Lindon Utah Temple from temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-48572.jpg",
+      "credit": "6 May 2024 | Honorio Rodriguez",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-48572-thumb.jpg"
+    },
+    {
+      "caption": "6 May 2024 Courtesy of Honorio Rodriguez View of Saratoga Springs Utah Temple from temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-48573.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-48573-thumb.jpg",
+      "credit": "6 May 2024 | Honorio Rodriguez",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "caption": "4 May 2024 Courtesy of Scott C. Sorensen",
+      "credit": "4 May 2024 | Scott C. Sorensen",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-48553-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-48553.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-48554-thumb.jpg",
+      "caption": "4 May 2024 Courtesy of Scott C. Sorensen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-48554.jpg",
+      "type": "photograph",
+      "credit": "4 May 2024 | Scott C. Sorensen",
+      "subject": "construction"
+    },
+    {
+      "caption": "4 May 2024 Courtesy of Scott C. Sorensen",
+      "subject": "construction",
+      "credit": "4 May 2024 | Scott C. Sorensen",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-48555-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-48555.jpg"
+    },
+    {
+      "caption": "13 April 2024 Courtesy of Marijo Young Temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-47565-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-47565.jpg",
+      "credit": "13 April 2024 | Marijo Young",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "subject": "unofficial",
+      "type": "photograph",
+      "caption": null,
+      "thumb": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lehi-utah-temple/lehi-utah-temple-57826-main.jpg"
+    }
+  ]
+}

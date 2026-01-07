@@ -1,0 +1,602 @@
+{
+  "id": "medford-oregon-temple",
+  "name": "Medford Oregon Temple",
+  "description": "The Medford Oregon Temple is the second temple established in Oregon, following the Portland Oregon Temple, which was completed in 1989. During the groundbreaking ceremony, Elder D. Lee Tobler emphasized its significance as a symbol of the gospel's restoration for both current and future generations. The temple serves not only its members but also the surrounding community. A minor renovation project began on July 11, 2021, and on October 18, 2021, the gold-leafed fiberglass statue of the angel Moroni was replaced atop the temple's spire. The temple features a gray granite exterior sourced from Mount Airy, North Carolina, and includes a single attached spire.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:20.796404Z",
+  "__createTime": "2025-10-17T01:24:20.796404Z",
+  "info": {
+    "site": "2 acres",
+    "numberDedicated": 79,
+    "totalfloorarea": "10,700 square feet",
+    "elevation": "1,272 feet",
+    "rooms": {
+      "sealing": 2,
+      "baptistry": 1,
+      "instruction": 2
+    }
+  },
+  "location": {
+    "state": "Oregon",
+    "address": "3900 Grant Rd",
+    "phone": "(+1) 541-664-2050",
+    "country": "United States",
+    "officialLocation": "Central Point, Oregon, United States",
+    "postalCode": "97502-3911",
+    "city": "Central Point",
+    "latitude": 42.373324,
+    "longitude": -122.932746
+  },
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/medford-oregon-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/medford-oregon-temple?lang=eng",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/medford-oregon-temple/2000-04-16?lang=eng",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=38377"
+  },
+  "dedicatoryPrayer": {
+    "text": "Our Eternal Father in heaven, wondrous are Thy works. Reverently and with humility we approach Thee on this historic day of dedication.\nIn the name of Thy Beloved Son, and in the authority of the holy priesthood in us vested, we dedicate and consecrate this the Medford Oregon Temple of The Church of Jesus Christ of Latter-day Saints.\nWe pray that Thou wilt accept it as Thy holy house and cause that Thy Spirit shall dwell here to touch the hearts of all who serve within these walls.\nWe dedicate the ground on which this temple stands. May the lawns, the shrubs, the flowers, be beautiful to look upon. We bless the structure in its entirety from the footings to the figure of Moroni that crowns the steeple. We dedicate all of the interior facilities, the beautiful Baptistry, the endowment rooms, the magnificent celestial room, and the sealing rooms with their sacred altars. We likewise dedicate all other rooms and facilities of this Thy house.\nWe present it to Thee as our offering, given in love and with deep gratitude for Thy manifold blessings upon us. We pray that it may be secure from any defilement by evil hands. We pray that it may stand strong against the storms, the winds, the snows, the rains, and the sun which beat upon it. We pray that it may ever be a place of beauty that will cause the passerby to acknowledge its sacred nature.\nWilt Thou touch the hearts of Thy people in this temple district that they may ever regard it with gratitude and appreciation, that they may qualify themselves to come here as Thy servants and carry forward the great work for which it is designed.\nPlease bless this Thy house to the sanctifying of Thy Saints. We pray ''That thy glory may rest down upon thy people, and upon this thy house,...that it may be sanctified and consecrated to be holy, and that thy holy presence may continually be in this house;\n\"And that all people who shall enter upon the threshold of the Lord''s house may feel thy power, and feel constrained to acknowledge that thou hast sanctified it, and that it is thy house, a place of thy holiness\" (D&amp;C 109:12-13).\nFather, may those who labor here be endowed with strength and vitality to carry forward Thy work. So bless the temple presidency and the matron and her assistants. Likewise we pray for all who shall serve in administering the ordinances and in exercising the fullness of the priesthood. We pray for all who come as patrons, that they may be endowed with Thy Holy Spirit, that their hearts may be pure and their hands clean as they enter into covenants with Thee.\nWe pray for Thy work in all the earth. May it grow and expand according to Thy divine pattern. Bless all who go from this area as messengers of eternal truth, that they may be here endowed and thence go forth to speak with authority in the name of the Lord as they declare Thine eternal truths.\nBless the youth of the Church, dear Father. Lead them in paths of righteousness and truth. Protect them from the alluring and seductive calls of the adversary. May they grow in faith, with testimony in their hearts concerning Thee and Thy Son. May they come to this Thy house to solemnize the most sacred event of their lives, their marriage to partners of equal worthiness, and may the covenants which they will make in this house be kept inviolate throughout their lives.\nNow, dear Father, let Thy blessing rest upon Thy servants whom Thou hast appointed to preside in Thy Church. Grant them strength and vitality, energy and purpose to accomplish Thy will in the earth.\nOn this day of dedication wilt Thou bring into our hearts a spirit of resolution to rededicate ourselves more completely to the work of Thy kingdom we humbly pray as we express our love for Thee and Thy Son in His Holy Name, even that of our Redeemer, the Lord Jesus Christ, amen.",
+    "heading": "Dedicated 16 April 2000 by James E. Faust"
+  },
+  "services": {
+    "visitorsCenter": false,
+    "distributionCenter": true,
+    "templeHousing": false,
+    "arrivalCenter": false,
+    "templeClothing": false
+  },
+  "more": {
+    "nativeName": "Medford Oregon Temple (English)",
+    "flag": "🇺🇸",
+    "FHECode": "MEDFO"
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Wednesday, November 26, 2025 - Thursday, November 27, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025 - Thursday, January 1, 2026"
+    ],
+    "2026": [
+      "Monday, February 16, 2026 - Monday, February 23, 2026",
+      "Saturday, April 4, 2026",
+      "Monday, June 15, 2026 - Monday, September 7, 2026",
+      "Saturday, October 3, 2026",
+      "Wednesday, November 25, 2026 - Thursday, November 26, 2026",
+      "Thursday, December 24, 2026 - Friday, December 25, 2026",
+      "Thursday, December 31, 2026 - Friday, January 1, 2027"
+    ]
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "March 15, 1999"
+    },
+    {
+      "milestone": "Groundbreaking",
+      "date": "May 20, 1999",
+      "by": "D. Lee Tobler"
+    },
+    {
+      "milestone": "Dedicated",
+      "by": "James E. Faust",
+      "date": "April 16, 2000"
+    },
+    {
+      "milestone": "Open House",
+      "date": "24–31 March 2000"
+    }
+  ],
+  "presidents": [
+    {
+      "president": "Kenneth Burton Brinkerhoff",
+      "years": "2025–2025",
+      "matron": "Kim Ruth Groves Brinkerhoff"
+    },
+    {
+      "president": "Kelly E Thompson",
+      "matron": "Kirsten Allen Thompson",
+      "years": "2022–2025"
+    },
+    {
+      "years": "2019–2022",
+      "matron": "Patricia Kay Terribilini Berg",
+      "president": "Carl Stacey Berg"
+    },
+    {
+      "matron": "Irene Corbett Bergstedt",
+      "years": "2016–2019",
+      "president": "Steven William Bergstedt"
+    },
+    {
+      "president": "Keith Edward Woodley",
+      "matron": "Kriss Nelson Woodley",
+      "years": "2013–2016"
+    },
+    {
+      "years": "2010–2013",
+      "matron": "Pauline Hatch Davis",
+      "president": "David Jonathan Davis"
+    },
+    {
+      "years": "2007–2010",
+      "president": "Edward Eugene Hanson",
+      "matron": "Nancy Kathryn Hill Hanson"
+    },
+    {
+      "matron": "Carol Lee Reynolds Welling",
+      "president": "Gene B Welling",
+      "years": "2004–2007"
+    },
+    {
+      "matron": "Kathleen McKinney Ericson",
+      "years": "2000–2004",
+      "president": "Richard Miller Ericson"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Central Point Oregon Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Coos Bay Oregon Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Grants Pass Oregon Stake"
+    },
+    {
+      "name": "Klamath Falls Oregon Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Medford Oregon Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Roseburg Oregon Stake",
+      "type": "stake"
+    }
+  ],
+  "media": [
+    {
+      "type": "photograph",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/efc8b3641db69038094c6467ffcb3f7acb07d5b7/full/800%2C/0/default",
+      "caption": "Medford Oregon Temple",
+      "full": "https://www.churchofjesuschrist.org/imgs/efc8b3641db69038094c6467ffcb3f7acb07d5b7/full/1600%2C/0/default",
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "credit": "11 June 2025 | Josiah Deloya",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-61162.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-61162-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 11 June 2025, Josiah Deloya."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-54830.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-54830-thumb.jpg",
+      "credit": "3 November 2024 | Travis Sawyer",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 3 November 2024, Travis Sawyer ."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-51593.jpg",
+      "caption": "© 17 August 2024, Kenneth Skyles.",
+      "credit": "17 August 2024 | Kenneth Skyles",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-51593-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-51594-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-51594.jpg",
+      "credit": "17 August 2024 | Kenneth Skyles",
+      "type": "photograph",
+      "caption": "© 17 August 2024, Kenneth Skyles.",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 28 January 2024, Kenneth Skyles.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-44633.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-44633-thumb.jpg",
+      "credit": "28 January 2024 | Kenneth Skyles",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-44634.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-44634-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 28 January 2024, Kenneth Skyles.",
+      "credit": "28 January 2024 | Kenneth Skyles",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "credit": "14 November 2019 | Melissa Moon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-47874.jpg",
+      "subject": "gallery",
+      "caption": "© 14 November 2019, Melissa Moon.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-47874-thumb.jpg"
+    },
+    {
+      "caption": "© 14 November 2019, Melissa Moon.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-47875.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-47875-thumb.jpg",
+      "type": "photograph",
+      "credit": "14 November 2019 | Melissa Moon",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13503-thumb.jpg",
+      "caption": "© 2017, Duane Brown.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13503.jpg",
+      "type": "photograph",
+      "credit": "2017 | Duane Brown",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13497-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13497.jpg",
+      "caption": "© 4 July 2016, Michael Provard.",
+      "credit": "4 July 2016 | Michael Provard"
+    },
+    {
+      "credit": "4 July 2016 | Michael Provard",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13498.jpg",
+      "caption": "© 4 July 2016, Michael Provard.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13498-thumb.jpg"
+    },
+    {
+      "caption": "© 4 July 2016, Michael Provard.",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13499-thumb.jpg",
+      "credit": "4 July 2016 | Michael Provard",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13499.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13500.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 4 July 2016, Michael Provard.",
+      "credit": "4 July 2016 | Michael Provard",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13500-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13501-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13501.jpg",
+      "credit": "21 May 2016 | Jesse Smith",
+      "caption": "© 21 May 2016, Jesse Smith."
+    },
+    {
+      "credit": "21 May 2016 | Jesse Smith",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 21 May 2016, Jesse Smith.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13502-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13502.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-1583-thumb.jpg",
+      "caption": "© 2016, Michael Provard.",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "2016 | Michael Provard",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-1583.jpg"
+    },
+    {
+      "credit": "2015 | Brooke Davis",
+      "caption": "© 2015, Brooke Davis.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13505.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13505-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "2015 | Austin Brague",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13506-thumb.jpg",
+      "caption": "© 2015, Austin Brague.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13506.jpg",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13507-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13507.jpg",
+      "type": "photograph",
+      "caption": "© 2015, Austin Brague.",
+      "credit": "2015 | Austin Brague"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13508.jpg",
+      "caption": "© 2015, Austin Brague.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13508-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "2015 | Austin Brague"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2015, Austin Brague.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13509-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13509.jpg",
+      "credit": "2015 | Austin Brague"
+    },
+    {
+      "credit": "28 September 2014 | Aaron Nuffer",
+      "type": "photograph",
+      "caption": "© 28 September 2014, Aaron Nuffer.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13483.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13483-thumb.jpg"
+    },
+    {
+      "credit": "28 September 2014 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13484.jpg",
+      "caption": "© 28 September 2014, Aaron Nuffer.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13484-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 28 September 2014, Aaron Nuffer.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13485.jpg",
+      "credit": "28 September 2014 | Aaron Nuffer",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13485-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13486-thumb.jpg",
+      "credit": "28 September 2014 | Aaron Nuffer",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13486.jpg",
+      "caption": "© 28 September 2014, Aaron Nuffer.",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13487-thumb.jpg",
+      "caption": "© 28 September 2014, Aaron Nuffer.",
+      "credit": "28 September 2014 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13487.jpg",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13511-thumb.jpg",
+      "credit": "2 August 2011 | James W. Young",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13511.jpg",
+      "caption": "© 2 August 2011, James W. Young.",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13512-thumb.jpg",
+      "credit": "2 August 2011 | James W. Young",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13512.jpg",
+      "caption": "© 2 August 2011, James W. Young."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-1594-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-1594.jpg",
+      "caption": "© 2010, Kenneth Skyles.",
+      "credit": "2010 | Kenneth Skyles",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2009, Maryann Watrous.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-4439-thumb.jpg",
+      "credit": "2009 | Maryann Watrous",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-4439.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "credit": "2009 | Scott C. Sorensen",
+      "type": "photograph",
+      "caption": "© 2009, Scott C. Sorensen.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-1385-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-1385.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-1386.jpg",
+      "caption": "© 2009, Scott C. Sorensen.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-1386-thumb.jpg",
+      "credit": "2009 | Scott C. Sorensen",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2009, Scott C. Sorensen.",
+      "type": "photograph",
+      "credit": "2009 | Scott C. Sorensen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-1387.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-1387-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-1388-thumb.jpg",
+      "caption": "© 2009, Scott C. Sorensen.",
+      "credit": "2009 | Scott C. Sorensen",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-1388.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13492-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13492.jpg",
+      "type": "photograph",
+      "credit": "24 July 2008 | Michael R. Miller, LCSW",
+      "caption": "© 24 July 2008, Michael R. Miller, LCSW."
+    },
+    {
+      "caption": "© 24 July 2008, Michael R. Miller, LCSW.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13493.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13493-thumb.jpg",
+      "credit": "24 July 2008 | Michael R. Miller, LCSW"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13494-thumb.jpg",
+      "caption": "© 24 July 2008, Michael R. Miller, LCSW.",
+      "credit": "24 July 2008 | Michael R. Miller, LCSW",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13494.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13495.jpg",
+      "type": "photograph",
+      "credit": "24 July 2008 | Michael R. Miller, LCSW",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13495-thumb.jpg",
+      "caption": "© 24 July 2008, Michael R. Miller, LCSW."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13488-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2008, Zachary Miller.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13488.jpg",
+      "credit": "2008 | Zachary Miller"
+    },
+    {
+      "caption": "© 2008, Zachary Miller.",
+      "type": "photograph",
+      "credit": "2008 | Zachary Miller",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13489-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13489.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13490.jpg",
+      "caption": "© 2008, Zachary Miller.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13490-thumb.jpg",
+      "credit": "2008 | Zachary Miller"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13491.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13491-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 19 April 2007, Michael R. Miller, LCSW.",
+      "subject": "gallery",
+      "credit": "19 April 2007 | Michael R. Miller, LCSW"
+    },
+    {
+      "caption": "© 2005, Michael Helmandollar.",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "2005 | Michael Helmandollar",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13496-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13496.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13482.jpg",
+      "subject": "gallery",
+      "credit": "2003 | Aaron Nuffer",
+      "caption": "© 2003, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13482-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13513.jpg",
+      "type": "photograph",
+      "credit": "2003 | Georgia Olson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-13513-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 2003, Georgia Olson."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-24250-thumb.jpg",
+      "caption": "18 December 2021 Courtesy of Elizabeth Phillips",
+      "subject": "construction",
+      "credit": "18 December 2021 | Elizabeth Phillips",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-24250.jpg"
+    },
+    {
+      "credit": "4 December 2021 | Pamela Smith",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-24040-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-24040.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "4 December 2021 Courtesy of Pamela Smith"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-23765-thumb.jpg",
+      "credit": "18 October 2021 | Hope In Him Grants Pass Facebook page",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "18 October 2021 Courtesy of Hope In Him Grants Pass Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-23765.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "19 August 2021 Courtesy of Lawrence Gull",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-23767-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-23767.jpg",
+      "type": "photograph",
+      "credit": "19 August 2021 | Lawrence Gull"
+    },
+    {
+      "caption": "19 August 2021 Courtesy of Lawrence Gull",
+      "credit": "19 August 2021 | Lawrence Gull",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-23768.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-23768-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "19 August 2021 | Lawrence Gull",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-23769-thumb.jpg",
+      "caption": "19 August 2021 Courtesy of Lawrence Gull",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-23769.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "7 July 2021 Courtesy of Mike Martinez",
+      "credit": "7 July 2021 | Mike Martinez",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-23759.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-23759-thumb.jpg"
+    },
+    {
+      "thumb": null,
+      "caption": null,
+      "subject": "unofficial",
+      "credit": "© Michael Provard. All rights reserved.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medford-oregon-temple/medford-oregon-temple-1583-main.jpg"
+    },
+    {
+      "subject": "3d model",
+      "caption": "3D Model created by Brian Olson",
+      "youtubeID": "7wkdbLBmHGM",
+      "type": "video"
+    }
+  ]
+}

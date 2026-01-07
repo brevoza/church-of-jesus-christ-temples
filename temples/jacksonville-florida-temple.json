@@ -1,0 +1,251 @@
+{
+  "id": "jacksonville-florida-temple",
+  "name": "Jacksonville Florida Temple",
+  "description": "The Jacksonville Florida Temple is currently in the planning phase, with no groundbreaking date announced yet. The temple's location was revealed on February 20, 2024, as a 6.6-acre site at 3323 Loretto Road in Jacksonville. An exterior rendering was made public on December 16, 2024, showcasing a single-story building of about 29,000 square feet. President Russell M. Nelson announced the construction of the Jacksonville Florida Temple during the October 2022 General Conference, marking it as the fifth temple in Florida. The state is home to over 160,000 Latter-day Saints and more than 280 congregations.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:15.588175Z",
+  "__createTime": "2025-10-17T01:24:15.588175Z",
+  "info": {
+    "totalfloorarea": "29,000 square feet",
+    "elevation": "18 feet",
+    "rooms": {
+      "baptistry": 1,
+      "sealing": 2,
+      "instruction": 2
+    },
+    "site": "6.6 acres"
+  },
+  "location": {
+    "longitude": -81.6235071,
+    "country": "United States",
+    "latitude": 30.16175005,
+    "state": "Florida",
+    "address": "3323 Loretto Road",
+    "city": "Jacksonville",
+    "postalCode": null,
+    "phone": null,
+    "officialLocation": "Florida, United States"
+  },
+  "closures": {},
+  "links": {
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/jacksonville-florida-temple?lang=eng",
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/jacksonville-florida-temple/"
+  },
+  "timeline": [
+    {
+      "date": "October 2, 2022",
+      "milestone": "Announced"
+    }
+  ],
+  "more": {
+    "nativeName": "Jacksonville Florida Temple (English)",
+    "flag": "🇺🇸",
+    "FHECode": "JVILL"
+  },
+  "services": {
+    "templeClothing": false,
+    "templeHousing": false,
+    "cafeteria": false,
+    "arrivalCenter": false,
+    "distributionCenter": false
+  },
+  "dedicatoryPrayer": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "subject": "cover",
+      "caption": "Jacksonville Florida Temple",
+      "full": "https://www.churchofjesuschrist.org/imgs/o4ug08o1pcn4rhdnbjc8hapafuw1hlttiyid95xe/full/1600%2C/0/default",
+      "type": "photograph",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/o4ug08o1pcn4rhdnbjc8hapafuw1hlttiyid95xe/full/800%2C/0/default"
+    },
+    {
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-64530-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Site plan",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-64530.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-56023.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-56023-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-63764.jpg",
+      "caption": "31 August 2025 Courtesy of Clayton Hudgins",
+      "credit": "31 August 2025 | Clayton Hudgins",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-63764-thumb.jpg"
+    },
+    {
+      "credit": "31 August 2025 | Clayton Hudgins",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-63765.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-63765-thumb.jpg",
+      "type": "photograph",
+      "caption": "31 August 2025 Courtesy of Clayton Hudgins"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-63130-thumb.jpg",
+      "credit": "10 August 2025 | Clayton Hudgins",
+      "type": "photograph",
+      "caption": "10 August 2025 Courtesy of Clayton Hudgins",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-63130.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "10 August 2025 Courtesy of Clayton Hudgins",
+      "type": "photograph",
+      "credit": "10 August 2025 | Clayton Hudgins",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-63131.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-63131-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "10 August 2025 | Clayton Hudgins",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-63132.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-63132-thumb.jpg",
+      "caption": "10 August 2025 Courtesy of Clayton Hudgins"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-62622.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-62622-thumb.jpg",
+      "caption": "24 July 2025 Courtesy of Michael Lavoie",
+      "credit": "24 July 2025 | Michael Lavoie"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-62623.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-62623-thumb.jpg",
+      "credit": "24 July 2025 | Michael Lavoie",
+      "caption": "24 July 2025 Courtesy of Michael Lavoie",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-62624.jpg",
+      "caption": "24 July 2025 Courtesy of Michael Lavoie",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-62624-thumb.jpg",
+      "credit": "24 July 2025 | Michael Lavoie",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-62625-thumb.jpg",
+      "caption": "24 July 2025 Courtesy of Michael Lavoie",
+      "credit": "24 July 2025 | Michael Lavoie",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-62625.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-45627.jpg",
+      "credit": "23 February 2024 | Michael Lavoie",
+      "caption": "23 February 2024 Courtesy of Michael Lavoie Temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-45627-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-45628-thumb.jpg",
+      "credit": "23 February 2024 | Michael Lavoie",
+      "caption": "23 February 2024 Courtesy of Michael Lavoie Temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-45628.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "caption": "23 February 2024 Courtesy of Michael Lavoie Temple site",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-45629-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-45629.jpg",
+      "credit": "23 February 2024 | Michael Lavoie"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-45630.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-45630-thumb.jpg",
+      "credit": "23 February 2024 | Michael Lavoie",
+      "caption": "23 February 2024 Courtesy of Michael Lavoie Temple site",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-45631-thumb.jpg",
+      "credit": "23 February 2024 | Michael Lavoie",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-45631.jpg",
+      "caption": "23 February 2024 Courtesy of Michael Lavoie Temple site",
+      "subject": "construction"
+    },
+    {
+      "credit": "23 February 2024 | Michael Lavoie",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-45632-thumb.jpg",
+      "caption": "23 February 2024 Courtesy of Michael Lavoie Temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-45632.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-45633.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-45633-thumb.jpg",
+      "caption": "23 February 2024 Courtesy of Michael Lavoie Temple site",
+      "credit": "23 February 2024 | Michael Lavoie"
+    },
+    {
+      "credit": "23 February 2024 | Michael Lavoie",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-45634-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-45634.jpg",
+      "type": "photograph",
+      "caption": "23 February 2024 Courtesy of Michael Lavoie Temple site"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-45635.jpg",
+      "subject": "construction",
+      "caption": "23 February 2024 Courtesy of Michael Lavoie Temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-45635-thumb.jpg",
+      "credit": "23 February 2024 | Michael Lavoie"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "23 February 2024 | Michael Lavoie",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-45636-thumb.jpg",
+      "caption": "23 February 2024 Courtesy of Michael Lavoie Temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-45636.jpg"
+    },
+    {
+      "credit": "March 2022 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-45311.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-45311-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "March 2022 Courtesy of Google Temple site"
+    },
+    {
+      "type": "photograph",
+      "caption": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "subject": "unofficial",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jacksonville-florida-temple/jacksonville-florida-temple-56023-main.jpg",
+      "thumb": null
+    }
+  ]
+}

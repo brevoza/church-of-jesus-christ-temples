@@ -1,0 +1,65 @@
+{
+  "id": "milwaukee-wisconsin-temple",
+  "name": "Milwaukee Wisconsin Temple",
+  "description": "The Milwaukee Wisconsin Temple is in the planning phase, with no groundbreaking date or official site location announced. President Russell M. Nelson revealed plans for the temple during the 194th Semiannual General Conference on October 6, 2024. This temple will be the first in Wisconsin, which has over 28,000 Latter-day Saints across more than 65 congregations. Milwaukee is the state's largest city. An official rendering of the temple has not yet been made public.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:21.811818Z",
+  "__createTime": "2025-10-17T01:24:21.811818Z",
+  "location": {
+    "address": null,
+    "state": "Wisconsin",
+    "longitude": null,
+    "country": "United States",
+    "latitude": null,
+    "phone": null,
+    "city": "Milwaukee",
+    "postalCode": null,
+    "officialLocation": "Wisconsin, United States"
+  },
+  "more": {
+    "FHECode": "MILWA",
+    "flag": "🇺🇸",
+    "nativeName": "Milwaukee Wisconsin Temple (English)"
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "October 6, 2024"
+    }
+  ],
+  "closures": {},
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/milwaukee-wisconsin-temple?lang=eng",
+    "dedicatoryPrayer": null,
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/milwaukee-wisconsin-temple/"
+  },
+  "services": {
+    "templeHousing": false,
+    "distributionCenter": false,
+    "arrivalCenter": false,
+    "templeClothing": false,
+    "cafeteria": false
+  },
+  "dedicatoryPrayer": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "caption": "Milwaukee Wisconsin Temple",
+      "subject": "cover",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/milwaukee-wisconsin-temple/milwaukee-wisconsin-temple-53841.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/milwaukee-wisconsin-temple/milwaukee-wisconsin-temple-53841.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/milwaukee-wisconsin-temple/milwaukee-wisconsin-temple-53841.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/milwaukee-wisconsin-temple/milwaukee-wisconsin-temple-53841-thumb.jpg",
+      "credit": "4 August 2022 | Google",
+      "type": "photograph",
+      "caption": "4 August 2022 Courtesy of Google",
+      "subject": "construction"
+    }
+  ]
+}

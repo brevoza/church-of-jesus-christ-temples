@@ -1,0 +1,1095 @@
+{
+  "id": "yigo-guam-temple",
+  "name": "Yigo Guam Temple",
+  "description": "The Yigo Guam Temple features cream-colored walls and a prominent tower, situated at the intersection of Marine Corps Drive and Milalak Drive in Yigo, near Andersen Air Force Base. Behind the temple, a meetinghouse includes a distribution center and an arrival center for members. The temple, the first in Micronesia, was announced by President Russell M. Nelson on October 7, 2018, and dedicated by Elder David A. Bednar on May 22, 2022. Following Typhoon Mawar on May 24, 2023, the temple experienced flooding but sustained no structural damage, leading to a two-month closure for repairs. The design incorporates local cultural elements, with a simple yet elegant aesthetic, and the grounds are adorned with tropical landscaping.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:39.157375Z",
+  "__createTime": "2025-10-17T01:24:39.157375Z",
+  "info": {
+    "numberDedicated": 172,
+    "elevation": "487 feet",
+    "rooms": {
+      "baptistry": 1,
+      "sealing": 1,
+      "instruction": 1
+    },
+    "site": "5.8 acres",
+    "height": "74 feet",
+    "totalfloorarea": "6,861 square feet"
+  },
+  "location": {
+    "city": "Yigo",
+    "longitude": 144.890143,
+    "state": null,
+    "country": "Guam",
+    "phone": "(+1) 671-969-0055",
+    "postalCode": "96929",
+    "latitude": 13.541741,
+    "officialLocation": "Yigo, Guam",
+    "address": "321 Chalan Pale Ramon Lagu Rte 1"
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 11, 2025",
+      "Thursday, November 27, 2025",
+      "Thursday, December 25, 2025"
+    ],
+    "2026": [
+      "Monday, February 16, 2026 - Monday, March 2, 2026",
+      "Saturday, April 11, 2026"
+    ]
+  },
+  "dedicatoryPrayer": {
+    "text": "O God, the Eternal Father, our hearts are brim with joy on this special day of dedication as we pray unto Thee in the name of Thy Beloved and Only Begotten Son, Jesus Christ. We gratefully acknowledge and witness that Thou art mindful of Thy children in whatsoever land they may dwell, that Thou dost number and remember Thy people who are upon the isles of the sea, and that the bowels of Thy mercy are over all the earth. \nWe love and worship Thee as our Eternal Father. We thank Thee for Thy plan of happiness which makes possible immortality and eternal life for Thy sons and daughters.\nWe thank Thee for Thy Holy Son, the Lord Jesus Christ. We stand all amazed at His divine birth, perfect life, infinite atoning sacrifice, and Resurrection. We acknowledge Him as our Mediator, our Advocate before Thee, our Redeemer, and our Savior.\nWe thank Thee for the restoration of the gospel of Jesus Christ in the latter days, for the Prophet Joseph Smith, and for the coming forth of the Book of Mormon as another testament of Thy Son and of Thy plan. We thank Thee that heavenly messengers conferred upon Joseph and his associates priesthood authority and keys. \nWe thank Thee that we can be yoked with and bound to our resurrected Lord through the covenants and ordinances of His restored gospel. Please help each of us, by power of the Holy Ghost, to more fully understand and ever strengthen our individual covenant connection with Thee and Thy Beloved Son. We thank Thee that the power of godliness can be made manifest in our lives through the ordinances of the priesthood.\nWe thank Thee that many more holy temples are being constructed around the world wherein we can learn about Thy plan and of our precious Savior. And on this special day, we thank Thee that this beautiful house of the Lord has been constructed in Guam on this sacred site.\nWe thank Thee that faithful Saints can draw closer to Thee and Thy Son by receiving and participating in sacred ordinances more frequently and consistently. We know the holy work accomplished in this temple will change for good individuals and families, communities, and even nations. Please bless these people as they demonstrate their appreciation for Thy generosity through their service in the house of the Lord and through their deepening devotion to Thee, to Thy Son, and to Thy purposes.\nWe thank Thee for this beautiful building and for all who have labored to build it. We especially are grateful for the faithfulness of Thy Saints from this temple district and from all around the world — and for their tithes and offerings that have made the construction of this temple possible. Please bless them, Father, and open the windows of heaven and shower down upon them every needful gift.\nFather, in the name of Thy Son, Jesus Christ, and acting in the authority of the holy priesthood and under the direction of President Russell M. Nelson, who holds and is authorized to exercise all priesthood keys on the earth at this time, we dedicate and consecrate unto Thee and unto Thy Son the Yigo Guam Temple of The Church of Jesus Christ of Latter-day Saints. We earnestly pray Thou wilt accept and visit this edifice as Thy Holy House. We ask thee to permit Thy Spirit to be here in rich abundance always.\nWe dedicate every space and feature of the structure from the footings to the top of the steeple. We dedicate the baptismal font and the initiatory, endowment, sealing, and celestial rooms for the blessing of individuals and families on both sides of the veil. And we dedicate the adjacent meetinghouse, ancillary facilities, and the surrounding landscape.\nWe ask Thee to shield this holy temple from disruptive events, destructive forces of nature, and desecration by evil influences. We pray Thy eternal work may be accomplished in this temple without interruption or disturbance.\nMay a mantle of holiness rest upon and endure over this sacred edifice. We pray that all who enter this temple will do so worthily and thereby preserve the purity and the spirit of sublime reverence that should prevail in the house of the Lord. May Thy Spirit shine forth in the countenances and lives of every Latter-day Saint who shall worship and honorably hold a name and standing in this Thy house, to all generations and for eternity.\nPlease inspire all who enter into this temple with a sense of spiritual potential and possibilities. Bless them with ears to hear the still small voice of the Holy Ghost, with eyes to discern their eternal worth and destiny, and with hearts to feel and understand Thy everlasting love for them. And as the youth of the rising generation learn and serve in this sacred and set apart place, may they be blessed to recognize and remember their divine identity and purpose.\nHeavenly Father, we pray that this holy temple will be a source of light and truth to all people from every nation, kindred, and tongue. Please bless the people who visit this holy site with a curiosity about and an interest in the restored gospel of Thy Beloved Son. May the lives of all good men, women, and children always be under Thine infinite protection.\nWe ask Thee to bless all who serve in this temple as patrons, ordinance workers, presidents, matrons or in any other capacity. May thy sacred ordinances and the fire of the covenant be planted deep in their minds and hearts.\nHoly Father, we love Thee. We thank Thee for Thy love and for Thy Beloved Son. Please hear our prayer on this day of dedication and accept our pleadings unto Thee we sincerely ask, in the sacred name of Thy Son, even the Lord Jesus Christ, amen.",
+    "heading": "Dedicated 22 May 2022 by David A. Bednar"
+  },
+  "services": {
+    "arrivalCenter": true,
+    "visitorsCenter": false,
+    "distributionCenter": true,
+    "templeHousing": false,
+    "templeClothing": true
+  },
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/yigo-guam-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/yigo-guam-temple?lang=eng",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/yigo-guam-temple/2022-05-22?lang=eng",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4114415"
+  },
+  "timeline": [
+    {
+      "date": "October 7, 2018",
+      "milestone": "Announced"
+    },
+    {
+      "milestone": "Groundbreaking",
+      "date": "May 4, 2019",
+      "by": "Yoon Hwan Choi"
+    },
+    {
+      "milestone": "Dedicated",
+      "by": "David A. Bednar",
+      "date": "May 22, 2022"
+    },
+    {
+      "milestone": "Open House",
+      "date": "4–14 May 2022"
+    }
+  ],
+  "more": {
+    "flag": "🇬🇺",
+    "FHECode": "YIGO",
+    "nativeName": "Yigo Guam Temple (English)"
+  },
+  "presidents": [
+    {
+      "matron": "Memnet Panes Lopez",
+      "president": "Marlo Oliveros Lopez",
+      "years": "2022–2022"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Namoneas Chuuk District",
+      "type": "district"
+    },
+    {
+      "type": "stake",
+      "name": "Panasang Pohnpei Stake"
+    }
+  ],
+  "media": [
+    {
+      "full": "https://www.churchofjesuschrist.org/imgs/9f541175bcfc11eca77eeeeeac1ea52488fbff2f/full/1600%2C/0/default",
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/9f541175bcfc11eca77eeeeeac1ea52488fbff2f/full/800%2C/0/default",
+      "subject": "cover",
+      "caption": "Yigo Guam Temple"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-63255-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-63255.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Rendering of patron housing facility",
+      "credit": "2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 21 May 2022, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-27360.jpg",
+      "credit": "21 May 2022 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-27360-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26493.jpg",
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26493-thumb.jpg",
+      "caption": "© 2022, Intellectual Reserve, Inc. Rear Lobby",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26494-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26494.jpg",
+      "subject": "official",
+      "caption": "© 2022, Intellectual Reserve, Inc. Instruction Room",
+      "credit": "2022 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26495-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26495.jpg",
+      "subject": "official",
+      "caption": "© 2022, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "credit": "2022 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "caption": "© 2022, Intellectual Reserve, Inc. Celestial Room Doors",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26496.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26496-thumb.jpg",
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "subject": "official",
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26497.jpg",
+      "type": "photograph",
+      "caption": "© 2022, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26497-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2022, Intellectual Reserve, Inc. Chandelier Detail",
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26498-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26498.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26499-thumb.jpg",
+      "caption": "© 2022, Intellectual Reserve, Inc. Rug Detail",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26499.jpg",
+      "subject": "official",
+      "credit": "2022 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "caption": "© 2022, Intellectual Reserve, Inc. Furniture Grouping",
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26500-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26500.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "caption": "© 2022, Intellectual Reserve, Inc. Inscription Stone",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26501.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26501-thumb.jpg"
+    },
+    {
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26502-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26502.jpg",
+      "caption": "© 2022, Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2022, Intellectual Reserve, Inc. Baptismal Font Oxen Detail",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26503-thumb.jpg",
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26503.jpg",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26504.jpg",
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26504-thumb.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2022, Intellectual Reserve, Inc. Lamp Detail"
+    },
+    {
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26505.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26505-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2022, Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "subject": "official",
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "caption": "© 2022, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26506-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26506.jpg"
+    },
+    {
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "caption": "© 2022, Intellectual Reserve, Inc. Baptistry",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26507-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26507.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26508.jpg",
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "caption": "© 2022, Intellectual Reserve, Inc. Waiting Area",
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26508-thumb.jpg"
+    },
+    {
+      "caption": "© 2022, Intellectual Reserve, Inc. Ceiling Detail",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26509-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26509.jpg",
+      "subject": "official",
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26510-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26510.jpg",
+      "type": "photograph",
+      "caption": "© 2022, Intellectual Reserve, Inc. Sealing Room",
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2022, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26511-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26511.jpg",
+      "type": "photograph",
+      "credit": "2022 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26512.jpg",
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26512-thumb.jpg",
+      "caption": "© 2022, Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26513.jpg",
+      "type": "photograph",
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "caption": "© 2022, Intellectual Reserve, Inc. End Table",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26513-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26514-thumb.jpg",
+      "type": "photograph",
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "caption": "© 2022, Intellectual Reserve, Inc. Ornamental Window Grills",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26514.jpg",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26515-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2022, Intellectual Reserve, Inc. Welcome Desk",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26515.jpg",
+      "credit": "2022 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26516-thumb.jpg",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26516.jpg",
+      "caption": "© 2022, Intellectual Reserve, Inc. Door Handle Detail",
+      "type": "photograph",
+      "credit": "2022 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2022, Intellectual Reserve, Inc. Altar Detail",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26517.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26517-thumb.jpg",
+      "type": "photograph",
+      "credit": "2022 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26518.jpg",
+      "type": "photograph",
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26518-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2022, Intellectual Reserve, Inc. Celestial Room"
+    },
+    {
+      "caption": "© 2022, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26519.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26519-thumb.jpg",
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26829.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26829-thumb.jpg",
+      "caption": "© 2022, Intellectual Reserve, Inc.",
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26830.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2022, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26830-thumb.jpg",
+      "credit": "2022 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2022, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-25351-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-25351.jpg"
+    },
+    {
+      "caption": "© 2019, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-2882.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-2882-thumb.jpg"
+    },
+    {
+      "caption": "© 12 July 2025, Wes Cindy Collins.",
+      "credit": "12 July 2025 | Wes Cindy Collins",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-62230.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-62230-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-37615-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2023, Intellectual Reserve, Inc. Volunteers clean up the grounds of the Yigo Guam Temple after Typhoon Mawar hit the island of Guam on May 24, 2023",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-37615.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-37616.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Volunteers clean up the grounds of the Yigo Guam Temple after Typhoon Mawar hit the island of Guam on May 24, 2023",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-37616-thumb.jpg",
+      "type": "photograph",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-37617-thumb.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "caption": "© 2023, Intellectual Reserve, Inc. Volunteers clean up the grounds of the Yigo Guam Temple after Typhoon Mawar hit the island of Guam on May 24, 2023",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-37617.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 2023, Intellectual Reserve, Inc. Volunteers clean up the grounds of the Yigo Guam Temple after Typhoon Mawar hit the island of Guam on May 24, 2023",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-37618.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-37618-thumb.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-37619.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-37619-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 2023, Intellectual Reserve, Inc. Volunteers clean up the grounds of the Yigo Guam Temple after Typhoon Mawar hit the island of Guam on May 24, 2023"
+    },
+    {
+      "caption": "22 May 2022 Courtesy of Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-27361.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-27361-thumb.jpg",
+      "credit": "22 May 2022 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "caption": "22 May 2022 Courtesy of Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-27362.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-27362-thumb.jpg",
+      "type": "photograph",
+      "credit": "22 May 2022 | Intellectual Reserve, Inc.",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "caption": "22 May 2022 Courtesy of Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-27363.jpg",
+      "credit": "22 May 2022 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-27363-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-27364.jpg",
+      "credit": "22 May 2022 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-27364-thumb.jpg",
+      "caption": "22 May 2022 Courtesy of Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-27365-thumb.jpg",
+      "caption": "22 May 2022 Courtesy of Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-27365.jpg",
+      "credit": "22 May 2022 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-27366.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-27366-thumb.jpg",
+      "credit": "22 May 2022 | Intellectual Reserve, Inc.",
+      "caption": "22 May 2022 Courtesy of Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "credit": "20 May 2022 | The Church of Jesus Christ of Latter-day Saints - Guam and Micronesia",
+      "caption": "20 May 2022 Courtesy of The Church of Jesus Christ of Latter-day Saints - Guam and Micronesia",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-27292-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-27292.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-27293.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-27293-thumb.jpg",
+      "credit": "20 May 2022 | The Church of Jesus Christ of Latter-day Saints - Guam and Micronesia",
+      "caption": "20 May 2022 Courtesy of The Church of Jesus Christ of Latter-day Saints - Guam and Micronesia",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26989-thumb.jpg",
+      "subject": "construction",
+      "caption": "5 May 2022 Courtesy of Caleb William Harris",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26989.jpg",
+      "credit": "5 May 2022 | Caleb William Harris",
+      "type": "photograph"
+    },
+    {
+      "credit": "4 May 2022 | Ronna Tuituu",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26990-thumb.jpg",
+      "caption": "4 May 2022 Courtesy of Ronna Tuituu",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26990.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-25276.jpg",
+      "caption": "24 February 2022 Courtesy of Fredivic Nicerio Institute students visit the temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-25276-thumb.jpg",
+      "type": "photograph",
+      "credit": "24 February 2022 | Fredivic Nicerio"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "24 February 2022 | Fredivic Nicerio",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-25326-thumb.jpg",
+      "caption": "24 February 2022 Courtesy of Fredivic Nicerio Institute students visit the temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-25326.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-25352.jpg",
+      "caption": "January 2022 Courtesy of Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-25352-thumb.jpg",
+      "type": "photograph",
+      "credit": "January 2022 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-24671-thumb.jpg",
+      "caption": "January 2022 Courtesy of Believers of Jesus Christ on Guam",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-24671.jpg",
+      "credit": "January 2022 | Believers of Jesus Christ on Guam"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-23853.jpg",
+      "credit": "5 December 2021 | Ralph Taiwerbe",
+      "caption": "5 December 2021 Courtesy of Ralph Taiwerbe",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-23853-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-23854.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-23854-thumb.jpg",
+      "caption": "5 December 2021 Courtesy of Ralph Taiwerbe",
+      "subject": "construction",
+      "credit": "5 December 2021 | Ralph Taiwerbe"
+    },
+    {
+      "caption": "5 December 2021 Courtesy of Ralph Taiwerbe",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-23855-thumb.jpg",
+      "type": "photograph",
+      "credit": "5 December 2021 | Ralph Taiwerbe",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-23855.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-23313.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-23313-thumb.jpg",
+      "credit": "15 October 2021 | Stephanie Soliman Nicerio",
+      "caption": "15 October 2021 Courtesy of Stephanie Soliman Nicerio",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "15 October 2021 | Stephanie Soliman Nicerio",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-23308.jpg",
+      "caption": "15 October 2021 Courtesy of Stephanie Soliman Nicerio",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-23308-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-23310-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-23310.jpg",
+      "caption": "15 October 2021 Courtesy of Stephanie Soliman Nicerio",
+      "credit": "15 October 2021 | Stephanie Soliman Nicerio",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "15 October 2021 | Stephanie Soliman Nicerio",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-23311.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-23311-thumb.jpg",
+      "subject": "construction",
+      "caption": "15 October 2021 Courtesy of Stephanie Soliman Nicerio"
+    },
+    {
+      "credit": "15 October 2021 | Stephanie Soliman Nicerio",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-23312.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-23312-thumb.jpg",
+      "caption": "15 October 2021 Courtesy of Stephanie Soliman Nicerio Meetinghouse"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "12 October 2021 Courtesy of Bill Davis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-22604.jpg",
+      "credit": "12 October 2021 | Bill Davis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-22604-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "12 October 2021 | Bill Davis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-22605.jpg",
+      "type": "photograph",
+      "caption": "12 October 2021 Courtesy of Bill Davis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-22605-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-22606-thumb.jpg",
+      "caption": "12 October 2021 Courtesy of Bill Davis",
+      "credit": "12 October 2021 | Bill Davis",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-22606.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-22607.jpg",
+      "caption": "12 October 2021 Courtesy of Bill Davis",
+      "credit": "12 October 2021 | Bill Davis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-22607-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-22608-thumb.jpg",
+      "caption": "12 October 2021 Courtesy of Bill Davis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-22608.jpg",
+      "type": "photograph",
+      "credit": "12 October 2021 | Bill Davis"
+    },
+    {
+      "caption": "12 October 2021 Courtesy of Bill Davis",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-22609.jpg",
+      "credit": "12 October 2021 | Bill Davis",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-22609-thumb.jpg"
+    },
+    {
+      "credit": "4 September 2021 | Mailene MaiMai Ramon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-21723-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-21723.jpg",
+      "caption": "4 September 2021 Courtesy of Mailene MaiMai Ramon"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-21586-thumb.jpg",
+      "subject": "construction",
+      "caption": "29 August 2021 Courtesy of Micronesia Guam Mission",
+      "credit": "29 August 2021 | Micronesia Guam Mission",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-21586.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20622-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20622.jpg",
+      "type": "photograph",
+      "credit": "26 July 2021 | Constance Green",
+      "caption": "26 July 2021 Courtesy of Constance Green Temple lit at night"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20623-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20623.jpg",
+      "credit": "26 July 2021 | Constance Green",
+      "caption": "26 July 2021 Courtesy of Constance Green Temple lit at night"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20624-thumb.jpg",
+      "caption": "26 July 2021 Courtesy of Constance Green Temple lit at night",
+      "credit": "26 July 2021 | Constance Green",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20624.jpg"
+    },
+    {
+      "credit": "26 July 2021 | Constance Green",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20625-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20625.jpg",
+      "subject": "construction",
+      "caption": "26 July 2021 Courtesy of Constance Green Temple lit at night"
+    },
+    {
+      "caption": "26 July 2021 Courtesy of Constance Green Temple lit at night",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20626.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20626-thumb.jpg",
+      "credit": "26 July 2021 | Constance Green"
+    },
+    {
+      "type": "photograph",
+      "caption": "25 July 2021 Courtesy of Mailene MaiMai Ramon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-21550.jpg",
+      "credit": "25 July 2021 | Mailene MaiMai Ramon",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-21550-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20600-thumb.jpg",
+      "caption": "25 July 2021 Courtesy of Andrea Wykstra",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20600.jpg",
+      "credit": "25 July 2021 | Andrea Wykstra",
+      "subject": "construction"
+    },
+    {
+      "credit": "23 July 2021 | Constance Green",
+      "type": "photograph",
+      "caption": "23 July 2021 Courtesy of Constance Green",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20582.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20582-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20583.jpg",
+      "subject": "construction",
+      "caption": "23 July 2021 Courtesy of Constance Green",
+      "type": "photograph",
+      "credit": "23 July 2021 | Constance Green",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20583-thumb.jpg"
+    },
+    {
+      "caption": "23 July 2021 Courtesy of Constance Green",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "23 July 2021 | Constance Green",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20584-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20584.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "23 July 2021 Courtesy of Constance Green",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20585.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20585-thumb.jpg",
+      "credit": "23 July 2021 | Constance Green"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20586.jpg",
+      "subject": "construction",
+      "caption": "23 July 2021 Courtesy of Constance Green",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20586-thumb.jpg",
+      "credit": "23 July 2021 | Constance Green",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20587.jpg",
+      "caption": "23 July 2021 Courtesy of Constance Green",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20587-thumb.jpg",
+      "credit": "23 July 2021 | Constance Green"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20591.jpg",
+      "subject": "construction",
+      "credit": "23 July 2021 | Constance Green",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20591-thumb.jpg",
+      "type": "photograph",
+      "caption": "23 July 2021 Courtesy of Constance Green"
+    },
+    {
+      "subject": "construction",
+      "caption": "18 July 2021 Courtesy of Mai LyAnn's Ramon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20487-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20487.jpg",
+      "credit": "18 July 2021 | Mai LyAnn's Ramon"
+    },
+    {
+      "credit": "18 July 2021 | Susan Pruyne Ascura",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20488-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "18 July 2021 Courtesy of Susan Pruyne Ascura",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20488.jpg"
+    },
+    {
+      "caption": "18 July 2021 Courtesy of Susan Pruyne Ascura",
+      "type": "photograph",
+      "credit": "18 July 2021 | Susan Pruyne Ascura",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20490-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20490.jpg"
+    },
+    {
+      "caption": "18 July 2021 Courtesy of Susan Pruyne Ascura",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20491.jpg",
+      "credit": "18 July 2021 | Susan Pruyne Ascura",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20491-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-21548-thumb.jpg",
+      "subject": "construction",
+      "caption": "18 July 2021 Courtesy of Dianne Hope Tormon West",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-21548.jpg",
+      "type": "photograph",
+      "credit": "18 July 2021 | Dianne Hope Tormon West"
+    },
+    {
+      "caption": "18 July 2021 Courtesy of Dianne Hope Tormon West",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-21549.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-21549-thumb.jpg",
+      "credit": "18 July 2021 | Dianne Hope Tormon West",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20453.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20453-thumb.jpg",
+      "caption": "14 July 2021 Courtesy of Micronesia Guam Mission",
+      "credit": "14 July 2021 | Micronesia Guam Mission",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20189.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20189-thumb.jpg",
+      "subject": "construction",
+      "credit": "5 July 2021 | Brenda Markowitz Denney",
+      "caption": "5 July 2021 Courtesy of Brenda Markowitz Denney",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20223-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20223.jpg",
+      "caption": "4 July 2021 Courtesy of Mai LyAnn's Ramon",
+      "type": "photograph",
+      "credit": "4 July 2021 | Mai LyAnn's Ramon"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "29 June 2021 | Leah Harding",
+      "caption": "29 June 2021 Courtesy of Leah Harding",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20030-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20030.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20031.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-20031-thumb.jpg",
+      "type": "photograph",
+      "credit": "29 June 2021 | Koad Pohn",
+      "caption": "29 June 2021 Courtesy of Koad Pohn"
+    },
+    {
+      "subject": "construction",
+      "caption": "18 June 2021 Courtesy of Ralph Taiwerbe",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-19777.jpg",
+      "type": "photograph",
+      "credit": "18 June 2021 | Ralph Taiwerbe",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-19777-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-19778.jpg",
+      "caption": "18 June 2021 Courtesy of Ralph Taiwerbe",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-19778-thumb.jpg",
+      "credit": "18 June 2021 | Ralph Taiwerbe"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-19779-thumb.jpg",
+      "subject": "construction",
+      "caption": "18 June 2021 Courtesy of Ralph Taiwerbe Meetinghouse",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-19779.jpg",
+      "credit": "18 June 2021 | Ralph Taiwerbe"
+    },
+    {
+      "type": "photograph",
+      "credit": "14 June 2021 | Micronesia Guam Mission",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-19685.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-19685-thumb.jpg",
+      "subject": "construction",
+      "caption": "14 June 2021 Courtesy of Micronesia Guam Mission Missionaries visit the temple on preparation day (P-Day)"
+    },
+    {
+      "credit": "22 April 2021 | Ella Pratt Mayes",
+      "caption": "22 April 2021 Courtesy of Ella Pratt Mayes",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-19172-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-19172.jpg"
+    },
+    {
+      "credit": "22 April 2021 | Micronesia Guam Mission",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-18405.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-18405-thumb.jpg",
+      "type": "photograph",
+      "caption": "22 April 2021 Courtesy of Micronesia Guam Mission",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-17873.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-17873-thumb.jpg",
+      "caption": "27 March 2021 Courtesy of Micronesia Guam Mission",
+      "credit": "27 March 2021 | Micronesia Guam Mission"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-17874.jpg",
+      "caption": "27 March 2021 Courtesy of Micronesia Guam Mission",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-17874-thumb.jpg",
+      "credit": "27 March 2021 | Micronesia Guam Mission",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "caption": "27 March 2021 Courtesy of Micronesia Guam Mission",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-17875.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-17875-thumb.jpg",
+      "credit": "27 March 2021 | Micronesia Guam Mission"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-17200.jpg",
+      "subject": "construction",
+      "caption": "20 February 2021 Courtesy of Stephanie Soliman Nicerio",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-17200-thumb.jpg",
+      "credit": "20 February 2021 | Stephanie Soliman Nicerio",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "credit": "20 February 2021 | Stephanie Soliman Nicerio",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-17201-thumb.jpg",
+      "type": "photograph",
+      "caption": "20 February 2021 Courtesy of Stephanie Soliman Nicerio",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-17201.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-17203.jpg",
+      "type": "photograph",
+      "caption": "20 February 2021 Courtesy of Stephanie Soliman Nicerio",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-17203-thumb.jpg",
+      "credit": "20 February 2021 | Stephanie Soliman Nicerio"
+    },
+    {
+      "type": "photograph",
+      "caption": "20 February 2021 Courtesy of Stephanie Soliman Nicerio Meetinghouse",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-17204-thumb.jpg",
+      "subject": "construction",
+      "credit": "20 February 2021 | Stephanie Soliman Nicerio",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-17204.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-17116-thumb.jpg",
+      "caption": "14 February 2021 Courtesy of Mike Arriola",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-17116.jpg",
+      "subject": "construction",
+      "credit": "14 February 2021 | Mike Arriola"
+    },
+    {
+      "subject": "construction",
+      "caption": "7 February 2021 Courtesy of Micronesia Guam Mission",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-16898.jpg",
+      "credit": "7 February 2021 | Micronesia Guam Mission",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-16898-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "23 January 2021 | Micronesia Guam Mission",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-16730-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-16730.jpg",
+      "caption": "23 January 2021 Courtesy of Micronesia Guam Mission"
+    },
+    {
+      "caption": "23 December 2020 Courtesy of Micronesia Guam Mission",
+      "subject": "construction",
+      "credit": "23 December 2020 | Micronesia Guam Mission",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-15750-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-15750.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "16 December 2020 | Micronesia Guam Mission",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-15597.jpg",
+      "caption": "16 December 2020 Courtesy of Micronesia Guam Mission",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-15597-thumb.jpg"
+    },
+    {
+      "caption": "16 December 2020 Courtesy of Micronesia Guam Mission",
+      "credit": "16 December 2020 | Micronesia Guam Mission",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-15598-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-15598.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "3 December 2020 | Micronesia Guam Mission",
+      "caption": "3 December 2020 Courtesy of Micronesia Guam Mission",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-15437-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-15437.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-15438-thumb.jpg",
+      "caption": "3 December 2020 Courtesy of Micronesia Guam Mission Meetinghouse",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-15438.jpg",
+      "credit": "3 December 2020 | Micronesia Guam Mission",
+      "type": "photograph"
+    },
+    {
+      "caption": "12 November 2020 Courtesy of Micronesia Guam Mission We Are Temple Bound",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-14333-thumb.jpg",
+      "credit": "12 November 2020 | Micronesia Guam Mission",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-14333.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-13449-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-13449.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "6 November 2020 | Micronesia Guam Mission",
+      "caption": "6 November 2020 Courtesy of Micronesia Guam Mission"
+    },
+    {
+      "caption": "30 October 2020 Courtesy of Micronesia Guam Mission",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "30 October 2020 | Micronesia Guam Mission",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-12750-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-12750.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-12749-thumb.jpg",
+      "caption": "30 October 2020 Courtesy of Micronesia Guam Mission",
+      "credit": "30 October 2020 | Micronesia Guam Mission",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-12749.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "caption": null,
+      "thumb": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yigo-guam-temple/yigo-guam-temple-26495-main.jpg",
+      "subject": "unofficial",
+      "type": "photograph"
+    },
+    {
+      "youtubeID": "47MQU6qs4Is",
+      "caption": "3D Model created by Brian Olson",
+      "type": "video",
+      "subject": "3d model"
+    },
+    {
+      "caption": "Invited Guest Tours video created by Constance Green",
+      "youtubeID": "0rrNA7DrJiY",
+      "type": "video",
+      "subject": "other"
+    },
+    {
+      "subject": "other",
+      "youtubeID": "yKxPDVdDa_s",
+      "type": "video",
+      "caption": "Contractors video created by Constance Green"
+    },
+    {
+      "youtubeID": "2Z5XYmouMnI",
+      "caption": "Open house invitation video created by Andrea Wykstra",
+      "type": "video",
+      "subject": "other"
+    }
+  ]
+}

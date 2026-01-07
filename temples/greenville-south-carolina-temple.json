@@ -1,0 +1,64 @@
+{
+  "id": "greenville-south-carolina-temple",
+  "name": "Greenville South Carolina Temple",
+  "description": "The Greenville South Carolina Temple is currently in the planning phase, with no groundbreaking date or site location announced. An official rendering of the temple has not yet been made public. President Russell M. Nelson announced the construction plans during the 195th Annual General Conference on April 6, 2025. This temple will be the second in South Carolina, following the Columbia South Carolina Temple, which has been operational since October 1999. South Carolina has approximately 46,000 Latter-day Saints across around 85 congregations.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:13.149988Z",
+  "__createTime": "2025-10-17T01:24:13.149988Z",
+  "location": {
+    "postalCode": null,
+    "city": "Greenville",
+    "longitude": null,
+    "country": "United States",
+    "state": "South Carolina",
+    "phone": null,
+    "address": null,
+    "officialLocation": "South Carolina, United States",
+    "latitude": null
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/greenville-south-carolina-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/greenville-south-carolina-temple/",
+    "dedicatoryPrayer": null,
+    "appointment": null
+  },
+  "closures": {},
+  "services": {
+    "templeHousing": false,
+    "templeClothing": false,
+    "cafeteria": false,
+    "distributionCenter": false,
+    "arrivalCenter": false
+  },
+  "timeline": [
+    {
+      "date": "April 6, 2025",
+      "milestone": "Announced"
+    }
+  ],
+  "dedicatoryPrayer": {},
+  "more": {
+    "flag": "🇺🇸",
+    "nativeName": "Greenville South Carolina Temple (English)"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "caption": "Greenville South Carolina Temple",
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/greenville-south-carolina-temple/greenville-south-carolina-temple-59013.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/greenville-south-carolina-temple/greenville-south-carolina-temple-59013.jpg"
+    },
+    {
+      "credit": "10 October 2024 | Google",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/greenville-south-carolina-temple/greenville-south-carolina-temple-59013.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/greenville-south-carolina-temple/greenville-south-carolina-temple-59013-thumb.jpg",
+      "caption": "10 October 2024 Courtesy of Google",
+      "subject": "construction"
+    }
+  ]
+}

@@ -1,0 +1,1176 @@
+{
+  "id": "abidjan-ivory-coast-temple",
+  "name": "Abidjan Ivory Coast Temple",
+  "description": "The Abidjan Ivory Coast Temple is situated in the Cocody suburb of Abidjan, directly behind the Cocody Cote d'Ivoire Stake center. The temple features a steeple topped with a palladium-leafed statue of the angel Moroni, symbolizing the restoration of The Church of Jesus Christ of Latter-day Saints. Announced by President Thomas S. Monson on April 5, 2015, it is the first temple in the Ivory Coast and the seventh in Africa. The groundbreaking ceremony took place on November 8, 2018, led by Elder Neil L. Andersen. The temple was dedicated on May 25, 2025, and is designed with mid-century modern influences, incorporating local cultural motifs and a calming color palette.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:23:56.928242Z",
+  "__createTime": "2025-10-17T01:23:56.928242Z",
+  "info": {
+    "site": "3.23 acres",
+    "rooms": {
+      "instruction": 2,
+      "baptistry": 1,
+      "sealing": 2
+    },
+    "numberDedicated": 205,
+    "totalfloorarea": "17,362 square feet",
+    "elevation": "173 feet",
+    "height": "84 feet 9 inches"
+  },
+  "location": {
+    "country": "Cote d'Ivoire",
+    "longitude": -3.976865,
+    "address": "Lot 118 Riviera Attoban Bonoumin Cocody",
+    "city": "Abidjan",
+    "postalCode": null,
+    "state": null,
+    "phone": "(+225) 25-22-01-80-10",
+    "latitude": 5.362307,
+    "officialLocation": "Abidjan, Côte d'Ivoire"
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 25 May 2025 by Ronald A. Rasband",
+    "text": "O God, our Eternal Father, Thou Great Elohim, we rejoice as Thy children to gather in this, Thy holy house, the Abidjan Ivory Coast Temple. May it stand as a sentinel reflecting Thy presence, Thy love and Thy plan of happiness.\nWe love thee, Heavenly Father, and we love Thy Son, Jesus Christ. He is our Savior, Redeemer and Friend. His Atonement gives purpose and peace to our lives. We love the gospel restored through the Prophet Joseph Smith, and we follow our living prophet President Russell M. Nelson, who carries forward Thy work. We conduct this blessed dedication today at his direction, recognizing he holds the precious priesthood keys for ordinance work in the temple.\nWe pray that this house will be sacred to all who enter its doors to worship, make sacred covenants and bind themselves to Thee. May the Holy Spirit fill the hearts and souls of all who come before Thee in Thy house.\nNow, dear Father, as an ordained Apostle of the Lord Jesus Christ, and by the power of the Melchizedek Priesthood, we dedicate this, the Abidjan Ivory Coast Temple of The Church of Jesus Christ of Latter-day Saints to Thee. May this holy house be consecrated for the blessing of the Saints and the accomplishments of Thy purposes. May all who worship here become holy, as Thou art holy.\nThese are faithful people who in the last 30-plus years have joined the Church in record numbers. With the spirit of Elijah in their hearts, they have faithfully found the names of ancestors, now on the other side of the veil, and prepared to make covenants on their behalf in the temple. May they continue to receive revelation and be prompted in this vital work of gathering Thy sons and daughters. May the youth, as they attend the temple, be blessed to resist the temptations of the world and create a pattern of temple worship for a lifetime.\nWe dedicate the grounds of the temple, the structure from the foundation and footings to the doors, walls and windows up to the steeple topped by the noble figure of the ancient prophet Moroni. We dedicate the rooms, including the baptistry, initiatory and endowment rooms, the glorious celestial room and sealing rooms with their sacred altars. We dedicate the entry, offices and halls to accommodate all who serve.\nWe dedicate the ancillary building and pray it will be protected from harm and the elements of the weather.\nWe pray for the presidency, the matron and her assistants and those who serve as workers, that they will carry a spirit of love and consecration, welcoming all who enter Thy doors.\nWe pray for protection, reverence and respect for this temple. May it stand the goodness and glory that attend Thy work in the kingdom of God on earth.\nWe pray that the temple will help calm the conflict and instability that has troubled this nation in the past. May this country rise in strength and be an influence for good among its African neighbors. May those in the surrounding communities feel the hallowed presence of a temple of God and be blessed by its beauty and grace.\nBless this nation’s leaders that they will guard the property, privileges and rights of the citizens, particularly their freedom of religion. And bless this land with a spirit of cooperation, dignity for each individual and love of God.\nNow, our Beloved Father, again we thank Thee for the blessing of this, Thy holy house. As we dedicate this temple, we dedicate our lives to Thee. May the light, knowledge, power and peace received in the temple reflect our love for Thee and our desire to be Thy disciples. May we merit Thy bounteous blessings, Thy constant guidance and Thy watchful care. May we think celestial, letting Thy Spirit prevail in our lives, and strive to be peacemakers always.\nIn the name of Jesus Christ. Amen."
+  },
+  "more": {
+    "FHECode": "ABIDJ",
+    "flag": null,
+    "nativeName": "Templo de Abidján, Costa de Marfil (Spanish)"
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 5, 2015"
+    },
+    {
+      "milestone": "Groundbreaking",
+      "by": "Neil L. Andersen",
+      "date": "November 8, 2018"
+    },
+    {
+      "by": "Ronald A. Rasband",
+      "milestone": "Dedicated",
+      "date": "May 25, 2025"
+    },
+    {
+      "milestone": "Open House",
+      "date": "1–17 May 2025"
+    }
+  ],
+  "links": {
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/abidjan-ivory-coast-temple/2025-05-25?lang=eng",
+    "official": "https://www.churchofjesuschrist.org/temples/details/abidjan-ivory-coast-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/abidjan-ivory-coast-temple/",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4069710"
+  },
+  "services": {
+    "templeClothing": true,
+    "distributionCenter": false,
+    "visitorsCenter": false,
+    "arrivalCenter": false,
+    "templeHousing": true
+  },
+  "closures": {
+    "2025": [
+      "Monday, November 10, 2025 - Monday, November 24, 2025",
+      "Wednesday, December 24, 2025",
+      "Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025"
+    ],
+    "2026": [
+      "Thursday, January 1, 2026",
+      "Monday, March 2, 2026 - Monday, March 16, 2026",
+      "Friday, May 1, 2026",
+      "Tuesday, September 1, 2026 - Monday, September 14, 2026"
+    ]
+  },
+  "presidents": [
+    {
+      "years": "2025–2025",
+      "matron": "Nancy Ann Newey Allen",
+      "president": "Rex Jay Allen"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Abengourou Cote d'Ivoire District",
+      "type": "district"
+    },
+    {
+      "name": "Abidjan Cote d'Ivoire Niangon Central Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Abidjan Cote d'Ivoire Niangon North Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Abidjan Cote d'Ivoire Niangon South Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Abidjan Cote d'Ivoire Selmer Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Abidjan Cote d'Ivoire Toit Rouge Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Abidjan Cote d'Ivoire Yopougon Attie Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Abobo Cote d'Ivoire East Stake"
+    },
+    {
+      "name": "Abobo Cote d'Ivoire West Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Aboisso Cote d'Ivoire District",
+      "type": "district"
+    },
+    {
+      "name": "Adzope Cote d'Ivoire Stake",
+      "type": "stake"
+    },
+    {
+      "type": "district",
+      "name": "Alepe Cote d'Ivoire District"
+    },
+    {
+      "name": "Anonkoua Cote d'Ivoire Stake",
+      "type": "stake"
+    },
+    {
+      "type": "district",
+      "name": "Bouafle Cote d'Ivoire District"
+    },
+    {
+      "type": "stake",
+      "name": "Bouake Cote d'Ivoire Stake"
+    },
+    {
+      "name": "Cocody Cote d'Ivoire Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Dabou Cote d'Ivoire District",
+      "type": "district"
+    },
+    {
+      "type": "stake",
+      "name": "Daloa Cote d'Ivoire Stake"
+    },
+    {
+      "name": "Dokui Cote d'Ivoire Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Duekoue Cote d'Ivoire District",
+      "type": "district"
+    },
+    {
+      "name": "Ebimpé Cote d'Ivoire Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Gagnoa Cote d'Ivoire Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Grand-Bassam Cote d'Ivoire Stake"
+    },
+    {
+      "type": "district",
+      "name": "Issia Cote d'Ivoire District"
+    },
+    {
+      "type": "stake",
+      "name": "Koumassi Cote d'Ivoire Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Man Cote d'Ivoire Stake"
+    },
+    {
+      "name": "Port-Bouet Cote d'Ivoire Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Quatre Etages Cote d'Ivoire Stake"
+    },
+    {
+      "type": "stake",
+      "name": "San Pedro Cote d'Ivoire Stake"
+    },
+    {
+      "name": "Sinfra Cote d'Ivoire District",
+      "type": "district"
+    },
+    {
+      "type": "stake",
+      "name": "Yamoussoukro Cote d'Ivoire Stake"
+    }
+  ],
+  "media": [
+    {
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "full": "https://www.churchofjesuschrist.org/imgs/bal80d1i45vz2eluh67xvxs09ep6p2m1lfv69t0q/full/1600%2C/0/default",
+      "caption": "Abidjan Ivory Coast Temple",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/bal80d1i45vz2eluh67xvxs09ep6p2m1lfv69t0q/full/800%2C/0/default"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59713.jpg",
+      "type": "photograph",
+      "caption": "© 2025, Intellectual Reserve, Inc. Celestial Room",
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59713-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59714.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59714-thumb.jpg",
+      "type": "photograph",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "caption": "© 2025, Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2025, Intellectual Reserve, Inc. Grand Staircase Light Fixtures",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59715-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59715.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59717.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59717-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59718.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59718-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "caption": "© 2025, Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59719.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59719-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59720.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Celestial Room Console Table",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59720-thumb.jpg",
+      "type": "photograph",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2025, Intellectual Reserve, Inc. Furniture Grouping",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59721-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59721.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59722-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Baptistry",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59722.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59723-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59723.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Foyer",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59724.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59724-thumb.jpg",
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "caption": "© 2025, Intellectual Reserve, Inc. Grand Staircase"
+    },
+    {
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59725-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59725.jpg"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59726.jpg",
+      "type": "photograph",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "caption": "© 2025, Intellectual Reserve, Inc. Door Handles",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59726-thumb.jpg"
+    },
+    {
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59727-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2025, Intellectual Reserve, Inc. Bride's Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59727.jpg"
+    },
+    {
+      "caption": "© 2025, Intellectual Reserve, Inc. Angel Moroni",
+      "subject": "official",
+      "type": "photograph",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59728-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59728.jpg"
+    },
+    {
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59729.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59729-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59730.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59730-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59731.jpg",
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59731-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Woodwork Detail",
+      "type": "photograph"
+    },
+    {
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "caption": "© 2025, Intellectual Reserve, Inc. Celestial Room Chandelier",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59732-thumb.jpg",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59732.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59733.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Chandelier Detail",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59733-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59734.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59734-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Baptismal Font",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "caption": "© 2025, Intellectual Reserve, Inc. Instruction Room",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59843.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59843-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-58993.jpg",
+      "type": "photograph",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-58993-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-1108-thumb.jpg",
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "caption": "© 2018, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-1108.jpg",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-62915-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-62915.jpg",
+      "credit": "6 August 2025 | The Church of Jesus Christ of Latter-day Saints - Sierra Leone",
+      "caption": "© 6 August 2025, The Church of Jesus Christ of Latter-day Saints - Sierra Leone. Six returned-missionary couples from the Bo Sierra Leone East Stake are sealed in the temple",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 30 March 2025, Ebick Ngoma.",
+      "credit": "30 March 2025 | Ebick Ngoma",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59124-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59124.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59305.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59305-thumb.jpg",
+      "credit": "30 March 2025 | Ebick Ngoma",
+      "type": "photograph",
+      "caption": "© 30 March 2025, Ebick Ngoma.",
+      "subject": "gallery"
+    },
+    {
+      "credit": "30 March 2025 | Ebick Ngoma",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59308-thumb.jpg",
+      "caption": "© 30 March 2025, Ebick Ngoma.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59308.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "credit": "30 March 2025 | Ebick Ngoma",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59317-thumb.jpg",
+      "caption": "© 30 March 2025, Ebick Ngoma.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59317.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59318-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59318.jpg",
+      "subject": "gallery",
+      "caption": "© 30 March 2025, Ebick Ngoma.",
+      "credit": "30 March 2025 | Ebick Ngoma",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59320-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59320.jpg",
+      "type": "photograph",
+      "caption": "© 30 March 2025, Ebick Ngoma.",
+      "subject": "gallery",
+      "credit": "30 March 2025 | Ebick Ngoma"
+    },
+    {
+      "credit": "30 March 2025 | Ebick Ngoma",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59321-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59321.jpg",
+      "type": "photograph",
+      "caption": "© 30 March 2025, Ebick Ngoma.",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59322.jpg",
+      "type": "photograph",
+      "caption": "© 30 March 2025, Ebick Ngoma.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59322-thumb.jpg",
+      "credit": "30 March 2025 | Ebick Ngoma"
+    },
+    {
+      "credit": "30 March 2025 | Ebick Ngoma",
+      "caption": "© 30 March 2025, Ebick Ngoma.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59324.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59324-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-58324-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-58324.jpg",
+      "subject": "gallery",
+      "caption": "© 15 March 2025, Côte d'Ivoire Abidjan West Mission.",
+      "credit": "15 March 2025 | Côte d'Ivoire Abidjan West Mission"
+    },
+    {
+      "type": "photograph",
+      "credit": "25 May 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-60703-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-60703.jpg",
+      "caption": "25 May 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-60704.jpg",
+      "caption": "25 May 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-60704-thumb.jpg",
+      "credit": "25 May 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "25 May 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-60705-thumb.jpg",
+      "credit": "25 May 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-60705.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-60706.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-60706-thumb.jpg",
+      "credit": "25 May 2025 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "caption": "25 May 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "27 April 2025 Courtesy of Kondro Yao Théodore",
+      "credit": "27 April 2025 | Kondro Yao Théodore",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59631-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59631.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "27 April 2025 | Kondro Yao Théodore",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59632-thumb.jpg",
+      "subject": "construction",
+      "caption": "27 April 2025 Courtesy of Kondro Yao Théodore",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59632.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "30 March 2025 | Ebick Ngoma",
+      "caption": "30 March 2025 Courtesy of Ebick Ngoma",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59304.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59304-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59309.jpg",
+      "credit": "30 March 2025 | Ebick Ngoma",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59309-thumb.jpg",
+      "caption": "30 March 2025 Courtesy of Ebick Ngoma"
+    },
+    {
+      "credit": "30 March 2025 | Ebick Ngoma",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59311-thumb.jpg",
+      "caption": "30 March 2025 Courtesy of Ebick Ngoma Côte d’Ivoire is preparing for a historic event: the open house and dedication of its very first temple.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59311.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59312.jpg",
+      "caption": "30 March 2025 Courtesy of Ebick Ngoma",
+      "credit": "30 March 2025 | Ebick Ngoma",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59312-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59313-thumb.jpg",
+      "caption": "30 March 2025 Courtesy of Ebick Ngoma",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59313.jpg",
+      "type": "photograph",
+      "credit": "30 March 2025 | Ebick Ngoma",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "30 March 2025 | Ebick Ngoma",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59315-thumb.jpg",
+      "caption": "30 March 2025 Courtesy of Ebick Ngoma",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59315.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59316-thumb.jpg",
+      "subject": "construction",
+      "credit": "30 March 2025 | Ebick Ngoma",
+      "caption": "30 March 2025 Courtesy of Ebick Ngoma",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59316.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59319-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59319.jpg",
+      "caption": "30 March 2025 Courtesy of Ebick Ngoma",
+      "subject": "construction",
+      "credit": "30 March 2025 | Ebick Ngoma"
+    },
+    {
+      "caption": "30 March 2025 Courtesy of Ebick Ngoma",
+      "credit": "30 March 2025 | Ebick Ngoma",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59323.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59323-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59325-thumb.jpg",
+      "caption": "30 March 2025 Courtesy of Ebick Ngoma",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59325.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "30 March 2025 | Ebick Ngoma"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-58701-thumb.jpg",
+      "subject": "construction",
+      "caption": "30 March 2025 Courtesy of Baba André-Michel",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-58701.jpg",
+      "credit": "30 March 2025 | Baba André-Michel",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-58702.jpg",
+      "credit": "30 March 2025 | Baba André-Michel",
+      "caption": "30 March 2025 Courtesy of Baba André-Michel",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-58702-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-58703-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-58703.jpg",
+      "credit": "30 March 2025 | Baba André-Michel",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "30 March 2025 Courtesy of Baba André-Michel"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-58704.jpg",
+      "credit": "30 March 2025 | Baba André-Michel",
+      "caption": "30 March 2025 Courtesy of Baba André-Michel Accommodation Center",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-58704-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-58705.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-58705-thumb.jpg",
+      "credit": "30 March 2025 | Baba André-Michel",
+      "caption": "30 March 2025 Courtesy of Baba André-Michel Accommodation Center",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-58706.jpg",
+      "caption": "30 March 2025 Courtesy of Baba André-Michel",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-58706-thumb.jpg",
+      "credit": "30 March 2025 | Baba André-Michel",
+      "subject": "construction"
+    },
+    {
+      "caption": "30 March 2025 Courtesy of Baba André-Michel",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-58707-thumb.jpg",
+      "type": "photograph",
+      "credit": "30 March 2025 | Baba André-Michel",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-58707.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-58708.jpg",
+      "subject": "construction",
+      "caption": "30 March 2025 Courtesy of Baba André-Michel Accommodation Center",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-58708-thumb.jpg",
+      "credit": "30 March 2025 | Baba André-Michel"
+    },
+    {
+      "credit": "2 March 2025 | Ebick Ngoma",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59326.jpg",
+      "caption": "2 March 2025 Courtesy of Ebick Ngoma",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59326-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59327.jpg",
+      "caption": "2 March 2025 Courtesy of Ebick Ngoma",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-59327-thumb.jpg",
+      "credit": "2 March 2025 | Ebick Ngoma"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57640-thumb.jpg",
+      "subject": "construction",
+      "credit": "20 February 2025 | Bérenger Dahakpoin",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57640.jpg",
+      "caption": "20 February 2025 Courtesy of Bérenger Dahakpoin",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57643.jpg",
+      "type": "photograph",
+      "caption": "20 February 2025 Courtesy of Bérenger Dahakpoin",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57643-thumb.jpg",
+      "subject": "construction",
+      "credit": "20 February 2025 | Bérenger Dahakpoin"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57648.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57648-thumb.jpg",
+      "type": "photograph",
+      "credit": "20 February 2025 | Bérenger Dahakpoin",
+      "caption": "20 February 2025 Courtesy of Bérenger Dahakpoin"
+    },
+    {
+      "type": "photograph",
+      "credit": "20 February 2025 | Bérenger Dahakpoin",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57649.jpg",
+      "subject": "construction",
+      "caption": "20 February 2025 Courtesy of Bérenger Dahakpoin",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57649-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57652.jpg",
+      "credit": "20 February 2025 | Bérenger Dahakpoin",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57652-thumb.jpg",
+      "subject": "construction",
+      "caption": "20 February 2025 Courtesy of Bérenger Dahakpoin"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57653.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57653-thumb.jpg",
+      "credit": "20 February 2025 | Bérenger Dahakpoin",
+      "caption": "20 February 2025 Courtesy of Bérenger Dahakpoin",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57654-thumb.jpg",
+      "subject": "construction",
+      "credit": "20 February 2025 | Bérenger Dahakpoin",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57654.jpg",
+      "caption": "20 February 2025 Courtesy of Bérenger Dahakpoin"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57655-thumb.jpg",
+      "type": "photograph",
+      "credit": "20 February 2025 | Bérenger Dahakpoin",
+      "caption": "20 February 2025 Courtesy of Bérenger Dahakpoin",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57655.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57658.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57658-thumb.jpg",
+      "credit": "20 February 2025 | Bérenger Dahakpoin",
+      "caption": "20 February 2025 Courtesy of Bérenger Dahakpoin"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57660-thumb.jpg",
+      "credit": "20 February 2025 | Bérenger Dahakpoin",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57660.jpg",
+      "caption": "20 February 2025 Courtesy of Bérenger Dahakpoin",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57523-thumb.jpg",
+      "caption": "14 February 2025 Courtesy of Bérenger Dahakpoin",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "14 February 2025 | Bérenger Dahakpoin",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57523.jpg"
+    },
+    {
+      "credit": "14 February 2025 | Bérenger Dahakpoin",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57526.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57526-thumb.jpg",
+      "caption": "14 February 2025 Courtesy of Bérenger Dahakpoin",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "14 February 2025 | Bérenger Dahakpoin",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57527.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57527-thumb.jpg",
+      "caption": "14 February 2025 Courtesy of Bérenger Dahakpoin",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57530.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57530-thumb.jpg",
+      "type": "photograph",
+      "credit": "14 February 2025 | Bérenger Dahakpoin",
+      "subject": "construction",
+      "caption": "14 February 2025 Courtesy of Bérenger Dahakpoin"
+    },
+    {
+      "credit": "14 February 2025 | Bérenger Dahakpoin",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57532.jpg",
+      "caption": "14 February 2025 Courtesy of Bérenger Dahakpoin",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57532-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57534.jpg",
+      "subject": "construction",
+      "caption": "14 February 2025 Courtesy of Bérenger Dahakpoin",
+      "credit": "14 February 2025 | Bérenger Dahakpoin",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57534-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57006.jpg",
+      "type": "photograph",
+      "caption": "23 January 2025 Courtesy of Baba André-Michel",
+      "subject": "construction",
+      "credit": "23 January 2025 | Baba André-Michel",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57006-thumb.jpg"
+    },
+    {
+      "credit": "23 January 2025 | Baba André-Michel",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57008-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57008.jpg",
+      "caption": "23 January 2025 Courtesy of Baba André-Michel",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "credit": "23 January 2025 | Baba André-Michel",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57009-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57009.jpg",
+      "type": "photograph",
+      "caption": "23 January 2025 Courtesy of Baba André-Michel",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57010.jpg",
+      "caption": "23 January 2025 Courtesy of Baba André-Michel",
+      "type": "photograph",
+      "credit": "23 January 2025 | Baba André-Michel",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57010-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57011-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-57011.jpg",
+      "credit": "23 January 2025 | Baba André-Michel",
+      "caption": "23 January 2025 Courtesy of Baba André-Michel",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-56227-thumb.jpg",
+      "credit": "24 December 2024 | Baba André-Michel",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-56227.jpg",
+      "caption": "24 December 2024 Courtesy of Baba André-Michel",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-56229.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-56229-thumb.jpg",
+      "type": "photograph",
+      "caption": "24 December 2024 Courtesy of Baba André-Michel",
+      "subject": "construction",
+      "credit": "24 December 2024 | Baba André-Michel"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-56230-thumb.jpg",
+      "caption": "24 December 2024 Courtesy of Baba André-Michel",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-56230.jpg",
+      "credit": "24 December 2024 | Baba André-Michel"
+    },
+    {
+      "subject": "construction",
+      "credit": "24 December 2024 | Baba André-Michel",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-56231-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-56231.jpg",
+      "caption": "24 December 2024 Courtesy of Baba André-Michel",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-56232-thumb.jpg",
+      "credit": "24 December 2024 | Baba André-Michel",
+      "caption": "24 December 2024 Courtesy of Baba André-Michel",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-56232.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-56233-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-56233.jpg",
+      "caption": "24 December 2024 Courtesy of Baba André-Michel",
+      "credit": "24 December 2024 | Baba André-Michel"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-56234.jpg",
+      "credit": "24 December 2024 | Baba André-Michel",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-56234-thumb.jpg",
+      "type": "photograph",
+      "caption": "24 December 2024 Courtesy of Baba André-Michel"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-56235-thumb.jpg",
+      "credit": "24 December 2024 | Baba André-Michel",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-56235.jpg",
+      "caption": "24 December 2024 Courtesy of Baba André-Michel",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55982.jpg",
+      "type": "photograph",
+      "credit": "16 December 2024 | Baba André-Michel",
+      "caption": "16 December 2024 Courtesy of Baba André-Michel",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55982-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55976-thumb.jpg",
+      "caption": "15 December 2024 Courtesy of Baba André-Michel",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55976.jpg",
+      "subject": "construction",
+      "credit": "15 December 2024 | Baba André-Michel"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "15 December 2024 | Baba André-Michel",
+      "caption": "15 December 2024 Courtesy of Baba André-Michel",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55977-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55977.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "15 December 2024 Courtesy of Baba André-Michel",
+      "credit": "15 December 2024 | Baba André-Michel",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55978-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55978.jpg"
+    },
+    {
+      "caption": "15 December 2024 Courtesy of Baba André-Michel",
+      "credit": "15 December 2024 | Baba André-Michel",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55979.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55979-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55980-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55980.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "15 December 2024 | Baba André-Michel",
+      "caption": "15 December 2024 Courtesy of Baba André-Michel"
+    },
+    {
+      "credit": "13 December 2024 | Ebick Ngoma",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55984.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55984-thumb.jpg",
+      "caption": "13 December 2024 Courtesy of Ebick Ngoma"
+    },
+    {
+      "credit": "13 December 2024 | Ebick Ngoma",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55985-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55985.jpg",
+      "caption": "13 December 2024 Courtesy of Ebick Ngoma"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55986-thumb.jpg",
+      "caption": "13 December 2024 Courtesy of Ebick Ngoma",
+      "subject": "construction",
+      "credit": "13 December 2024 | Ebick Ngoma",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55986.jpg"
+    },
+    {
+      "credit": "13 December 2024 | Ebick Ngoma",
+      "type": "photograph",
+      "caption": "13 December 2024 Courtesy of Ebick Ngoma",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55987-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55987.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55988.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55988-thumb.jpg",
+      "caption": "13 December 2024 Courtesy of Ebick Ngoma",
+      "subject": "construction",
+      "credit": "13 December 2024 | Ebick Ngoma"
+    },
+    {
+      "type": "photograph",
+      "credit": "13 December 2024 | Ebick Ngoma",
+      "caption": "13 December 2024 Courtesy of Ebick Ngoma",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55989-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55989.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55990.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55990-thumb.jpg",
+      "caption": "13 December 2024 Courtesy of Ebick Ngoma",
+      "credit": "13 December 2024 | Ebick Ngoma"
+    },
+    {
+      "subject": "construction",
+      "caption": "13 December 2024 Courtesy of Ebick Ngoma",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55991.jpg",
+      "credit": "13 December 2024 | Ebick Ngoma",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55991-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55534.jpg",
+      "credit": "1 December 2024 | Kondro Yao Théodore",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55534-thumb.jpg",
+      "caption": "1 December 2024 Courtesy of Kondro Yao Théodore",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "1 December 2024 | Kondro Yao Théodore",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55535.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55535-thumb.jpg",
+      "subject": "construction",
+      "caption": "1 December 2024 Courtesy of Kondro Yao Théodore"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55536-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55536.jpg",
+      "type": "photograph",
+      "caption": "1 December 2024 Courtesy of Kondro Yao Théodore",
+      "subject": "construction",
+      "credit": "1 December 2024 | Kondro Yao Théodore"
+    },
+    {
+      "caption": "28 November 2024 Courtesy of Baba André-Michel",
+      "credit": "28 November 2024 | Baba André-Michel",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55483.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55483-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55484-thumb.jpg",
+      "subject": "construction",
+      "caption": "28 November 2024 Courtesy of Baba André-Michel",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55484.jpg",
+      "credit": "28 November 2024 | Baba André-Michel"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55485.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55485-thumb.jpg",
+      "credit": "28 November 2024 | Baba André-Michel",
+      "caption": "28 November 2024 Courtesy of Baba André-Michel"
+    },
+    {
+      "credit": "28 November 2024 | Baba André-Michel",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55486-thumb.jpg",
+      "caption": "28 November 2024 Courtesy of Baba André-Michel",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55486.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55487-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55487.jpg",
+      "credit": "28 November 2024 | Baba André-Michel",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "28 November 2024 Courtesy of Baba André-Michel"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55488.jpg",
+      "credit": "28 November 2024 | Baba André-Michel",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-55488-thumb.jpg",
+      "subject": "construction",
+      "caption": "28 November 2024 Courtesy of Baba André-Michel",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-53737.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-53737-thumb.jpg",
+      "credit": "2 October 2024 | Kouadio Kan Fidele Koffi",
+      "subject": "construction",
+      "caption": "2 October 2024 Courtesy of Kouadio Kan Fidele Koffi"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-52861.jpg",
+      "credit": "1 September 2024 | Porthela Kakou",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-52861-thumb.jpg",
+      "subject": "construction",
+      "caption": "1 September 2024 Courtesy of Porthela Kakou"
+    },
+    {
+      "thumb": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abidjan-ivory-coast-temple/abidjan-ivory-coast-temple-58993-main.jpg",
+      "caption": null,
+      "type": "photograph",
+      "subject": "unofficial",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved."
+    },
+    {
+      "type": "video",
+      "youtubeID": "JhbcJ_9Y1qo",
+      "caption": "3D Model created by Brian Olson",
+      "subject": "3d model"
+    },
+    {
+      "subject": "other",
+      "caption": "A Gathering Oasis video created by Church News",
+      "youtubeID": "_qhbtU20Nuk",
+      "type": "video"
+    },
+    {
+      "youtubeID": "mQV7J8IFL_U",
+      "type": "video",
+      "subject": "other",
+      "caption": "Angel Moroni video created by Africa West Area"
+    }
+  ]
+}

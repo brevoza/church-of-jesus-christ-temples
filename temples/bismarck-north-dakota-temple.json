@@ -1,0 +1,616 @@
+{
+  "id": "bismarck-north-dakota-temple",
+  "name": "Bismarck North Dakota Temple",
+  "description": "The Bismarck North Dakota Temple is the first temple established in the Dakotas and in North Dakota. Its completion significantly reduced travel times for members in the temple district, who previously journeyed long distances to attend other temples. For instance, residents of Grand Forks faced a 16-hour drive to Chicago, while those in Minot traveled 14 hours to Cardston, Alberta. The temple's first president, Robert B. Dahlgren, highlighted the dedication of the members, including a retired couple who relocated to Bismarck to serve full-time. President Gordon B. Hinckley dedicated the temple during his first visit to North Dakota, marking a notable moment in his extensive travels.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:01.637690Z",
+  "__createTime": "2025-10-17T01:24:01.637690Z",
+  "info": {
+    "site": "1.6 acres",
+    "numberDedicated": 61,
+    "totalfloorarea": "10,700 square feet",
+    "elevation": "1,850 feet",
+    "rooms": {
+      "sealing": 2,
+      "instruction": 2,
+      "baptistry": 1
+    }
+  },
+  "location": {
+    "officialLocation": "Bismarck, North Dakota, United States",
+    "state": "North Dakota",
+    "postalCode": "58503-0116",
+    "latitude": 46.838889,
+    "longitude": -100.813979,
+    "city": "Bismarck",
+    "address": "2930 Cody Dr",
+    "country": "United States",
+    "phone": "(+1) 701-258-9590"
+  },
+  "dedicatoryPrayer": {
+    "text": "Our beloved Father, Thou almighty Elohim, with reverent and thankful hearts we bow before Thee on this day of dedication. We are here to mark another great milestone in the history of Thy work in the earth. We have erected this temple unto Thee and unto Thy Beloved Son, the Lord Jesus Christ. We are met to dedicate it as Thy house, even the House of the Lord.\nActing in the authority of the Holy Priesthood in us vested and in the name of Jesus Christ our Redeemer, we dedicate and consecrate this the Bismarck North Dakota Temple of The Church of Jesus Christ of Latter-day Saints.\nWe dedicate the ground on which it stands and the structure from the footings to the steeple. We dedicate the rooms and facilities found herein, including the baptistry, the endowment rooms, the celestial room, the sealing rooms with their sacred altars.\nMay Thy Holy Spirit dwell here at all times and in all circumstances. Wilt Thou accept it as the offering of Thy sons and daughters who come before Thee in faith and love, with an appreciation for Thy great blessings upon us. Our hearts are filled with thanksgiving for the restored gospel of Jesus Christ including the ordinances of Thy house. We thank Thee for the Prophet Joseph Smith who was an instrument in Thy hands in bringing together all of past dispensations in this the last and final dispensation, even the dispensation of the fulness of times.\nWe thank Thee for the faith of Thy sons and daughters in the vast area of this temple district, men and women who love Thee and love their Redeemer, and have stood steadfast as Thy people. They have felt much alone. They are out on the frontier of the Church. Their numbers are still not large. But they are entitled to every blessing which the Church has to offer, including the ordinances here administered.\nMay they come here frequently. Wilt Thou bless them for their efforts and reward them for their faith. Watch over them and keep them from harm and trouble in the long distances many will still travel.\nThis sacred edifice has been made possible by tithe payers of the Church throughout the world. Wilt Thou pour out Thy blessings upon them and prosper them in their labors. May they not look to Thee in vain, but see fulfilled the promises made anciently to those who contribute generously and obediently to Thy work.\nBless Thy Church and kingdom. Bless all who serve therein. Touch the hearts of those who have become indifferent and careless, that they may be stirred to return to activity and participate in the blessings of this Thy house.\nStay the hand of the adversary that none shall molest or deface this building in any way. May none unworthily come within these walls. This is Thy house, and we come here as Thy guests. Bless us that we shall leave with a greater appreciation for Thee and a stronger love for Thy divine work. May this be a place of refuge from the storms of life, a quiet harbor from the stress that beats upon so many.\nWe pray for the temple president and the matron together with their counselors and assistants and all who labor in this Thy house. May they find joy in this consecrated service. Bless those who come as patrons that they may enter with clean hands and pure hearts and a desire to do Thy will.\nNow, dear Father, hear our prayer. Accept of our thanks and our love. May we find favor in Thy sight and delight to honor and serve Thee in spirit and in truth we humbly pray in the name of our Redeemer, the Lord Jesus Christ, amen.",
+    "heading": "Dedicated 19 September 1999 by Gordon B. Hinckley"
+  },
+  "more": {
+    "flag": "🇺🇸",
+    "nativeName": "Bismarck North Dakota Temple (English)",
+    "FHECode": "BISMA"
+  },
+  "timeline": [
+    {
+      "date": "July 29, 1998",
+      "milestone": "Announced"
+    },
+    {
+      "date": "October 17, 1998",
+      "milestone": "Groundbreaking",
+      "by": "Kenneth Johnson"
+    },
+    {
+      "milestone": "Dedicated",
+      "by": "Gordon B. Hinckley",
+      "date": "September 19, 1999"
+    },
+    {
+      "date": "10–11 September 1999",
+      "milestone": "Open House"
+    }
+  ],
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Thursday, November 27, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025"
+    ],
+    "2026": [
+      "Monday, March 2, 2026 - Monday, March 16, 2026",
+      "Monday, July 13, 2026 - Monday, December 21, 2026"
+    ]
+  },
+  "services": {
+    "templeHousing": false,
+    "visitorsCenter": false,
+    "distributionCenter": false,
+    "templeClothing": false,
+    "arrivalCenter": false
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/bismarck-north-dakota-temple?lang=eng",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=36552",
+    "unofficial": "https://churchofjesuschristtemples.org/bismarck-north-dakota-temple/",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/bismarck-north-dakota-temple/1999-09-19?lang=eng"
+  },
+  "presidents": [
+    {
+      "years": "2023–2023",
+      "matron": "Karen Elizabeth Swanson Schiessl",
+      "president": "Guy Richard Schiessl"
+    },
+    {
+      "president": "Joel Kim Ransom",
+      "matron": "Patricia Renee Elgaaen Ransom",
+      "years": "2020–2023"
+    },
+    {
+      "matron": "Lyn Marcel Anderson Schrubb",
+      "president": "Leo Stanford Schrubb",
+      "years": "2017–2020"
+    },
+    {
+      "years": "2014–2017",
+      "matron": "Lola Amelia Sedgwick Osguthorpe",
+      "president": "Russell Trent Osguthorpe"
+    },
+    {
+      "president": "Joel Charles Smith",
+      "matron": "Marni Elizabeth Elsby Smith",
+      "years": "2011–2014"
+    },
+    {
+      "matron": "Gayle Louise Gardiner Reese",
+      "years": "2008–2011",
+      "president": "John Richard Reese"
+    },
+    {
+      "matron": "Bonnie Bulloch Holyoak",
+      "years": "2005–2008",
+      "president": "Robert L Holyoak"
+    },
+    {
+      "matron": "Annette Marguerite Kvamme Feist",
+      "president": "Donovan Roger Feist",
+      "years": "2002–2005"
+    },
+    {
+      "president": "Robert B. Dahlgren",
+      "matron": "Carmen Lee Dahlgren",
+      "years": "1999–2002"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Bismarck North Dakota Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Fargo North Dakota Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Minot North Dakota Stake"
+    }
+  ],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/b35f919a37ee792f1283e5a76e993dea8fd68d13/full/800%2C/0/default",
+      "subject": "cover",
+      "full": "https://www.churchofjesuschrist.org/imgs/b35f919a37ee792f1283e5a76e993dea8fd68d13/full/1600%2C/0/default",
+      "caption": "Bismarck North Dakota Temple"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-54052.jpg",
+      "caption": "© 15 October 2024, Kirk B Johnson.",
+      "subject": "gallery",
+      "credit": "15 October 2024 | Kirk B Johnson",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-54052-thumb.jpg"
+    },
+    {
+      "caption": "© 15 October 2024, Kirk B Johnson.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-54054-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-54054.jpg",
+      "subject": "gallery",
+      "credit": "15 October 2024 | Kirk B Johnson"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-54055.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-54055-thumb.jpg",
+      "caption": "© 15 October 2024, Kirk B Johnson.",
+      "subject": "gallery",
+      "credit": "15 October 2024 | Kirk B Johnson"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 15 October 2024, Kirk B Johnson.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-54056.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-54056-thumb.jpg",
+      "credit": "15 October 2024 | Kirk B Johnson"
+    },
+    {
+      "credit": "15 October 2024 | Kirk B Johnson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-54057-thumb.jpg",
+      "caption": "© 15 October 2024, Kirk B Johnson.",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-54057.jpg"
+    },
+    {
+      "credit": "15 October 2024 | Kirk B Johnson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-54058-thumb.jpg",
+      "caption": "© 15 October 2024, Kirk B Johnson.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-54058.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-54059.jpg",
+      "subject": "gallery",
+      "caption": "© 15 October 2024, Kirk B Johnson.",
+      "credit": "15 October 2024 | Kirk B Johnson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-54059-thumb.jpg"
+    },
+    {
+      "caption": "© 14 September 2024, Karen Swanson Schiessl.",
+      "type": "photograph",
+      "credit": "14 September 2024 | Karen Swanson Schiessl",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-52818.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-52818-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-43069.jpg",
+      "credit": "21 November 2023 | Jonathan E West",
+      "caption": "© 21 November 2023, Jonathan E West.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-43069-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-43070.jpg",
+      "credit": "21 November 2023 | Jonathan E West",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-43070-thumb.jpg",
+      "caption": "© 21 November 2023, Jonathan E West."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-43071.jpg",
+      "type": "photograph",
+      "credit": "21 November 2023 | Jonathan E West",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-43071-thumb.jpg",
+      "caption": "© 21 November 2023, Jonathan E West."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-39138.jpg",
+      "credit": "20 July 2023 | Cody Sheffer",
+      "type": "photograph",
+      "caption": "© 20 July 2023, Cody Sheffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-39138-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-30606-thumb.jpg",
+      "subject": "gallery",
+      "credit": "15 September 2022 | Roger FItzpatrick",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-30606.jpg",
+      "type": "photograph",
+      "caption": "© 15 September 2022, Roger FItzpatrick ."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-20548.jpg",
+      "credit": "10 July 2021 | Dale Edwards",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-20548-thumb.jpg",
+      "caption": "© 10 July 2021, Dale Edwards.",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 10 July 2021, Dale Edwards.",
+      "credit": "10 July 2021 | Dale Edwards",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-20549.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-20549-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "30 June 2020 | Ana Hernandez-Miller",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-10634-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-10634.jpg",
+      "caption": "© 30 June 2020, Ana Hernandez-Miller.",
+      "subject": "gallery"
+    },
+    {
+      "credit": "March 2020 | Scott C. Sorensen",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8767-thumb.jpg",
+      "type": "photograph",
+      "caption": "© March 2020, Scott C. Sorensen.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8767.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8768.jpg",
+      "type": "photograph",
+      "caption": "© March 2020, Scott C. Sorensen.",
+      "credit": "March 2020 | Scott C. Sorensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8768-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© March 2020, Scott C. Sorensen.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8769-thumb.jpg",
+      "credit": "March 2020 | Scott C. Sorensen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8769.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8770.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8770-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© March 2020, Scott C. Sorensen.",
+      "credit": "March 2020 | Scott C. Sorensen"
+    },
+    {
+      "caption": "© March 2020, Scott C. Sorensen.",
+      "credit": "March 2020 | Scott C. Sorensen",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8771-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8771.jpg"
+    },
+    {
+      "credit": "March 2020 | Scott C. Sorensen",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8772.jpg",
+      "caption": "© March 2020, Scott C. Sorensen.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8772-thumb.jpg"
+    },
+    {
+      "caption": "© March 2020, Scott C. Sorensen.",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8773.jpg",
+      "credit": "March 2020 | Scott C. Sorensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8773-thumb.jpg"
+    },
+    {
+      "caption": "© March 2020, Scott C. Sorensen.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8774.jpg",
+      "credit": "March 2020 | Scott C. Sorensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8774-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8775-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© March 2020, Scott C. Sorensen.",
+      "type": "photograph",
+      "credit": "March 2020 | Scott C. Sorensen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8775.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "March 2020 | Scott C. Sorensen",
+      "caption": "© March 2020, Scott C. Sorensen.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8776.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8776-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8777.jpg",
+      "subject": "gallery",
+      "caption": "© March 2020, Scott C. Sorensen.",
+      "credit": "March 2020 | Scott C. Sorensen",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8777-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8778-thumb.jpg",
+      "caption": "© March 2020, Scott C. Sorensen.",
+      "subject": "gallery",
+      "credit": "March 2020 | Scott C. Sorensen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8778.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-7611-thumb.jpg",
+      "caption": "© 13 October 2019, Ana Hernandez-Miller.",
+      "credit": "13 October 2019 | Ana Hernandez-Miller",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-7611.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-7658.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-7658-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© August 2017, Nathan Hindes.",
+      "credit": "August 2017 | Nathan Hindes"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8802.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8802-thumb.jpg",
+      "caption": "© 10 October 2015, Kole Young.",
+      "credit": "10 October 2015 | Kole Young"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 10 October 2015, Kole Young.",
+      "type": "photograph",
+      "credit": "10 October 2015 | Kole Young",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8803.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8803-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-7779.jpg",
+      "caption": "© 16 September 2013, Aaron Nuffer.",
+      "credit": "16 September 2013 | Aaron Nuffer",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-7779-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-7780.jpg",
+      "type": "photograph",
+      "credit": "16 September 2013 | Aaron Nuffer",
+      "subject": "gallery",
+      "caption": "© 16 September 2013, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-7780-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-7781-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 16 September 2013, Aaron Nuffer.",
+      "credit": "16 September 2013 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-7781.jpg"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 16 September 2013, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-7782-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-7782.jpg",
+      "credit": "16 September 2013 | Aaron Nuffer"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-7783.jpg",
+      "caption": "© 16 September 2013, Aaron Nuffer.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-7783-thumb.jpg",
+      "type": "photograph",
+      "credit": "16 September 2013 | Aaron Nuffer"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 16 September 2013, Aaron Nuffer.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-7784-thumb.jpg",
+      "credit": "16 September 2013 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-7784.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-7785.jpg",
+      "subject": "gallery",
+      "credit": "16 September 2013 | Aaron Nuffer",
+      "caption": "© 16 September 2013, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-7785-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-7786.jpg",
+      "caption": "© 16 September 2013, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-7786-thumb.jpg",
+      "subject": "gallery",
+      "credit": "16 September 2013 | Aaron Nuffer"
+    },
+    {
+      "credit": "16 September 2013 | Aaron Nuffer",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-7787-thumb.jpg",
+      "caption": "© 16 September 2013, Aaron Nuffer.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-7787.jpg"
+    },
+    {
+      "credit": "16 September 2013 | Aaron Nuffer",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-7788.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-7788-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 16 September 2013, Aaron Nuffer."
+    },
+    {
+      "caption": "© 16 September 2013, Aaron Nuffer.",
+      "subject": "gallery",
+      "credit": "16 September 2013 | Aaron Nuffer",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-7789.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-7789-thumb.jpg"
+    },
+    {
+      "caption": "© 16 September 2013, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-7790-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-7790.jpg",
+      "type": "photograph",
+      "credit": "16 September 2013 | Aaron Nuffer",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-7791.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-7791-thumb.jpg",
+      "credit": "16 September 2013 | Aaron Nuffer",
+      "caption": "© 16 September 2013, Aaron Nuffer.",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-33764-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 31 August 2012, Neal Hendricks.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-33764.jpg",
+      "subject": "gallery",
+      "credit": "31 August 2012 | Neal Hendricks"
+    },
+    {
+      "type": "photograph",
+      "credit": "31 August 2012 | Neal Hendricks",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-33765.jpg",
+      "caption": "© 31 August 2012, Neal Hendricks.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-33765-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "31 August 2012 | Neal Hendricks",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-33766.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-33766-thumb.jpg",
+      "caption": "© 31 August 2012, Neal Hendricks."
+    },
+    {
+      "credit": "9 January 2009 | Lowell L. Cheney",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 9 January 2009, Lowell L. Cheney.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8801.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8801-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8788.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8788-thumb.jpg",
+      "caption": "© 2 November 2008, Paul Reese.",
+      "credit": "2 November 2008 | Paul Reese",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8789.jpg",
+      "subject": "gallery",
+      "credit": "2 November 2008 | Paul Reese",
+      "caption": "© 2 November 2008, Paul Reese.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8789-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8780-thumb.jpg",
+      "credit": "2006 | Jeff Christensen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8780.jpg",
+      "caption": "© 2006, Jeff Christensen.",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8782.jpg",
+      "type": "photograph",
+      "credit": "2006 | Jeff Christensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8782-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 2006, Jeff Christensen."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8784.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8784-thumb.jpg",
+      "caption": "© 2006, Jeff Christensen.",
+      "type": "photograph",
+      "credit": "2006 | Jeff Christensen",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 2006, Jeff Christensen.",
+      "credit": "2006 | Jeff Christensen",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8786.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8786-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2006, Jeff Christensen.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8787.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "2006 | Jeff Christensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-8787-thumb.jpg"
+    },
+    {
+      "credit": "© Aaron Nuffer. All rights reserved.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bismarck-north-dakota-temple/bismarck-north-dakota-temple-7781-main.jpg",
+      "caption": null,
+      "type": "photograph",
+      "subject": "unofficial",
+      "thumb": null
+    },
+    {
+      "caption": "3D Model created by Brian Olson",
+      "type": "video",
+      "youtubeID": "GNvE0iolv8w",
+      "subject": "3d model"
+    }
+  ]
+}

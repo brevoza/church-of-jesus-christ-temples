@@ -1,0 +1,748 @@
+{
+  "id": "cleveland-ohio-temple",
+  "name": "Cleveland Ohio Temple",
+  "description": "The Cleveland Ohio Temple is set to be constructed following a groundbreaking ceremony led by Elder Vaiangina Sikahema on June 1, 2024. He acknowledged the contributions of early pioneers in the area during his dedicatory prayer. The temple will be located on Brecksville Road in Independence, Cuyahoga County, with plans for a single-story structure of approximately 9,000 square feet and a 100-foot spire. An ancillary building of 2,200 square feet will provide facilities for waiting, restrooms, and maintenance storage. This temple will be Ohio's second operating temple, joining the Columbus Ohio Temple, which was dedicated in 1999.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:06.797557Z",
+  "__createTime": "2025-10-17T01:24:06.797557Z",
+  "info": {
+    "rooms": {
+      "instruction": 1,
+      "sealing": 1,
+      "baptistry": 1
+    },
+    "totalfloorarea": "9,900 square feet",
+    "site": "12.5 acres",
+    "elevation": "733 feet"
+  },
+  "location": {
+    "city": "Independence",
+    "officialLocation": "Ohio, United States",
+    "longitude": -81.636826,
+    "country": "United States",
+    "phone": null,
+    "latitude": 41.39986912,
+    "state": "Ohio",
+    "postalCode": "44131",
+    "address": "5997 Brecksville Road"
+  },
+  "dedicatoryPrayer": {},
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 3, 2022"
+    },
+    {
+      "by": "Vaiangina Sikahema",
+      "date": "June 1, 2024",
+      "milestone": "Groundbreaking"
+    }
+  ],
+  "closures": {},
+  "services": {
+    "templeHousing": false,
+    "distributionCenter": false,
+    "cafeteria": false,
+    "arrivalCenter": false,
+    "templeClothing": false
+  },
+  "more": {
+    "FHECode": "CLEVE",
+    "nativeName": "Cleveland Ohio Temple (English)",
+    "flag": "🇺🇸"
+  },
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/cleveland-ohio-temple/",
+    "appointment": null,
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/cleveland-ohio-temple?lang=eng"
+  },
+  "presidents": [
+    {
+      "matron": "Melody Ann Hammer Connor",
+      "years": "",
+      "president": "Sidney Allen Connor"
+    }
+  ],
+  "districts": [],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/b8f186ba13a611efbe75eeeeac1ec2585957b8be/full/800%2C/0/default",
+      "caption": "Cleveland Ohio Temple",
+      "full": "https://www.churchofjesuschrist.org/imgs/b8f186ba13a611efbe75eeeeac1ec2585957b8be/full/1600%2C/0/default",
+      "type": "photograph",
+      "subject": "cover"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-41500-thumb.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-41500.jpg",
+      "subject": "official",
+      "caption": "© 2023, Intellectual Reserve, Inc. Concept site plan"
+    },
+    {
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-39008.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-39008-thumb.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "subject": "construction",
+      "credit": "21 September 2025 | Susan M Switzler",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-64480.jpg",
+      "caption": "21 September 2025 Courtesy of Susan M Switzler",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-64480-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "21 September 2025 Courtesy of Susan M Switzler",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-64481-thumb.jpg",
+      "subject": "construction",
+      "credit": "21 September 2025 | Susan M Switzler",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-64481.jpg"
+    },
+    {
+      "credit": "21 September 2025 | Susan M Switzler",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-64482-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-64482.jpg",
+      "caption": "21 September 2025 Courtesy of Susan M Switzler",
+      "type": "photograph"
+    },
+    {
+      "caption": "21 September 2025 Courtesy of Susan M Switzler",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-64483.jpg",
+      "credit": "21 September 2025 | Susan M Switzler",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-64483-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "credit": "21 September 2025 | Susan M Switzler",
+      "caption": "21 September 2025 Courtesy of Susan M Switzler",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-64484.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-64484-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-64162-thumb.jpg",
+      "caption": "8 September 2025 Courtesy of Jared Farmer Details and craftsmanship of the Cleveland Ohio Temple",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-64162.jpg",
+      "credit": "8 September 2025 | Jared Farmer"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-64163-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-64163.jpg",
+      "subject": "construction",
+      "credit": "8 September 2025 | Jared Farmer",
+      "caption": "8 September 2025 Courtesy of Jared Farmer Details and craftsmanship of the Cleveland Ohio Temple"
+    },
+    {
+      "type": "photograph",
+      "caption": "8 September 2025 Courtesy of Jared Farmer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-64167.jpg",
+      "credit": "8 September 2025 | Jared Farmer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-64167-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": "8 September 2025 Courtesy of Jared Farmer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-64168-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-64168.jpg",
+      "subject": "construction",
+      "credit": "8 September 2025 | Jared Farmer"
+    },
+    {
+      "type": "photograph",
+      "caption": "8 September 2025 Courtesy of Jared Farmer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-64170.jpg",
+      "credit": "8 September 2025 | Jared Farmer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-64170-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "7 September 2025 Courtesy of Susan M Switzler",
+      "type": "photograph",
+      "credit": "7 September 2025 | Susan M Switzler",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-64095.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-64095-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "7 September 2025 | Susan M Switzler",
+      "caption": "7 September 2025 Courtesy of Susan M Switzler",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-64096.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-64096-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-63946-thumb.jpg",
+      "caption": "31 August 2025 Courtesy of Susan M Switzler",
+      "type": "photograph",
+      "credit": "31 August 2025 | Susan M Switzler",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-63946.jpg"
+    },
+    {
+      "credit": "31 August 2025 | Susan M Switzler",
+      "caption": "31 August 2025 Courtesy of Susan M Switzler",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-63947-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-63947.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-63780-thumb.jpg",
+      "credit": "30 August 2025 | James Bradley Wells",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-63780.jpg",
+      "caption": "30 August 2025 Courtesy of James Bradley Wells",
+      "type": "photograph"
+    },
+    {
+      "caption": "30 August 2025 Courtesy of James Bradley Wells",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-63781-thumb.jpg",
+      "type": "photograph",
+      "credit": "30 August 2025 | James Bradley Wells",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-63781.jpg"
+    },
+    {
+      "credit": "30 August 2025 | James Bradley Wells",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-63782.jpg",
+      "caption": "30 August 2025 Courtesy of James Bradley Wells",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-63782-thumb.jpg"
+    },
+    {
+      "credit": "18 August 2025 | Andrew Pickering",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-63427-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-63427.jpg",
+      "caption": "18 August 2025 Courtesy of Andrew Pickering",
+      "type": "photograph"
+    },
+    {
+      "caption": "18 August 2025 Courtesy of Andrew Pickering",
+      "credit": "18 August 2025 | Andrew Pickering",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-63428-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-63428.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "18 August 2025 | Andrew Pickering",
+      "caption": "18 August 2025 Courtesy of Andrew Pickering",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-63429-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-63429.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-63430.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-63430-thumb.jpg",
+      "caption": "18 August 2025 Courtesy of Andrew Pickering",
+      "credit": "18 August 2025 | Andrew Pickering"
+    },
+    {
+      "caption": "18 August 2025 Courtesy of Andrew Pickering",
+      "credit": "18 August 2025 | Andrew Pickering",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-63431.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-63431-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "8 August 2025 | Susan M Switzler",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "8 August 2025 Courtesy of Susan M Switzler",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-63123-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-63123.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "8 August 2025 Courtesy of Susan M Switzler",
+      "credit": "8 August 2025 | Susan M Switzler",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-63124.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-63124-thumb.jpg"
+    },
+    {
+      "caption": "8 August 2025 Courtesy of Susan M Switzler",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-63125.jpg",
+      "credit": "8 August 2025 | Susan M Switzler",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-63125-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "2 August 2025 Courtesy of Terry Woolf",
+      "credit": "2 August 2025 | Terry Woolf",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-62841.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-62841-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "21 July 2025 | Michael Mooney",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-62514-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-62514.jpg",
+      "caption": "21 July 2025 Courtesy of Michael Mooney"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-62271-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-62271.jpg",
+      "caption": "12 July 2025 Courtesy of Cleveland Ohio Temple Facebook page Youth from the Cleveland Ohio Stake gather at the temple site",
+      "credit": "12 July 2025 | Cleveland Ohio Temple Facebook page",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "11 July 2025 | Susan M Switzler",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-62193-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-62193.jpg",
+      "caption": "11 July 2025 Courtesy of Susan M Switzler Hardscaping underway"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-61759.jpg",
+      "caption": "28 June 2025 Courtesy of Barbara Bedrosian",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "28 June 2025 | Barbara Bedrosian",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-61759-thumb.jpg"
+    },
+    {
+      "caption": "23 June 2025 Courtesy of Ricardo Ramirez Gallo",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "23 June 2025 | Ricardo Ramirez Gallo",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-61579-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-61579.jpg"
+    },
+    {
+      "credit": "23 June 2025 | Ricardo Ramirez Gallo",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-61580-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-61580.jpg",
+      "subject": "construction",
+      "caption": "23 June 2025 Courtesy of Ricardo Ramirez Gallo",
+      "type": "photograph"
+    },
+    {
+      "credit": "22 June 2025 | Susan M Switzler",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-61541-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-61541.jpg",
+      "caption": "22 June 2025 Courtesy of Susan M Switzler",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-61542.jpg",
+      "type": "photograph",
+      "credit": "22 June 2025 | Susan M Switzler",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-61542-thumb.jpg",
+      "caption": "22 June 2025 Courtesy of Susan M Switzler Ancillary building",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-61543.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-61543-thumb.jpg",
+      "caption": "22 June 2025 Courtesy of Susan M Switzler",
+      "credit": "22 June 2025 | Susan M Switzler",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "caption": "22 June 2025 Courtesy of Susan M Switzler",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-61545-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-61545.jpg",
+      "credit": "22 June 2025 | Susan M Switzler"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-61859.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-61859-thumb.jpg",
+      "credit": "22 June 2025 | Susan M Switzler",
+      "caption": "22 June 2025 Courtesy of Susan M Switzler Ancillary building"
+    },
+    {
+      "caption": "6 June 2025 Courtesy of Susan M Switzler",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-60940.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-60940-thumb.jpg",
+      "credit": "6 June 2025 | Susan M Switzler"
+    },
+    {
+      "credit": "6 June 2025 | Susan M Switzler",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-60941.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-60941-thumb.jpg",
+      "type": "photograph",
+      "caption": "6 June 2025 Courtesy of Susan M Switzler"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-60951.jpg",
+      "credit": "6 June 2025 | Susan M Switzler",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-60951-thumb.jpg",
+      "caption": "6 June 2025 Courtesy of Susan M Switzler",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "23 May 2025 Courtesy of Susan M Switzler",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-60612.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-60612-thumb.jpg",
+      "subject": "construction",
+      "credit": "23 May 2025 | Susan M Switzler"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-60613.jpg",
+      "caption": "23 May 2025 Courtesy of Susan M Switzler",
+      "credit": "23 May 2025 | Susan M Switzler",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-60613-thumb.jpg"
+    },
+    {
+      "credit": "11 May 2025 | Susan M Switzler",
+      "subject": "construction",
+      "caption": "11 May 2025 Courtesy of Susan M Switzler Ancillary building",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-60166.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-60166-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-60167.jpg",
+      "caption": "11 May 2025 Courtesy of Susan M Switzler",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-60167-thumb.jpg",
+      "subject": "construction",
+      "credit": "11 May 2025 | Susan M Switzler"
+    },
+    {
+      "type": "photograph",
+      "credit": "11 May 2025 | Susan M Switzler",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-60168-thumb.jpg",
+      "caption": "11 May 2025 Courtesy of Susan M Switzler",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-60168.jpg"
+    },
+    {
+      "credit": "11 May 2025 | Susan M Switzler",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-60169-thumb.jpg",
+      "subject": "construction",
+      "caption": "11 May 2025 Courtesy of Susan M Switzler Temple and ancillary building",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-60169.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58713-thumb.jpg",
+      "subject": "construction",
+      "credit": "29 March 2025 | Cleveland Ohio Temple Facebook page",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58713.jpg",
+      "caption": "29 March 2025 Courtesy of Cleveland Ohio Temple Facebook page"
+    },
+    {
+      "type": "photograph",
+      "credit": "29 March 2025 | Cleveland Ohio Temple Facebook page",
+      "subject": "construction",
+      "caption": "29 March 2025 Courtesy of Cleveland Ohio Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58714-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58714.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58715-thumb.jpg",
+      "credit": "29 March 2025 | Cleveland Ohio Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58715.jpg",
+      "subject": "construction",
+      "caption": "29 March 2025 Courtesy of Cleveland Ohio Temple Facebook page"
+    },
+    {
+      "caption": "29 March 2025 Courtesy of Cleveland Ohio Temple Facebook page",
+      "type": "photograph",
+      "credit": "29 March 2025 | Cleveland Ohio Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58716-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58716.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58414-thumb.jpg",
+      "credit": "19 March 2025 | Susan M Switzler",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "19 March 2025 Courtesy of Susan M Switzler",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58414.jpg"
+    },
+    {
+      "caption": "19 March 2025 Courtesy of Susan M Switzler",
+      "credit": "19 March 2025 | Susan M Switzler",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58415-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58415.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58300-thumb.jpg",
+      "credit": "14 March 2025 | Susan M Switzler",
+      "caption": "14 March 2025 Courtesy of Susan M Switzler",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58300.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58302-thumb.jpg",
+      "type": "photograph",
+      "caption": "14 March 2025 Courtesy of Susan M Switzler",
+      "credit": "14 March 2025 | Susan M Switzler",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58302.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58303.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "14 March 2025 Courtesy of Susan M Switzler",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58303-thumb.jpg",
+      "credit": "14 March 2025 | Susan M Switzler"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58304.jpg",
+      "type": "photograph",
+      "caption": "14 March 2025 Courtesy of Susan M Switzler",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58304-thumb.jpg",
+      "credit": "14 March 2025 | Susan M Switzler",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": "14 March 2025 Courtesy of Susan M Switzler",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58319.jpg",
+      "credit": "14 March 2025 | Susan M Switzler",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58319-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "8 March 2025 | Susan M Switzler",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58129.jpg",
+      "caption": "8 March 2025 Courtesy of Susan M Switzler",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58129-thumb.jpg"
+    },
+    {
+      "credit": "8 March 2025 | Susan M Switzler",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58130.jpg",
+      "type": "photograph",
+      "caption": "8 March 2025 Courtesy of Susan M Switzler",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58130-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58131.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "8 March 2025 Courtesy of Susan M Switzler",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58131-thumb.jpg",
+      "credit": "8 March 2025 | Susan M Switzler"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "8 March 2025 Courtesy of Susan M Switzler",
+      "credit": "8 March 2025 | Susan M Switzler",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58132-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58132.jpg"
+    },
+    {
+      "caption": "8 March 2025 Courtesy of Susan M Switzler",
+      "subject": "construction",
+      "credit": "8 March 2025 | Susan M Switzler",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58133-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58133.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "8 March 2025 Courtesy of Susan M Switzler",
+      "credit": "8 March 2025 | Susan M Switzler",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58134-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58134.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58135-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58135.jpg",
+      "credit": "8 March 2025 | Susan M Switzler",
+      "caption": "8 March 2025 Courtesy of Susan M Switzler",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "6 March 2025 | Cleveland Ohio Temple Facebook page",
+      "caption": "6 March 2025 Courtesy of Cleveland Ohio Temple Facebook page",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58056-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58056.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "6 March 2025 Courtesy of Cleveland Ohio Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58057-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-58057.jpg",
+      "subject": "construction",
+      "credit": "6 March 2025 | Cleveland Ohio Temple Facebook page"
+    },
+    {
+      "caption": "2 March 2025 Courtesy of Susan M Switzler Hanging precast panels on the steeple frame",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-57985.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-57985-thumb.jpg",
+      "subject": "construction",
+      "credit": "2 March 2025 | Susan M Switzler"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-57986-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-57986.jpg",
+      "credit": "2 March 2025 | Susan M Switzler",
+      "type": "photograph",
+      "caption": "2 March 2025 Courtesy of Susan M Switzler Hanging precast panels on the steeple frame"
+    },
+    {
+      "type": "photograph",
+      "credit": "23 February 2025 | Susan M Switzler",
+      "subject": "construction",
+      "caption": "23 February 2025 Courtesy of Susan M Switzler",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-57781.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-57781-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-57625-thumb.jpg",
+      "type": "photograph",
+      "caption": "18 February 2025 Courtesy of Susan M Switzler",
+      "subject": "construction",
+      "credit": "18 February 2025 | Susan M Switzler",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-57625.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-57626.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-57626-thumb.jpg",
+      "subject": "construction",
+      "credit": "18 February 2025 | Susan M Switzler",
+      "type": "photograph",
+      "caption": "18 February 2025 Courtesy of Susan M Switzler"
+    },
+    {
+      "caption": "30 January 2025 Courtesy of Jeremy Hoth",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-57140-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-57140.jpg",
+      "credit": "30 January 2025 | Jeremy Hoth",
+      "type": "photograph"
+    },
+    {
+      "credit": "30 January 2025 | Jeremy Hoth",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-57141.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "30 January 2025 Courtesy of Jeremy Hoth",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-57141-thumb.jpg"
+    },
+    {
+      "caption": "11 January 2025 Courtesy of Darryl May",
+      "credit": "11 January 2025 | Darryl May",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-56487.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-56487-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-56488-thumb.jpg",
+      "credit": "11 January 2025 | Darryl May",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-56488.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "11 January 2025 Courtesy of Darryl May"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "11 January 2025 Courtesy of Darryl May",
+      "credit": "11 January 2025 | Darryl May",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-56489-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-56489.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "11 January 2025 | Darryl May",
+      "caption": "11 January 2025 Courtesy of Darryl May",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-56490.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-56490-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-56491-thumb.jpg",
+      "subject": "construction",
+      "caption": "11 January 2025 Courtesy of Darryl May",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-56491.jpg",
+      "credit": "11 January 2025 | Darryl May"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-56202.jpg",
+      "caption": "23 December 2024 Courtesy of Darryl May",
+      "credit": "23 December 2024 | Darryl May",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-56202-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-56203.jpg",
+      "subject": "construction",
+      "caption": "23 December 2024 Courtesy of Darryl May",
+      "credit": "23 December 2024 | Darryl May",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-56203-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": null,
+      "caption": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cleveland-ohio-temple/cleveland-ohio-temple-39008-main.jpg",
+      "subject": "unofficial",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved."
+    },
+    {
+      "subject": "3d model",
+      "type": "video",
+      "youtubeID": "syhd5bCvjJM",
+      "caption": "3D Model created by Brian Olson"
+    }
+  ]
+}

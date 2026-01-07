@@ -1,0 +1,164 @@
+{
+  "id": "tacoma-washington-temple",
+  "name": "Tacoma Washington Temple",
+  "description": "The Tacoma Washington Temple is currently in the planning phase, with no groundbreaking date set. The temple's location was announced on September 16, 2024, as an 11.6-acre site at approximately 1405 South 364th Way in Federal Way. An official exterior rendering was made public on December 23, 2024, showcasing a multistory building of about 45,000 square feet, along with a utility building. President Russell M. Nelson announced the construction plans during the October 2022 General Conference. This temple will be the fifth in Washington, which has over 280,000 Latter-day Saints across nearly 525 congregations.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:34.965082Z",
+  "__createTime": "2025-10-17T01:24:34.965082Z",
+  "info": {
+    "rooms": {
+      "instruction": 4,
+      "baptistry": 1,
+      "sealing": 3
+    },
+    "totalfloorarea": "38,000 square feet",
+    "elevation": "200 feet",
+    "site": "11.6 acres",
+    "height": "186 feet"
+  },
+  "location": {
+    "postalCode": null,
+    "longitude": -122.316361,
+    "officialLocation": "Washington, United States",
+    "phone": null,
+    "country": "United States",
+    "address": "1405 South 364th Way",
+    "city": "Federal Way",
+    "state": "Washington",
+    "latitude": 47.27419368
+  },
+  "more": {
+    "nativeName": "Tacoma Washington Temple (English)",
+    "flag": "🇺🇸",
+    "FHECode": "TACOM"
+  },
+  "services": {
+    "templeClothing": false,
+    "arrivalCenter": false,
+    "distributionCenter": false,
+    "cafeteria": false,
+    "templeHousing": false
+  },
+  "closures": {},
+  "dedicatoryPrayer": {},
+  "links": {
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/tacoma-washington-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/tacoma-washington-temple?lang=eng",
+    "dedicatoryPrayer": null
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "October 2, 2022"
+    }
+  ],
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "full": "https://www.churchofjesuschrist.org/imgs/bfr00qjwzuj4kewecx5desudgk559x627f8dngm5/full/1600%2C/0/default",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/bfr00qjwzuj4kewecx5desudgk559x627f8dngm5/full/800%2C/0/default",
+      "caption": "Tacoma Washington Temple",
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph"
+    },
+    {
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2025, Intellectual Reserve, Inc. Concept site plan",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tacoma-washington-temple/tacoma-washington-temple-60825.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tacoma-washington-temple/tacoma-washington-temple-60825-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tacoma-washington-temple/tacoma-washington-temple-56189-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tacoma-washington-temple/tacoma-washington-temple-56189.jpg",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "caption": "16 April 2025 Courtesy of Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tacoma-washington-temple/tacoma-washington-temple-59297-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tacoma-washington-temple/tacoma-washington-temple-59297.jpg",
+      "subject": "construction",
+      "credit": "16 April 2025 | Aaron Nuffer"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tacoma-washington-temple/tacoma-washington-temple-59298-thumb.jpg",
+      "caption": "16 April 2025 Courtesy of Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tacoma-washington-temple/tacoma-washington-temple-59298.jpg",
+      "credit": "16 April 2025 | Aaron Nuffer",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tacoma-washington-temple/tacoma-washington-temple-59299.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tacoma-washington-temple/tacoma-washington-temple-59299-thumb.jpg",
+      "caption": "16 April 2025 Courtesy of Aaron Nuffer",
+      "credit": "16 April 2025 | Aaron Nuffer",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "caption": "16 April 2025 Courtesy of Aaron Nuffer",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tacoma-washington-temple/tacoma-washington-temple-59300.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tacoma-washington-temple/tacoma-washington-temple-59300-thumb.jpg",
+      "credit": "16 April 2025 | Aaron Nuffer"
+    },
+    {
+      "credit": "16 April 2025 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tacoma-washington-temple/tacoma-washington-temple-59301-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tacoma-washington-temple/tacoma-washington-temple-59301.jpg",
+      "caption": "16 April 2025 Courtesy of Aaron Nuffer"
+    },
+    {
+      "caption": "16 April 2025 Courtesy of Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tacoma-washington-temple/tacoma-washington-temple-59302.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tacoma-washington-temple/tacoma-washington-temple-59302-thumb.jpg",
+      "subject": "construction",
+      "credit": "16 April 2025 | Aaron Nuffer"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tacoma-washington-temple/tacoma-washington-temple-54065-thumb.jpg",
+      "subject": "construction",
+      "caption": "11 October 2024 Courtesy of David C Bahrt",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tacoma-washington-temple/tacoma-washington-temple-54065.jpg",
+      "type": "photograph",
+      "credit": "11 October 2024 | David C Bahrt"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tacoma-washington-temple/tacoma-washington-temple-54066.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tacoma-washington-temple/tacoma-washington-temple-54066-thumb.jpg",
+      "credit": "11 October 2024 | David C Bahrt",
+      "caption": "11 October 2024 Courtesy of David C Bahrt",
+      "subject": "construction"
+    },
+    {
+      "caption": "April 2024 Courtesy of Google Temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tacoma-washington-temple/tacoma-washington-temple-52820.jpg",
+      "credit": "April 2024 | Google",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tacoma-washington-temple/tacoma-washington-temple-52820-thumb.jpg"
+    },
+    {
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "subject": "unofficial",
+      "type": "photograph",
+      "caption": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tacoma-washington-temple/tacoma-washington-temple-56189-main.jpg",
+      "thumb": null
+    }
+  ]
+}

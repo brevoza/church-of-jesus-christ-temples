@@ -1,0 +1,162 @@
+{
+  "id": "lone-mountain-nevada-temple",
+  "name": "Lone Mountain Nevada Temple",
+  "description": "The Lone Mountain Nevada Temple is set to be built in Northwest Las Vegas, with groundbreaking taking place on September 25, 2025, presided over by Elder Michael A. Dunn. The temple will be a three-story structure located on a 20-acre site near Lone Mountain. The official exterior rendering was made public on February 26, 2024. This temple will be the fourth in Nevada, joining the Las Vegas Nevada Temple, dedicated in 1989, the Reno Nevada Temple, dedicated in 2000, and the Elko Nevada Temple, which is currently under construction. With nearly 6% of Nevada's population being members of The Church of Jesus Christ of Latter-day Saints, the Lone Mountain Nevada Temple will be the ninth temple in a city that already has another operating temple.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:18.826642Z",
+  "__createTime": "2025-10-17T01:24:18.826642Z",
+  "info": {
+    "elevation": "2,557 feet",
+    "site": "19.8 acres",
+    "totalfloorarea": "70,194 square feet",
+    "height": "196 feet"
+  },
+  "location": {
+    "state": "Nevada",
+    "latitude": 36.23619575,
+    "city": "Las Vegas",
+    "officialLocation": "Nevada, United States",
+    "address": "Lone Mountain",
+    "country": "United States",
+    "longitude": -115.304183,
+    "postalCode": null,
+    "phone": null
+  },
+  "services": {
+    "cafeteria": false,
+    "distributionCenter": false,
+    "templeClothing": false,
+    "templeHousing": false,
+    "arrivalCenter": false
+  },
+  "timeline": [
+    {
+      "date": "October 2, 2022",
+      "milestone": "Announced"
+    },
+    {
+      "date": "September 25, 2025",
+      "by": "Michael A. Dunn",
+      "milestone": "Groundbreaking"
+    }
+  ],
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/lone-mountain-nevada-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/lone-mountain-nevada-temple/",
+    "appointment": null,
+    "dedicatoryPrayer": null
+  },
+  "closures": {},
+  "more": {
+    "FHECode": "LMOUN",
+    "flag": "🇺🇸",
+    "nativeName": "Lone Mountain Nevada Temple (English)"
+  },
+  "dedicatoryPrayer": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/d156f2dc13a611ef9048eeeeac1eee0f76d51fc8/full/800%2C/0/default",
+      "full": "https://www.churchofjesuschrist.org/imgs/d156f2dc13a611ef9048eeeeac1eee0f76d51fc8/full/1600%2C/0/default",
+      "subject": "cover",
+      "caption": "Lone Mountain Nevada Temple"
+    },
+    {
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lone-mountain-nevada-temple/lone-mountain-nevada-temple-50694.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Concept site plan",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lone-mountain-nevada-temple/lone-mountain-nevada-temple-50694-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lone-mountain-nevada-temple/lone-mountain-nevada-temple-61348-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lone-mountain-nevada-temple/lone-mountain-nevada-temple-61348.jpg",
+      "caption": "© 2024, City of Las Vegas. Southeast view of the proposed temple and meetinghouse",
+      "credit": "2024 | City of Las Vegas"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lone-mountain-nevada-temple/lone-mountain-nevada-temple-45434-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lone-mountain-nevada-temple/lone-mountain-nevada-temple-45434.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "caption": "25 September 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lone-mountain-nevada-temple/lone-mountain-nevada-temple-64577-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lone-mountain-nevada-temple/lone-mountain-nevada-temple-64577.jpg",
+      "credit": "25 September 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "caption": "25 September 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "25 September 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lone-mountain-nevada-temple/lone-mountain-nevada-temple-64578.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lone-mountain-nevada-temple/lone-mountain-nevada-temple-64578-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lone-mountain-nevada-temple/lone-mountain-nevada-temple-64579.jpg",
+      "caption": "25 September 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "25 September 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lone-mountain-nevada-temple/lone-mountain-nevada-temple-64579-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lone-mountain-nevada-temple/lone-mountain-nevada-temple-64580.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lone-mountain-nevada-temple/lone-mountain-nevada-temple-64580-thumb.jpg",
+      "type": "photograph",
+      "credit": "25 September 2025 | Intellectual Reserve, Inc.",
+      "caption": "25 September 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lone-mountain-nevada-temple/lone-mountain-nevada-temple-55070-thumb.jpg",
+      "credit": "22 June 2024 | Cameo Michelle Rasmussen",
+      "subject": "construction",
+      "caption": "22 June 2024 Courtesy of Cameo Michelle Rasmussen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lone-mountain-nevada-temple/lone-mountain-nevada-temple-55070.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lone-mountain-nevada-temple/lone-mountain-nevada-temple-40759-thumb.jpg",
+      "type": "photograph",
+      "credit": "21 January 2023 | Jeffrey Schenk",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lone-mountain-nevada-temple/lone-mountain-nevada-temple-40759.jpg",
+      "caption": "21 January 2023 Courtesy of Jeffrey Schenk View of the temple site with the mountain that will serve as a beautiful backdrop",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lone-mountain-nevada-temple/lone-mountain-nevada-temple-55069-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lone-mountain-nevada-temple/lone-mountain-nevada-temple-55069.jpg",
+      "caption": "2 October 2022 Courtesy of Nolen Ryan Alatorre Temple site",
+      "credit": "2 October 2022 | Nolen Ryan Alatorre",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lone-mountain-nevada-temple/lone-mountain-nevada-temple-45434-main.jpg",
+      "caption": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "subject": "unofficial"
+    },
+    {
+      "subject": "other",
+      "type": "video",
+      "caption": "Announcement news story created by 8 News NOW Las Vegas",
+      "youtubeID": "bywhemTTW0s"
+    }
+  ]
+}

@@ -1,0 +1,728 @@
+{
+  "id": "austin-texas-temple",
+  "name": "Austin Texas Temple",
+  "description": "The Austin Texas Temple will be constructed following its groundbreaking ceremony led by Elder Michael A. Dunn on August 17, 2024. This temple will span approximately 30,000 square feet and is situated on a 10.6-acre site next to an existing meetinghouse at 1801 East Park Street in Cedar Park. The official exterior rendering was made public on September 5, 2023. Plans for the temple were announced by President Russell M. Nelson during the April 2022 General Conference, marking it as the seventh temple in Texas, which has over 362,000 Latter-day Saints. Missionary efforts in Texas began in 1843, and the state capital is Austin.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:23:58.968585Z",
+  "__createTime": "2025-10-17T01:23:58.968585Z",
+  "info": {
+    "elevation": "897 feet",
+    "site": "10.6 acres",
+    "totalfloorarea": "30,000 square feet",
+    "rooms": {
+      "instruction": 2,
+      "sealing": 2,
+      "baptistry": 1
+    }
+  },
+  "location": {
+    "state": "Texas",
+    "officialLocation": "Texas, United States",
+    "latitude": 30.51681449,
+    "phone": null,
+    "longitude": -97.79687,
+    "address": "1801 East Park Street",
+    "country": "United States",
+    "city": "Cedar Park",
+    "postalCode": null
+  },
+  "more": {
+    "flag": "🇺🇸",
+    "FHECode": "AUSTI",
+    "nativeName": "Austin Texas Temple (English)"
+  },
+  "timeline": [
+    {
+      "date": "April 3, 2022",
+      "milestone": "Announced"
+    },
+    {
+      "date": "August 17, 2024",
+      "by": "Michael A. Dunn",
+      "milestone": "Groundbreaking"
+    }
+  ],
+  "dedicatoryPrayer": {},
+  "services": {
+    "templeClothing": false,
+    "templeHousing": false,
+    "cafeteria": false,
+    "distributionCenter": false,
+    "arrivalCenter": false
+  },
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/austin-texas-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/austin-texas-temple?lang=eng",
+    "appointment": null,
+    "dedicatoryPrayer": null
+  },
+  "closures": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "caption": "Austin Texas Temple",
+      "full": "https://www.churchofjesuschrist.org/imgs/c1e0837c13a611efab73eeeeac1ec75cb0c1db3e/full/1600%2C/0/default",
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org",
+      "subject": "cover",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/c1e0837c13a611efab73eeeeac1ec75cb0c1db3e/full/800%2C/0/default"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-40361.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Exterior rendering",
+      "type": "photograph",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-40361-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-64302-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-64302.jpg",
+      "type": "photograph",
+      "credit": "12 September 2025 | Dale Edwards",
+      "subject": "construction",
+      "caption": "12 September 2025 Courtesy of Dale Edwards Austin Texas Temple at sunset"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-63945.jpg",
+      "caption": "4 September 2025 Courtesy of Dan Day Decking the east side of the temple roof",
+      "credit": "4 September 2025 | Dan Day",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-63945-thumb.jpg"
+    },
+    {
+      "credit": "4 September 2025 | Dan Day",
+      "caption": "4 September 2025 Courtesy of Dan Day View of the temple site from the northwest looking toward the southeast and West Park St",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-63959-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-63959.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-63373-thumb.jpg",
+      "type": "photograph",
+      "credit": "20 August 2025 | Dan Day",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-63373.jpg",
+      "caption": "20 August 2025 Courtesy of Dan Day Stonework has begun on the southeast corner where scaffolding is erected"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-63374-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-63374.jpg",
+      "credit": "20 August 2025 | Dan Day",
+      "caption": "20 August 2025 Courtesy of Dan Day Windows have been installed on the east side, and the west side has been enclosed",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-63375-thumb.jpg",
+      "type": "photograph",
+      "caption": "20 August 2025 Courtesy of Dan Day Waterproofing of the roof and parapet is underway",
+      "credit": "20 August 2025 | Dan Day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-63375.jpg"
+    },
+    {
+      "caption": "20 August 2025 Courtesy of Dan Day Aerial view of west side of temple with meetinghouse in the background",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-63376.jpg",
+      "subject": "construction",
+      "credit": "20 August 2025 | Dan Day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-63376-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-63944.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-63944-thumb.jpg",
+      "type": "photograph",
+      "credit": "20 August 2025 | Dan Day",
+      "caption": "20 August 2025 Courtesy of Dan Day Close-up of stonework underway"
+    },
+    {
+      "caption": "15 August 2025 Courtesy of Stan K Palmer",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-63261-thumb.jpg",
+      "credit": "15 August 2025 | Stan K Palmer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-63261.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "15 August 2025 | Stan K Palmer",
+      "subject": "construction",
+      "caption": "15 August 2025 Courtesy of Stan K Palmer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-63262.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-63262-thumb.jpg"
+    },
+    {
+      "caption": "6 August 2025 Courtesy of Dan Day Work progresses on the exterior walls and roof of the temple; workers are visible on the roof and steeple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-62911-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "6 August 2025 | Dan Day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-62911.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-62912.jpg",
+      "caption": "6 August 2025 Courtesy of Dan Day Work progresses on the exterior walls and roof of the temple; workers are pictured on the roof and steeple",
+      "credit": "6 August 2025 | Dan Day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-62912-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "6 August 2025 Courtesy of Dan Day Work progresses on the exterior walls and roof of the temple; workers are visible on the roof and steeple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-62913.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-62913-thumb.jpg",
+      "credit": "6 August 2025 | Dan Day"
+    },
+    {
+      "credit": "6 August 2025 | Dan Day",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-62914-thumb.jpg",
+      "caption": "6 August 2025 Courtesy of Dan Day Workers atop the temple steeple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-62914.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-63260.jpg",
+      "caption": "4 August 2025 Courtesy of Kiara Yearsley",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-63260-thumb.jpg",
+      "credit": "4 August 2025 | Kiara Yearsley"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-62397-thumb.jpg",
+      "caption": "17 July 2025 Courtesy of Dale Edwards",
+      "credit": "17 July 2025 | Dale Edwards",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-62397.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "17 July 2025 | Dan Day",
+      "subject": "construction",
+      "caption": "17 July 2025 Courtesy of Dan Day Perspective view of the meetinghouse and temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-62398.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-62398-thumb.jpg"
+    },
+    {
+      "caption": "17 July 2025 Courtesy of Dan Day Steeple framing and sheathing continues",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "17 July 2025 | Dan Day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-62399-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-62399.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-62143-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-62143.jpg",
+      "subject": "construction",
+      "credit": "9 July 2025 | Dan Day",
+      "caption": "9 July 2025 Courtesy of Dan Day Temple tower reaches another level; work continues on sheathing the exterior walls on the east and north sides",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-62144.jpg",
+      "subject": "construction",
+      "caption": "9 July 2025 Courtesy of Dan Day Temple site looking from east to west; new level added to the tower",
+      "type": "photograph",
+      "credit": "9 July 2025 | Dan Day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-62144-thumb.jpg"
+    },
+    {
+      "credit": "24 June 2025 | Dan Day",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-61572-thumb.jpg",
+      "type": "photograph",
+      "caption": "24 June 2025 Courtesy of Dan Day Laying red brick on the exterior of the ancillary building",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-61572.jpg"
+    },
+    {
+      "credit": "24 June 2025 | Dan Day",
+      "type": "photograph",
+      "caption": "24 June 2025 Courtesy of Dan Day Crews working on the roof and tower of the temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-61573-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-61573.jpg"
+    },
+    {
+      "credit": "24 June 2025 | Dan Day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-61574.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-61574-thumb.jpg",
+      "caption": "24 June 2025 Courtesy of Dan Day Crews working on the roof and tower of the temple"
+    },
+    {
+      "caption": "24 June 2025 Courtesy of Dan Day East-to-west view of the temple",
+      "credit": "24 June 2025 | Dan Day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-61123.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-61123-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-61118.jpg",
+      "caption": "11 June 2025 Courtesy of Dan Day Sheathing the temple exterior and framing the steeple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-61118-thumb.jpg",
+      "credit": "11 June 2025 | Dan Day",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": "11 June 2025 Courtesy of Dan Day Sheathing the temple exterior and framing the steeple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-61119.jpg",
+      "credit": "11 June 2025 | Dan Day",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-61119-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-60814.jpg",
+      "caption": "30 May 2025 Courtesy of DAN DAY Exterior framing progressing on north and east sides; crews cutting metal studs",
+      "credit": "30 May 2025 | DAN DAY",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-60814-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-60692.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-60692-thumb.jpg",
+      "subject": "construction",
+      "caption": "24 May 2025 Courtesy of Dan Day Framing the parapets, installing the roof decks, and commencing the light-gauge exterior framing",
+      "credit": "24 May 2025 | Dan Day"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-60691.jpg",
+      "credit": "24 May 2025 | Dan Day",
+      "type": "photograph",
+      "caption": "24 May 2025 Courtesy of Dan Day Laying red brick on the exterior of the ancillary building and dumpster enclosure, matching the brick of the existing meetinghouse",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-60691-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-60274.jpg",
+      "caption": "14 May 2025 Courtesy of Dan Day Concrete floor slab poured over the basement; steel framing nearing completion at the southwest corner of the ground floor Work continues on installing parapets and on the outside entrance stairs to the basement.",
+      "subject": "construction",
+      "credit": "14 May 2025 | Dan Day",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-60274-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-60275.jpg",
+      "credit": "14 May 2025 | Dan Day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-60275-thumb.jpg",
+      "subject": "construction",
+      "caption": "14 May 2025 Courtesy of Dan Day Concrete floor slab poured over the basement; steel framing nearing completion at the southwest corner of the ground floor Work continues on installing parapets and on the outside entrance stairs to the basement."
+    },
+    {
+      "caption": "1 May 2025 Courtesy of Dan Day Load-bearing walls in place for the ancillary building; setting the roof joists",
+      "type": "photograph",
+      "credit": "1 May 2025 | Dan Day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-59907.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-59907-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "1 May 2025 Courtesy of Dan Day Framing the parapet along the edge of the roof; floor deck installed over the basement",
+      "credit": "1 May 2025 | Dan Day",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-59908-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-59908.jpg"
+    },
+    {
+      "caption": "22 April 2025 Courtesy of Dan Day Steel framing continues; some roof decking installed; setting steel columns for the central tower",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-59436.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-59436-thumb.jpg",
+      "subject": "construction",
+      "credit": "22 April 2025 | Dan Day"
+    },
+    {
+      "caption": "22 April 2025 Courtesy of Dan Day Ancillary building walls are up and work is nearing completion on the interior walls",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-59437-thumb.jpg",
+      "credit": "22 April 2025 | Dan Day",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-59437.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-59438.jpg",
+      "subject": "construction",
+      "caption": "22 April 2025 Courtesy of Dan Day Preparations are being made to pour driveway entrance and parking lot curbing next to the existing meetinghouse",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-59438-thumb.jpg",
+      "credit": "22 April 2025 | Dan Day",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-59558-thumb.jpg",
+      "credit": "15 April 2025 | Randy Veach",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-59558.jpg",
+      "caption": "15 April 2025 Courtesy of Randy Veach",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-59559.jpg",
+      "credit": "15 April 2025 | Randy Veach",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-59559-thumb.jpg",
+      "type": "photograph",
+      "caption": "15 April 2025 Courtesy of Randy Veach",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-59560.jpg",
+      "caption": "15 April 2025 Courtesy of Randy Veach Ancillary building",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-59560-thumb.jpg",
+      "credit": "15 April 2025 | Randy Veach"
+    },
+    {
+      "caption": "15 April 2025 Courtesy of Randy Veach",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-59561.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-59561-thumb.jpg",
+      "credit": "15 April 2025 | Randy Veach",
+      "subject": "construction"
+    },
+    {
+      "caption": "15 April 2025 Courtesy of Randy Veach",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-59562.jpg",
+      "credit": "15 April 2025 | Randy Veach",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-59562-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-59100.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-59100-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "10 April 2025 Courtesy of Dan Day Structural steel progressing",
+      "credit": "10 April 2025 | Dan Day"
+    },
+    {
+      "credit": "31 March 2025 | Dan Day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-58773.jpg",
+      "caption": "31 March 2025 Courtesy of Dan Day Ariel view of construction site with existing chapel (looking south)",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-58773-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-58737.jpg",
+      "caption": "30 March 2025 Courtesy of Dan Day Workers smooth the surface of the newly poured foundation slab; structural steel framing progressing",
+      "subject": "construction",
+      "credit": "30 March 2025 | Dan Day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-58737-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-58682.jpg",
+      "credit": "29 March 2025 | Aaron Nuffer",
+      "caption": "29 March 2025 Courtesy of Aaron Nuffer",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-58682-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "20 March 2025 | Dan Day",
+      "caption": "20 March 2025 Courtesy of Dan Day Framing the steel superstructure on the north side of the temple floor slab while the south side is readied for concrete using a vapor barrier and grade beams",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-58434-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-58434.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "caption": "17 March 2025 Courtesy of Dan Day Pouring a 3-foot by 4-inch wall at the rear of the ancillary building",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-58433.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-58433-thumb.jpg",
+      "credit": "17 March 2025 | Dan Day",
+      "type": "photograph"
+    },
+    {
+      "caption": "14 March 2025 Courtesy of Dan Day Structural steel has been staged on site and installation over basement is underway; stairs to the basement are installed; preparations are underway to pour the second slab for the ground floor",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-58307.jpg",
+      "credit": "14 March 2025 | Dan Day",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-58307-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "14 March 2025 | Dan Day",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-58308.jpg",
+      "caption": "14 March 2025 Courtesy of Dan Day Ancillary building foundation has been poured, and wall forms are being installed",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-58308-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-58023.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-58023-thumb.jpg",
+      "credit": "5 March 2025 | Dan Day",
+      "caption": "5 March 2025 Courtesy of Dan Day First slab poured for the ground floor foundation",
+      "subject": "construction"
+    },
+    {
+      "credit": "3 March 2025 | Dan Day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-58012.jpg",
+      "type": "photograph",
+      "caption": "3 March 2025 Courtesy of Dan Day Structural steel on site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-58012-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-58013-thumb.jpg",
+      "type": "photograph",
+      "caption": "3 March 2025 Courtesy of Dan Day Ready to pour concrete for a portion of the temple foundation",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-58013.jpg",
+      "credit": "3 March 2025 | Dan Day",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-58014.jpg",
+      "caption": "3 March 2025 Courtesy of Dan Day Ancillary building foundation forms ready for concrete",
+      "credit": "3 March 2025 | Dan Day",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-58014-thumb.jpg"
+    },
+    {
+      "credit": "20 February 2025 | Dan Day",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-57662-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-57662.jpg",
+      "caption": "20 February 2025 Courtesy of Dan Day Vapor barrier going down for foundation; trenching for ancillary building foundation",
+      "type": "photograph"
+    },
+    {
+      "credit": "20 February 2025 | Dan Day",
+      "type": "photograph",
+      "caption": "20 February 2025 Courtesy of Dan Day Aerial view looking north with the chapel in the foreground",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-57663.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-57663-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "10 February 2025 | Dan Day",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-57446-thumb.jpg",
+      "caption": "10 February 2025 Courtesy of Dan Day Work on the main floor footings and underground utilities takes a jump forward",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-57446.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-57447.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "10 February 2025 Courtesy of Dan Day Work on the main floor footings and underground utilities takes a jump forward",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-57447-thumb.jpg",
+      "credit": "10 February 2025 | Dan Day"
+    },
+    {
+      "credit": "10 February 2025 | Dan Day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-57448.jpg",
+      "subject": "construction",
+      "caption": "10 February 2025 Courtesy of Dan Day Work on the main floor footings and underground utilities takes a jump forward",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-57448-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "30 January 2025 Courtesy of Dan Day Baptismal font foundation walls poured",
+      "subject": "construction",
+      "credit": "30 January 2025 | Dan Day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-57121.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-57121-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-57079-thumb.jpg",
+      "credit": "27 January 2025 | Dan Day",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "27 January 2025 Courtesy of Dan Day Baptismal font formed; work continues on forming footings for the main floor",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-57079.jpg"
+    },
+    {
+      "caption": "18 January 2025 Courtesy of Dan Day Basement walls nearly complete; work continues on the font; first forms for main level footings in place",
+      "credit": "18 January 2025 | Dan Day",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-56671-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-56671.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "26 December 2024 | Dan Day",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-56241-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-56241.jpg",
+      "caption": "26 December 2024 Courtesy of Dan Day The first walls of the basement font area have been poured"
+    },
+    {
+      "credit": "14 December 2024 | Dan Day",
+      "caption": "14 December 2024 Courtesy of Dan Day Basement floor slab poured where baptismal font will stand",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-56041-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-56041.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "5 December 2024 Courtesy of Dan Day Preparing to pour basement floor slab",
+      "credit": "5 December 2024 | Dan Day",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-55700-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-55700.jpg"
+    },
+    {
+      "caption": "16 November 2024 Courtesy of Dan Day Overhead view of continuing site work",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-55199-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-55199.jpg",
+      "credit": "16 November 2024 | Dan Day",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-55198.jpg",
+      "type": "photograph",
+      "caption": "11 November 2024 Courtesy of Dan Day First pour of concrete",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-55198-thumb.jpg",
+      "credit": "11 November 2024 | Dan Day"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-54808.jpg",
+      "subject": "construction",
+      "credit": "2 November 2024 | Dan Day",
+      "caption": "2 November 2024 Courtesy of Dan Day Temple plumbing rough-in and overview of site from 300 feet (looking west)",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-54808-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-54690.jpg",
+      "subject": "construction",
+      "caption": "28 October 2024 Courtesy of Dan Day Grading the site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-54690-thumb.jpg",
+      "credit": "28 October 2024 | Dan Day"
+    },
+    {
+      "caption": "28 October 2024 Courtesy of Dan Day Roughing in under-slab plumbing",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-54691.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "28 October 2024 | Dan Day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-54691-thumb.jpg"
+    },
+    {
+      "caption": "27 October 2024 Courtesy of Grant Wheeler",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-54659.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "27 October 2024 | Grant Wheeler",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-54659-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-54660.jpg",
+      "credit": "27 October 2024 | Grant Wheeler",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-54660-thumb.jpg",
+      "type": "photograph",
+      "caption": "27 October 2024 Courtesy of Grant Wheeler"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-54661.jpg",
+      "caption": "27 October 2024 Courtesy of Grant Wheeler",
+      "credit": "27 October 2024 | Grant Wheeler",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-54661-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-54662.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-54662-thumb.jpg",
+      "credit": "27 October 2024 | Grant Wheeler",
+      "subject": "construction",
+      "caption": "27 October 2024 Courtesy of Grant Wheeler"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-53887-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-53887.jpg",
+      "caption": "6 October 2024 Courtesy of Dan Day Temple foundation excavation from the west side looking eastward",
+      "credit": "6 October 2024 | Dan Day",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "credit": "1 October 2024 | Dan Day",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-53452.jpg",
+      "caption": "1 October 2024 Courtesy of Dan Day Excavation and site work",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-53452-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "20 September 2024 | John Yancey",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-52992-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-52992.jpg",
+      "caption": "20 September 2024 Courtesy of John Yancey Ground preparation"
+    },
+    {
+      "subject": "construction",
+      "credit": "15 September 2024 | Anthony McDonald",
+      "caption": "15 September 2024 Courtesy of Anthony McDonald Looking south toward E Park St; excavation for the baptismal font is visible on the west side of the temple footprint",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-52773-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-52773.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-52774.jpg",
+      "credit": "15 September 2024 | Anthony McDonald",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-52774-thumb.jpg",
+      "caption": "15 September 2024 Courtesy of Anthony McDonald Looking west from the general contractor's trailers"
+    },
+    {
+      "credit": "15 September 2024 | Anthony McDonald",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-52775-thumb.jpg",
+      "caption": "15 September 2024 Courtesy of Anthony McDonald Looking northwest from contractor's gate",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-52775.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-52776.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-52776-thumb.jpg",
+      "credit": "15 September 2024 | Anthony McDonald",
+      "caption": "15 September 2024 Courtesy of Anthony McDonald Looking north from contractor's gate and E Park St",
+      "type": "photograph"
+    },
+    {
+      "subject": "unofficial",
+      "thumb": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/austin-texas-temple/austin-texas-temple-40361-main.jpg",
+      "caption": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "type": "photograph"
+    }
+  ]
+}

@@ -1,0 +1,532 @@
+{
+  "id": "queretaro-mexico-temple",
+  "name": "Querétaro Mexico Temple",
+  "description": "The Querétaro Mexico Temple's groundbreaking took place on January 7, 2023, with Elder Adrián Ochoa presiding over the ceremony. This temple will be situated on a 3.58-acre site at Prolongación Tecnológico Norte, opposite the Instituto Tecnológico y de Estudios Superiores de Monterrey. The design includes a two-story building covering approximately 27,500 square feet. The temple's location was officially announced on December 7, 2021, following President Russell M. Nelson's announcement of its construction during the 191st Annual General Conference on April 4, 2021. This temple will be the 15th in Mexico, a country with around 1.5 million Latter-day Saints and a rich history of missionary work since 1875.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:28.511214Z",
+  "__createTime": "2025-10-17T01:24:28.511214Z",
+  "info": {
+    "rooms": {
+      "baptistry": 1,
+      "instruction": 2,
+      "sealing": 2
+    },
+    "elevation": "5,954 feet",
+    "site": "3.58 acres",
+    "totalfloorarea": "27,500 square feet"
+  },
+  "location": {
+    "state": "Querétaro",
+    "longitude": -100.410611,
+    "officialLocation": "Mexico",
+    "address": "Prolongación Tecnológico Norte 150 Colonia San Pablo",
+    "latitude": 20.61335562,
+    "city": "Querétaro",
+    "phone": null,
+    "country": "Mexico",
+    "postalCode": "76130"
+  },
+  "more": {
+    "FHECode": "QUERE",
+    "nativeName": "Templo de Querétaro (Spanish)",
+    "flag": "🇲🇽"
+  },
+  "links": {
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/queretaro-mexico-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/queretaro-mexico-temple/",
+    "dedicatoryPrayer": null
+  },
+  "timeline": [
+    {
+      "date": "April 4, 2021",
+      "milestone": "Announced"
+    },
+    {
+      "milestone": "Groundbreaking",
+      "by": "Adrián Ochoa",
+      "date": "January 7, 2023"
+    }
+  ],
+  "dedicatoryPrayer": {},
+  "services": {
+    "arrivalCenter": false,
+    "templeClothing": false,
+    "templeHousing": false,
+    "cafeteria": false,
+    "distributionCenter": false
+  },
+  "closures": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "thumb": "https://churchofjesuschrist.org/imgs/d5e3e718583a11ecbc95eeeeac1e522ab5261fda/full/800%2C/0/default",
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "full": "https://churchofjesuschrist.org/imgs/d5e3e718583a11ecbc95eeeeac1e522ab5261fda/full/1600%2C/0/default",
+      "caption": "Querétaro Mexico Temple"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-23845-thumb.jpg",
+      "caption": "© 2021, Intellectual Reserve, Inc.",
+      "credit": "2021 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-23845.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "16 September 2025 | Victor Loza",
+      "caption": "16 September 2025 Courtesy of Victor Loza",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-64402-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-64402.jpg"
+    },
+    {
+      "credit": "16 September 2025 | Victor Loza",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-64403.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-64403-thumb.jpg",
+      "subject": "construction",
+      "caption": "16 September 2025 Courtesy of Victor Loza"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-64036-thumb.jpg",
+      "credit": "16 August 2025 | Richard Houston",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-64036.jpg",
+      "caption": "16 August 2025 Courtesy of Richard Houston",
+      "subject": "construction"
+    },
+    {
+      "credit": "2 August 2025 | Leeza Photography",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-63167.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-63167-thumb.jpg",
+      "caption": "2 August 2025 Courtesy of Leeza Photography"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-63168.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-63168-thumb.jpg",
+      "caption": "2 August 2025 Courtesy of Leeza Photography",
+      "credit": "2 August 2025 | Leeza Photography"
+    },
+    {
+      "caption": "2 August 2025 Courtesy of Leeza Photography",
+      "subject": "construction",
+      "credit": "2 August 2025 | Leeza Photography",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-63169.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-63169-thumb.jpg"
+    },
+    {
+      "credit": "2 August 2025 | Leeza Photography",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-63170-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-63170.jpg",
+      "caption": "2 August 2025 Courtesy of Leeza Photography",
+      "type": "photograph"
+    },
+    {
+      "credit": "26 July 2025 | Alondra Cervin",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-62741-thumb.jpg",
+      "caption": "26 July 2025 Courtesy of Alondra Cervin",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-62741.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "17 June 2025 | R Elias Adams",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-61318.jpg",
+      "type": "photograph",
+      "caption": "17 June 2025 Courtesy of R Elias Adams",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-61318-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "2 April 2025 Courtesy of Pedro Trejo Jr",
+      "credit": "2 April 2025 | Pedro Trejo Jr",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-58833.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-58833-thumb.jpg"
+    },
+    {
+      "credit": "1 March 2025 | Mayke Paul",
+      "type": "photograph",
+      "caption": "1 March 2025 Courtesy of Mayke Paul",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-58287.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-58287-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "1 March 2025 | Mayke Paul",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-58288-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-58288.jpg",
+      "caption": "1 March 2025 Courtesy of Mayke Paul"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-58289-thumb.jpg",
+      "credit": "1 March 2025 | Mayke Paul",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-58289.jpg",
+      "type": "photograph",
+      "caption": "1 March 2025 Courtesy of Mayke Paul"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-58782.jpg",
+      "type": "photograph",
+      "caption": "28 February 2025 Courtesy of Google",
+      "subject": "construction",
+      "credit": "28 February 2025 | Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-58782-thumb.jpg"
+    },
+    {
+      "credit": "25 February 2025",
+      "caption": "25 February 2025",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-58015.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-58015-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-56576-thumb.jpg",
+      "caption": "13 January 2025 Courtesy of Lehi Monjaraz",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-56576.jpg",
+      "credit": "13 January 2025 | Lehi Monjaraz",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-55178-thumb.jpg",
+      "caption": "20 November 2024 Courtesy of R Elias Adams",
+      "type": "photograph",
+      "credit": "20 November 2024 | R Elias Adams",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-55178.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "20 November 2024 Courtesy of R Elias Adams",
+      "type": "photograph",
+      "credit": "20 November 2024 | R Elias Adams",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-55179-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-55179.jpg"
+    },
+    {
+      "caption": "11 October 2024 Courtesy of Google",
+      "credit": "11 October 2024 | Google",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-55154.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-55154-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-53423.jpg",
+      "credit": "26 September 2024 | Raúl M. Cardona",
+      "caption": "26 September 2024 Courtesy of Raúl M. Cardona",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-53423-thumb.jpg"
+    },
+    {
+      "caption": "13 August 2024 Courtesy of Raúl M. Cardona",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-52709-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-52709.jpg",
+      "type": "photograph",
+      "credit": "13 August 2024 | Raúl M. Cardona",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-52710.jpg",
+      "caption": "13 August 2024 Courtesy of Raúl M. Cardona",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-52710-thumb.jpg",
+      "credit": "13 August 2024 | Raúl M. Cardona"
+    },
+    {
+      "caption": "13 August 2024 Courtesy of Raúl M. Cardona",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-52711.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-52711-thumb.jpg",
+      "credit": "13 August 2024 | Raúl M. Cardona"
+    },
+    {
+      "subject": "construction",
+      "credit": "13 August 2024 | Raúl M. Cardona",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-52712.jpg",
+      "type": "photograph",
+      "caption": "13 August 2024 Courtesy of Raúl M. Cardona",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-52712-thumb.jpg"
+    },
+    {
+      "caption": "6 August 2024 Courtesy of Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-52675.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "6 August 2024 | Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-52675-thumb.jpg"
+    },
+    {
+      "credit": "4 August 2024 | Víctor loza",
+      "caption": "4 August 2024 Courtesy of Víctor loza",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-51343-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-51343.jpg"
+    },
+    {
+      "credit": "4 August 2024 | Víctor loza",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-51344-thumb.jpg",
+      "caption": "4 August 2024 Courtesy of Víctor loza",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-51344.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "4 August 2024 Courtesy of Víctor loza",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-51345-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-51345.jpg",
+      "subject": "construction",
+      "credit": "4 August 2024 | Víctor loza",
+      "type": "photograph"
+    },
+    {
+      "caption": "14 March 2024 Courtesy of Google",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-47272-thumb.jpg",
+      "credit": "14 March 2024 | Google",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-47272.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-49936-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-49936.jpg",
+      "caption": "Early 2024 Courtesy of Manuel Blanco Torres",
+      "subject": "construction",
+      "credit": "Early 2024 | Manuel Blanco Torres"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-44458.jpg",
+      "type": "photograph",
+      "caption": "21 January 2024 Ancillary building",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-44458-thumb.jpg",
+      "subject": "construction",
+      "credit": "21 January 2024"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-44459.jpg",
+      "type": "photograph",
+      "credit": "21 January 2024",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-44459-thumb.jpg",
+      "caption": "21 January 2024",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-44460-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-44460.jpg",
+      "type": "photograph",
+      "credit": "21 January 2024",
+      "caption": "21 January 2024"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-41017.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-41017-thumb.jpg",
+      "caption": "23 September 2023",
+      "credit": "23 September 2023",
+      "type": "photograph"
+    },
+    {
+      "credit": "10 August 2023",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-41021.jpg",
+      "caption": "10 August 2023",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-41021-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-39051.jpg",
+      "credit": "26 July 2023 | R Elias Adams",
+      "caption": "26 July 2023 Courtesy of R Elias Adams",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-39051-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-39052.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-39052-thumb.jpg",
+      "caption": "26 July 2023 Courtesy of R Elias Adams",
+      "type": "photograph",
+      "credit": "26 July 2023 | R Elias Adams"
+    },
+    {
+      "subject": "construction",
+      "caption": "26 July 2023 Courtesy of R Elias Adams",
+      "credit": "26 July 2023 | R Elias Adams",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-39053.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-39053-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "26 July 2023 | R Elias Adams",
+      "caption": "26 July 2023 Courtesy of R Elias Adams",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-39054.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-39054-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-37652-thumb.jpg",
+      "type": "photograph",
+      "caption": "19 April 2023 Courtesy of Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-37652.jpg",
+      "subject": "construction",
+      "credit": "19 April 2023 | Google"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-33173.jpg",
+      "caption": "7 January 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-33173-thumb.jpg",
+      "credit": "7 January 2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "7 January 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "7 January 2023 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-33174.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-33174-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-33175.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-33175-thumb.jpg",
+      "credit": "7 January 2023 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "7 January 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-33176.jpg",
+      "type": "photograph",
+      "credit": "7 January 2023 | Intellectual Reserve, Inc.",
+      "caption": "7 January 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-33176-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-33177-thumb.jpg",
+      "credit": "7 January 2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-33177.jpg",
+      "type": "photograph",
+      "caption": "7 January 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-33178.jpg",
+      "caption": "7 January 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-33178-thumb.jpg",
+      "credit": "7 January 2023 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-33179.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-33179-thumb.jpg",
+      "caption": "7 January 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph",
+      "credit": "7 January 2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "7 January 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-33180-thumb.jpg",
+      "credit": "7 January 2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-33180.jpg"
+    },
+    {
+      "caption": "7 January 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "7 January 2023 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-33181-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-33181.jpg"
+    },
+    {
+      "caption": "7 January 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "7 January 2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-33182.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-33182-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-33183-thumb.jpg",
+      "caption": "7 January 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-33183.jpg",
+      "credit": "7 January 2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "construction",
+      "credit": "5 January 2023",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-41019-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-41019.jpg",
+      "caption": "5 January 2023 Site prepared for groundbreaking"
+    },
+    {
+      "credit": "5 January 2023",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-41020-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-41020.jpg",
+      "caption": "5 January 2023 Site prepared for groundbreaking"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-31339-thumb.jpg",
+      "subject": "construction",
+      "credit": "July 2021 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-31339.jpg",
+      "caption": "July 2021 Courtesy of Google Temple site"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queretaro-mexico-temple/queretaro-mexico-temple-23845-main.jpg",
+      "caption": null,
+      "type": "photograph",
+      "subject": "unofficial",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "thumb": null
+    },
+    {
+      "subject": "3d model",
+      "youtubeID": "VxLgIE_iat0",
+      "type": "video",
+      "caption": "3D Model created by Brian Olson"
+    },
+    {
+      "caption": "Groundbreaking video created by The Church of Jesus Christ of Latter-day Saints",
+      "subject": "other",
+      "youtubeID": "D_XvzHdomKk",
+      "type": "video"
+    }
+  ]
+}

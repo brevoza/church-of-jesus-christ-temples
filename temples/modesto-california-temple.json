@@ -1,0 +1,748 @@
+{
+  "id": "modesto-california-temple",
+  "name": "Modesto California Temple",
+  "description": "The Modesto California Temple will have its groundbreaking ceremony on Saturday, October 7, 2023. Elder Gary B. Sabin, a General Authority Seventy, will conduct the dedicatory prayer for the site. This temple will cover 30,000 square feet and be built on a 17.63-acre site next to an existing meetinghouse on Dale Road. The temple's location was announced on October 10, 2022, and its official rendering was released on December 19, 2022. Announced by President Russell M. Nelson during the April 2022 General Conference, this will be California's tenth temple.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:22.075300Z",
+  "__createTime": "2025-10-17T01:24:22.075300Z",
+  "info": {
+    "totalfloorarea": "30,000 square feet",
+    "site": "17.63 acres",
+    "rooms": {
+      "baptistry": 1,
+      "sealing": 2,
+      "instruction": 2
+    },
+    "elevation": "81 feet"
+  },
+  "location": {
+    "postalCode": null,
+    "country": "United States",
+    "address": "Adjacent to 4300 Dale Road",
+    "city": "Modesto",
+    "latitude": 37.70279243,
+    "phone": null,
+    "longitude": -121.04679,
+    "officialLocation": "California, United States",
+    "state": "California"
+  },
+  "timeline": [
+    {
+      "date": "April 3, 2022",
+      "milestone": "Announced"
+    },
+    {
+      "milestone": "Groundbreaking",
+      "date": "October 7, 2023",
+      "by": "Gary B. Sabin"
+    }
+  ],
+  "links": {
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/modesto-california-temple/",
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/modesto-california-temple?lang=eng"
+  },
+  "closures": {},
+  "more": {
+    "nativeName": "Modesto California Temple (English)",
+    "FHECode": "MODES",
+    "flag": "🇺🇸"
+  },
+  "dedicatoryPrayer": {},
+  "services": {
+    "templeClothing": false,
+    "arrivalCenter": false,
+    "distributionCenter": false,
+    "templeHousing": false,
+    "cafeteria": false
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "subject": "cover",
+      "type": "photograph",
+      "caption": "Modesto California Temple",
+      "full": "https://www.churchofjesuschrist.org/imgs/jn5f8b31hol94ldid7zgbw3880d9rd1l9ffbgcxz/full/1600%2C/0/default",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/jn5f8b31hol94ldid7zgbw3880d9rd1l9ffbgcxz/full/800%2C/0/default",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-56537-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2022, Intellectual Reserve, Inc. Concept site plan",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-56537.jpg",
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-32830-thumb.jpg",
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-32830.jpg",
+      "caption": "© 2022, Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-63972-thumb.jpg",
+      "caption": "4 September 2025 Courtesy of Alice Baker",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-63972.jpg",
+      "credit": "4 September 2025 | Alice Baker",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-63973.jpg",
+      "caption": "4 September 2025 Courtesy of Alice Baker",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-63973-thumb.jpg",
+      "credit": "4 September 2025 | Alice Baker",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "credit": "4 September 2025 | Alice Baker",
+      "caption": "4 September 2025 Courtesy of Alice Baker",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-63974-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-63974.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "caption": "28 August 2025 Courtesy of Christine Curry",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-63647-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-63647.jpg",
+      "credit": "28 August 2025 | Christine Curry"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "27 August 2025 Courtesy of Mark Curry",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-63648-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-63648.jpg",
+      "credit": "27 August 2025 | Mark Curry"
+    },
+    {
+      "caption": "27 August 2025 Courtesy of Mark Curry",
+      "credit": "27 August 2025 | Mark Curry",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-63649-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-63649.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "27 August 2025 | Mark Curry",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-63650.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-63650-thumb.jpg",
+      "caption": "27 August 2025 Courtesy of Mark Curry",
+      "subject": "construction"
+    },
+    {
+      "caption": "23 August 2025 Courtesy of Bret Parker",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-63912-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-63912.jpg",
+      "credit": "23 August 2025 | Bret Parker"
+    },
+    {
+      "credit": "23 August 2025 | Bret Parker",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-63913.jpg",
+      "caption": "23 August 2025 Courtesy of Bret Parker",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-63913-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-63914-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "23 August 2025 | Bret Parker",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-63914.jpg",
+      "caption": "23 August 2025 Courtesy of Bret Parker"
+    },
+    {
+      "caption": "1 August 2025 Courtesy of Modesto California North Stake",
+      "subject": "construction",
+      "credit": "1 August 2025 | Modesto California North Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-63171-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-63171.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "22 July 2025 | Stephen Stone",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-62605.jpg",
+      "caption": "22 July 2025 Courtesy of Stephen Stone",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-62605-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "22 July 2025 | Stephen Stone",
+      "caption": "22 July 2025 Courtesy of Stephen Stone",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-62606.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-62606-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "22 July 2025 | Stephen Stone",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-62607-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-62607.jpg",
+      "caption": "22 July 2025 Courtesy of Stephen Stone"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-62609-thumb.jpg",
+      "caption": "3 July 2025 Courtesy of Reginald Johns",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-62609.jpg",
+      "credit": "3 July 2025 | Reginald Johns",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-62610.jpg",
+      "subject": "construction",
+      "credit": "3 July 2025 | Reginald Johns",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-62610-thumb.jpg",
+      "caption": "3 July 2025 Courtesy of Reginald Johns"
+    },
+    {
+      "credit": "3 July 2025 | Reginald Johns",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-62611.jpg",
+      "caption": "3 July 2025 Courtesy of Reginald Johns",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-62611-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-62612.jpg",
+      "caption": "3 July 2025 Courtesy of Reginald Johns",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-62612-thumb.jpg",
+      "type": "photograph",
+      "credit": "3 July 2025 | Reginald Johns"
+    },
+    {
+      "credit": "24 June 2025 | Peter B Perkins",
+      "caption": "24 June 2025 Courtesy of Peter B Perkins West side of the temple",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-61590.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-61590-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-61562.jpg",
+      "credit": "18 June 2025 | Erica Petersen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-61562-thumb.jpg",
+      "caption": "18 June 2025 Courtesy of Erica Petersen"
+    },
+    {
+      "type": "photograph",
+      "credit": "21 May 2025 | Mark Curry",
+      "caption": "21 May 2025 Courtesy of Mark Curry",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-60709-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-60709.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "21 May 2025 Courtesy of Mark Curry",
+      "credit": "21 May 2025 | Mark Curry",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-60710-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-60710.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-60711-thumb.jpg",
+      "caption": "21 May 2025 Courtesy of Mark Curry",
+      "credit": "21 May 2025 | Mark Curry",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-60711.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "21 May 2025 | Mark Curry",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-60712.jpg",
+      "caption": "21 May 2025 Courtesy of Mark Curry",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-60712-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-60580.jpg",
+      "caption": "15 May 2025 Courtesy of Cassandra Briscoe",
+      "type": "photograph",
+      "credit": "15 May 2025 | Cassandra Briscoe",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-60580-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-60581.jpg",
+      "caption": "15 May 2025 Courtesy of Cassandra Briscoe",
+      "type": "photograph",
+      "credit": "15 May 2025 | Cassandra Briscoe",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-60581-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "15 May 2025 Courtesy of Cassandra Briscoe",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-60582-thumb.jpg",
+      "subject": "construction",
+      "credit": "15 May 2025 | Cassandra Briscoe",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-60582.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "5 May 2025 | David White",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-59992-thumb.jpg",
+      "caption": "5 May 2025 Courtesy of David White",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-59992.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-59108-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-59108.jpg",
+      "credit": "11 April 2025 | Aaron Nuffer",
+      "type": "photograph",
+      "caption": "11 April 2025 Courtesy of Aaron Nuffer"
+    },
+    {
+      "credit": "11 April 2025 | Aaron Nuffer",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-59109.jpg",
+      "caption": "11 April 2025 Courtesy of Aaron Nuffer",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-59109-thumb.jpg"
+    },
+    {
+      "caption": "11 April 2025 Courtesy of Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-59110.jpg",
+      "type": "photograph",
+      "credit": "11 April 2025 | Aaron Nuffer",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-59110-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-59111-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-59111.jpg",
+      "type": "photograph",
+      "caption": "11 April 2025 Courtesy of Aaron Nuffer",
+      "credit": "11 April 2025 | Aaron Nuffer",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-58309.jpg",
+      "caption": "13 March 2025 Courtesy of Ric McGinnis",
+      "credit": "13 March 2025 | Ric McGinnis",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-58309-thumb.jpg"
+    },
+    {
+      "caption": "13 March 2025 Courtesy of Mark Curry",
+      "subject": "construction",
+      "credit": "13 March 2025 | Mark Curry",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-58349.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-58349-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-58279-thumb.jpg",
+      "type": "photograph",
+      "credit": "11 March 2025 | Modesto California Temple Facebook page",
+      "caption": "11 March 2025 Courtesy of Modesto California Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-58279.jpg"
+    },
+    {
+      "caption": "11 March 2025 Courtesy of Modesto California Temple Facebook page",
+      "credit": "11 March 2025 | Modesto California Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-58280.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-58280-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "credit": "3 March 2025 | Mark Curry",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-58348-thumb.jpg",
+      "caption": "3 March 2025 Courtesy of Mark Curry",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-58348.jpg"
+    },
+    {
+      "credit": "10 February 2025 | Mark Curry",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-57475.jpg",
+      "caption": "10 February 2025 Courtesy of Mark Curry",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-57475-thumb.jpg"
+    },
+    {
+      "credit": "10 February 2025 | Mark Curry",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-57476.jpg",
+      "caption": "10 February 2025 Courtesy of Mark Curry",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-57476-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-56486-thumb.jpg",
+      "caption": "10 January 2025 Courtesy of Vern Hixson",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-56486.jpg",
+      "subject": "construction",
+      "credit": "10 January 2025 | Vern Hixson"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "3 January 2025 | Cassandra Briscoe",
+      "caption": "3 January 2025 Courtesy of Cassandra Briscoe",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-56843.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-56843-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-56844.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-56844-thumb.jpg",
+      "caption": "3 January 2025 Courtesy of Cassandra Briscoe",
+      "credit": "3 January 2025 | Cassandra Briscoe"
+    },
+    {
+      "caption": "3 January 2025 Courtesy of Cassandra Briscoe",
+      "credit": "3 January 2025 | Cassandra Briscoe",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-56845-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-56845.jpg"
+    },
+    {
+      "credit": "20 December 2024 | Julie Escobar",
+      "subject": "construction",
+      "caption": "20 December 2024 Courtesy of Julie Escobar",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-56790.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-56790-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-56842-thumb.jpg",
+      "credit": "19 December 2024 | Trinka Madsen Lowe",
+      "caption": "19 December 2024 Courtesy of Trinka Madsen Lowe",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-56842.jpg"
+    },
+    {
+      "caption": "19 December 2024 Courtesy of Andy Alfaro | The Modesto Bee",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-56086-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-56086.jpg",
+      "credit": "19 December 2024 | Andy Alfaro | The Modesto Bee",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "credit": "19 December 2024 | Andy Alfaro | The Modesto Bee",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-56084-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-56084.jpg",
+      "caption": "19 December 2024 Courtesy of Andy Alfaro | The Modesto Bee",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-56085-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-56085.jpg",
+      "caption": "19 December 2024 Courtesy of Andy Alfaro | The Modesto Bee",
+      "type": "photograph",
+      "credit": "19 December 2024 | Andy Alfaro | The Modesto Bee"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "19 December 2024 | Andy Alfaro | The Modesto Bee",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-56083.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-56083-thumb.jpg",
+      "caption": "19 December 2024 Courtesy of Andy Alfaro | The Modesto Bee"
+    },
+    {
+      "credit": "4 December 2024 | Jeff Vail",
+      "caption": "4 December 2024 Courtesy of Jeff Vail First stones panels are installed on the face of the temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-55685.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-55685-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "23 November 2024 | Mark Curry",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-55352-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-55352.jpg",
+      "caption": "23 November 2024 Courtesy of Mark Curry",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "7 November 2024 | Rodney Ross",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-54995.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-54995-thumb.jpg",
+      "caption": "7 November 2024 Courtesy of Rodney Ross"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "21 October 2024 | Cassandra Briscoe",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-54454.jpg",
+      "caption": "21 October 2024 Courtesy of Cassandra Briscoe",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-54454-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "21 October 2024 | Cassandra Briscoe",
+      "caption": "21 October 2024 Courtesy of Cassandra Briscoe",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-54455-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-54455.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-54456-thumb.jpg",
+      "type": "photograph",
+      "caption": "21 October 2024 Courtesy of Cassandra Briscoe",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-54456.jpg",
+      "credit": "21 October 2024 | Cassandra Briscoe",
+      "subject": "construction"
+    },
+    {
+      "credit": "7 October 2024 | Jeff Vail",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53861-thumb.jpg",
+      "caption": "7 October 2024 Courtesy of Jeff Vail",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53861.jpg"
+    },
+    {
+      "caption": "7 October 2024 Courtesy of Jeff Vail",
+      "subject": "construction",
+      "credit": "7 October 2024 | Jeff Vail",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53862.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53862-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "7 October 2024 Courtesy of Jeff Vail",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53863-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53863.jpg",
+      "subject": "construction",
+      "credit": "7 October 2024 | Jeff Vail"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53864-thumb.jpg",
+      "type": "photograph",
+      "credit": "7 October 2024 | Jeff Vail",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53864.jpg",
+      "caption": "7 October 2024 Courtesy of Jeff Vail"
+    },
+    {
+      "caption": "7 October 2024 Courtesy of Jeff Vail",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "7 October 2024 | Jeff Vail",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53865-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53865.jpg"
+    },
+    {
+      "caption": "7 October 2024 Courtesy of Jeff Vail",
+      "type": "photograph",
+      "credit": "7 October 2024 | Jeff Vail",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53866.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53866-thumb.jpg"
+    },
+    {
+      "credit": "7 October 2024 | Jeff Vail",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53867-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53867.jpg",
+      "caption": "7 October 2024 Courtesy of Jeff Vail",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53868-thumb.jpg",
+      "type": "photograph",
+      "credit": "7 October 2024 | Jeff Vail",
+      "subject": "construction",
+      "caption": "7 October 2024 Courtesy of Jeff Vail",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53868.jpg"
+    },
+    {
+      "caption": "7 October 2024 Courtesy of Jeff Vail",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53869.jpg",
+      "credit": "7 October 2024 | Jeff Vail",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53869-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53870.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53870-thumb.jpg",
+      "type": "photograph",
+      "caption": "7 October 2024 Courtesy of Jeff Vail",
+      "subject": "construction",
+      "credit": "7 October 2024 | Jeff Vail"
+    },
+    {
+      "caption": "30 September 2024 Courtesy of Jeff Vail",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53446-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53446.jpg",
+      "type": "photograph",
+      "credit": "30 September 2024 | Jeff Vail"
+    },
+    {
+      "credit": "27 September 2024 | Rick Satterfield",
+      "subject": "construction",
+      "caption": "27 September 2024 Courtesy of Rick Satterfield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53551-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53551.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53552.jpg",
+      "subject": "construction",
+      "caption": "27 September 2024 Courtesy of Rick Satterfield",
+      "type": "photograph",
+      "credit": "27 September 2024 | Rick Satterfield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53552-thumb.jpg"
+    },
+    {
+      "caption": "27 September 2024 Courtesy of Rick Satterfield",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53553.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53553-thumb.jpg",
+      "credit": "27 September 2024 | Rick Satterfield"
+    },
+    {
+      "credit": "27 September 2024 | Rick Satterfield",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53554.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53554-thumb.jpg",
+      "caption": "27 September 2024 Courtesy of Rick Satterfield"
+    },
+    {
+      "credit": "27 September 2024 | Rick Satterfield",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "27 September 2024 Courtesy of Rick Satterfield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53555-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53555.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53556.jpg",
+      "credit": "27 September 2024 | Rick Satterfield",
+      "caption": "27 September 2024 Courtesy of Rick Satterfield",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53556-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53557.jpg",
+      "caption": "27 September 2024 Courtesy of Rick Satterfield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53557-thumb.jpg",
+      "credit": "27 September 2024 | Rick Satterfield",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "credit": "27 September 2024 | Rick Satterfield",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53558.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53558-thumb.jpg",
+      "type": "photograph",
+      "caption": "27 September 2024 Courtesy of Rick Satterfield"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53559.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53559-thumb.jpg",
+      "type": "photograph",
+      "caption": "27 September 2024 Courtesy of Rick Satterfield",
+      "credit": "27 September 2024 | Rick Satterfield",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53560-thumb.jpg",
+      "caption": "27 September 2024 Courtesy of Rick Satterfield",
+      "credit": "27 September 2024 | Rick Satterfield",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53560.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53281.jpg",
+      "caption": "24 September 2024 Courtesy of Jeff Vail The first delivery of granite cladding",
+      "subject": "construction",
+      "credit": "24 September 2024 | Jeff Vail",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-53281-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "17 September 2024 | Jeff Vail",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-52897.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-52897-thumb.jpg",
+      "subject": "construction",
+      "caption": "17 September 2024 Courtesy of Jeff Vail"
+    },
+    {
+      "caption": "17 September 2024 Courtesy of Jeff Vail",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-52898-thumb.jpg",
+      "credit": "17 September 2024 | Jeff Vail",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-52898.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-52899-thumb.jpg",
+      "credit": "17 September 2024 | Jeff Vail",
+      "caption": "17 September 2024 Courtesy of Jeff Vail",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-52899.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "subject": "unofficial",
+      "thumb": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/modesto-california-temple/modesto-california-temple-32830-main.jpg",
+      "type": "photograph"
+    },
+    {
+      "youtubeID": "phfuFKZn3Bg",
+      "subject": "3d model",
+      "type": "video",
+      "caption": "3D Model created by Brian Olson"
+    },
+    {
+      "subject": "other",
+      "youtubeID": "-rlXi9ZBu4g",
+      "type": "video",
+      "caption": "Groundbreaking video created by The Church of Jesus Christ of Latter-day Saints"
+    }
+  ]
+}

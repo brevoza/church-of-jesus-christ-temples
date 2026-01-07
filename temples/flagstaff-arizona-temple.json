@@ -1,0 +1,65 @@
+{
+  "id": "flagstaff-arizona-temple",
+  "name": "Flagstaff Arizona Temple",
+  "description": "The Flagstaff Arizona Temple is in the planning phase, with no groundbreaking date or official site location announced. An official rendering has not yet been made public. President Russell M. Nelson revealed plans for the temple during the 195th Annual General Conference on April 6, 2025. This temple will be the ninth in Arizona, which has about 450,000 Latter-day Saints across approximately 925 congregations. Flagstaff is situated around 150 miles north of Phoenix, surrounded by one of the largest ponderosa pine forests and near Humphreys Peak, the state's tallest mountain.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:11.352478Z",
+  "__createTime": "2025-10-17T01:24:11.352478Z",
+  "location": {
+    "longitude": null,
+    "officialLocation": "Arizona, United States",
+    "address": null,
+    "phone": null,
+    "city": "Flagstaff",
+    "latitude": null,
+    "country": "United States",
+    "postalCode": null,
+    "state": "Arizona"
+  },
+  "more": {
+    "nativeName": "Flagstaff Arizona Temple (English)",
+    "flag": "🇺🇸",
+    "FHECode": "FLAGS"
+  },
+  "dedicatoryPrayer": {},
+  "links": {
+    "appointment": null,
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/flagstaff-arizona-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/flagstaff-arizona-temple/"
+  },
+  "closures": {},
+  "timeline": [
+    {
+      "date": "April 6, 2025",
+      "milestone": "Announced"
+    }
+  ],
+  "services": {
+    "templeHousing": false,
+    "cafeteria": false,
+    "distributionCenter": false,
+    "arrivalCenter": false,
+    "templeClothing": false
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/flagstaff-arizona-temple/flagstaff-arizona-temple-59011.jpg",
+      "credit": "churchofjesuschrist.org",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/flagstaff-arizona-temple/flagstaff-arizona-temple-59011.jpg",
+      "caption": "Flagstaff Arizona Temple",
+      "subject": "cover",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "caption": "7 July 2024 Courtesy of Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/flagstaff-arizona-temple/flagstaff-arizona-temple-59011.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/flagstaff-arizona-temple/flagstaff-arizona-temple-59011-thumb.jpg",
+      "credit": "7 July 2024 | Google",
+      "type": "photograph"
+    }
+  ]
+}

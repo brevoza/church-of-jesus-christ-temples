@@ -1,0 +1,566 @@
+{
+  "id": "kaohsiung-taiwan-temple",
+  "name": "Kaohsiung Taiwan Temple",
+  "description": "The Kaohsiung Taiwan Temple's groundbreaking ceremony took place on Saturday, November 25, 2023, presided over by Elder Benjamin M. Z. Tai, president of the Asia Area. Around 500 Church members and local officials, including the mayor of Niaosong District, attended the event, with many others joining via broadcast. This temple, the second in Taiwan, will be built on a 1.26-acre site near the Kaohsiung Taiwan North Stake center and will cover approximately 10,900 square feet. The temple's location was announced on November 28, 2022, and its official rendering was released on December 19, 2022. The first temple in Taiwan, the Taipei Taiwan Temple, was dedicated in 1984, and there are over 61,000 Latter-day Saints in the country.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:16.394127Z",
+  "__createTime": "2025-10-17T01:24:16.394127Z",
+  "info": {
+    "site": "1.26 acres",
+    "elevation": "28 feet",
+    "rooms": {
+      "baptistry": 1,
+      "instruction": 1,
+      "sealing": 1
+    },
+    "totalfloorarea": "10,900 square feet"
+  },
+  "location": {
+    "postalCode": null,
+    "phone": null,
+    "city": "Kaohsiung",
+    "country": "Taiwan",
+    "address": "Dachang Road and Dehua Street Niaosong District",
+    "state": null,
+    "latitude": 22.6507433,
+    "officialLocation": "Taiwan",
+    "longitude": 120.3455124
+  },
+  "closures": {},
+  "services": {
+    "templeClothing": false,
+    "distributionCenter": false,
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "cafeteria": false
+  },
+  "dedicatoryPrayer": {},
+  "more": {
+    "nativeName": "高雄台灣聖殿 (Chinese)",
+    "flag": null,
+    "FHECode": "KAOHS"
+  },
+  "links": {
+    "dedicatoryPrayer": null,
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/kaohsiung-taiwan-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/kaohsiung-taiwan-temple/"
+  },
+  "timeline": [
+    {
+      "date": "October 3, 2021",
+      "milestone": "Announced"
+    },
+    {
+      "milestone": "Groundbreaking",
+      "date": "November 25, 2023",
+      "by": "Benjamin M.Z. Tai"
+    }
+  ],
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "type": "photograph",
+      "caption": "Kaohsiung Taiwan Temple",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/b9f0d9b3b2fe11ed9422eeeeac1e6e1690cd9842/full/800%2C/0/default",
+      "full": "https://www.churchofjesuschrist.org/imgs/b9f0d9b3b2fe11ed9422eeeeac1e6e1690cd9842/full/1600%2C/0/default",
+      "subject": "cover"
+    },
+    {
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-32828.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-32828-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2022, Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "1 August 2025 | Alejandro Benjamin Garcia",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-62815-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-62815.jpg",
+      "caption": "1 August 2025 Courtesy of Alejandro Benjamin Garcia"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-62817-thumb.jpg",
+      "caption": "1 August 2025 Courtesy of Alejandro Benjamin Garcia",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "1 August 2025 | Alejandro Benjamin Garcia",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-62817.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-62819.jpg",
+      "credit": "1 August 2025 | Alejandro Benjamin Garcia",
+      "caption": "1 August 2025 Courtesy of Alejandro Benjamin Garcia",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-62819-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "1 August 2025 | Alejandro Benjamin Garcia",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "1 August 2025 Courtesy of Alejandro Benjamin Garcia",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-62820-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-62820.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-62821.jpg",
+      "credit": "1 August 2025 | Alejandro Benjamin Garcia",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "1 August 2025 Courtesy of Alejandro Benjamin Garcia",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-62821-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-62822-thumb.jpg",
+      "credit": "1 August 2025 | Alejandro Benjamin Garcia",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-62822.jpg",
+      "caption": "1 August 2025 Courtesy of Alejandro Benjamin Garcia"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-62823.jpg",
+      "caption": "1 August 2025 Courtesy of Alejandro Benjamin Garcia",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-62823-thumb.jpg",
+      "credit": "1 August 2025 | Alejandro Benjamin Garcia",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-62751.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-62751-thumb.jpg",
+      "caption": "27 July 2025 Courtesy of 志苑葉",
+      "subject": "construction",
+      "credit": "27 July 2025 | 志苑葉"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-62752.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-62752-thumb.jpg",
+      "caption": "27 July 2025 Courtesy of 志苑葉",
+      "credit": "27 July 2025 | 志苑葉",
+      "type": "photograph"
+    },
+    {
+      "caption": "11 April 2025 Courtesy of Peiching Guan",
+      "credit": "11 April 2025 | Peiching Guan",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-59165.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-59165-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "10 April 2025 Courtesy of Peiching Guan",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-60841.jpg",
+      "credit": "10 April 2025 | Peiching Guan",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-60841-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-62742.jpg",
+      "credit": "7 April 2025 | Arnie Chen",
+      "type": "photograph",
+      "caption": "7 April 2025 Courtesy of Arnie Chen",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-62742-thumb.jpg"
+    },
+    {
+      "caption": "7 April 2025 Courtesy of Arnie Chen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-62743.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-62743-thumb.jpg",
+      "credit": "7 April 2025 | Arnie Chen",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-60840.jpg",
+      "credit": "2 April 2025 | Lesley Doughty",
+      "type": "photograph",
+      "caption": "2 April 2025 Courtesy of Lesley Doughty",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-60840-thumb.jpg"
+    },
+    {
+      "caption": "23 March 2025 Courtesy of James Lee",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-62750-thumb.jpg",
+      "credit": "23 March 2025 | James Lee",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-62750.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "14 March 2025 | Tsai Simon",
+      "subject": "construction",
+      "caption": "14 March 2025 Courtesy of Tsai Simon",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-58410-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-58410.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-58411-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "23 February 2025 | James Lee",
+      "caption": "23 February 2025 Courtesy of James Lee",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-58411.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-58412-thumb.jpg",
+      "caption": "23 February 2025 Courtesy of James Lee",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-58412.jpg",
+      "credit": "23 February 2025 | James Lee",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-58406.jpg",
+      "type": "photograph",
+      "caption": "10 January 2025 Courtesy of James Lee",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-58406-thumb.jpg",
+      "credit": "10 January 2025 | James Lee"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-58407-thumb.jpg",
+      "type": "photograph",
+      "credit": "10 January 2025 | James Lee",
+      "caption": "10 January 2025 Courtesy of James Lee",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-58407.jpg"
+    },
+    {
+      "credit": "10 January 2025 | James Lee",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-58408-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-58408.jpg",
+      "caption": "10 January 2025 Courtesy of James Lee"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-58409-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-58409.jpg",
+      "credit": "10 January 2025 | James Lee",
+      "caption": "10 January 2025 Courtesy of James Lee"
+    },
+    {
+      "subject": "construction",
+      "caption": "29 November 2024 Courtesy of Arnie Chen",
+      "credit": "29 November 2024 | Arnie Chen",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-55648-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-55648.jpg"
+    },
+    {
+      "credit": "29 November 2024 | Arnie Chen",
+      "type": "photograph",
+      "caption": "29 November 2024 Courtesy of Arnie Chen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-55649.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-55649-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-54404-thumb.jpg",
+      "caption": "20 October 2024 Courtesy of Rob Spear View of construction progress from the stake center across the street",
+      "credit": "20 October 2024 | Rob Spear",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-54404.jpg"
+    },
+    {
+      "caption": "23 September 2024 Courtesy of Vic Walker",
+      "credit": "23 September 2024 | Vic Walker",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-53421.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-53421-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-53422.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "23 September 2024 | Vic Walker",
+      "caption": "23 September 2024 Courtesy of Vic Walker",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-53422-thumb.jpg"
+    },
+    {
+      "credit": "5 August 2024 | 陳駿得",
+      "caption": "5 August 2024 Courtesy of 陳駿得",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-51263.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-51263-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "17 June 2024 | 耶穌基督後期聖徒教會 - 臺灣",
+      "caption": "17 June 2024 Courtesy of 耶穌基督後期聖徒教會 - 臺灣",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-63249.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-63249-thumb.jpg"
+    },
+    {
+      "credit": "17 June 2024 | 耶穌基督後期聖徒教會 - 臺灣",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-63250-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-63250.jpg",
+      "caption": "17 June 2024 Courtesy of 耶穌基督後期聖徒教會 - 臺灣"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-49837-thumb.jpg",
+      "credit": "4 June 2024 | Fred Owens",
+      "caption": "4 June 2024 Courtesy of Fred Owens",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-49837.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "4 June 2024 | Fred Owens",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-49838.jpg",
+      "type": "photograph",
+      "caption": "4 June 2024 Courtesy of Fred Owens",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-49838-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-49839-thumb.jpg",
+      "credit": "4 June 2024 | Fred Owens",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-49839.jpg",
+      "caption": "4 June 2024 Courtesy of Fred Owens"
+    },
+    {
+      "credit": "17 February 2024 | Google",
+      "caption": "17 February 2024 Courtesy of Google",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-45731-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-45731.jpg"
+    },
+    {
+      "credit": "25 November 2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43103.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43103-thumb.jpg",
+      "type": "photograph",
+      "caption": "25 November 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43104.jpg",
+      "caption": "25 November 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "25 November 2023 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43104-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "25 November 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43105.jpg",
+      "credit": "25 November 2023 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43105-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": "25 November 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43106.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43106-thumb.jpg",
+      "credit": "25 November 2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43107-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43107.jpg",
+      "credit": "25 November 2023 | Intellectual Reserve, Inc.",
+      "caption": "25 November 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43108-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43108.jpg",
+      "credit": "25 November 2023 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "25 November 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43109-thumb.jpg",
+      "caption": "25 November 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "25 November 2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43109.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43110-thumb.jpg",
+      "credit": "25 November 2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43110.jpg",
+      "type": "photograph",
+      "caption": "25 November 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "caption": "25 November 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43111-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43111.jpg",
+      "type": "photograph",
+      "credit": "25 November 2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43112-thumb.jpg",
+      "credit": "25 November 2023 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43112.jpg",
+      "caption": "25 November 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "caption": "25 November 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43113.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43113-thumb.jpg",
+      "type": "photograph",
+      "credit": "25 November 2023 | Intellectual Reserve, Inc.",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43114.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43114-thumb.jpg",
+      "credit": "25 November 2023 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "25 November 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43115.jpg",
+      "caption": "25 November 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph",
+      "credit": "25 November 2023 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43115-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "25 November 2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43116.jpg",
+      "subject": "construction",
+      "caption": "25 November 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43116-thumb.jpg"
+    },
+    {
+      "caption": "25 November 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43117.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43117-thumb.jpg",
+      "credit": "25 November 2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "construction",
+      "credit": "25 November 2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43118.jpg",
+      "caption": "25 November 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43118-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "25 November 2023 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "25 November 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43119.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43119-thumb.jpg"
+    },
+    {
+      "credit": "25 November 2023 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43120.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43120-thumb.jpg",
+      "caption": "25 November 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "caption": "25 November 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "25 November 2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43121.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-43121-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "credit": "21 May 2022 | Adam Wesley Hansen",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-52949-thumb.jpg",
+      "type": "photograph",
+      "caption": "21 May 2022 Courtesy of Adam Wesley Hansen Temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-52949.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "December 2020 Courtesy of Google Temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-22420-thumb.jpg",
+      "credit": "December 2020 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-22420.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-22418.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-22418-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "November 2020 Courtesy of Google Temple site",
+      "credit": "November 2020 | Google"
+    },
+    {
+      "caption": "November 2018 Courtesy of Google Temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-22419.jpg",
+      "subject": "construction",
+      "credit": "November 2018 | Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-22419-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "2017 Courtesy of Robert C DeWitt Temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-22421-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-22421.jpg",
+      "credit": "2017 | Robert C DeWitt",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "credit": "2017 | Robert C DeWitt",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-22422-thumb.jpg",
+      "caption": "2017 Courtesy of Robert C DeWitt Kaohsiung Taiwan North Stake Center",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-22422.jpg"
+    },
+    {
+      "caption": null,
+      "thumb": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kaohsiung-taiwan-temple/kaohsiung-taiwan-temple-32828-main.jpg",
+      "type": "photograph",
+      "subject": "unofficial"
+    },
+    {
+      "subject": "3d model",
+      "type": "video",
+      "youtubeID": "ztiXaLIAhZE",
+      "caption": "3D Model created by Brian Olson"
+    }
+  ]
+}

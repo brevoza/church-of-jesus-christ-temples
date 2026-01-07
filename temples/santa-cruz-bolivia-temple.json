@@ -1,0 +1,613 @@
+{
+  "id": "santa-cruz-bolivia-temple",
+  "name": "Santa Cruz Bolivia Temple",
+  "description": "The Santa Cruz Bolivia Temple's groundbreaking ceremony took place on June 8, 2024, led by Elder Jorge F. Zeballos, President of the South America Northwest Area. The event was attended by the mayor of Santa Cruz and various civic and religious leaders. The temple, which will cover 29,000 square feet, is located at the intersection of Avenida Quinto Anilla and Santa Rosa (Avenida Radial 27). The announcement for the temple's construction was made by President Russell M. Nelson during the General Conference on October 4, 2020. Currently, members of the Church in Santa Cruz travel 10 hours to reach the Cochabamba Bolivia Temple.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:32.107496Z",
+  "__createTime": "2025-10-17T01:24:32.107496Z",
+  "info": {
+    "rooms": {
+      "sealing": 2,
+      "instruction": 2,
+      "baptistry": 1
+    },
+    "totalfloorarea": "29,000 square feet",
+    "elevation": "1,321 feet"
+  },
+  "location": {
+    "latitude": -17.73855162,
+    "address": "Avenida Quinto Anilla y Santa Rosa",
+    "state": null,
+    "postalCode": null,
+    "longitude": -63.17467,
+    "city": "Santa Cruz",
+    "country": "Bolivia",
+    "officialLocation": "Bolivia",
+    "phone": null
+  },
+  "dedicatoryPrayer": {},
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/santa-cruz-bolivia-temple?lang=eng",
+    "appointment": null,
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/santa-cruz-bolivia-temple/"
+  },
+  "services": {
+    "templeClothing": false,
+    "arrivalCenter": false,
+    "cafeteria": false,
+    "templeHousing": false,
+    "distributionCenter": false
+  },
+  "more": {
+    "FHECode": "SCRUZ",
+    "flag": null,
+    "nativeName": "Templo de Santa Cruz, Bolivia (Spanish)"
+  },
+  "timeline": [
+    {
+      "date": "October 4, 2020",
+      "milestone": "Announced"
+    },
+    {
+      "milestone": "Groundbreaking",
+      "date": "June 8, 2024",
+      "by": "Jorge F. Zeballos"
+    }
+  ],
+  "closures": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "thumb": "https://www.churchofjesuschrist.org/imgs/b24f120913a611ef9048eeeeac1eee0f13355e59/full/800%2C/0/default",
+      "subject": "cover",
+      "caption": "Santa Cruz Bolivia Temple",
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org",
+      "full": "https://www.churchofjesuschrist.org/imgs/b24f120913a611ef9048eeeeac1eee0f13355e59/full/1600%2C/0/default"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-48551.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-48551-thumb.jpg",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-64496-thumb.jpg",
+      "credit": "22 September 2025 | Templo de Santa Cruz, Bolivia Facebook page",
+      "caption": "22 September 2025 Courtesy of Templo de Santa Cruz, Bolivia Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-64496.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-63632.jpg",
+      "credit": "26 August 2025 | Marcos Fernandez",
+      "caption": "26 August 2025 Courtesy of Marcos Fernandez",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-63632-thumb.jpg"
+    },
+    {
+      "caption": "26 August 2025 Courtesy of Marcos Fernandez",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-63633.jpg",
+      "credit": "26 August 2025 | Marcos Fernandez",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-63633-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "24 July 2025 | Los Chacos Ward",
+      "caption": "24 July 2025 Courtesy of Los Chacos Ward Los Chacos Ward youth visit the temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-62793.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-62793-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-62794-thumb.jpg",
+      "caption": "14 July 2025",
+      "credit": "14 July 2025",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-62794.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-62116.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-62116-thumb.jpg",
+      "type": "photograph",
+      "credit": "3 July 2025 | Santa Cruz Bolivia Central Stake",
+      "caption": "3 July 2025 Courtesy of Santa Cruz Bolivia Central Stake Young Women of the Cañoto Ward visit the temple site",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "caption": "June 2025 Courtesy of Belén Ward",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-62434-thumb.jpg",
+      "type": "photograph",
+      "credit": "June 2025 | Belén Ward",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-62434.jpg"
+    },
+    {
+      "credit": "27 May 2025 | The Church of Jesus Christ of Latter-day Saints - South America Northwest Area",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-60843.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-60843-thumb.jpg",
+      "subject": "construction",
+      "caption": "27 May 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - South America Northwest Area"
+    },
+    {
+      "subject": "construction",
+      "caption": "27 May 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - South America Northwest Area",
+      "credit": "27 May 2025 | The Church of Jesus Christ of Latter-day Saints - South America Northwest Area",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-60844.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-60844-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "27 May 2025 | The Church of Jesus Christ of Latter-day Saints - South America Northwest Area",
+      "subject": "construction",
+      "caption": "27 May 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - South America Northwest Area",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-60845.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-60845-thumb.jpg"
+    },
+    {
+      "caption": "14 May 2025 Courtesy of Villa Flor Branch",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-60258-thumb.jpg",
+      "credit": "14 May 2025 | Villa Flor Branch",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-60258.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-60259-thumb.jpg",
+      "credit": "14 May 2025 | Villa Flor Branch",
+      "type": "photograph",
+      "caption": "14 May 2025 Courtesy of Villa Flor Branch",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-60259.jpg"
+    },
+    {
+      "caption": "14 May 2025 Courtesy of Villa Flor Branch",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-60260.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-60260-thumb.jpg",
+      "credit": "14 May 2025 | Villa Flor Branch",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-57886-thumb.jpg",
+      "subject": "construction",
+      "credit": "26 February 2025 | Belén Ward",
+      "type": "photograph",
+      "caption": "26 February 2025 Courtesy of Belén Ward",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-57886.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-56475-thumb.jpg",
+      "credit": "5 January 2025 | Einy Santivañez",
+      "caption": "5 January 2025 Courtesy of Einy Santivañez",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-56475.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-56425.jpg",
+      "credit": "30 December 2024 | Jorge Bruce Urquizo",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-56425-thumb.jpg",
+      "caption": "30 December 2024 Courtesy of Jorge Bruce Urquizo",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "16 December 2024 Courtesy of Abraham Vargas",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-56082.jpg",
+      "credit": "16 December 2024 | Abraham Vargas",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-56082-thumb.jpg"
+    },
+    {
+      "caption": "1 October 2024 Courtesy of Templo de Santa Cruz, Bolivia Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-54868.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-54868-thumb.jpg",
+      "credit": "1 October 2024 | Templo de Santa Cruz, Bolivia Facebook page",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": "1 October 2024 Courtesy of Templo de Santa Cruz, Bolivia Facebook page",
+      "subject": "construction",
+      "credit": "1 October 2024 | Templo de Santa Cruz, Bolivia Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-54869-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-54869.jpg"
+    },
+    {
+      "caption": "1 October 2024 Courtesy of Templo de Santa Cruz, Bolivia Facebook page",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-54870.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-54870-thumb.jpg",
+      "credit": "1 October 2024 | Templo de Santa Cruz, Bolivia Facebook page",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-53288.jpg",
+      "type": "photograph",
+      "credit": "25 September 2024 | Moroni Zelaya",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-53288-thumb.jpg",
+      "subject": "construction",
+      "caption": "25 September 2024 Courtesy of Moroni Zelaya"
+    },
+    {
+      "credit": "25 September 2024 | Moroni Zelaya",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-53289.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-53289-thumb.jpg",
+      "caption": "25 September 2024 Courtesy of Moroni Zelaya"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-52674.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-52674-thumb.jpg",
+      "caption": "28 August 2024 Courtesy of Google",
+      "credit": "28 August 2024 | Google"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "17 August 2024 Courtesy of Luis Rodríguez",
+      "credit": "17 August 2024 | Luis Rodríguez",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-51595.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-51595-thumb.jpg"
+    },
+    {
+      "caption": "19 June 2024 Courtesy of Moroni Zelaya Site grading and excavation underway",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49865-thumb.jpg",
+      "credit": "19 June 2024 | Moroni Zelaya",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49865.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "19 June 2024 | Moroni Zelaya",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49866-thumb.jpg",
+      "caption": "19 June 2024 Courtesy of Moroni Zelaya Site grading and excavation underway",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49866.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49567.jpg",
+      "subject": "construction",
+      "credit": "8 June 2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49567-thumb.jpg",
+      "type": "photograph",
+      "caption": "8 June 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "type": "photograph",
+      "credit": "8 June 2024 | Santa Cruz Bolivia Equipetrol Stake",
+      "caption": "8 June 2024 Courtesy of Santa Cruz Bolivia Equipetrol Stake Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49552.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49552-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49556-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49556.jpg",
+      "subject": "construction",
+      "caption": "8 June 2024 Courtesy of Santa Cruz Bolivia Equipetrol Stake Groundbreaking day",
+      "credit": "8 June 2024 | Santa Cruz Bolivia Equipetrol Stake"
+    },
+    {
+      "caption": "8 June 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49563.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49563-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "8 June 2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "8 June 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49610.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49610-thumb.jpg",
+      "credit": "8 June 2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49564-thumb.jpg",
+      "credit": "8 June 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "8 June 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49564.jpg"
+    },
+    {
+      "caption": "8 June 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49606.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49606-thumb.jpg",
+      "subject": "construction",
+      "credit": "8 June 2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "8 June 2024 | Intellectual Reserve, Inc.",
+      "caption": "8 June 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49608.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49608-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49605-thumb.jpg",
+      "subject": "construction",
+      "credit": "8 June 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49605.jpg",
+      "caption": "8 June 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "type": "photograph",
+      "caption": "8 June 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49607-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49607.jpg",
+      "credit": "8 June 2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49568.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49568-thumb.jpg",
+      "caption": "8 June 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "8 June 2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49565.jpg",
+      "caption": "8 June 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "credit": "8 June 2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49565-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "8 June 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49566-thumb.jpg",
+      "subject": "construction",
+      "credit": "8 June 2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49566.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49570.jpg",
+      "type": "photograph",
+      "caption": "8 June 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49570-thumb.jpg",
+      "subject": "construction",
+      "credit": "8 June 2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49600-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49600.jpg",
+      "credit": "8 June 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "caption": "8 June 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49601-thumb.jpg",
+      "credit": "8 June 2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49601.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "8 June 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49557.jpg",
+      "caption": "8 June 2024 Courtesy of Santa Cruz Bolivia Equipetrol Stake Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49557-thumb.jpg",
+      "type": "photograph",
+      "credit": "8 June 2024 | Santa Cruz Bolivia Equipetrol Stake"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49569.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49569-thumb.jpg",
+      "credit": "8 June 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "8 June 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49602.jpg",
+      "credit": "8 June 2024 | Intellectual Reserve, Inc.",
+      "caption": "8 June 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49602-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49603.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49603-thumb.jpg",
+      "type": "photograph",
+      "caption": "8 June 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "credit": "8 June 2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "8 June 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "caption": "8 June 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49604.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49604-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49571-thumb.jpg",
+      "credit": "8 June 2024 | Intellectual Reserve, Inc.",
+      "caption": "8 June 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49571.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49554.jpg",
+      "subject": "construction",
+      "caption": "8 June 2024 Courtesy of Santa Cruz Bolivia Equipetrol Stake Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49554-thumb.jpg",
+      "credit": "8 June 2024 | Santa Cruz Bolivia Equipetrol Stake",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49609-thumb.jpg",
+      "credit": "8 June 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "8 June 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49609.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49561.jpg",
+      "credit": "7 June 2024 | Moroni Zelaya",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49561-thumb.jpg",
+      "caption": "7 June 2024 Courtesy of Moroni Zelaya"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49539.jpg",
+      "type": "photograph",
+      "credit": "7 June 2024 | Rene Coyo",
+      "caption": "7 June 2024 Courtesy of Rene Coyo Groundbreaking preparations",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49539-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "7 June 2024 | Rene Coyo",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49540-thumb.jpg",
+      "caption": "7 June 2024 Courtesy of Rene Coyo Groundbreaking preparations",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49540.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "7 June 2024 Courtesy of Rene Coyo Groundbreaking preparations",
+      "credit": "7 June 2024 | Rene Coyo",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49541-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49541.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49542.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49542-thumb.jpg",
+      "caption": "7 June 2024 Courtesy of Rene Coyo Groundbreaking preparations",
+      "type": "photograph",
+      "credit": "7 June 2024 | Rene Coyo",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49543-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49543.jpg",
+      "caption": "7 June 2024 Courtesy of Rene Coyo Groundbreaking preparations",
+      "type": "photograph",
+      "credit": "7 June 2024 | Rene Coyo",
+      "subject": "construction"
+    },
+    {
+      "credit": "7 June 2024 | Rene Coyo",
+      "caption": "7 June 2024 Courtesy of Rene Coyo Groundbreaking preparations",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49544.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49544-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "7 June 2024 Courtesy of Rene Coyo Groundbreaking preparations",
+      "subject": "construction",
+      "credit": "7 June 2024 | Rene Coyo",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49545-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49545.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49546.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49546-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "7 June 2024 | Rene Coyo",
+      "caption": "7 June 2024 Courtesy of Rene Coyo Groundbreaking preparations"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49547-thumb.jpg",
+      "subject": "construction",
+      "caption": "7 June 2024 Courtesy of Rene Coyo Groundbreaking preparations",
+      "credit": "7 June 2024 | Rene Coyo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49547.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49548.jpg",
+      "caption": "7 June 2024 Courtesy of Rene Coyo Groundbreaking preparations",
+      "credit": "7 June 2024 | Rene Coyo",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49548-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49549.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49549-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "7 June 2024 | Rene Coyo",
+      "caption": "7 June 2024 Courtesy of Rene Coyo Groundbreaking preparations"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49550.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49550-thumb.jpg",
+      "type": "photograph",
+      "credit": "7 June 2024 | Rene Coyo",
+      "caption": "7 June 2024 Courtesy of Rene Coyo Groundbreaking preparations",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49551.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-49551-thumb.jpg",
+      "caption": "7 June 2024 Courtesy of Rene Coyo Groundbreaking preparations",
+      "credit": "7 June 2024 | Rene Coyo"
+    },
+    {
+      "credit": "December 2014 | Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-32396-thumb.jpg",
+      "caption": "December 2014 Courtesy of Google",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-32396.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-cruz-bolivia-temple/santa-cruz-bolivia-temple-48551-main.jpg",
+      "caption": null,
+      "type": "photograph",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "thumb": null,
+      "subject": "unofficial"
+    },
+    {
+      "type": "video",
+      "caption": "Elder Andersen visit video created by The Church of Jesus Christ of Latter-day Saints - South America Northwest Area",
+      "youtubeID": "I_a2kEye7ro",
+      "subject": "other"
+    }
+  ]
+}

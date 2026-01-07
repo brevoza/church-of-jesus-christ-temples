@@ -1,0 +1,99 @@
+{
+  "id": "san-jose-california-temple",
+  "name": "San Jose California Temple",
+  "description": "The San Jose California Temple is currently in the planning phase, with no groundbreaking date set. The location has been confirmed as a 4.73-acre site at 771 West Fremont Avenue in Sunnyvale, where an existing meetinghouse is situated. The temple will be a single-story structure, approximately 30,000 square feet, accompanied by a distribution center. Plans for the temple were announced by President Russell M. Nelson during the April 2023 General Conference, marking it as the 11th temple for California. San Jose, part of Silicon Valley and the third-largest city in California, has a significant Church presence with nearly 730,000 members across about 1,150 congregations.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:31.398748Z",
+  "__createTime": "2025-10-17T01:24:31.398748Z",
+  "info": {
+    "elevation": "181 feet",
+    "site": "4.73 acres",
+    "rooms": {
+      "sealing": 2,
+      "instruction": 2,
+      "baptistry": 1
+    },
+    "totalfloorarea": "30,000 square feet"
+  },
+  "location": {
+    "postalCode": null,
+    "latitude": 37.35297371,
+    "longitude": -122.04434,
+    "city": "Sunnyvale",
+    "state": "California",
+    "address": "771 West Fremont Avenue",
+    "phone": null,
+    "country": "United States",
+    "officialLocation": "California, United States"
+  },
+  "dedicatoryPrayer": {},
+  "services": {
+    "templeClothing": false,
+    "distributionCenter": false,
+    "cafeteria": false,
+    "templeHousing": false,
+    "arrivalCenter": false
+  },
+  "more": {
+    "FHECode": "SJCAL",
+    "nativeName": "San Jose California Temple (English)",
+    "flag": "🇺🇸"
+  },
+  "links": {
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/san-jose-california-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/san-jose-california-temple?lang=eng",
+    "dedicatoryPrayer": null
+  },
+  "timeline": [
+    {
+      "date": "April 2, 2023",
+      "milestone": "Announced"
+    }
+  ],
+  "closures": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-jose-california-temple/san-jose-california-temple-59329.jpg",
+      "caption": "San Jose California Temple",
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-jose-california-temple/san-jose-california-temple-59329.jpg",
+      "subject": "cover"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-jose-california-temple/san-jose-california-temple-59329-thumb.jpg",
+      "type": "photograph",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "caption": "© 2025, Intellectual Reserve, Inc. Site plan",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-jose-california-temple/san-jose-california-temple-59329.jpg",
+      "subject": "official"
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-jose-california-temple/san-jose-california-temple-54993.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-jose-california-temple/san-jose-california-temple-54993-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-jose-california-temple/san-jose-california-temple-40085-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-jose-california-temple/san-jose-california-temple-40085.jpg",
+      "caption": "November 2022 Courtesy of Google Existing meetinghouse",
+      "subject": "construction",
+      "credit": "November 2022 | Google"
+    },
+    {
+      "subject": "unofficial",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-jose-california-temple/san-jose-california-temple-54993-main.jpg",
+      "caption": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "thumb": null
+    }
+  ]
+}

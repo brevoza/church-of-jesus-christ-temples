@@ -1,0 +1,1730 @@
+{
+  "id": "red-cliffs-utah-temple",
+  "name": "Red Cliffs Utah Temple",
+  "description": "The Red Cliffs Utah Temple is prominently situated within a stunning desert landscape, framed by the Pine Valley Mountains and rust-colored hills. Its striking profile is visible from afar, enhanced by a palm-tree-lined entrance that leads visitors to the temple and its northern gardens. The temple features serene pools with waterfalls, surrounded by lush plantings and shaded areas, creating a tranquil environment for reflection. Announced on October 7, 2018, it is the twentieth temple in Utah and the second in Washington County, following the St. George Utah Temple. The Red Cliffs Utah Temple was dedicated on March 24, 2024, and showcases a blend of desert modern and neoclassical architectural styles, reflecting the natural beauty of its surroundings.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:29.167691Z",
+  "__createTime": "2025-10-17T01:24:29.167691Z",
+  "info": {
+    "numberDedicated": 189,
+    "elevation": "2,618 feet",
+    "rooms": {
+      "baptistry": 1,
+      "instruction": 4,
+      "sealing": 6
+    },
+    "site": "15.31 acres",
+    "totalfloorarea": "96,277 square feet",
+    "height": "230 feet"
+  },
+  "location": {
+    "address": "1555 S Red Cliffs Temple Ln",
+    "state": "Utah",
+    "country": "United States",
+    "officialLocation": "St. George, Utah, United States",
+    "longitude": -113.519741,
+    "latitude": 37.082184,
+    "city": "St. George",
+    "phone": "(+1) 435-599-7350",
+    "postalCode": "84790"
+  },
+  "dedicatoryPrayer": {
+    "text": "Dedicatory Prayer\n24 March 2024\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tOur beloved and holy Father in Heaven, on this windy but beautiful fall morning, in the full view of the red hills of November, we, a select few, represent the many who would like to be here for one of the sacred events of the Kingdom of God on earth: the groundbreaking for a new temple in the Church of Jesus Christ of Latter Day Saints.\nSadly, the limitations and danger, dangers of the pandemic, are still with us. We pray that this plague will soon be lifted and that the many who are restricted from witnessing this groundbreaking will soon be able to witness the dedication of a beautifully completed House of the Lord.\nFather, as we gather here in the abundance of the 21st century, we're particularly mindful of those who went before us in the 19th, settling as they did this breathtakingly beautiful but rugged and challenging corner of thy vineyard. We salute those pioneers who, with sacrifice and sweat, built just a mile or so away the beautiful St. George temple that has provided a symbolic anchor of our faith in this part of the state for a century-and-a-half. Now, it will be joined by a sister temple to serve the growth in this region and particularly those living to the east of this site, up the course of the Virgin River and on out to the communities in the red and blue and pink and purple geologic formations of this magnificent temple district.\nFather, although this temple will not require quite the same sacrifice and struggle that our earlier edifice did, we still face challenges of a more modern kind, for which temple attendance and worship experiences there are the sweet and soothing answer to our problems. We who are gathered here can attest to the burdens that so many in our day carry. These, our brothers and sisters, need the strength that only a temple of the Most High can provide. We are grateful they will have another temple in which to worship, in which to save their kindred dead and from which they can go back to their homes armed with power and with great glory round about them.\nFather, would thou please bless the faithful tithe payers from all over this church who have made this groundbreaking possible? May they and we continue to be mindful of where these temples come from, and ultimately who pays for the great expense of constructing them. Would thou open the windows of heaven and pour out blessings on those who have given of their tithes and offerings to see these miracles come to pass in our day of hastening and saving and exalting?\nIn that spirit, we bless and thank those who've worked on the plans and preparations of this site, and those who will now work on its actual construction. May those workers not only be safe from the dangers inherent in such a large project, but may they sense the presence of heavenly beings who will watch over this project according to the sacred assignment given them in heaven. May the language used here, the habits exhibited here, the spirit felt while engaged on the construction work here all be evidence of the sanctity of this temple and of the divine presence that will come to reside here upon its completion. May all who work here or have any hand in the construction of this holy sanctuary be protected and feel the same presence of angels that will be felt when the temple is completed and opened for faithful participation.\nNow, Father in Heaven, under the direction of President Russell M. Nelson and his counselors in the First Presidency of the Church of Jesus Christ of Latter-Day Saints, and bearing the holy apostleship in the sacred and restored holy Melchizedek priesthood, I dedicate this site, break this ground and turn this soil to initiate the construction of the Red Cliffs Utah Temple, to bless the living and the dead under the keys restored by the prophet Elijah, the modern prophets, and apostles. In doing so, I pronounce a blessing on this property that once divided the bounties of thy hand into growth of hay and grain and other products of the soil. So, too, will it now provide the bounties of thy hand into growth of baptized, ordained, endowed and eternally sealed families on both sides of the veil, a blessing made possible by the atoning sacrifice of thy beloved son Jesus Christ.\nTo that end, Father, we dedicate unto thee and thy holy purpose this acreage, the construction effort on it and all the preparatory labor. May the breaking of this soil and the development of this site not only be evidence of the dedication of the parcel of land, but may it also mark a re-dedication of our personal lives, a dedication in which we take true delight in watching the temple rise in doing our family history for the names that will be taken here and to cultivate true worthiness to enter it ere long.\nFor this we pray, in the sacred and holy name of him whose soil this is, whose temple it will be and whose disciples we are forever, even the Lord Jesus Christ, amen.",
+    "heading": "Site Dedicated 7 November 2020 by Jeffrey R. Holland"
+  },
+  "more": {
+    "FHECode": "RCLIF",
+    "flag": "🇺🇸",
+    "nativeName": "Red Cliffs Utah Temple (English)"
+  },
+  "closures": {
+    "2025": [
+      "Monday, September 22, 2025 - Monday, October 6, 2025",
+      "Wednesday, November 26, 2025 - Thursday, November 27, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025"
+    ],
+    "2026": [
+      "Thursday, January 1, 2026",
+      "Monday, February 23, 2026 - Monday, March 9, 2026",
+      "Saturday, April 4, 2026",
+      "Saturday, July 4, 2026",
+      "Friday, July 24, 2026",
+      "Monday, September 14, 2026 - Monday, September 28, 2026",
+      "Saturday, October 3, 2026",
+      "Wednesday, November 25, 2026 - Thursday, November 26, 2026",
+      "Thursday, December 24, 2026 - Friday, December 25, 2026",
+      "Thursday, December 31, 2026 - Friday, January 1, 2027"
+    ]
+  },
+  "timeline": [
+    {
+      "date": "October 7, 2018",
+      "milestone": "Announced"
+    },
+    {
+      "milestone": "Groundbreaking",
+      "date": "November 7, 2020",
+      "by": "Jeffrey R. Holland"
+    },
+    {
+      "milestone": "Dedicated",
+      "date": "March 24, 2024",
+      "by": "Henry B. Eyring"
+    },
+    {
+      "date": "1 February–2 March 2024",
+      "milestone": "Open House"
+    }
+  ],
+  "links": {
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/red-cliffs-utah-temple/2024-03-24?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/red-cliffs-utah-temple/",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4114421",
+    "official": "https://www.churchofjesuschrist.org/temples/details/red-cliffs-utah-temple?lang=eng"
+  },
+  "services": {
+    "distributionCenter": false,
+    "arrivalCenter": false,
+    "visitorsCenter": false,
+    "templeHousing": false,
+    "templeClothing": true
+  },
+  "presidents": [
+    {
+      "president": "John Kevin Ence",
+      "matron": "Debra Houston Ence",
+      "years": "2024–2024"
+    }
+  ],
+  "districts": [
+    {
+      "type": "stake",
+      "name": "Hurricane Utah North Stake"
+    },
+    {
+      "name": "Hurricane Utah South Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Hurricane Utah Stake"
+    },
+    {
+      "name": "Hurricane Utah West Stake",
+      "type": "stake"
+    },
+    {
+      "name": "La Verkin Utah Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "St George Utah Bloomington Hills Stake"
+    },
+    {
+      "type": "stake",
+      "name": "St George Utah Boulder Ridge East Stake"
+    },
+    {
+      "name": "St George Utah Boulder Ridge Stake",
+      "type": "stake"
+    },
+    {
+      "name": "St George Utah Crimson Ridge Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "St George Utah Crimson Ridge West Stake"
+    },
+    {
+      "type": "stake",
+      "name": "St George Utah Hidden Valley Stake"
+    },
+    {
+      "type": "stake",
+      "name": "St George Utah Little Valley Stake"
+    },
+    {
+      "name": "St George Utah Pine View Stake",
+      "type": "stake"
+    },
+    {
+      "name": "St George Utah Washington Fields Stake",
+      "type": "stake"
+    },
+    {
+      "name": "St George Utah YSA 2nd Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Washington Utah Coral Canyon Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Washington Utah East Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Washington Utah Riverside Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Washington Utah Stake",
+      "type": "stake"
+    }
+  ],
+  "media": [
+    {
+      "full": "https://www.churchofjesuschrist.org/imgs/5cd5c361840511ee9868eeeeac1e77f1c174272f/full/1600%2C/0/default",
+      "type": "photograph",
+      "subject": "cover",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/5cd5c361840511ee9868eeeeac1e77f1c174272f/full/800%2C/0/default",
+      "caption": "Red Cliffs Utah Temple",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc. Foyer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44637.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44637-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44638.jpg",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44638-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Grand Staircase"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44639.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44639-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44640.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Celestial Room Chandelier",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44640-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44641.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Celestial Room",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44641-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44642.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44642-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc. Celestial Room"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc. Sealing Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44643-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44643.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc. Sealing Room Chandelier",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44644.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44644-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc. Instruction Room",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44645.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44645-thumb.jpg"
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc. Chair Detail",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44646-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44646.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc. Baptismal Font",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44647-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44647.jpg",
+      "subject": "official"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc. Water Feature",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44648.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44648-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44649.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44649-thumb.jpg",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44650.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44650-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc. Bride's Room"
+    },
+    {
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44651.jpg",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc. Baptismal Font Oxen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44651-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44652-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc. Lobby",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44652.jpg"
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc. Water Feature",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44653.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44653-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44654.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44654-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc. Welcome Desk"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc. Sealing Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44655.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44655-thumb.jpg",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44656.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44656-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Baptistry"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44658.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Bride's Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44658-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44660-thumb.jpg",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc. Grand Staircase",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44660.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44661.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44661-thumb.jpg"
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc. Stained-Glass Doors",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44662.jpg",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44662-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46264.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46264-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-41855-thumb.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc.",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-41855.jpg"
+    },
+    {
+      "subject": "official",
+      "type": "photograph",
+      "caption": "2020 Concept site plan",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-9041.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-9041-thumb.jpg",
+      "credit": "2020"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-8960-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-8960.jpg",
+      "subject": "official",
+      "caption": "© 2020, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "credit": "2020 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "caption": "© 30 September 2025, Spencer Kelly. Evening at the Red Cliffs Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-64810.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-64810-thumb.jpg",
+      "credit": "30 September 2025 | Spencer Kelly"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-64812.jpg",
+      "caption": "© 30 September 2025, Spencer Kelly. Evening at the Red Cliffs Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-64812-thumb.jpg",
+      "type": "photograph",
+      "credit": "30 September 2025 | Spencer Kelly",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-64813.jpg",
+      "caption": "© 30 September 2025, Spencer Kelly. Evening at the Red Cliffs Utah Temple",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-64813-thumb.jpg",
+      "type": "photograph",
+      "credit": "30 September 2025 | Spencer Kelly"
+    },
+    {
+      "caption": "© 27 August 2025, Mike Petersen.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-63595.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-63595-thumb.jpg",
+      "credit": "27 August 2025 | Mike Petersen"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-60099-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 8 May 2025, Spencer Kelly.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-60099.jpg",
+      "credit": "8 May 2025 | Spencer Kelly"
+    },
+    {
+      "credit": "8 May 2025 | Spencer Kelly",
+      "subject": "gallery",
+      "caption": "© 8 May 2025, Spencer Kelly.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-60101.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-60101-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-58900-thumb.jpg",
+      "credit": "2 April 2025 | Mahjolee Kershaw",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-58900.jpg",
+      "caption": "© 2 April 2025, Mahjolee Kershaw."
+    },
+    {
+      "credit": "2 April 2025 | Mahjolee Kershaw",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 2 April 2025, Mahjolee Kershaw.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-58901.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-58901-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-57181.jpg",
+      "credit": "1 February 2025 | Spencer Kelly",
+      "caption": "© 1 February 2025, Spencer Kelly. Beautiful evening at the Red Cliffs Utah Temple with the moon and Venus in the western sky",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-57181-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-57182.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-57182-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 1 February 2025, Spencer Kelly. Beautiful evening at the Red Cliffs Utah Temple with the moon and Venus in the western sky",
+      "credit": "1 February 2025 | Spencer Kelly"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-57183.jpg",
+      "caption": "© 1 February 2025, Spencer Kelly. Beautiful evening at the Red Cliffs Utah Temple with the moon and Venus in the western sky",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-57183-thumb.jpg",
+      "type": "photograph",
+      "credit": "1 February 2025 | Spencer Kelly",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-56531-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "10 January 2025 | Spencer Kelly",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-56531.jpg",
+      "caption": "© 10 January 2025, Spencer Kelly."
+    },
+    {
+      "type": "photograph",
+      "caption": "© 10 January 2025, Spencer Kelly.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-56532-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-56532.jpg",
+      "credit": "10 January 2025 | Spencer Kelly",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 7 December 2024, Spencer Kelly.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-55927.jpg",
+      "credit": "7 December 2024 | Spencer Kelly",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-55927-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "7 December 2024 | Spencer Kelly",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-55928.jpg",
+      "type": "photograph",
+      "caption": "© 7 December 2024, Spencer Kelly.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-55928-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-56714-thumb.jpg",
+      "caption": "© 7 December 2024, Rick Satterfield.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-56714.jpg",
+      "credit": "7 December 2024 | Rick Satterfield",
+      "subject": "gallery"
+    },
+    {
+      "credit": "7 December 2024 | Rick Satterfield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-56715-thumb.jpg",
+      "caption": "© 7 December 2024, Rick Satterfield.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-56715.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-56716-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-56716.jpg",
+      "caption": "© 7 December 2024, Rick Satterfield.",
+      "credit": "7 December 2024 | Rick Satterfield"
+    },
+    {
+      "caption": "© 7 December 2024, Rick Satterfield.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-56717-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-56717.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "7 December 2024 | Rick Satterfield"
+    },
+    {
+      "type": "photograph",
+      "credit": "7 December 2024 | Rick Satterfield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-56718-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 7 December 2024, Rick Satterfield.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-56718.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "7 December 2024 | Rick Satterfield",
+      "caption": "© 7 December 2024, Rick Satterfield.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-56719.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-56719-thumb.jpg"
+    },
+    {
+      "caption": "© 7 December 2024, Rick Satterfield.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-56720.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "7 December 2024 | Rick Satterfield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-56720-thumb.jpg"
+    },
+    {
+      "credit": "7 December 2024 | Rick Satterfield",
+      "caption": "© 7 December 2024, Rick Satterfield.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-56721.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-56721-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-56722.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 7 December 2024, Rick Satterfield.",
+      "credit": "7 December 2024 | Rick Satterfield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-56722-thumb.jpg"
+    },
+    {
+      "caption": "© 7 December 2024, Rick Satterfield.",
+      "credit": "7 December 2024 | Rick Satterfield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-56723-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-56723.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-56724.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-56724-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 7 December 2024, Rick Satterfield.",
+      "credit": "7 December 2024 | Rick Satterfield",
+      "type": "photograph"
+    },
+    {
+      "credit": "7 December 2024 | Rick Satterfield",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-56725.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-56725-thumb.jpg",
+      "caption": "© 7 December 2024, Rick Satterfield."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-56726.jpg",
+      "credit": "7 December 2024 | Rick Satterfield",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 7 December 2024, Rick Satterfield.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-56726-thumb.jpg"
+    },
+    {
+      "credit": "7 December 2024 | Rick Satterfield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-56727-thumb.jpg",
+      "caption": "© 7 December 2024, Rick Satterfield.",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-56727.jpg"
+    },
+    {
+      "credit": "29 November 2024 | Matthew Loveland",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-55505.jpg",
+      "caption": "© 29 November 2024, Matthew Loveland. Christmas display",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-55505-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-54576.jpg",
+      "credit": "26 October 2024 | Spencer Kelly",
+      "caption": "© 26 October 2024, Spencer Kelly.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-54576-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "26 October 2024 | Spencer Kelly",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-54577-thumb.jpg",
+      "caption": "© 26 October 2024, Spencer Kelly.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-54577.jpg",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-54581.jpg",
+      "subject": "gallery",
+      "caption": "© 26 October 2024, Spencer Kelly.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-54581-thumb.jpg",
+      "credit": "26 October 2024 | Spencer Kelly",
+      "type": "photograph"
+    },
+    {
+      "credit": "18 October 2024 | R. Taylor Abegg",
+      "type": "photograph",
+      "caption": "© 18 October 2024, R. Taylor Abegg.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-54151.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-54151-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "credit": "18 October 2024 | R. Taylor Abegg",
+      "type": "photograph",
+      "caption": "© 18 October 2024, R. Taylor Abegg.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-54152.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-54152-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-54153.jpg",
+      "caption": "© 18 October 2024, R. Taylor Abegg.",
+      "credit": "18 October 2024 | R. Taylor Abegg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-54153-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "credit": "18 October 2024 | R. Taylor Abegg",
+      "caption": "© 18 October 2024, R. Taylor Abegg.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-54154.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-54154-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-54256-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 18 October 2024, Joseph Brems.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-54256.jpg",
+      "credit": "18 October 2024 | Joseph Brems"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-54258-thumb.jpg",
+      "type": "photograph",
+      "credit": "18 October 2024 | Joseph Brems",
+      "subject": "gallery",
+      "caption": "© 18 October 2024, Joseph Brems.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-54258.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-54262.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-54262-thumb.jpg",
+      "caption": "© 18 October 2024, Joseph Brems.",
+      "credit": "18 October 2024 | Joseph Brems",
+      "subject": "gallery"
+    },
+    {
+      "credit": "18 October 2024 | Joseph Brems",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 18 October 2024, Joseph Brems.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-54263.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-54263-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 18 October 2024, Joseph Brems.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-54264.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-54264-thumb.jpg",
+      "credit": "18 October 2024 | Joseph Brems"
+    },
+    {
+      "caption": "© 4 October 2024, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-62864-thumb.jpg",
+      "subject": "gallery",
+      "credit": "4 October 2024 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-62864.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "4 October 2024 | Aaron Nuffer",
+      "caption": "© 4 October 2024, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-62865.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-62865-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-62866.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-62866-thumb.jpg",
+      "caption": "© 4 October 2024, Aaron Nuffer.",
+      "credit": "4 October 2024 | Aaron Nuffer"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-62867.jpg",
+      "caption": "© 4 October 2024, Aaron Nuffer.",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-62867-thumb.jpg",
+      "credit": "4 October 2024 | Aaron Nuffer"
+    },
+    {
+      "caption": "© 4 October 2024, Aaron Nuffer.",
+      "credit": "4 October 2024 | Aaron Nuffer",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-62868.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-62868-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-62869.jpg",
+      "subject": "gallery",
+      "caption": "© 4 October 2024, Aaron Nuffer.",
+      "credit": "4 October 2024 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-62869-thumb.jpg"
+    },
+    {
+      "caption": "© 4 October 2024, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-62870.jpg",
+      "credit": "4 October 2024 | Aaron Nuffer",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-62870-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-62871-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-62871.jpg",
+      "credit": "4 October 2024 | Aaron Nuffer",
+      "caption": "© 4 October 2024, Aaron Nuffer.",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 4 October 2024, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-62872-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-62872.jpg",
+      "subject": "gallery",
+      "credit": "4 October 2024 | Aaron Nuffer"
+    },
+    {
+      "caption": "© 4 October 2024, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-62873-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-62873.jpg",
+      "subject": "gallery",
+      "credit": "4 October 2024 | Aaron Nuffer"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-53637.jpg",
+      "caption": "© 30 September 2024, Mike G Rose.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-53637-thumb.jpg",
+      "subject": "gallery",
+      "credit": "30 September 2024 | Mike G Rose"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-52041.jpg",
+      "caption": "© 28 August 2024, Spencer Kelly.",
+      "credit": "28 August 2024 | Spencer Kelly",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-52041-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-52042-thumb.jpg",
+      "credit": "28 August 2024 | Spencer Kelly",
+      "caption": "© 28 August 2024, Spencer Kelly.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-52042.jpg"
+    },
+    {
+      "credit": "24 August 2024 | Spencer Kelly",
+      "caption": "© 24 August 2024, Spencer Kelly.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-51880.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-51880-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "24 August 2024 | Spencer Kelly",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-51881.jpg",
+      "caption": "© 24 August 2024, Spencer Kelly.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-51881-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-51335-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-51335.jpg",
+      "caption": "© 10 August 2024, Spencer Kelly. Sunset at the temple",
+      "credit": "10 August 2024 | Spencer Kelly"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-51336.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-51336-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 10 August 2024, Spencer Kelly. Sunset at the temple",
+      "credit": "10 August 2024 | Spencer Kelly"
+    },
+    {
+      "credit": "10 August 2024 | Spencer Kelly",
+      "caption": "© 10 August 2024, Spencer Kelly. Sunset at the temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-51337-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-51337.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-51338-thumb.jpg",
+      "credit": "10 August 2024 | Spencer Kelly",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-51338.jpg",
+      "type": "photograph",
+      "caption": "© 10 August 2024, Spencer Kelly. Sunset at the temple"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-50037-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 25 June 2024, Loren Weisman.",
+      "type": "photograph",
+      "credit": "25 June 2024 | Loren Weisman",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-50037.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-50038-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-50038.jpg",
+      "caption": "© 25 June 2024, Loren Weisman.",
+      "subject": "gallery",
+      "credit": "25 June 2024 | Loren Weisman",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-50039-thumb.jpg",
+      "credit": "25 June 2024 | Loren Weisman",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-50039.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 25 June 2024, Loren Weisman."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-50040-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-50040.jpg",
+      "credit": "25 June 2024 | Loren Weisman",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 25 June 2024, Loren Weisman."
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-50041-thumb.jpg",
+      "credit": "25 June 2024 | Loren Weisman",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-50041.jpg",
+      "caption": "© 25 June 2024, Loren Weisman."
+    },
+    {
+      "credit": "25 June 2024 | Loren Weisman",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-50042-thumb.jpg",
+      "caption": "© 25 June 2024, Loren Weisman.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-50042.jpg"
+    },
+    {
+      "credit": "25 June 2024 | Loren Weisman",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-50043.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-50043-thumb.jpg",
+      "caption": "© 25 June 2024, Loren Weisman.",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-50044-thumb.jpg",
+      "type": "photograph",
+      "credit": "25 June 2024 | Loren Weisman",
+      "caption": "© 25 June 2024, Loren Weisman.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-50044.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-50045.jpg",
+      "caption": "© 25 June 2024, Loren Weisman.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-50045-thumb.jpg",
+      "subject": "gallery",
+      "credit": "25 June 2024 | Loren Weisman",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 25 June 2024, Loren Weisman.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-50046-thumb.jpg",
+      "credit": "25 June 2024 | Loren Weisman",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-50046.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-50047-thumb.jpg",
+      "type": "photograph",
+      "credit": "25 June 2024 | Loren Weisman",
+      "caption": "© 25 June 2024, Loren Weisman.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-50047.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 13 April 2024, Dahlin Lutz.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-47155.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-47155-thumb.jpg",
+      "credit": "13 April 2024 | Dahlin Lutz"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46992.jpg",
+      "credit": "10 April 2024 | Allison Kelly",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46992-thumb.jpg",
+      "caption": "© 10 April 2024, Allison Kelly .",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46993.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46993-thumb.jpg",
+      "type": "photograph",
+      "credit": "10 April 2024 | Allison Kelly",
+      "caption": "© 10 April 2024, Allison Kelly ."
+    },
+    {
+      "subject": "gallery",
+      "credit": "10 April 2024 | Allison Kelly",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46994-thumb.jpg",
+      "caption": "© 10 April 2024, Allison Kelly .",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46994.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 7 April 2024, Michael H Cox.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46836.jpg",
+      "credit": "7 April 2024 | Michael H Cox",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46836-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46745.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46745-thumb.jpg",
+      "caption": "© 3 April 2024, Spencer Kelly.",
+      "subject": "gallery",
+      "credit": "3 April 2024 | Spencer Kelly"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46746.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46746-thumb.jpg",
+      "credit": "3 April 2024 | Spencer Kelly",
+      "caption": "© 3 April 2024, Spencer Kelly."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46747.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46747-thumb.jpg",
+      "caption": "© 3 April 2024, Spencer Kelly.",
+      "subject": "gallery",
+      "credit": "3 April 2024 | Spencer Kelly",
+      "type": "photograph"
+    },
+    {
+      "caption": "24 March 2024 Courtesy of Steve Mortensen Dedication day following the first dedicatory session",
+      "subject": "construction",
+      "credit": "24 March 2024 | Steve Mortensen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46253.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46253-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46258-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46258.jpg",
+      "credit": "24 March 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "24 March 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46259-thumb.jpg",
+      "caption": "24 March 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction",
+      "credit": "24 March 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46259.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46260.jpg",
+      "credit": "24 March 2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46260-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "24 March 2024 Courtesy of Intellectual Reserve, Inc. Dedication day"
+    },
+    {
+      "subject": "construction",
+      "credit": "24 March 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46261.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46261-thumb.jpg",
+      "caption": "24 March 2024 Courtesy of Intellectual Reserve, Inc. Dedication day"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46262.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46262-thumb.jpg",
+      "caption": "24 March 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "credit": "24 March 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46263.jpg",
+      "type": "photograph",
+      "caption": "24 March 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction",
+      "credit": "24 March 2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46263-thumb.jpg"
+    },
+    {
+      "caption": "14 March 2024 Courtesy of Deedre Lindsey",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46198-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46198.jpg",
+      "subject": "construction",
+      "credit": "14 March 2024 | Deedre Lindsey",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46050-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-46050.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "14 March 2024 | Dave Reisner",
+      "caption": "14 March 2024 Courtesy of Dave Reisner Open house"
+    },
+    {
+      "credit": "10 March 2024 | Allison Kelly",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-45801.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-45801-thumb.jpg",
+      "subject": "construction",
+      "caption": "10 March 2024 Courtesy of Allison Kelly"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-45802.jpg",
+      "caption": "10 March 2024 Courtesy of Allison Kelly",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-45802-thumb.jpg",
+      "credit": "10 March 2024 | Allison Kelly"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-45803.jpg",
+      "credit": "10 March 2024 | Spencer Kelly",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-45803-thumb.jpg",
+      "caption": "10 March 2024 Courtesy of Spencer Kelly",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "10 March 2024 Courtesy of Spencer Kelly",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-45804.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-45804-thumb.jpg",
+      "subject": "construction",
+      "credit": "10 March 2024 | Spencer Kelly"
+    },
+    {
+      "credit": "10 March 2024 | Spencer Kelly",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-45805.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-45805-thumb.jpg",
+      "caption": "10 March 2024 Courtesy of Spencer Kelly",
+      "type": "photograph"
+    },
+    {
+      "caption": "7 March 2024 Courtesy of Charles Schmalz South side of temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-45721-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-45721.jpg",
+      "credit": "7 March 2024 | Charles Schmalz"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-45281.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "19 February 2024 Courtesy of Spencer Kelly Attending the open house with family",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-45281-thumb.jpg",
+      "credit": "19 February 2024 | Spencer Kelly"
+    },
+    {
+      "subject": "construction",
+      "caption": "19 February 2024 Courtesy of Jared Weller",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-45309.jpg",
+      "credit": "19 February 2024 | Jared Weller",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-45309-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "16 February 2024 Courtesy of Steve Mortensen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-45140.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-45140-thumb.jpg",
+      "subject": "construction",
+      "credit": "16 February 2024 | Steve Mortensen"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-45141.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-45141-thumb.jpg",
+      "credit": "16 February 2024 | Steve Mortensen",
+      "caption": "16 February 2024 Courtesy of Steve Mortensen"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-45142.jpg",
+      "caption": "16 February 2024 Courtesy of Steve Mortensen",
+      "credit": "16 February 2024 | Steve Mortensen",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-45142-thumb.jpg"
+    },
+    {
+      "credit": "12 February 2024 | Jonathan E West",
+      "caption": "12 February 2024 Courtesy of Jonathan E West",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-45972.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-45972-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-45973.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-45973-thumb.jpg",
+      "caption": "12 February 2024 Courtesy of Jonathan E West",
+      "credit": "12 February 2024 | Jonathan E West"
+    },
+    {
+      "credit": "12 February 2024 | Jonathan E West",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-45974.jpg",
+      "type": "photograph",
+      "caption": "12 February 2024 Courtesy of Jonathan E West",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-45974-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44938.jpg",
+      "credit": "10 February 2024 | Spencer Kelly",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44938-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "10 February 2024 Courtesy of Spencer Kelly Open house"
+    },
+    {
+      "credit": "10 February 2024 | Spencer Kelly",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44939-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "10 February 2024 Courtesy of Spencer Kelly Open house",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44939.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44940.jpg",
+      "caption": "10 February 2024 Courtesy of Spencer Kelly Open house",
+      "credit": "10 February 2024 | Spencer Kelly",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44940-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "caption": "10 February 2024 Courtesy of Spencer Kelly Open house",
+      "credit": "10 February 2024 | Spencer Kelly",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44941-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44941.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44900.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44900-thumb.jpg",
+      "credit": "7 February 2024 | Spencer Kelly",
+      "type": "photograph",
+      "caption": "7 February 2024 Courtesy of Spencer Kelly",
+      "subject": "construction"
+    },
+    {
+      "caption": "7 February 2024 Courtesy of Spencer Kelly",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44901.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44901-thumb.jpg",
+      "type": "photograph",
+      "credit": "7 February 2024 | Spencer Kelly"
+    },
+    {
+      "caption": "7 February 2024 Courtesy of Spencer Kelly",
+      "credit": "7 February 2024 | Spencer Kelly",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44902.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44902-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44903-thumb.jpg",
+      "subject": "construction",
+      "credit": "7 February 2024 | Spencer Kelly",
+      "caption": "7 February 2024 Courtesy of Spencer Kelly",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44903.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44904-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "7 February 2024 | Spencer Kelly",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44904.jpg",
+      "caption": "7 February 2024 Courtesy of Spencer Kelly"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44905.jpg",
+      "type": "photograph",
+      "credit": "7 February 2024 | Spencer Kelly",
+      "caption": "7 February 2024 Courtesy of Spencer Kelly",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44905-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44906.jpg",
+      "type": "photograph",
+      "credit": "7 February 2024 | Spencer Kelly",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44906-thumb.jpg",
+      "caption": "7 February 2024 Courtesy of Spencer Kelly"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44636.jpg",
+      "caption": "28 January 2024 Courtesy of Pam Burt",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44636-thumb.jpg",
+      "credit": "28 January 2024 | Pam Burt"
+    },
+    {
+      "credit": "26 January 2024 | Allison Kelly",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44561.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44561-thumb.jpg",
+      "caption": "26 January 2024 Courtesy of Allison Kelly"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44563-thumb.jpg",
+      "subject": "construction",
+      "caption": "26 January 2024 Courtesy of Allison Kelly",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44563.jpg",
+      "credit": "26 January 2024 | Allison Kelly"
+    },
+    {
+      "subject": "construction",
+      "caption": "20 January 2024 Courtesy of Spencer Kelly",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44401.jpg",
+      "credit": "20 January 2024 | Spencer Kelly",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44401-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44402.jpg",
+      "credit": "20 January 2024 | Spencer Kelly",
+      "caption": "20 January 2024 Courtesy of Spencer Kelly",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44402-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "20 January 2024 | Spencer Kelly",
+      "caption": "20 January 2024 Courtesy of Spencer Kelly",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44403.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44403-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44280.jpg",
+      "credit": "12 January 2024 | Dale Parkes",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44280-thumb.jpg",
+      "subject": "construction",
+      "caption": "12 January 2024 Courtesy of Dale Parkes Early morning view of the temple"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44152-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "5 January 2024 | Eric Loudon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44152.jpg",
+      "caption": "5 January 2024 Courtesy of Eric Loudon"
+    },
+    {
+      "credit": "19 December 2023 | Spencer Kelly",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-43752-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-43752.jpg",
+      "type": "photograph",
+      "caption": "19 December 2023 Courtesy of Spencer Kelly"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-43754-thumb.jpg",
+      "credit": "19 December 2023 | Spencer Kelly",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-43754.jpg",
+      "caption": "19 December 2023 Courtesy of Spencer Kelly",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-43755.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-43755-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "19 December 2023 Courtesy of Spencer Kelly",
+      "credit": "19 December 2023 | Spencer Kelly"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-43589-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "10 December 2023 | Tiara Dean",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-43589.jpg",
+      "caption": "10 December 2023 Courtesy of Tiara Dean"
+    },
+    {
+      "caption": "18 November 2023 Courtesy of Gary Humphrey",
+      "type": "photograph",
+      "credit": "18 November 2023 | Gary Humphrey",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-43011.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-43011-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-43029.jpg",
+      "caption": "18 November 2023 Courtesy of Kari Minor",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-43029-thumb.jpg",
+      "credit": "18 November 2023 | Kari Minor",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-42949.jpg",
+      "caption": "16 November 2023 Courtesy of Richard K. Hodson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-42949-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "16 November 2023 | Richard K. Hodson"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-42842-thumb.jpg",
+      "caption": "10 November 2023 Courtesy of Kaylee Dalton",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "10 November 2023 | Kaylee Dalton",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-42842.jpg"
+    },
+    {
+      "caption": "10 November 2023 Courtesy of Kaylee Dalton",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-42843.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-42843-thumb.jpg",
+      "subject": "construction",
+      "credit": "10 November 2023 | Kaylee Dalton"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-42844.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-42844-thumb.jpg",
+      "caption": "10 November 2023 Courtesy of Kaylee Dalton",
+      "credit": "10 November 2023 | Kaylee Dalton"
+    },
+    {
+      "type": "photograph",
+      "caption": "10 November 2023 Courtesy of Kaylee Dalton",
+      "credit": "10 November 2023 | Kaylee Dalton",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-42845-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-42845.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-42379.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-42379-thumb.jpg",
+      "subject": "construction",
+      "credit": "31 October 2023 | Pam Burt",
+      "type": "photograph",
+      "caption": "31 October 2023 Courtesy of Pam Burt"
+    },
+    {
+      "credit": "31 October 2023 | Pam Burt",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-42380.jpg",
+      "caption": "31 October 2023 Courtesy of Pam Burt",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-42380-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-42305.jpg",
+      "caption": "29 October 2023 Courtesy of Steve Miller",
+      "type": "photograph",
+      "credit": "29 October 2023 | Steve Miller",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-42305-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-41812-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "14 October 2023 Courtesy of Cleber T de Souza Captured the annular solar eclipse",
+      "credit": "14 October 2023 | Cleber T de Souza",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-41812.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-42208-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-42208.jpg",
+      "caption": "12 October 2023 Courtesy of Richard Hawkins",
+      "credit": "12 October 2023 | Richard Hawkins",
+      "subject": "construction"
+    },
+    {
+      "caption": "11 October 2023 Courtesy of David Peters",
+      "credit": "11 October 2023 | David Peters",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-42155.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-42155-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-42156.jpg",
+      "credit": "11 October 2023 | David Peters",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-42156-thumb.jpg",
+      "caption": "11 October 2023 Courtesy of David Peters",
+      "type": "photograph"
+    },
+    {
+      "credit": "9 October 2023 | David Peters",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-42153.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-42153-thumb.jpg",
+      "caption": "9 October 2023 Courtesy of David Peters"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-42154-thumb.jpg",
+      "caption": "9 October 2023 Courtesy of David Peters",
+      "credit": "9 October 2023 | David Peters",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-42154.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-41427.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-41427-thumb.jpg",
+      "type": "photograph",
+      "credit": "1 October 2023 | Hollie Comeford Salley",
+      "caption": "1 October 2023 Courtesy of Hollie Comeford Salley"
+    },
+    {
+      "credit": "28 September 2023 | Larry Meyers",
+      "caption": "28 September 2023 Courtesy of Larry Meyers",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-41209-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-41209.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-40965.jpg",
+      "credit": "21 September 2023 | Brooke Marchetti",
+      "caption": "21 September 2023 Courtesy of Brooke Marchetti",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-40965-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-40966.jpg",
+      "credit": "21 September 2023 | Brooke Marchetti",
+      "caption": "21 September 2023 Courtesy of Brooke Marchetti",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-40966-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-40967-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-40967.jpg",
+      "credit": "21 September 2023 | Brooke Marchetti",
+      "caption": "21 September 2023 Courtesy of Brooke Marchetti"
+    },
+    {
+      "caption": "15 September 2023 Courtesy of Josh Blair",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-40920.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-40920-thumb.jpg",
+      "credit": "15 September 2023 | Josh Blair"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-40921-thumb.jpg",
+      "type": "photograph",
+      "credit": "15 September 2023 | Josh Blair",
+      "subject": "construction",
+      "caption": "15 September 2023 Courtesy of Josh Blair",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-40921.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-40922.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-40922-thumb.jpg",
+      "subject": "construction",
+      "caption": "15 September 2023 Courtesy of Josh Blair",
+      "type": "photograph",
+      "credit": "15 September 2023 | Josh Blair"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-40689-thumb.jpg",
+      "subject": "construction",
+      "credit": "13 September 2023 | Brooke Tuttle Ulrich",
+      "caption": "13 September 2023 Courtesy of Brooke Tuttle Ulrich",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-40689.jpg"
+    },
+    {
+      "credit": "8 September 2023 | Traci Brundage",
+      "caption": "8 September 2023 Courtesy of Traci Brundage",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-40525-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-40525.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-40508-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-40508.jpg",
+      "credit": "8 September 2023 | Charles Schmalz",
+      "type": "photograph",
+      "caption": "8 September 2023 Courtesy of Charles Schmalz",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-40234-thumb.jpg",
+      "type": "photograph",
+      "credit": "31 August 2023 | Jaclyn Brueckner Hurst",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-40234.jpg",
+      "subject": "construction",
+      "caption": "31 August 2023 Courtesy of Jaclyn Brueckner Hurst"
+    },
+    {
+      "credit": "27 August 2023 | Julie Pickens Graff",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-40158-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-40158.jpg",
+      "type": "photograph",
+      "caption": "27 August 2023 Courtesy of Julie Pickens Graff"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-39746.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-39746-thumb.jpg",
+      "subject": "construction",
+      "credit": "16 August 2023 | Kimberly Jackson",
+      "caption": "16 August 2023 Courtesy of Kimberly Jackson",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-39546.jpg",
+      "credit": "12 August 2023 | Spencer Kelly",
+      "caption": "12 August 2023 Courtesy of Spencer Kelly A beacon of light in the deseret",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-39546-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-39547-thumb.jpg",
+      "caption": "12 August 2023 Courtesy of Spencer Kelly A beacon of light in the deseret",
+      "type": "photograph",
+      "credit": "12 August 2023 | Spencer Kelly",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-39547.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-39493-thumb.jpg",
+      "caption": "8 August 2023 Courtesy of Miranda Miles Crawford",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-39493.jpg",
+      "type": "photograph",
+      "credit": "8 August 2023 | Miranda Miles Crawford"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-39404-thumb.jpg",
+      "caption": "4 August 2023 Courtesy of Delia Dequito-Jaranilla Leafty",
+      "credit": "4 August 2023 | Delia Dequito-Jaranilla Leafty",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-39404.jpg"
+    },
+    {
+      "thumb": null,
+      "type": "photograph",
+      "caption": null,
+      "credit": "© Greg Farley. All rights reserved.",
+      "subject": "unofficial",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/red-cliffs-utah-temple/red-cliffs-utah-temple-44958-main.jpg"
+    },
+    {
+      "youtubeID": "nqntK8hHry0",
+      "type": "video",
+      "caption": "3D Model created by Brian Olson",
+      "subject": "3d model"
+    },
+    {
+      "type": "video",
+      "caption": "Virtual Tour created by The Church of Jesus Christ of Latter-day Saints",
+      "subject": "virtual tour",
+      "youtubeID": "vTaDk90kAvQ"
+    },
+    {
+      "type": "video",
+      "caption": "Construction update video created by Greg Reed",
+      "youtubeID": "CsCTR0h4wG0",
+      "subject": "other"
+    },
+    {
+      "subject": "other",
+      "type": "video",
+      "caption": null,
+      "youtubeID": "T-j7o68AeBA"
+    },
+    {
+      "youtubeID": "NK_7vQ_T0DQ",
+      "caption": "Groundbreaking highlights video created by The Church of Jesus Christ of Latter-day Saints",
+      "type": "video",
+      "subject": "other"
+    }
+  ]
+}

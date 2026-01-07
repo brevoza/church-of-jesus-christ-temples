@@ -1,0 +1,91 @@
+{
+  "id": "harrisburg-pennsylvania-temple",
+  "name": "Harrisburg Pennsylvania Temple",
+  "description": "The Harrisburg Pennsylvania Temple is currently in the planning phase, with no groundbreaking date set. On October 30, 2023, the temple's location was confirmed as a 5.36-acre site at 605 Rutherford Road in Harrisburg. An exterior rendering was made public on December 16, 2024, showcasing a single-story structure of approximately 20,000 square feet. President Russell M. Nelson announced the construction plans during the April 2023 General Conference, marking it as the third temple for Pennsylvania. Harrisburg, the state capital, is located in the Susquehanna Valley, a region significant to the early history of the Church.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:13.845289Z",
+  "__createTime": "2025-10-17T01:24:13.845289Z",
+  "info": {
+    "totalfloorarea": "20,000 square feet",
+    "rooms": {
+      "sealing": 2,
+      "baptistry": 1,
+      "instruction": 1
+    },
+    "site": "5.36 acres",
+    "elevation": "493 feet"
+  },
+  "location": {
+    "country": "United States",
+    "officialLocation": "Pennsylvania, United States",
+    "phone": null,
+    "address": "605 Rutherford Road",
+    "postalCode": "17109",
+    "latitude": 40.28396312,
+    "longitude": -76.80293568,
+    "city": "Harrisburg",
+    "state": "Pennsylvania"
+  },
+  "links": {
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/harrisburg-pennsylvania-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/harrisburg-pennsylvania-temple?lang=eng",
+    "dedicatoryPrayer": null
+  },
+  "closures": {},
+  "dedicatoryPrayer": {},
+  "timeline": [
+    {
+      "date": "April 2, 2023",
+      "milestone": "Announced"
+    }
+  ],
+  "more": {
+    "nativeName": "Harrisburg Pennsylvania Temple (English)",
+    "flag": "🇺🇸",
+    "FHECode": "HARRI"
+  },
+  "services": {
+    "distributionCenter": false,
+    "templeClothing": false,
+    "templeHousing": false,
+    "cafeteria": false,
+    "arrivalCenter": false
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "thumb": "https://www.churchofjesuschrist.org/imgs/joib3s4miqk7yxy7c4j83a4mbq6c8op63o1ov21e/full/800%2C/0/default",
+      "subject": "cover",
+      "caption": "Harrisburg Pennsylvania Temple",
+      "full": "https://www.churchofjesuschrist.org/imgs/joib3s4miqk7yxy7c4j83a4mbq6c8op63o1ov21e/full/1600%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harrisburg-pennsylvania-temple/harrisburg-pennsylvania-temple-56020-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harrisburg-pennsylvania-temple/harrisburg-pennsylvania-temple-56020.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harrisburg-pennsylvania-temple/harrisburg-pennsylvania-temple-42359-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harrisburg-pennsylvania-temple/harrisburg-pennsylvania-temple-42359.jpg",
+      "caption": "November 2020 Courtesy of Google Temple site",
+      "credit": "November 2020 | Google"
+    },
+    {
+      "type": "photograph",
+      "thumb": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harrisburg-pennsylvania-temple/harrisburg-pennsylvania-temple-56020-main.jpg",
+      "subject": "unofficial",
+      "caption": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved."
+    }
+  ]
+}

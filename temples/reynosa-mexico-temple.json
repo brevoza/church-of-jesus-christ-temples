@@ -1,0 +1,65 @@
+{
+  "id": "reynosa-mexico-temple",
+  "name": "Reynosa Mexico Temple",
+  "description": "The Reynosa Mexico Temple is in the planning phase, with no groundbreaking date or official site location announced. President Russell M. Nelson revealed the intention to build the temple during the 195th Annual General Conference on April 6, 2025. This temple will be the 27th dedicated house of the Lord in Mexico. Currently, there are several operational temples in the country, along with others under construction or announced. Mexico has a Latter-day Saints membership exceeding 1.5 million, making it the second largest outside the United States.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:29.735503Z",
+  "__createTime": "2025-10-17T01:24:29.735503Z",
+  "location": {
+    "officialLocation": "Mexico",
+    "city": "Reynosa",
+    "state": "Tamaulipas",
+    "postalCode": null,
+    "longitude": null,
+    "address": null,
+    "latitude": null,
+    "phone": null,
+    "country": "Mexico"
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 6, 2025"
+    }
+  ],
+  "links": {
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/reynosa-mexico-temple?lang=eng",
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/reynosa-mexico-temple/"
+  },
+  "services": {
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "templeClothing": false,
+    "distributionCenter": false,
+    "cafeteria": false
+  },
+  "more": {
+    "nativeName": "Templo de Reynosa (Spanish)",
+    "FHECode": "REYNO",
+    "flag": "🇲🇽"
+  },
+  "dedicatoryPrayer": {},
+  "closures": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "subject": "cover",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reynosa-mexico-temple/reynosa-mexico-temple-59000.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reynosa-mexico-temple/reynosa-mexico-temple-59000.jpg",
+      "caption": "Reynosa Mexico Temple",
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reynosa-mexico-temple/reynosa-mexico-temple-59000-thumb.jpg",
+      "caption": "13 October 2024 Courtesy of Google",
+      "type": "photograph",
+      "credit": "13 October 2024 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reynosa-mexico-temple/reynosa-mexico-temple-59000.jpg"
+    }
+  ]
+}

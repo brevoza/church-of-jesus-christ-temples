@@ -1,0 +1,65 @@
+{
+  "id": "roanoke-virginia-temple",
+  "name": "Roanoke Virginia Temple",
+  "description": "The Roanoke Virginia Temple is in the planning phase, with no groundbreaking date or site location announced. An official rendering has not yet been made public. President Russell M. Nelson revealed the plans for the temple during the October 2023 General Conference. This temple will be the third in Virginia, following the dedication of the Richmond Virginia Temple on May 7, 2023, and the announcement of the Winchester Virginia Temple on April 2, 2023. At the time of the announcement, Virginia had over 97,000 Latter-day Saints across more than 210 congregations.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:30.259980Z",
+  "__createTime": "2025-10-17T01:24:30.259980Z",
+  "location": {
+    "country": "United States",
+    "latitude": null,
+    "phone": null,
+    "postalCode": null,
+    "address": null,
+    "state": "Virginia",
+    "city": "Roanoke",
+    "officialLocation": "Virginia, United States",
+    "longitude": null
+  },
+  "closures": {},
+  "timeline": [
+    {
+      "date": "October 1, 2023",
+      "milestone": "Announced"
+    }
+  ],
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/roanoke-virginia-temple/",
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/roanoke-virginia-temple?lang=eng",
+    "appointment": null
+  },
+  "services": {
+    "templeClothing": false,
+    "distributionCenter": false,
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "cafeteria": false
+  },
+  "more": {
+    "FHECode": "ROANO",
+    "nativeName": "Roanoke Virginia Temple (English)",
+    "flag": "🇺🇸"
+  },
+  "dedicatoryPrayer": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "subject": "cover",
+      "caption": "Roanoke Virginia Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/roanoke-virginia-temple/roanoke-virginia-temple-41346.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/roanoke-virginia-temple/roanoke-virginia-temple-41346.jpg",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "caption": "10 October 2022 Courtesy of Google",
+      "credit": "10 October 2022 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/roanoke-virginia-temple/roanoke-virginia-temple-41346.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/roanoke-virginia-temple/roanoke-virginia-temple-41346-thumb.jpg",
+      "type": "photograph"
+    }
+  ]
+}

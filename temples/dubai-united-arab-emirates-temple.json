@@ -1,0 +1,86 @@
+{
+  "id": "dubai-united-arab-emirates-temple",
+  "name": "Dubai United Arab Emirates Temple",
+  "description": "The Dubai United Arab Emirates Temple is currently in the planning phase, with no groundbreaking date announced yet. Renderings and site plans have not been publicly shared. This temple will be situated in District 2020, the venue for Expo 2020 Dubai. Announced by President Russell M. Nelson on April 5, 2020, during the 190th Annual General Conference, it will be the first temple in the Middle East. The temple aims to serve members from two stakes in the Gulf States and smaller congregations across a broad region, including parts of the Middle East and Northern Africa.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:10.013192Z",
+  "__createTime": "2025-10-17T01:24:10.013192Z",
+  "location": {
+    "country": "United Arab Emirates",
+    "longitude": null,
+    "city": "Dubai",
+    "latitude": null,
+    "postalCode": null,
+    "officialLocation": "United Arab Emirates",
+    "state": null,
+    "address": "District 2020",
+    "phone": null
+  },
+  "links": {
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/dubai-united-arab-emirates-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/dubai-united-arab-emirates-temple/",
+    "dedicatoryPrayer": null
+  },
+  "services": {
+    "cafeteria": false,
+    "templeClothing": false,
+    "templeHousing": false,
+    "arrivalCenter": false,
+    "distributionCenter": false
+  },
+  "more": {
+    "flag": null,
+    "nativeName": "Templo de Dubái, Emiratos Árabes Unidos (Spanish)"
+  },
+  "closures": {},
+  "timeline": [
+    {
+      "date": "April 5, 2020",
+      "milestone": "Announced"
+    }
+  ],
+  "dedicatoryPrayer": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/dubai-united-arab-emirates-temple/dubai-united-arab-emirates-temple-23109.jpg",
+      "subject": "cover",
+      "caption": "Dubai United Arab Emirates Temple",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/dubai-united-arab-emirates-temple/dubai-united-arab-emirates-temple-23109.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "27 October 2021 Courtesy of Intellectual Reserve, Inc. Elder and Sister Bednar visit Expo 2020 where the temple will be constructed",
+      "credit": "27 October 2021 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/dubai-united-arab-emirates-temple/dubai-united-arab-emirates-temple-23109-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/dubai-united-arab-emirates-temple/dubai-united-arab-emirates-temple-23109.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/dubai-united-arab-emirates-temple/dubai-united-arab-emirates-temple-37489.jpg",
+      "caption": "1 August 2021 Courtesy of Google",
+      "credit": "1 August 2021 | Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/dubai-united-arab-emirates-temple/dubai-united-arab-emirates-temple-37489-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/dubai-united-arab-emirates-temple/dubai-united-arab-emirates-temple-23108.jpg",
+      "caption": "22 June 2021 Courtesy of Google",
+      "credit": "22 June 2021 | Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/dubai-united-arab-emirates-temple/dubai-united-arab-emirates-temple-23108-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "caption": "Elder Bednar's visit created by The Church of Jesus Christ of Latter-day Saints",
+      "type": "video",
+      "subject": "other",
+      "youtubeID": "Qw_jkkSW41g"
+    }
+  ]
+}

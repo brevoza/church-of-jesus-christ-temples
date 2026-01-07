@@ -1,0 +1,65 @@
+{
+  "id": "edinburgh-scotland-temple",
+  "name": "Edinburgh Scotland Temple",
+  "description": "The Edinburgh Scotland Temple is currently in the planning phase, with no groundbreaking date or site location announced. President Russell M. Nelson revealed plans for the temple during the 194th Annual General Conference on April 7, 2024. This temple will be the first in Scotland and the fourth in the United Kingdom, which includes England, Scotland, Wales, and Northern Ireland. Edinburgh has served as Scotland's capital since the 15th century. At the time of the announcement, there were approximately 185,000 Latter-day Saints in over 300 congregations across the UK.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:10.335921Z",
+  "__createTime": "2025-10-17T01:24:10.335921Z",
+  "location": {
+    "phone": null,
+    "longitude": null,
+    "latitude": null,
+    "city": "Edinburgh",
+    "state": "Scotland",
+    "country": "United Kingdom",
+    "officialLocation": "United Kingdom",
+    "address": null,
+    "postalCode": null
+  },
+  "dedicatoryPrayer": {},
+  "links": {
+    "appointment": null,
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/edinburgh-scotland-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/edinburgh-scotland-temple?lang=eng"
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 7, 2024"
+    }
+  ],
+  "more": {
+    "flag": null,
+    "nativeName": "Edinburgh Scotland Temple (English)",
+    "FHECode": "EDINB"
+  },
+  "services": {
+    "templeClothing": false,
+    "distributionCenter": false,
+    "templeHousing": false,
+    "cafeteria": false,
+    "arrivalCenter": false
+  },
+  "closures": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "caption": "Edinburgh Scotland Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edinburgh-scotland-temple/edinburgh-scotland-temple-46861.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edinburgh-scotland-temple/edinburgh-scotland-temple-46861.jpg",
+      "type": "photograph",
+      "subject": "cover"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edinburgh-scotland-temple/edinburgh-scotland-temple-46861-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edinburgh-scotland-temple/edinburgh-scotland-temple-46861.jpg",
+      "credit": "8 June 2023 | Google",
+      "caption": "8 June 2023 Courtesy of Google"
+    }
+  ]
+}

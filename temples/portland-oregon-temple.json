@@ -1,0 +1,843 @@
+{
+  "id": "portland-oregon-temple",
+  "name": "Portland Oregon Temple",
+  "description": "The Portland Oregon Temple, located about 8 miles south of downtown Portland in Lake Oswego, is distinguished by its six spires made of marble, creating a striking view for drivers on I-5. A reflection pool is situated on the east side, while an infinity pool is complemented by a fountain on the west. Visitors can explore the temple's beautiful gardens and learn more at the public visitors' center, which includes films, displays, and a replica of Thorvaldsen's Christus statue. This temple, the first in Oregon, was built on land originally intended for a Church junior college, with 7.3 acres designated for the temple. The Portland Oregon Temple was dedicated on May 11, 1989, and features a two-story Celestial Room, sealing rooms, and a grand assembly hall, all designed with elegant architectural details.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:27.159228Z",
+  "__createTime": "2025-10-17T01:24:27.159228Z",
+  "info": {
+    "elevation": "235 feet",
+    "totalfloorarea": "80,500 square feet",
+    "site": "7.3 acres",
+    "height": "181 feet",
+    "rooms": {
+      "sealing": 14,
+      "instruction": 4,
+      "baptistry": 1
+    },
+    "numberDedicated": 42
+  },
+  "location": {
+    "phone": "(+1) 503-639-7066",
+    "country": "United States",
+    "officialLocation": "Lake Oswego, Oregon, United States",
+    "longitude": -122.742224,
+    "state": "Oregon",
+    "city": "Lake Oswego",
+    "latitude": 45.425345,
+    "address": "13600 Kruse Oaks Blvd",
+    "postalCode": "97035-8602"
+  },
+  "more": {
+    "FHECode": "PORTL",
+    "nativeName": "Portland Oregon Temple (English)",
+    "flag": "🇺🇸"
+  },
+  "dedicatoryPrayer": {
+    "text": "O God our Eternal Father, we come unto thee as thy thankful sons and daughters in a prayer of dedication.\nWe approach thee in the name of thy Beloved Son, the Lord Jesus Christ, our Savior and Redeemer, the great Messiah.\nWilt thou forgive our sins that we may stand before thee with clean hands and pure hearts, and wilt thou hear our prayer.\nWe thank thee for the great eternal purposes for which this house has been erected. We thank thee for thy holy priesthood which will be exercised herein. We thank thee for thy work and for thy glory in bringing to pass the immortality and eternal life of thy sons and daughters of all generations. We thank thee for thy Beloved Son, the Redeemer of mankind, whose atoning sacrifice robbed death of its sting and the grave of its victory.\nAs we reflect on the wonder of this work we are grateful for the Prophet Joseph Smith, upon whom thou didst bestow the keys of the everlasting priesthood, and that these keys have come down to thy servant whom we sustain today as prophet, seer and revelator.\nWe are grateful for all who have given of themselves and of their substance to the planning and erection of this beautiful edifice. It stands in quiet splendor among the trees of the forest. It is a place of peace and holiness, a refuge from the storms of life, a sanctuary in which to worship thee \"in spirit and in truth.\"\nAnd now, in the authority of the holy priesthood, which has come from thee, we dedicate and consecrate this the Portland Oregon Temple of The Church of Jesus Christ of Latter-day Saints unto thee, our Father and our God, and to thy Beloved Son, our Redeemer and our Lord.\nWe dedicate the grounds, beautiful with their design and vegetation. We dedicate these walls of resplendent marble that glow in the sunlight as thy truth shall shine over the earth. We dedicate the entire structure from the footings to the tallest tower, with the figure of Moroni who came as an angel flying through the midst of heaven with the everlasting gospel.\nWe dedicate the beautiful font for the baptism by living proxies of those beyond the veil of death. We dedicate the facilities for the washing and anointing ordinances that thy people may stand in holiness before thee. We dedicate the endowment rooms with their altars where sacred covenants will be made with thee; the veil through which we pass to enter into thy celestial sphere; the sealing rooms with their hallowed altars where will be solemnized divine and eternal promises which become the foundation of the eternity of the family under thy glorious plan. We dedicate all of the equipment and facilities that each may function for the purposes for which it has been designed, that thy work may be carried forward with order.\nPlease accept this house as the gift of thy thankful people. We consecrate it as thine abode. We set it apart for the great work for which it has been created, the administration of revealed ordinances to bless thy children, both the living and the dead.\nSanctify this house, we humbly ask thee, that it may be \"a house of prayer, a house of fasting, a house of faith, a house of learning, a house of glory, a house of order, a house of God\" (D&amp;C 109:8).\nProtect it by thy power from the storms of nature and the defilement of those of evil intent.\nMay a spirit of solemnity rest upon all who enter herein. Open to their vision a glimpse of thy great and everlasting designs.\nBless all who shall preside and serve in this house, now and in the years to come. Give them strength according to their need. Give them faith to accomplish thy work. Give them that love which is the essence of the gospel of Christ.\nBless thy work in all the earth. Look down upon thy people everywhere, and open the windows of heaven and shower blessings upon the faithful.\nWe remember before thee the needy and distressed. May we reach out to help and sustain them wherever they may be.\nWe invoke thy favor upon thy prophet, Ezra Taft Benson, that he may have strength and inspiration in his most holy calling. Bless all who serve with him in the councils of thy church, and smile with love upon thy saints across the world.\nNow, dear Father, as we thus dedicate this thy house, we consecrate ourselves anew to thy work of salvation. Thou hast given us thy glorious gospel. Thou hast favored us with membership in thy Church and kingdom. Thou hast touched our minds by the power of the Holy Ghost to bring light and understanding, and opened our mouths to speak words of faith and truth.\nWe praise thy holy name. We give unto thee glory and honor. We praise and thank our Redeemer through whose atonement there has come to each of us the gift of resurrection and the opportunity for eternal life. Bless us to walk in obedience to thy law that we may be worthy of thy love, we pray in the name of Jesus Christ. Amen.",
+    "heading": "Dedicated 19–21 August 1989 by Gordon B. Hinckley"
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/portland-oregon-temple?lang=eng",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/portland-oregon-temple/1989-08-19?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/portland-oregon-temple/",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=63"
+  },
+  "timeline": [
+    {
+      "date": "April 7, 1984",
+      "milestone": "Announced"
+    },
+    {
+      "by": "Gordon B. Hinckley",
+      "date": "September 20, 1986",
+      "milestone": "Groundbreaking"
+    },
+    {
+      "milestone": "Dedicated",
+      "by": "Gordon B. Hinckley",
+      "date": "August 19, 1989"
+    },
+    {
+      "milestone": "Open House",
+      "date": "15 June–8 July 1989"
+    }
+  ],
+  "services": {
+    "templeHousing": false,
+    "arrivalCenter": false,
+    "distributionCenter": false,
+    "visitorsCenter": true,
+    "templeClothing": true
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Wednesday, November 26, 2025 (Limited Operations)",
+      "Thursday, November 27, 2025",
+      "Wednesday, December 24, 2025",
+      "Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025"
+    ],
+    "2026": [
+      "Thursday, January 1, 2026",
+      "Monday, January 26, 2026 - Monday, February 9, 2026",
+      "Saturday, April 4, 2026",
+      "Saturday, July 4, 2026",
+      "Monday, July 27, 2026 - Monday, August 10, 2026",
+      "Saturday, October 3, 2026",
+      "Wednesday, November 25, 2026 (Limited Operations)",
+      "Thursday, November 26, 2026",
+      "Thursday, December 24, 2026",
+      "Friday, December 25, 2026",
+      "Thursday, December 31, 2026"
+    ]
+  },
+  "presidents": [
+    {
+      "matron": "Bonnie Jean Bowen Marshall",
+      "president": "Rick Lynn Marshall",
+      "years": "2025–2025"
+    },
+    {
+      "years": "2022–2025",
+      "president": "Lawrence Paul Blunck",
+      "matron": "Karen Janeece Hawman Blunck"
+    },
+    {
+      "matron": "Robin Sue Macdonald Garner",
+      "president": "David Lee Garner",
+      "years": "2019–2022"
+    },
+    {
+      "matron": "Penelope Joan Whisenand Lundgreen",
+      "president": "David Afton Lundgreen",
+      "years": "2016–2019"
+    },
+    {
+      "matron": "Karen Diane Burgoyne Pond",
+      "president": "Steven Howard Pond",
+      "years": "2013–2016"
+    },
+    {
+      "president": "Myron Glenn Child",
+      "years": "2010–2013",
+      "matron": "Gearldine Margarette Tribe Child"
+    },
+    {
+      "years": "2007–2010",
+      "matron": "Carolyn Lake Schultz",
+      "president": "R. Conrad Schultz"
+    },
+    {
+      "president": "Nicholas Peery Collins",
+      "matron": "Susan Leilani Ralston Collins",
+      "years": "2004–2007"
+    },
+    {
+      "matron": "Carilee Kesler Weight",
+      "years": "2001–2004",
+      "president": "George Dale Weight"
+    },
+    {
+      "matron": "Elva Louise Last Sellers",
+      "years": "1998–2001",
+      "president": "Keith Lamar Sellers"
+    },
+    {
+      "president": "Philip Tadje Sonntag",
+      "matron": "Voloy Andreasen Sonntag",
+      "years": "1995–1998"
+    },
+    {
+      "years": "1992–1995",
+      "president": "Thomas Young Emmett",
+      "matron": "Rose Marie Bostetter Emmett"
+    },
+    {
+      "president": "Lorin Edward (Ted) Perry",
+      "matron": "Nelle Hunter Perry",
+      "years": "1989–1992"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Beaverton Oregon Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Beaverton Oregon West Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Bend Oregon Stake"
+    },
+    {
+      "name": "Cedar Mill Oregon Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Corvallis Oregon Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Eugene Oregon Santa Clara Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Eugene Oregon Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Forest Grove Oregon Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Gresham Oregon Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Hillsboro Oregon Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Keizer Oregon Stake"
+    },
+    {
+      "name": "Lake Oswego Oregon Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Lebanon Oregon Stake"
+    },
+    {
+      "type": "stake",
+      "name": "McMinnville Oregon Stake"
+    },
+    {
+      "name": "Monmouth Oregon Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Mount Hood Oregon Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Oregon City Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Portland Oregon Stake"
+    },
+    {
+      "name": "Rainier Oregon Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Redmond Oregon Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Salem Oregon Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Springfield Oregon Stake",
+      "type": "stake"
+    },
+    {
+      "name": "The Dalles Oregon Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Tualatin Oregon Stake",
+      "type": "stake"
+    }
+  ],
+  "media": [
+    {
+      "full": "https://www.churchofjesuschrist.org/imgs/91ee64d1750b013886f11c27f2c87c5535f5cbad/full/1600%2C/0/default",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/91ee64d1750b013886f11c27f2c87c5535f5cbad/full/800%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "caption": "Portland Oregon Temple",
+      "subject": "cover"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-63736-thumb.jpg",
+      "credit": "29 August 2025 | Marie Waite",
+      "subject": "gallery",
+      "caption": "© 29 August 2025, Marie Waite.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-63736.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-63577-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 6 November 2024, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-63577.jpg",
+      "credit": "6 November 2024 | Aaron Nuffer"
+    },
+    {
+      "caption": "© 6 November 2024, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-63578.jpg",
+      "credit": "6 November 2024 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-63578-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-63579-thumb.jpg",
+      "type": "photograph",
+      "credit": "6 November 2024 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-63579.jpg",
+      "subject": "gallery",
+      "caption": "© 6 November 2024, Aaron Nuffer."
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-63580.jpg",
+      "credit": "6 November 2024 | Aaron Nuffer",
+      "caption": "© 6 November 2024, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-63580-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-63581.jpg",
+      "caption": "© 6 November 2024, Aaron Nuffer.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-63581-thumb.jpg",
+      "subject": "gallery",
+      "credit": "6 November 2024 | Aaron Nuffer"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-63582-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-63582.jpg",
+      "caption": "© 6 November 2024, Aaron Nuffer.",
+      "subject": "gallery",
+      "credit": "6 November 2024 | Aaron Nuffer"
+    },
+    {
+      "credit": "6 November 2024 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-63583.jpg",
+      "subject": "gallery",
+      "caption": "© 6 November 2024, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-63583-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-63584-thumb.jpg",
+      "credit": "6 November 2024 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-63584.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 6 November 2024, Aaron Nuffer."
+    },
+    {
+      "caption": "© 6 November 2024, Aaron Nuffer.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-63585-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-63585.jpg",
+      "credit": "6 November 2024 | Aaron Nuffer",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-63586.jpg",
+      "type": "photograph",
+      "caption": "© 6 November 2024, Aaron Nuffer.",
+      "credit": "6 November 2024 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-63586-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-51641.jpg",
+      "caption": "© 26 July 2024, Katrina L. Johnson.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-51641-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "26 July 2024 | Katrina L. Johnson"
+    },
+    {
+      "credit": "4 April 2023 | Kathi D. Knowles",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-45922-thumb.jpg",
+      "caption": "© 4 April 2023, Kathi D. Knowles.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-45922.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 23 February 2021, Reuel M Liwag.",
+      "credit": "23 February 2021 | Reuel M Liwag",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-17234-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-17234.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-30178-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-30178.jpg",
+      "credit": "23 February 2021 | Spencer Nelson",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 23 February 2021, Spencer Nelson."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-30179-thumb.jpg",
+      "credit": "23 February 2021 | Spencer Nelson",
+      "caption": "© 23 February 2021, Spencer Nelson.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-30179.jpg",
+      "subject": "gallery"
+    },
+    {
+      "credit": "23 February 2021 | Spencer Nelson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-30180-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 23 February 2021, Spencer Nelson.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-30180.jpg"
+    },
+    {
+      "credit": "23 February 2021 | Spencer Nelson",
+      "caption": "© 23 February 2021, Spencer Nelson.",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-30181.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-30181-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 23 February 2021, Spencer Nelson.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-30182-thumb.jpg",
+      "credit": "23 February 2021 | Spencer Nelson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-30182.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-30183.jpg",
+      "credit": "23 February 2021 | Spencer Nelson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-30183-thumb.jpg",
+      "caption": "© 23 February 2021, Spencer Nelson.",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-30184-thumb.jpg",
+      "caption": "© 23 February 2021, Spencer Nelson.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-30184.jpg",
+      "subject": "gallery",
+      "credit": "23 February 2021 | Spencer Nelson"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 23 February 2021, Spencer Nelson.",
+      "credit": "23 February 2021 | Spencer Nelson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-30185-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-30185.jpg"
+    },
+    {
+      "caption": "© 9 November 2019, Melissa Moon.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-47872-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-47872.jpg",
+      "credit": "9 November 2019 | Melissa Moon"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-47873.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "9 November 2019 | Melissa Moon",
+      "caption": "© 9 November 2019, Melissa Moon.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-47873-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 9 November 2019, Melissa Moon.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-47870.jpg",
+      "credit": "9 November 2019 | Melissa Moon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-47870-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-47871.jpg",
+      "subject": "gallery",
+      "credit": "9 November 2019 | Melissa Moon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-47871-thumb.jpg",
+      "caption": "© 9 November 2019, Melissa Moon.",
+      "type": "photograph"
+    },
+    {
+      "credit": "30 September 2019 | Lindsey Smith",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-37854-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-37854.jpg",
+      "caption": "© 30 September 2019, Lindsey Smith.",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-8370.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-8370-thumb.jpg",
+      "credit": "2018 | Tammy Peterson",
+      "caption": "© 2018, Tammy Peterson.",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-8371-thumb.jpg",
+      "credit": "2018 | Tammy Peterson",
+      "caption": "© 2018, Tammy Peterson.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-8371.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-8372-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-8372.jpg",
+      "type": "photograph",
+      "caption": "© 2018, Tammy Peterson.",
+      "credit": "2018 | Tammy Peterson"
+    },
+    {
+      "credit": "2018 | Tammy Peterson",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 2018, Tammy Peterson.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-8373.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-8373-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-54401-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-54401.jpg",
+      "caption": "© 1 November 2017, Kent Marsden. Angel Moroni backlit by a third quarter moon",
+      "subject": "gallery",
+      "credit": "1 November 2017 | Kent Marsden"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "24 September 2017 | Justin McAllister",
+      "caption": "© 24 September 2017, Justin McAllister.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13544-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13544.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "24 September 2017 | Justin McAllister",
+      "caption": "© 24 September 2017, Justin McAllister.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13545.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13545-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "September 2017 | Craig Stott",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-1629.jpg",
+      "type": "photograph",
+      "caption": "© September 2017, Craig Stott.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-1629-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-1582.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-1582-thumb.jpg",
+      "credit": "2016 | Michael Provard",
+      "caption": "© 2016, Michael Provard."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13531-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 4 April 2014, Aaron Nuffer.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13531.jpg",
+      "credit": "4 April 2014 | Aaron Nuffer"
+    },
+    {
+      "credit": "4 April 2014 | Aaron Nuffer",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13532.jpg",
+      "caption": "© 4 April 2014, Aaron Nuffer.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13532-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13533-thumb.jpg",
+      "caption": "© 4 April 2014, Aaron Nuffer.",
+      "subject": "gallery",
+      "credit": "4 April 2014 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13533.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13534.jpg",
+      "caption": "© 4 April 2014, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13534-thumb.jpg",
+      "credit": "4 April 2014 | Aaron Nuffer"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13535.jpg",
+      "credit": "4 April 2014 | Aaron Nuffer",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13535-thumb.jpg",
+      "caption": "© 4 April 2014, Aaron Nuffer."
+    },
+    {
+      "type": "photograph",
+      "caption": "© 4 April 2014, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13536-thumb.jpg",
+      "subject": "gallery",
+      "credit": "4 April 2014 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13536.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13537-thumb.jpg",
+      "credit": "4 April 2014 | Aaron Nuffer",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13537.jpg",
+      "caption": "© 4 April 2014, Aaron Nuffer."
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 29 August 2012, Paul Anderson.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13526-thumb.jpg",
+      "credit": "29 August 2012 | Paul Anderson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13526.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 29 August 2012, Paul Anderson.",
+      "credit": "29 August 2012 | Paul Anderson",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13527.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13527-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13528-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13528.jpg",
+      "caption": "© 29 August 2012, Paul Anderson.",
+      "type": "photograph",
+      "credit": "29 August 2012 | Paul Anderson"
+    },
+    {
+      "credit": "29 August 2012 | Paul Anderson",
+      "type": "photograph",
+      "caption": "© 29 August 2012, Paul Anderson.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13529.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13529-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13530-thumb.jpg",
+      "credit": "29 August 2012 | Paul Anderson",
+      "subject": "gallery",
+      "caption": "© 29 August 2012, Paul Anderson.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13530.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13538.jpg",
+      "credit": "29 August 2012 | Adam Humpherys",
+      "caption": "© 29 August 2012, Adam Humpherys.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13538-thumb.jpg"
+    },
+    {
+      "caption": "© 29 August 2012, Adam Humpherys.",
+      "subject": "gallery",
+      "credit": "29 August 2012 | Adam Humpherys",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13540-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13540.jpg"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 29 August 2012, Adam Humpherys.",
+      "credit": "29 August 2012 | Adam Humpherys",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13542.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13542-thumb.jpg"
+    },
+    {
+      "caption": "© 16 June 2012, Aaron Nuffer.",
+      "credit": "16 June 2012 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13519.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13519-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "credit": "16 June 2012 | Aaron Nuffer",
+      "caption": "© 16 June 2012, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13520-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13520.jpg",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 16 June 2012, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13521.jpg",
+      "credit": "16 June 2012 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13521-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 16 June 2012, Aaron Nuffer.",
+      "credit": "16 June 2012 | Aaron Nuffer",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13522.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13522-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13523-thumb.jpg",
+      "caption": "© 16 June 2012, Aaron Nuffer.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13523.jpg",
+      "credit": "16 June 2012 | Aaron Nuffer",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "credit": "16 June 2012 | Aaron Nuffer",
+      "subject": "gallery",
+      "caption": "© 16 June 2012, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13524.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13524-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 2009, Maryann Watrous.",
+      "credit": "2009 | Maryann Watrous",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-4438.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-4438-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13514.jpg",
+      "caption": "© 12 April 2007, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13514-thumb.jpg",
+      "type": "photograph",
+      "credit": "12 April 2007 | Aaron Nuffer",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13515.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 12 April 2007, Aaron Nuffer.",
+      "credit": "12 April 2007 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13515-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13516-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "12 April 2007 | Aaron Nuffer",
+      "caption": "© 12 April 2007, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13516.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13517-thumb.jpg",
+      "credit": "12 April 2007 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13517.jpg",
+      "type": "photograph",
+      "caption": "© 12 April 2007, Aaron Nuffer."
+    },
+    {
+      "caption": "© 12 April 2007, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13518.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13518-thumb.jpg",
+      "type": "photograph",
+      "credit": "12 April 2007 | Aaron Nuffer"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 2005, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13525-thumb.jpg",
+      "credit": "2005 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13525.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13546.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13546-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 2 October 2004, Rick Satterfield.",
+      "credit": "2 October 2004 | Rick Satterfield"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13547.jpg",
+      "type": "photograph",
+      "credit": "2 October 2004 | Rick Satterfield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13547-thumb.jpg",
+      "caption": "© 2 October 2004, Rick Satterfield."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13548.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "2 October 2004 | Rick Satterfield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13548-thumb.jpg",
+      "caption": "© 2 October 2004, Rick Satterfield."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13549-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13549.jpg",
+      "caption": "© 2 October 2004, Rick Satterfield.",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "2 October 2004 | Rick Satterfield"
+    },
+    {
+      "credit": "2 October 2004 | Rick Satterfield",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13550.jpg",
+      "subject": "gallery",
+      "caption": "© 2 October 2004, Rick Satterfield.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-13550-thumb.jpg"
+    },
+    {
+      "caption": null,
+      "thumb": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/portland-oregon-temple/portland-oregon-temple-1629-main.jpg",
+      "type": "photograph",
+      "subject": "unofficial",
+      "credit": "© Craig Stott. All rights reserved."
+    },
+    {
+      "caption": "3D Model created by Brian Olson",
+      "youtubeID": "TgnMn0MYaAI",
+      "type": "video",
+      "subject": "3d model"
+    },
+    {
+      "subject": "other",
+      "type": "video",
+      "youtubeID": "RntklySzrIE",
+      "caption": "Aerial flyover video created by Temple Aerials"
+    }
+  ]
+}

@@ -1,0 +1,734 @@
+{
+  "id": "cali-colombia-temple",
+  "name": "Cali Colombia Temple",
+  "description": "Elder Jorge T. Becerra, president of the South America Northwest Area, will lead the groundbreaking ceremony for the Cali Colombia Temple on March 1, 2025. This temple will be situated on a 3.14-acre site in the La Flora neighborhood of Cali, Colombia, and will feature a single-story design of approximately 9,500 square feet. It will be the third temple in Colombia, following the Bogotá Colombia Temple, dedicated in 1999, and the Barranquilla Colombia Temple, dedicated in 2018. Plans for the Cali Colombia Temple were announced by President Russell M. Nelson during the 191st Annual General Conference on April 4, 2021. Colombia has around 210,000 Latter-day Saints across nearly 250 congregations, with missionary work beginning in the country in 1966.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:04.398640Z",
+  "__createTime": "2025-10-17T01:24:04.398640Z",
+  "info": {
+    "totalfloorarea": "9,500 square feet",
+    "elevation": "3,167 feet",
+    "site": "3.14 acres",
+    "rooms": {
+      "baptistry": 1,
+      "sealing": 1,
+      "instruction": 1
+    }
+  },
+  "location": {
+    "officialLocation": "Colombia",
+    "country": "Colombia",
+    "longitude": -76.521499,
+    "latitude": 3.48698324,
+    "postalCode": null,
+    "phone": null,
+    "state": null,
+    "city": "Cali",
+    "address": "Calle 50 Norte and Avenida 4a Norte Barrio La Flora"
+  },
+  "links": {
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/cali-colombia-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/cali-colombia-temple?lang=eng",
+    "dedicatoryPrayer": null
+  },
+  "closures": {},
+  "dedicatoryPrayer": {},
+  "timeline": [
+    {
+      "date": "April 4, 2021",
+      "milestone": "Announced"
+    },
+    {
+      "date": "March 1, 2025",
+      "by": "Jorge T. Becerra",
+      "milestone": "Groundbreaking"
+    }
+  ],
+  "more": {
+    "flag": "🇨🇴",
+    "FHECode": "CALI",
+    "nativeName": "Templo de Cali, Colômbia (Spanish)"
+  },
+  "services": {
+    "distributionCenter": false,
+    "cafeteria": false,
+    "templeClothing": false,
+    "templeHousing": false,
+    "arrivalCenter": false
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "thumb": "https://churchofjesuschrist.org/imgs/d595efd5205e11ecac0eeeeeac1e10ba43576aeb/full/800%2C/0/default",
+      "caption": "Cali Colombia Temple",
+      "full": "https://churchofjesuschrist.org/imgs/d595efd5205e11ecac0eeeeeac1e10ba43576aeb/full/1600%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "subject": "cover",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2021, Intellectual Reserve, Inc.",
+      "credit": "2021 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-22101-thumb.jpg",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-22101.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-64151-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-64151.jpg",
+      "type": "photograph",
+      "credit": "6 September 2025 | Templo de Cali, Colombia Facebook page",
+      "caption": "6 September 2025 Courtesy of Templo de Cali, Colombia Facebook page",
+      "subject": "construction"
+    },
+    {
+      "credit": "6 September 2025 | Templo de Cali, Colombia Facebook page",
+      "caption": "6 September 2025 Courtesy of Templo de Cali, Colombia Facebook page",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-64153.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-64153-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-64154.jpg",
+      "caption": "6 September 2025 Courtesy of Templo de Cali, Colombia Facebook page",
+      "credit": "6 September 2025 | Templo de Cali, Colombia Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-64154-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "credit": "6 September 2025 | Templo de Cali, Colombia Facebook page",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-64155.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-64155-thumb.jpg",
+      "caption": "6 September 2025 Courtesy of Templo de Cali, Colombia Facebook page"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-64156-thumb.jpg",
+      "subject": "construction",
+      "credit": "6 September 2025 | Templo de Cali, Colombia Facebook page",
+      "caption": "6 September 2025 Courtesy of Templo de Cali, Colombia Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-64156.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-64157.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "6 September 2025 | Templo de Cali, Colombia Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-64157-thumb.jpg",
+      "caption": "6 September 2025 Courtesy of Templo de Cali, Colombia Facebook page"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-64158.jpg",
+      "credit": "6 September 2025 | Templo de Cali, Colombia Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-64158-thumb.jpg",
+      "caption": "6 September 2025 Courtesy of Templo de Cali, Colombia Facebook page",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-64159.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-64159-thumb.jpg",
+      "credit": "6 September 2025 | Templo de Cali, Colombia Facebook page",
+      "caption": "6 September 2025 Courtesy of Templo de Cali, Colombia Facebook page"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-64160.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-64160-thumb.jpg",
+      "credit": "6 September 2025 | Templo de Cali, Colombia Facebook page",
+      "subject": "construction",
+      "caption": "6 September 2025 Courtesy of Templo de Cali, Colombia Facebook page"
+    },
+    {
+      "subject": "construction",
+      "credit": "6 September 2025 | Templo de Cali, Colombia Facebook page",
+      "caption": "6 September 2025 Courtesy of Templo de Cali, Colombia Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-64161-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-64161.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "30 August 2025 Courtesy of Templo de Cali, Colombia Facebook page",
+      "type": "photograph",
+      "credit": "30 August 2025 | Templo de Cali, Colombia Facebook page",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-64014.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-64014-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "30 August 2025 | Templo de Cali, Colombia Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-64015.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-64015-thumb.jpg",
+      "caption": "30 August 2025 Courtesy of Templo de Cali, Colombia Facebook page",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-64016.jpg",
+      "caption": "28 August 2025 Courtesy of Templo de Cali, Colombia Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-64016-thumb.jpg",
+      "subject": "construction",
+      "credit": "28 August 2025 | Templo de Cali, Colombia Facebook page",
+      "type": "photograph"
+    },
+    {
+      "credit": "23 August 2025 | Templo de Cali, Colombia Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63624.jpg",
+      "caption": "23 August 2025 Courtesy of Templo de Cali, Colombia Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63624-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63625-thumb.jpg",
+      "type": "photograph",
+      "credit": "23 August 2025 | Templo de Cali, Colombia Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63625.jpg",
+      "caption": "23 August 2025 Courtesy of Templo de Cali, Colombia Facebook page",
+      "subject": "construction"
+    },
+    {
+      "caption": "23 August 2025 Courtesy of Templo de Cali, Colombia Facebook page",
+      "credit": "23 August 2025 | Templo de Cali, Colombia Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63626.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63626-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "23 August 2025 Courtesy of Templo de Cali, Colombia Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63627-thumb.jpg",
+      "credit": "23 August 2025 | Templo de Cali, Colombia Facebook page",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63627.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63628.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63628-thumb.jpg",
+      "caption": "23 August 2025 Courtesy of Templo de Cali, Colombia Facebook page",
+      "subject": "construction",
+      "credit": "23 August 2025 | Templo de Cali, Colombia Facebook page"
+    },
+    {
+      "caption": "10 August 2025 Courtesy of Templo de Cali, Colombia Facebook page",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63143-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63143.jpg",
+      "credit": "10 August 2025 | Templo de Cali, Colombia Facebook page",
+      "type": "photograph"
+    },
+    {
+      "credit": "10 August 2025 | Templo de Cali, Colombia Facebook page",
+      "type": "photograph",
+      "caption": "10 August 2025 Courtesy of Templo de Cali, Colombia Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63144.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63144-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63145.jpg",
+      "caption": "10 August 2025 Courtesy of Templo de Cali, Colombia Facebook page",
+      "credit": "10 August 2025 | Templo de Cali, Colombia Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63145-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "caption": "10 August 2025 Courtesy of Templo de Cali, Colombia Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63146.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63146-thumb.jpg",
+      "subject": "construction",
+      "credit": "10 August 2025 | Templo de Cali, Colombia Facebook page",
+      "type": "photograph"
+    },
+    {
+      "caption": "10 August 2025 Courtesy of Templo de Cali, Colombia Facebook page",
+      "credit": "10 August 2025 | Templo de Cali, Colombia Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63147-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63147.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "caption": "10 August 2025 Courtesy of Templo de Cali, Colombia Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63148.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63148-thumb.jpg",
+      "type": "photograph",
+      "credit": "10 August 2025 | Templo de Cali, Colombia Facebook page",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63149-thumb.jpg",
+      "caption": "10 August 2025 Courtesy of Templo de Cali, Colombia Facebook page",
+      "credit": "10 August 2025 | Templo de Cali, Colombia Facebook page",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63149.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63150-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63150.jpg",
+      "credit": "10 August 2025 | Templo de Cali, Colombia Facebook page",
+      "caption": "10 August 2025 Courtesy of Templo de Cali, Colombia Facebook page",
+      "type": "photograph"
+    },
+    {
+      "credit": "24 July 2025 | Templo de Cali, Colombia Facebook page",
+      "caption": "24 July 2025 Courtesy of Templo de Cali, Colombia Facebook page",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63151.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63151-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63152-thumb.jpg",
+      "credit": "24 July 2025 | Templo de Cali, Colombia Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63152.jpg",
+      "type": "photograph",
+      "caption": "24 July 2025 Courtesy of Templo de Cali, Colombia Facebook page"
+    },
+    {
+      "credit": "24 July 2025 | Templo de Cali, Colombia Facebook page",
+      "caption": "24 July 2025 Courtesy of Templo de Cali, Colombia Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63153.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63153-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "24 July 2025 Courtesy of Templo de Cali, Colombia Facebook page",
+      "credit": "24 July 2025 | Templo de Cali, Colombia Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63154.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63154-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "caption": "24 July 2025 Courtesy of Templo de Cali, Colombia Facebook page",
+      "credit": "24 July 2025 | Templo de Cali, Colombia Facebook page",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63155.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-63155-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-62188.jpg",
+      "caption": "10 July 2025 Courtesy of Nelson Fabian Ortiz The side and rear concrete structural walls of the temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-62188-thumb.jpg",
+      "credit": "10 July 2025 | Nelson Fabian Ortiz",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "credit": "29 June 2025 | Santiago Pacheco",
+      "type": "photograph",
+      "caption": "29 June 2025 Courtesy of Santiago Pacheco",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-61985.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-61985-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-61986-thumb.jpg",
+      "credit": "29 June 2025 | Santiago Pacheco",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-61986.jpg",
+      "caption": "29 June 2025 Courtesy of Santiago Pacheco",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-61987.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-61987-thumb.jpg",
+      "subject": "construction",
+      "caption": "29 June 2025 Courtesy of Santiago Pacheco",
+      "credit": "29 June 2025 | Santiago Pacheco"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-61988.jpg",
+      "credit": "29 June 2025 | Santiago Pacheco",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-61988-thumb.jpg",
+      "caption": "29 June 2025 Courtesy of Santiago Pacheco"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-61989-thumb.jpg",
+      "subject": "construction",
+      "credit": "29 June 2025 | Santiago Pacheco",
+      "caption": "29 June 2025 Courtesy of Santiago Pacheco",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-61989.jpg"
+    },
+    {
+      "credit": "29 June 2025 | Santiago Pacheco",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-61990-thumb.jpg",
+      "caption": "29 June 2025 Courtesy of Santiago Pacheco",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-61990.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-61937.jpg",
+      "caption": "28 June 2025 Courtesy of Nelson Fabian Ortiz Installing the exterior walls of the temple",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-61937-thumb.jpg",
+      "credit": "28 June 2025 | Nelson Fabian Ortiz"
+    },
+    {
+      "credit": "28 June 2025 | Nelson Fabian Ortiz",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-61938-thumb.jpg",
+      "caption": "28 June 2025 Courtesy of Nelson Fabian Ortiz Installing the exterior walls of the temple",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-61938.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "28 June 2025 | Nelson Fabian Ortiz",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-61939-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-61939.jpg",
+      "subject": "construction",
+      "caption": "28 June 2025 Courtesy of Nelson Fabian Ortiz Installing the exterior walls of the temple"
+    },
+    {
+      "caption": "7 June 2025 Courtesy of Nelson Fabian Ortiz Forming the walls of the temple",
+      "credit": "7 June 2025 | Nelson Fabian Ortiz",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-60970.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-60970-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-60286-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-60286.jpg",
+      "credit": "14 May 2025 | Nelson Fabian Ortiz",
+      "type": "photograph",
+      "caption": "14 May 2025 Courtesy of Nelson Fabian Ortiz Construction of the temple foundation is underway",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-60287.jpg",
+      "credit": "14 May 2025 | Nelson Fabian Ortiz",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-60287-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "14 May 2025 Courtesy of Nelson Fabian Ortiz Ancillary building site is ready for construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-59267-thumb.jpg",
+      "credit": "16 April 2025 | Nelson Fabian Ortiz",
+      "subject": "construction",
+      "caption": "16 April 2025 Courtesy of Nelson Fabian Ortiz Materials staged on site for the temple foundation",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-59267.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-59268.jpg",
+      "credit": "16 April 2025 | Nelson Fabian Ortiz",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-59268-thumb.jpg",
+      "subject": "construction",
+      "caption": "16 April 2025 Courtesy of Nelson Fabian Ortiz Site clearing, grading, and excavations underway for an ancillary building"
+    },
+    {
+      "caption": "16 April 2025 Courtesy of Nelson Fabian Ortiz Former preschool building across from the main campus will be adapted as an ancillary building",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-59269-thumb.jpg",
+      "credit": "16 April 2025 | Nelson Fabian Ortiz",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-59269.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "8 March 2025 | Nelson Fabian Ortiz",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58096.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58096-thumb.jpg",
+      "type": "photograph",
+      "caption": "8 March 2025 Courtesy of Nelson Fabian Ortiz Excavator on the temple site"
+    },
+    {
+      "subject": "construction",
+      "credit": "8 March 2025 | Nelson Fabian Ortiz",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58097.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58097-thumb.jpg",
+      "caption": "8 March 2025 Courtesy of Nelson Fabian Ortiz Containers on the temple site",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58098.jpg",
+      "subject": "construction",
+      "credit": "8 March 2025 | Nelson Fabian Ortiz",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58098-thumb.jpg",
+      "type": "photograph",
+      "caption": "8 March 2025 Courtesy of Nelson Fabian Ortiz Ancillary building location across from the main campus"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58100.jpg",
+      "credit": "8 March 2025 | Nelson Fabian Ortiz",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58100-thumb.jpg",
+      "caption": "8 March 2025 Courtesy of Nelson Fabian Ortiz Demolition and cleanup at ancillary building location",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58099.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58099-thumb.jpg",
+      "subject": "construction",
+      "credit": "8 March 2025 | Nelson Fabian Ortiz",
+      "caption": "8 March 2025 Courtesy of Nelson Fabian Ortiz Former preschool building across the street from the main campus"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-57995.jpg",
+      "caption": "1 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph",
+      "credit": "1 March 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-57995-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "1 March 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-57996.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-57996-thumb.jpg",
+      "caption": "1 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-57997-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-57997.jpg",
+      "type": "photograph",
+      "caption": "1 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "1 March 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-57998.jpg",
+      "credit": "1 March 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-57998-thumb.jpg",
+      "type": "photograph",
+      "caption": "1 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-57999.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-57999-thumb.jpg",
+      "caption": "1 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "1 March 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58000.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58000-thumb.jpg",
+      "credit": "1 March 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "1 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "caption": "1 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58001-thumb.jpg",
+      "credit": "1 March 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58001.jpg"
+    },
+    {
+      "caption": "1 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph",
+      "credit": "1 March 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58002.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58002-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "1 March 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "1 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58003.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58003-thumb.jpg"
+    },
+    {
+      "credit": "1 March 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58004.jpg",
+      "type": "photograph",
+      "caption": "1 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58004-thumb.jpg"
+    },
+    {
+      "caption": "1 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "1 March 2025 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58005-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58005.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "1 March 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58006-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "1 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58006.jpg"
+    },
+    {
+      "credit": "1 March 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58007.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58007-thumb.jpg",
+      "subject": "construction",
+      "caption": "1 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58008-thumb.jpg",
+      "subject": "construction",
+      "caption": "1 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "1 March 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58008.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "1 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58009.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58009-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "1 March 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58010.jpg",
+      "credit": "1 March 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "1 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58010-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "1 March 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58011-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-58011.jpg",
+      "caption": "1 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "credit": "1 March 2025 | David Estevez",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "1 March 2025 Courtesy of David Estevez Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-57940-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-57940.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-57941-thumb.jpg",
+      "caption": "1 March 2025 Courtesy of David Estevez Groundbreaking day",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-57941.jpg",
+      "credit": "1 March 2025 | David Estevez",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-57942.jpg",
+      "credit": "1 March 2025 | David Estevez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-57942-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "1 March 2025 Courtesy of David Estevez Groundbreaking day"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-57943-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-57943.jpg",
+      "caption": "1 March 2025 Courtesy of David Estevez Groundbreaking day",
+      "type": "photograph",
+      "credit": "1 March 2025 | David Estevez"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-57944.jpg",
+      "credit": "1 March 2025 | David Estevez",
+      "subject": "construction",
+      "caption": "1 March 2025 Courtesy of David Estevez Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-57944-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-57945-thumb.jpg",
+      "credit": "1 March 2025 | David Estevez",
+      "caption": "1 March 2025 Courtesy of David Estevez Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-57945.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-57946.jpg",
+      "caption": "1 March 2025 Courtesy of David Estevez Groundbreaking day",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-57946-thumb.jpg",
+      "credit": "1 March 2025 | David Estevez"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-57947.jpg",
+      "credit": "1 March 2025 | David Estevez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-57947-thumb.jpg",
+      "type": "photograph",
+      "caption": "1 March 2025 Courtesy of David Estevez Groundbreaking day"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-57866-thumb.jpg",
+      "type": "photograph",
+      "caption": "26 February 2025 Courtesy of Nelson Fabian Ortiz Temple site ready for groundbreaking ceremony",
+      "credit": "26 February 2025 | Nelson Fabian Ortiz",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-57866.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-57867.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-57867-thumb.jpg",
+      "caption": "26 February 2025 Courtesy of Nelson Fabian Ortiz Temple site ready for groundbreaking ceremony",
+      "credit": "26 February 2025 | Nelson Fabian Ortiz"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-56682.jpg",
+      "caption": "18 January 2025 Courtesy of Nelson Fabian Ortiz Site clearing underway in preparation for groundbreaking",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "18 January 2025 | Nelson Fabian Ortiz",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-56682-thumb.jpg"
+    },
+    {
+      "subject": "unofficial",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cali-colombia-temple/cali-colombia-temple-22101-main.jpg",
+      "caption": null,
+      "thumb": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved."
+    },
+    {
+      "youtubeID": "Ppc8GyP16z8",
+      "type": "video",
+      "caption": "3D Model created by Brian Olson",
+      "subject": "3d model"
+    }
+  ]
+}

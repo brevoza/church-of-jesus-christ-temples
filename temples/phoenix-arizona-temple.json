@@ -1,0 +1,1122 @@
+{
+  "id": "phoenix-arizona-temple",
+  "name": "Phoenix Arizona Temple",
+  "description": "The Phoenix Arizona Temple had the angel Moroni statue placed on its spire on May 15, 2013, during a ceremony attended by workers and church members. The groundbreaking for the temple occurred on June 4, 2011, led by Elder Ronald A. Rasband. The Church submitted a rezoning application for the temple site in Phoenix on April 29, 2009, which included an 8.94-acre area. Following community meetings and discussions regarding concerns about the temple's height and impact, the Phoenix City Council approved the rezoning on December 2, 2009, allowing for a building height of 40 feet. The temple was redesigned to comply with residential zoning requirements, and construction began after the building permit was issued on October 17, 2011.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:26.364334Z",
+  "__createTime": "2025-10-17T01:24:26.364334Z",
+  "info": {
+    "height": "90 feet",
+    "elevation": "1,388 feet",
+    "rooms": {
+      "instruction": 2,
+      "baptistry": 1,
+      "sealing": 4
+    },
+    "numberDedicated": 144,
+    "site": "5.19 acres",
+    "totalfloorarea": "64,870 square feet"
+  },
+  "location": {
+    "postalCode": "85310",
+    "phone": "(+1) 623-474-9500",
+    "address": "5220 W Pinnacle Peak Rd",
+    "country": "United States",
+    "officialLocation": "Phoenix, Arizona, United States",
+    "state": "Arizona",
+    "latitude": 33.698555,
+    "longitude": -112.172329,
+    "city": "Phoenix"
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "May 9, 2008"
+    },
+    {
+      "by": "Ronald A. Rasband",
+      "milestone": "Groundbreaking",
+      "date": "June 4, 2011"
+    },
+    {
+      "milestone": "Dedicated",
+      "date": "November 16, 2014",
+      "by": "Thomas S. Monson"
+    },
+    {
+      "date": "10 October–1 November 2014",
+      "milestone": "Open House"
+    }
+  ],
+  "services": {
+    "templeClothing": false,
+    "arrivalCenter": false,
+    "distributionCenter": false,
+    "templeHousing": false,
+    "visitorsCenter": false
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Monday, November 3, 2025 - Monday, November 17, 2025",
+      "Wednesday, November 26, 2025 - Thursday, November 27, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025 (Limited Operations)"
+    ],
+    "2026": [
+      "Thursday, January 1, 2026",
+      "Saturday, April 4, 2026",
+      "Monday, May 18, 2026 - Monday, June 1, 2026",
+      "Saturday, July 4, 2026",
+      "Monday, August 31, 2026 - Monday, November 30, 2026",
+      "Thursday, December 24, 2026 - Friday, December 25, 2026",
+      "Thursday, December 31, 2026 (Limited Operations)"
+    ],
+    "2027": [
+      "Friday, January 1, 2027"
+    ]
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 16 November 2014 by Thomas S. Monson",
+    "text": "Our Eternal Father in heaven, who created the heavens, the earth, and all things thereon, we bow before Thee this day in this beautiful edifice to dedicate it unto Thee.\nWe thank Thee for the gift of Thy Beloved Son, who gave Himself a ransom for all mankind, breaking the bands of death and opening the gates of salvation.\nOur hearts are filled with thanksgiving unto Thee for the light of Thy everlasting gospel, restored to earth in this, the dispensation of the fulness of times, through the instrumentality of the Prophet Joseph Smith. We are grateful that Thou didst restore, by heavenly messengers, the Aaronic and Melchizedek priesthoods and subsequently all of the keys of the priesthood.\nWe are grateful for the completion of this Holy House and ask that Thou wilt bless all those whose labors made possible its construction. Wilt Thou bless those faithful members here and throughout the world whose tithes contributed to this magnificent edifice for Thy name''s honor and glory and for the blessing of all who enter herein.\nFather in Heaven bless, we pray Thee, the temple president and his counselors, together with their wives, and all who assist in the operation of this temple.\nHelp the youth of Thy church stand firm for truth and righteousness. Open wide to their view the gates of learning, of understanding and of service in Thy kingdom. Build within them strength to resist the temptations of the world. Give them the will to walk in virtue and faith, to be prayerful and to look to Thee as their constant anchor.\nNow, our Beloved Father, acting in the authority of the Holy Priesthood which comes from Thee, and in the name of Thy Beloved Son, our Lord Jesus Christ, we dedicate this, the Phoenix Arizona Temple of The Church of Jesus Christ of Latter-day Saints, as Thy house and the house of Thy Son. We dedicate it for the administering of those ordinances and covenants which are eternal and everlasting. We dedicate it for the performing of sacred service for both the living and the dead.\nWe dedicate the baptismal font, the facilities used for the initiatory ordinances, the endowment rooms, the sealing rooms and the altars found therein. We dedicate this beautiful celestial room, and every other facility in this, Thy holy house.\nMay Thy watch care be over this beautiful temple, that it will be holy to all who shall enter it. May those who enter to serve here leave the world behind and reflect on the things of eternity. May no one who is unworthy cross the threshold of this, Thy house. May its sanctity never be violated by those with unclean hands or evil designs. We pray that none shall interfere in any way with the sacred work for which this structure has been erected.\nWe dedicate the ground on which the temple stands. We dedicate this beautiful structure, from the unseen footings to the majestic figure of Moroni crowning its highest point.\nAs we dedicate this sacred edifice, we rededicate our very lives to Thee and to Thy work.\nFather, wilt Thou place Thy ratifying seal of approval upon this dedicatory service and upon all we have done and shall do in this, Thy Holy House, which we now present to Thee.\nMay we, Thy children, merit Thy bounteous blessings and Thy watchful care, we pray, in the name of Thy Beloved Son, even the name of Jesus Christ the Lord, amen."
+  },
+  "more": {
+    "FHECode": "PHOEN",
+    "nativeName": "Phoenix Arizona Temple (English)",
+    "flag": "🇺🇸"
+  },
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/phoenix-arizona-temple/",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/phoenix-arizona-temple/2014-11-16?lang=eng",
+    "official": "https://www.churchofjesuschrist.org/temples/details/phoenix-arizona-temple?lang=eng",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4004672"
+  },
+  "presidents": [
+    {
+      "years": "2023–2023",
+      "matron": "Julienne Kjergard Sorensen",
+      "president": "Paul David Sorensen"
+    },
+    {
+      "matron": "Loretta Evans Campbell",
+      "years": "2020–2023",
+      "president": "Steven Roy Campbell"
+    },
+    {
+      "matron": "Lori Smith Wagner",
+      "years": "2017–2020",
+      "president": "Gary Wesley Wagner"
+    },
+    {
+      "president": "Russell Stewart Gilliland",
+      "years": "2014–2017",
+      "matron": "Karen Jones Gilliland"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Buckeye Arizona Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Cottonwood Arizona Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Glendale Arizona North Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Glendale Arizona Stake"
+    },
+    {
+      "name": "Goodyear Arizona Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Peoria Arizona North Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Peoria Arizona Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Phoenix Arizona Deer Valley Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Phoenix Arizona Desert Hills Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Phoenix Arizona North Stake"
+    },
+    {
+      "name": "Phoenix Arizona South Mountain Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Phoenix Arizona Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Phoenix Arizona Thunderbird Park Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Phoenix Arizona West Maricopa Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Phoenix Arizona YSA Stake"
+    },
+    {
+      "name": "Prescott Arizona Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Prescott Valley Arizona Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Surprise Arizona North Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Surprise Arizona Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Surprise Arizona West Stake",
+      "type": "stake"
+    }
+  ],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "caption": "Phoenix Arizona Temple",
+      "full": "https://www.churchofjesuschrist.org/imgs/5446b8c12c7aacacff8444134ed15190da233a58/full/1600%2C/0/default",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/5446b8c12c7aacacff8444134ed15190da233a58/full/800%2C/0/default",
+      "subject": "cover",
+      "type": "photograph"
+    },
+    {
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-11098-thumb.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2014, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-11098.jpg"
+    },
+    {
+      "caption": "© 2014, Intellectual Reserve, Inc.",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-11099.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-11099-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-11100.jpg",
+      "caption": "© 2014, Intellectual Reserve, Inc.",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-11100-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-11101-thumb.jpg",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-11101.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2014, Intellectual Reserve, Inc. Welcome Desk"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-11102-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-11102.jpg",
+      "caption": "© 2014, Intellectual Reserve, Inc. Instruction Room",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2014, Intellectual Reserve, Inc. Bride's Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-11103-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-11103.jpg",
+      "credit": "2014 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-11104-thumb.jpg",
+      "caption": "© 2014, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-11104.jpg"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-11105.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-11105-thumb.jpg",
+      "caption": "© 2014, Intellectual Reserve, Inc.",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2014, Intellectual Reserve, Inc. Art Glass Detail",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3752.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3752-thumb.jpg",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3753.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3753-thumb.jpg",
+      "caption": "© 2014, Intellectual Reserve, Inc. Baptistry",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3754.jpg",
+      "caption": "© 2014, Intellectual Reserve, Inc. Baptismal Font",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3754-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3755.jpg",
+      "subject": "official",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "caption": "© 2014, Intellectual Reserve, Inc. Baptismal Font Oxen",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3755-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3756-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3756.jpg",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "caption": "© 2014, Intellectual Reserve, Inc. Celestial Room"
+    },
+    {
+      "caption": "© 2014, Intellectual Reserve, Inc. Celestial Room",
+      "subject": "official",
+      "type": "photograph",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3757-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3757.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "caption": "© 2014, Intellectual Reserve, Inc. Foyer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3758.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3758-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3759-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3759.jpg",
+      "caption": "© 2014, Intellectual Reserve, Inc. Welcome Desk",
+      "type": "photograph"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2014, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3760.jpg",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3760-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3761-thumb.jpg",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "caption": "© 2014, Intellectual Reserve, Inc. Staircase Detail",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3761.jpg"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2014, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3762-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3762.jpg"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3763-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3763.jpg",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "caption": "© 2014, Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2014, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3764-thumb.jpg",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3764.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3765-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3765.jpg",
+      "caption": "© 2014, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3766-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3766.jpg",
+      "type": "photograph",
+      "caption": "© 2014, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "credit": "2014 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2014, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3767-thumb.jpg",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3767.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3768-thumb.jpg",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2014, Intellectual Reserve, Inc. Instruction Room",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3768.jpg"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2014, Intellectual Reserve, Inc. Instruction Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3769-thumb.jpg",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3769.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3770-thumb.jpg",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2014, Intellectual Reserve, Inc. Instruction Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3770.jpg"
+    },
+    {
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2014, Intellectual Reserve, Inc. Column Detail",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3771.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3771-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3772.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3772-thumb.jpg",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "caption": "© 2014, Intellectual Reserve, Inc. Sealing Room"
+    },
+    {
+      "caption": "© 2014, Intellectual Reserve, Inc. Sealing Room",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3773.jpg",
+      "subject": "official",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-3773-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2011, Intellectual Reserve, Inc. Concept site plan",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-35355.jpg",
+      "credit": "2011 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-35355-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64724.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64724-thumb.jpg",
+      "caption": "© 27 September 2025, Frank Lewis. A stunning southwest desert landscape at the Phoenix Arizona Temple",
+      "subject": "gallery",
+      "credit": "27 September 2025 | Frank Lewis",
+      "type": "photograph"
+    },
+    {
+      "credit": "27 September 2025 | Frank Lewis",
+      "caption": "© 27 September 2025, Frank Lewis. A stunning southwest desert landscape at the Phoenix Arizona Temple",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64725.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64725-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64726.jpg",
+      "subject": "gallery",
+      "credit": "27 September 2025 | Frank Lewis",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64726-thumb.jpg",
+      "caption": "© 27 September 2025, Frank Lewis. A stunning southwest desert landscape at the Phoenix Arizona Temple"
+    },
+    {
+      "caption": "© 27 September 2025, Frank Lewis. A stunning southwest desert landscape at the Phoenix Arizona Temple",
+      "credit": "27 September 2025 | Frank Lewis",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64727-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64727.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "credit": "27 September 2025 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64728.jpg",
+      "caption": "© 27 September 2025, Frank Lewis. A stunning southwest desert landscape at the Phoenix Arizona Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64728-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64729.jpg",
+      "caption": "© 27 September 2025, Frank Lewis. A stunning southwest desert landscape at the Phoenix Arizona Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64729-thumb.jpg",
+      "credit": "27 September 2025 | Frank Lewis",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 27 September 2025, Frank Lewis. A stunning southwest desert landscape at the Phoenix Arizona Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64730-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64730.jpg",
+      "type": "photograph",
+      "credit": "27 September 2025 | Frank Lewis",
+      "subject": "gallery"
+    },
+    {
+      "credit": "13 September 2025 | Honorio Rodriguez",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64304.jpg",
+      "subject": "gallery",
+      "caption": "© 13 September 2025, Honorio Rodriguez.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64304-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64305-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64305.jpg",
+      "type": "photograph",
+      "credit": "13 September 2025 | Honorio Rodriguez",
+      "caption": "© 13 September 2025, Honorio Rodriguez.",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64306.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64306-thumb.jpg",
+      "caption": "© 13 September 2025, Honorio Rodriguez.",
+      "credit": "13 September 2025 | Honorio Rodriguez",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64307.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64307-thumb.jpg",
+      "caption": "© 13 September 2025, Honorio Rodriguez.",
+      "credit": "13 September 2025 | Honorio Rodriguez",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64308-thumb.jpg",
+      "credit": "13 September 2025 | Honorio Rodriguez",
+      "caption": "© 13 September 2025, Honorio Rodriguez.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64308.jpg"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 13 September 2025, Honorio Rodriguez.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64309-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64309.jpg",
+      "credit": "13 September 2025 | Honorio Rodriguez"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64310-thumb.jpg",
+      "caption": "© 13 September 2025, Honorio Rodriguez.",
+      "credit": "13 September 2025 | Honorio Rodriguez",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64310.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64637.jpg",
+      "credit": "13 September 2025 | Frank Lewis",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64637-thumb.jpg",
+      "caption": "© 13 September 2025, Frank Lewis. Evening sunlight makes a warm reflection of the Phoenix Arizona Temple"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 13 September 2025, Frank Lewis. A colorful desert landscape at the Phoenix Arizona Temple",
+      "credit": "13 September 2025 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64477.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64477-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64478.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64478-thumb.jpg",
+      "subject": "gallery",
+      "credit": "13 September 2025 | Frank Lewis",
+      "type": "photograph",
+      "caption": "© 13 September 2025, Frank Lewis. A colorful desert landscape at the Phoenix Arizona Temple"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64479.jpg",
+      "caption": "© 13 September 2025, Frank Lewis. A colorful desert landscape at the Phoenix Arizona Temple",
+      "credit": "13 September 2025 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-64479-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "28 August 2025 | Mike Petersen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-63640.jpg",
+      "caption": "© 28 August 2025, Mike Petersen.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-63640-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "28 August 2025 | Mike Petersen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-63654.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-63654-thumb.jpg",
+      "caption": "© 28 August 2025, Mike Petersen.",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 28 August 2025, Mike Petersen.",
+      "credit": "28 August 2025 | Mike Petersen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-63655-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-63655.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-63656-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-63656.jpg",
+      "credit": "28 August 2025 | Mike Petersen",
+      "subject": "gallery",
+      "caption": "© 28 August 2025, Mike Petersen.",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "28 August 2025 | Mike Petersen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-63657-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 28 August 2025, Mike Petersen.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-63657.jpg"
+    },
+    {
+      "credit": "1 August 2025 | Samuel Crandall Bender",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-62791.jpg",
+      "caption": "© 1 August 2025, Samuel Crandall Bender.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-62791-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "credit": "24 November 2024 | Asher DeCrescenzo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-56974.jpg",
+      "caption": "© 24 November 2024, Asher DeCrescenzo.",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-56974-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-44123-thumb.jpg",
+      "caption": "© 12 December 2023, Frankie Cappello .",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "12 December 2023 | Frankie Cappello",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-44123.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-37647.jpg",
+      "type": "photograph",
+      "credit": "4 June 2023 | David Koons",
+      "subject": "gallery",
+      "caption": "© 4 June 2023, David Koons. A family of hawks nesting on the temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-37647-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-27096.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-27096-thumb.jpg",
+      "credit": "11 May 2022 | Nathan Pratt",
+      "caption": "© 11 May 2022, Nathan Pratt.",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-11203.jpg",
+      "credit": "7 March 2020 | Uziel Nuñez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-11203-thumb.jpg",
+      "caption": "© 7 March 2020, Uziel Nuñez."
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-11204.jpg",
+      "caption": "© 7 March 2020, Uziel Nuñez.",
+      "credit": "7 March 2020 | Uziel Nuñez",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-11204-thumb.jpg"
+    },
+    {
+      "caption": "© 7 March 2020, Uziel Nuñez.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-11205-thumb.jpg",
+      "type": "photograph",
+      "credit": "7 March 2020 | Uziel Nuñez",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-11205.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-11206-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-11206.jpg",
+      "caption": "© 7 March 2020, Uziel Nuñez.",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "7 March 2020 | Uziel Nuñez"
+    },
+    {
+      "credit": "7 March 2020 | Uziel Nuñez",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-11207-thumb.jpg",
+      "caption": "© 7 March 2020, Uziel Nuñez.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-11207.jpg"
+    },
+    {
+      "credit": "7 March 2020 | Uziel Nuñez",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-11208.jpg",
+      "caption": "© 7 March 2020, Uziel Nuñez.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-11208-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-47898.jpg",
+      "credit": "27 December 2019 | Melissa Moon",
+      "type": "photograph",
+      "caption": "© 27 December 2019, Melissa Moon.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-47898-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-47899.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 27 December 2019, Melissa Moon.",
+      "credit": "27 December 2019 | Melissa Moon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-47899-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-47900.jpg",
+      "subject": "gallery",
+      "credit": "27 December 2019 | Melissa Moon",
+      "caption": "© 27 December 2019, Melissa Moon.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-47900-thumb.jpg"
+    },
+    {
+      "caption": "© 27 December 2019, Melissa Moon.",
+      "credit": "27 December 2019 | Melissa Moon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-47901-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-47901.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-6041-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-6041.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "July 2019 | David Peters",
+      "caption": "© July 2019, David Peters."
+    },
+    {
+      "caption": "© July 2019, David Peters.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-6042.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-6042-thumb.jpg",
+      "credit": "July 2019 | David Peters",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-6043-thumb.jpg",
+      "credit": "July 2019 | David Peters",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-6043.jpg",
+      "caption": "© July 2019, David Peters.",
+      "type": "photograph"
+    },
+    {
+      "caption": "© July 2019, David Peters.",
+      "credit": "July 2019 | David Peters",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-6044-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-6044.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-6045.jpg",
+      "type": "photograph",
+      "credit": "July 2019 | David Peters",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-6045-thumb.jpg",
+      "caption": "© July 2019, David Peters.",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-2971-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-2971.jpg",
+      "caption": "© 5 February 2019, R. Taylor Abegg.",
+      "subject": "gallery",
+      "credit": "5 February 2019 | R. Taylor Abegg"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 5 February 2019, R. Taylor Abegg.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-2972-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-2972.jpg",
+      "type": "photograph",
+      "credit": "5 February 2019 | R. Taylor Abegg"
+    },
+    {
+      "credit": "5 February 2019 | R. Taylor Abegg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-2973.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-2973-thumb.jpg",
+      "caption": "© 5 February 2019, R. Taylor Abegg.",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 5 February 2019, R. Taylor Abegg.",
+      "credit": "5 February 2019 | R. Taylor Abegg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-2974.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-2974-thumb.jpg"
+    },
+    {
+      "credit": "11 May 2018 | Neal Hendricks",
+      "caption": "© 11 May 2018, Neal Hendricks.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-37279.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-37279-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-37280-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-37280.jpg",
+      "caption": "© 11 May 2018, Neal Hendricks.",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "11 May 2018 | Neal Hendricks"
+    },
+    {
+      "caption": "© 11 May 2018, Neal Hendricks.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-37281-thumb.jpg",
+      "credit": "11 May 2018 | Neal Hendricks",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-37281.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "31 December 2017 | Victor Anderson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-4130-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-4130.jpg",
+      "type": "photograph",
+      "caption": "© 31 December 2017, Victor Anderson."
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-12701-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-12701.jpg",
+      "caption": "© 13 January 2017, Aaron Nuffer.",
+      "credit": "13 January 2017 | Aaron Nuffer"
+    },
+    {
+      "credit": "13 January 2017 | Aaron Nuffer",
+      "caption": "© 13 January 2017, Aaron Nuffer.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-12702-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-12702.jpg",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 13 January 2017, Aaron Nuffer.",
+      "credit": "13 January 2017 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-12703.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-12703-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-12704.jpg",
+      "caption": "© 13 January 2017, Aaron Nuffer.",
+      "credit": "13 January 2017 | Aaron Nuffer",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-12704-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-12705-thumb.jpg",
+      "caption": "© 13 January 2017, Aaron Nuffer.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-12705.jpg",
+      "credit": "13 January 2017 | Aaron Nuffer",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 13 January 2017, Aaron Nuffer.",
+      "credit": "13 January 2017 | Aaron Nuffer",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-12706-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-12706.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-12707-thumb.jpg",
+      "type": "photograph",
+      "credit": "13 January 2017 | Aaron Nuffer",
+      "caption": "© 13 January 2017, Aaron Nuffer.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-12707.jpg"
+    },
+    {
+      "credit": "13 January 2017 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-12708-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-12708.jpg",
+      "caption": "© 13 January 2017, Aaron Nuffer.",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 13 January 2017, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-12709.jpg",
+      "credit": "13 January 2017 | Aaron Nuffer",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-12709-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "13 January 2017 | Aaron Nuffer",
+      "caption": "© 13 January 2017, Aaron Nuffer.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-12710-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-12710.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 13 January 2017, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-12711.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-12711-thumb.jpg",
+      "credit": "13 January 2017 | Aaron Nuffer"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-12712.jpg",
+      "caption": "© 13 January 2017, Aaron Nuffer.",
+      "credit": "13 January 2017 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-12712-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-1736-thumb.jpg",
+      "caption": "© September 2016, Dan Bienz.",
+      "credit": "September 2016 | Dan Bienz",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-1736.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-1737-thumb.jpg",
+      "caption": "© September 2016, Dan Bienz.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-1737.jpg",
+      "credit": "September 2016 | Dan Bienz"
+    },
+    {
+      "type": "photograph",
+      "credit": "September 2016 | Dan Bienz",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-1738-thumb.jpg",
+      "caption": "© September 2016, Dan Bienz.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-1738.jpg",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-1739.jpg",
+      "subject": "gallery",
+      "credit": "September 2016 | Dan Bienz",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-1739-thumb.jpg",
+      "caption": "© September 2016, Dan Bienz."
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "September 2016 | Dan Bienz",
+      "caption": "© September 2016, Dan Bienz.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-1740.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-1740-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "September 2016 | Dan Bienz",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-1741-thumb.jpg",
+      "caption": "© September 2016, Dan Bienz.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-1741.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-9655.jpg",
+      "caption": "© 2016, Henok Montoya.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-9655-thumb.jpg",
+      "credit": "2016 | Henok Montoya"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-9656.jpg",
+      "caption": "© 2016, Henok Montoya.",
+      "credit": "2016 | Henok Montoya",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-9656-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-9657.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-9657-thumb.jpg",
+      "credit": "2016 | Henok Montoya",
+      "caption": "© 2016, Henok Montoya."
+    },
+    {
+      "credit": "2016 | Henok Montoya",
+      "caption": "© 2016, Henok Montoya.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-9658-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-9658.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-9659-thumb.jpg",
+      "credit": "2016 | Henok Montoya",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-9659.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 2016, Henok Montoya."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-35370-thumb.jpg",
+      "credit": "10 April 2015 | Gregg Hammerquist",
+      "subject": "gallery",
+      "caption": "© 10 April 2015, Gregg Hammerquist.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-35370.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-35371.jpg",
+      "caption": "© 10 April 2015, Gregg Hammerquist.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-35371-thumb.jpg",
+      "credit": "10 April 2015 | Gregg Hammerquist",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-35372.jpg",
+      "caption": "© 10 April 2015, Gregg Hammerquist.",
+      "credit": "10 April 2015 | Gregg Hammerquist",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-35372-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-35373-thumb.jpg",
+      "caption": "© 10 April 2015, Gregg Hammerquist.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-35373.jpg",
+      "credit": "10 April 2015 | Gregg Hammerquist"
+    },
+    {
+      "type": "photograph",
+      "credit": "10 April 2015 | Gregg Hammerquist",
+      "caption": "© 10 April 2015, Gregg Hammerquist.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-35374-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-35374.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-35375.jpg",
+      "caption": "© 10 April 2015, Gregg Hammerquist.",
+      "credit": "10 April 2015 | Gregg Hammerquist",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-35375-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phoenix-arizona-temple/phoenix-arizona-temple-12711-main.jpg",
+      "credit": "© Aaron Nuffer. All rights reserved.",
+      "thumb": null,
+      "type": "photograph",
+      "subject": "unofficial",
+      "caption": null
+    },
+    {
+      "type": "video",
+      "subject": "3d model",
+      "youtubeID": "qITHnOOzmu8",
+      "caption": "3D Model created by Brian Olson"
+    },
+    {
+      "subject": "virtual tour",
+      "type": "video",
+      "youtubeID": "BA9kDRnJFzA",
+      "caption": "Virtual Tour created by Daniel Smith"
+    },
+    {
+      "type": "video",
+      "subject": "other",
+      "youtubeID": "XPty5UU-_bU",
+      "caption": "Video Presentation created by Temple Aerials"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "calabar-nigeria-temple",
+  "name": "Calabar Nigeria Temple",
+  "description": "The Calabar Nigeria Temple is in the planning phase, with no groundbreaking date or official site location announced yet. President Russell M. Nelson revealed the plans for the temple during the October 2023 General Conference. Calabar, a port city in southern Nigeria, has a population exceeding 657,000. This temple will be the fifth in Nigeria, joining the existing temples in Aba, Benin City, Eket, and Lagos. As of the announcement, there were about 225,000 Latter-day Saints in Nigeria, which established its first stake in 1988, following the Church's arrival in the country in 1978.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:04.013585Z",
+  "__createTime": "2025-10-17T01:24:04.013585Z",
+  "location": {
+    "state": null,
+    "address": null,
+    "city": "Calabar",
+    "phone": null,
+    "postalCode": null,
+    "longitude": null,
+    "latitude": null,
+    "country": "Nigeria",
+    "officialLocation": "Nigeria"
+  },
+  "services": {
+    "templeClothing": false,
+    "cafeteria": false,
+    "templeHousing": false,
+    "arrivalCenter": false,
+    "distributionCenter": false
+  },
+  "more": {
+    "flag": "🇳🇬",
+    "FHECode": "CALAB",
+    "nativeName": "Templo de Calabar, Nigéria (English)"
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/calabar-nigeria-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/calabar-nigeria-temple/",
+    "dedicatoryPrayer": null,
+    "appointment": null
+  },
+  "closures": {},
+  "dedicatoryPrayer": {},
+  "timeline": [
+    {
+      "date": "October 1, 2023",
+      "milestone": "Announced"
+    }
+  ],
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "subject": "cover",
+      "caption": "Calabar Nigeria Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calabar-nigeria-temple/calabar-nigeria-temple-41354.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calabar-nigeria-temple/calabar-nigeria-temple-41354.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calabar-nigeria-temple/calabar-nigeria-temple-41354-thumb.jpg",
+      "credit": "30 December 2022 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calabar-nigeria-temple/calabar-nigeria-temple-41354.jpg",
+      "subject": "construction",
+      "caption": "30 December 2022 Courtesy of Google"
+    }
+  ]
+}

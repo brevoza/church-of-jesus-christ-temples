@@ -1,0 +1,442 @@
+{
+  "id": "taipei-taiwan-temple",
+  "name": "Taipei Taiwan Temple",
+  "description": "The Taipei Taiwan Temple is located just east of the National Chiang Kai-shek Memorial Hall on Ai-Kuo (Love of Country) Road. It is notable for its elegant design and tall spires, surrounded by mature trees, terraced landscaping, and a series of fountains. This temple was the first built in Taiwan and the third in Asia. During its open house, over 20,000 visitors, including government officials and religious leaders, toured the temple, which features a distinctive blue tile roof that harmonizes with the nearby memorial hall. At the time of its dedication, there were three stakes in Taiwan, which grew to ten stakes and two districts over the next twenty-five years.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:35.045642Z",
+  "__createTime": "2025-10-17T01:24:35.045642Z",
+  "info": {
+    "numberDedicated": 31,
+    "elevation": "15 feet",
+    "site": "0.5 acres",
+    "height": "126 feet",
+    "totalfloorarea": "9,945 square feet",
+    "rooms": {
+      "baptistry": 1,
+      "instruction": 4,
+      "sealing": 3
+    }
+  },
+  "location": {
+    "state": null,
+    "country": "Taiwan",
+    "phone": "(+886) 2-2192-4930",
+    "city": "Taipei",
+    "postalCode": "10642",
+    "address": "256 Ai Kuo East Road",
+    "officialLocation": "Taipei, Taipei, Taiwan",
+    "longitude": 121.527794,
+    "latitude": 25.031377
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 17–18 November 1984 by Gordon B. Hinckley",
+    "text": "Thanks be to Thee, O God our Eternal Father, for this sacred occasion when we dedicate Thy house. We come unto Thee in the name of Thine Only Begotten Son. We worship Thee and Him in love and gratitude.\nThis is a long-awaited day. Our thoughts go back more than sixty years when, as Thou knowest, Thine apostle, David O. McKay, standing on Chinese soil, offered a dedicatory prayer on the great Chinese realm and on Thy work among the generations of the Chinese people.\nIn that prayer he said, \"Heavenly Father...break the bands of superstition, and may the young men and young women come out of the darkness of the past into the glorious light now shining among the children of men. Grant, our Father, that these young men and women may, through upright, virtuous lives, and prayerful study, be prepared and inclined to declare the message of salvation in their own tongue to their fellowmen. May their hearts and the hearts of this people be turned to their fathers that they may accept the opportunity offered them to bring salvation to the millions who have gone before.\"\nSo spoke Thine ordained servant long ago, and now we thank Thee, Father, for Thy response to that prophetic prayer. Missionaries have come here from afar to teach the everlasting gospel. Likewise, there have been many Chinese young men and women who have served faithfully and diligently as messengers of Thine eternal truth, speaking to their own people in their own tongue. Thousands have responded to their teachings. We thank Thee for the firm foundation on which Thy Church is now established in this part of the earth. We thank Thee for this day when those who will use this temple may turn their hearts to their fathers, participating in this Thy holy house in those ordinances which will make it possible for their deceased forebears to move forward on the way that leads to eternal life.\nThou art the Father of all men and women. Thou lovest Thy children of all nations. In Thy great wisdom and love, beginning with a glorious vision, Thou hast restored the gospel in this dispensation through the Prophet Joseph Smith for whose life and works we thank Thee. Thou hast established Thy true Church and given it the name of Thy Son. Thy work is spreading over the earth. Now, with the dedication of this house, all of the ordinances, all of the powers of the priesthood under delegation from Thy prophet, and every blessing of Thy gospel is available to Thy faithful saints in this part of Thy vineyard.\nBless them, we pray Thee, Father. May they grow in faith and devotion. May they share the gospel with their friends and associates. May they enjoy the good things of the earth as well as the glorious things of heaven. Wilt Thou pour out upon them blessings that they shall not suffer hunger or privation. Bless their posterity after them that they shall walk in faith and loyalty and be worthy of Thy generous gifts.\nWe pray for the government of this nation which has been hospitable to Thy servants and Thy work. May peace and prosperity reign in the land. May Thy work spread from here to the vast numbers of Thy Chinese sons and daughters wherever they may be found. Touch the hearts of those who govern that they may open the doors of their nations to Thy messengers of eternal truth. May Thy work grow in beauty and strength in the great Chinese realm.\nNow, as Thy servants, acting in the authority of the Holy Priesthood which comes from Thee, and in the name of Thy beloved Son Jesus Christ, we dedicate to Thee and to Him this the Taipei Taiwan Temple of the Church of Jesus Christ of Latter-day Saints. We dedicate it as Thy holy house and pray that Thou and Thy Son may accept it and visit it. Sanctify it always with the presence of Thy Holy Spirit. May Thy watchful care be over it that it may be preserved from the storms that sweep this land and from the desecrating hands of any with evil intent. May it be sacred to all who enter its portals, and may they rejoice in the eternal ordinances to be performed herein.\nFather, bless this temple, its hallowed rooms and altars, its facilities, furnishings and equipment, together with the grounds and ancillary structures associated with it, that all may combine to give beauty and inspiration to those who look upon it and to all who serve within it.\nBless Thy saints that their gratitude for this house may be expressed by using it for their own blessing and the blessing of their forebears.\nOur Eternal Father, we pray for Thy Church and Thy people in all the earth. We pray for Thy prophet, President Spencer W. Kimball, that Thou wilt bless and sustain him. We pray for all associated with him, and for all who have responsibility in Thy kingdom.\nWe pray for peace in the earth that the brotherhood of man, which comes of the Fatherhood of God, may strengthen throughout the earth. May men everywhere recognize Thy Beloved Son as their Savior and Redeemer who gave His life as a ransom for all. May they acknowledge Him as the Prince of Peace. May they in their own lives seek for that perfection which was exemplified in His life.\nO God, our Eternal Father, accept our offering of this Thy house. Smile upon us as we return to Thee our love and rededicate ourselves to Thy service, we humbly pray in the name of Thy Beloved Son, the Lord Jesus Christ. Amen."
+  },
+  "more": {
+    "flag": null,
+    "nativeName": "台北台灣寺 (Chinese)",
+    "FHECode": "TAIPE"
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/taipei-taiwan-temple?lang=eng",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/taipei-taiwan-temple/1984-11-17?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/taipei-taiwan-temple/",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=53"
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 11, 2025",
+      "Monday, October 13, 2025 - Monday, October 27, 2025",
+      "Thursday, December 25, 2025"
+    ],
+    "2026": [
+      "Thursday, January 1, 2026",
+      "Saturday, February 14, 2026 - Thursday, February 19, 2026",
+      "Saturday, April 11, 2026",
+      "Friday, September 25, 2026",
+      "Saturday, October 10, 2026",
+      "Friday, December 25, 2026"
+    ]
+  },
+  "timeline": [
+    {
+      "date": "March 31, 1982",
+      "milestone": "Announced"
+    },
+    {
+      "date": "August 27, 1982",
+      "by": "Gordon B. Hinckley",
+      "milestone": "Groundbreaking"
+    },
+    {
+      "date": "November 17, 1984",
+      "by": "Gordon B. Hinckley",
+      "milestone": "Dedicated"
+    },
+    {
+      "milestone": "Open House",
+      "date": "30 October–10 November 1984"
+    }
+  ],
+  "services": {
+    "distributionCenter": true,
+    "templeClothing": true,
+    "visitorsCenter": false,
+    "templeHousing": true,
+    "arrivalCenter": true
+  },
+  "presidents": [
+    {
+      "matron": "Li, Mei Jung",
+      "years": "2024–2024",
+      "president": "Tsai, Wen Fang"
+    },
+    {
+      "president": "Liang, Shih Wei (Carl)",
+      "matron": "Liang, Hsu Yuan (Stephanie)",
+      "years": "2021–2024"
+    },
+    {
+      "years": "2018–2021",
+      "president": "Chen, Hsien Chin",
+      "matron": "Chen, Pao Kuei"
+    },
+    {
+      "president": "Lu, Shin",
+      "matron": "Lu Yen, Peng Yingn",
+      "years": "2015–2018"
+    },
+    {
+      "president": "Ho, Yu Chen (Philip)",
+      "years": "2012–2015",
+      "matron": "Lee, Mei Chen"
+    },
+    {
+      "matron": "Sherry Wilson Horner",
+      "years": "2009–2012",
+      "president": "Harvey Glade Horner"
+    },
+    {
+      "matron": "Christie Cannon Walker",
+      "years": "2006–2009",
+      "president": "Gerald Henderson Walker"
+    },
+    {
+      "matron": "LeAnn Cagle Vawdrey",
+      "president": "Jon Nephi Vawdrey",
+      "years": "2003–2006"
+    },
+    {
+      "years": "2000–2003",
+      "matron": "Bonnie Pace Nielson",
+      "president": "Thomas P. Nielson"
+    },
+    {
+      "years": "1997–2000",
+      "president": "Hsieh, Fan",
+      "matron": "Lu, Shou-yi"
+    },
+    {
+      "years": "1993–1997",
+      "president": "Wang, Wei",
+      "matron": "Wang, Hsiao-feng Tan"
+    },
+    {
+      "matron": "Hildred Patricia Quinn Gillespie",
+      "president": "Barton Scott Gillespie",
+      "years": "1990–1993"
+    },
+    {
+      "years": "1988–1990",
+      "president": "Paul Van Hyer",
+      "matron": "Karen Shellabarger Claus Hyer"
+    },
+    {
+      "president": "John Woodrow Clifford",
+      "years": "1984–1988",
+      "matron": "Coral Kerr Clifford"
+    }
+  ],
+  "districts": [
+    {
+      "type": "stake",
+      "name": "Chiayi Taiwan Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Chung Hsing Taiwan Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Hsin Chu Taiwan Stake"
+    },
+    {
+      "name": "Hualien Taiwan Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Kaohsiung Taiwan North Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Kaohsiung Taiwan South Stake"
+    },
+    {
+      "name": "Taichung Taiwan East Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Taichung Taiwan South Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Taichung Taiwan West Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Tainan Taiwan Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Taipei Taiwan Central Stake"
+    },
+    {
+      "name": "Taipei Taiwan East Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Taipei Taiwan North Stake"
+    },
+    {
+      "name": "Taipei Taiwan South Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Taipei Taiwan West Stake"
+    },
+    {
+      "name": "Taoyuan Taiwan Stake",
+      "type": "stake"
+    }
+  ],
+  "media": [
+    {
+      "type": "photograph",
+      "full": "https://www.churchofjesuschrist.org/imgs/292ab7814b6355ac40236fbc39eb1a4ed8c058a7/full/1600%2C/0/default",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/292ab7814b6355ac40236fbc39eb1a4ed8c058a7/full/800%2C/0/default",
+      "subject": "cover",
+      "caption": "Taipei Taiwan Temple",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-49776-thumb.jpg",
+      "caption": "© 8 December 2023, Patrick Thiel . Nativity display on the temple grounds",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-49776.jpg",
+      "credit": "8 December 2023 | Patrick Thiel",
+      "subject": "gallery"
+    },
+    {
+      "credit": "8 December 2023 | Patrick Thiel",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-49777.jpg",
+      "caption": "© 8 December 2023, Patrick Thiel . Nativity display on the temple grounds",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-49777-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-34208-thumb.jpg",
+      "caption": "© 3 August 2019, Nelson JS Leung.",
+      "subject": "gallery",
+      "credit": "3 August 2019 | Nelson JS Leung",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-34208.jpg"
+    },
+    {
+      "caption": "© 18 November 2018, Rachel Smith.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-2147-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-2147.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "18 November 2018 | Rachel Smith"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-2148.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-2148-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 18 November 2018, Rachel Smith.",
+      "credit": "18 November 2018 | Rachel Smith",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "20 May 2018 | Rachel Smith",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-2150-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-2150.jpg",
+      "subject": "gallery",
+      "caption": "© 20 May 2018, Rachel Smith."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-2151-thumb.jpg",
+      "caption": "© 20 May 2018, Rachel Smith.",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "20 May 2018 | Rachel Smith",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-2151.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-8302.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-8302-thumb.jpg",
+      "caption": "© 2012, Perry PoKee Ho.",
+      "credit": "2012 | Perry PoKee Ho",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-8296.jpg",
+      "caption": "© 2011, Arnie Chen.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-8296-thumb.jpg",
+      "subject": "gallery",
+      "credit": "2011 | Arnie Chen"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-8297-thumb.jpg",
+      "caption": "© 2011, Arnie Chen.",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-8297.jpg",
+      "credit": "2011 | Arnie Chen"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-8298-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-8298.jpg",
+      "caption": "© 2011, Arnie Chen.",
+      "credit": "2011 | Arnie Chen",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-8299-thumb.jpg",
+      "credit": "2011 | Arnie Chen",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-8299.jpg",
+      "caption": "© 2011, Arnie Chen."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-8300.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-8300-thumb.jpg",
+      "caption": "© 2011, Arnie Chen.",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "2011 | Arnie Chen"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 2011, Arnie Chen.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-8301.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-8301-thumb.jpg",
+      "credit": "2011 | Arnie Chen"
+    },
+    {
+      "caption": "© 2 August 2006, Michael Hardy.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-9774.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-9774-thumb.jpg",
+      "type": "photograph",
+      "credit": "2 August 2006 | Michael Hardy",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 2 August 2006, Michael Hardy.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-9775.jpg",
+      "credit": "2 August 2006 | Michael Hardy",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-9775-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "credit": "2 August 2006 | Michael Hardy",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-9776.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-9776-thumb.jpg",
+      "caption": "© 2 August 2006, Michael Hardy.",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-9778.jpg",
+      "type": "photograph",
+      "credit": "2 August 2006 | Michael Hardy",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-9778-thumb.jpg",
+      "caption": "© 2 August 2006, Michael Hardy."
+    },
+    {
+      "caption": "© 2 August 2006, Michael Hardy.",
+      "credit": "2 August 2006 | Michael Hardy",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-9779.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-9779-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-9781-thumb.jpg",
+      "credit": "2 August 2006 | Michael Hardy",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-9781.jpg",
+      "caption": "© 2 August 2006, Michael Hardy.",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "credit": "2 August 2006 | Michael Hardy",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-9782.jpg",
+      "caption": "© 2 August 2006, Michael Hardy.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-9782-thumb.jpg"
+    },
+    {
+      "caption": "© 2 August 2006, Michael Hardy.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-9783.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "2 August 2006 | Michael Hardy",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-9783-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-9784.jpg",
+      "credit": "2 August 2006 | Michael Hardy",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-9784-thumb.jpg",
+      "caption": "© 2 August 2006, Michael Hardy.",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 2 August 2006, Michael Hardy.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-9785.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "2 August 2006 | Michael Hardy",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-9785-thumb.jpg"
+    },
+    {
+      "subject": "unofficial",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/taipei-taiwan-temple/taipei-taiwan-temple-8296-main.jpg",
+      "caption": null,
+      "thumb": null,
+      "credit": "© Arnie Chen. All rights reserved."
+    },
+    {
+      "subject": "3d model",
+      "youtubeID": "HDOP52S1Ehc",
+      "type": "video",
+      "caption": "3D Model created by Brian Olson"
+    }
+  ]
+}

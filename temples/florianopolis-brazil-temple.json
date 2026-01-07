@@ -1,0 +1,53 @@
+{
+  "id": "florianopolis-brazil-temple",
+  "name": "Florianopolis Brazil Temple",
+  "status": null,
+  "__updateTime": "2025-10-17T01:24:39.373434Z",
+  "__createTime": "2025-10-17T01:24:11.430771Z",
+  "location": {
+    "postalCode": null,
+    "address": null,
+    "officialLocation": "Brazil",
+    "country": null,
+    "latitude": null,
+    "city": null,
+    "longitude": null,
+    "phone": null,
+    "state": null
+  },
+  "services": {
+    "templeHousing": false,
+    "templeClothing": false,
+    "distributionCenter": false,
+    "cafeteria": false,
+    "arrivalCenter": false
+  },
+  "dedicatoryPrayer": {},
+  "links": {
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/florianopolis-brazil-temple?lang=eng",
+    "dedicatoryPrayer": null,
+    "unofficial": null
+  },
+  "closures": {},
+  "timeline": [
+    {
+      "date": "April 7, 2024",
+      "milestone": "Announced"
+    }
+  ],
+  "more": {
+    "flag": null,
+    "nativeName": "Templo de Florianópolis (Portuguese)"
+  },
+  "media": [
+    {
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org",
+      "caption": "Florianopolis Brazil Temple",
+      "subject": "cover",
+      "full": "https://www.churchofjesuschrist.org/imgs/az6tow3bmievwjahtohx0jsyio2njarv4fghe30s/full/1600%2C/0/default",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/az6tow3bmievwjahtohx0jsyio2njarv4fghe30s/full/800%2C/0/default"
+    }
+  ]
+}

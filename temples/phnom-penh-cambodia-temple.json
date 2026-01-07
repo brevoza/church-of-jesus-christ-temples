@@ -1,0 +1,746 @@
+{
+  "id": "phnom-penh-cambodia-temple",
+  "name": "Phnom Penh Cambodia Temple",
+  "description": "The Phnom Penh Cambodia Temple, the first of its kind in the country, had its groundbreaking ceremony on September 18, 2021, led by President Veasna Kuonno Neang of the Cambodia Phnom Penh Mission. This temple will provide local Latter-day Saints, who previously traveled to Hong Kong or the Philippines for temple worship, with easier access to sacred ordinances. The 10,000-square-foot temple will be located on a 3.16-acre site on Russian Confederation Street, near the Royal University of Phnom Penh. The announcement for the temple's construction was made by President Russell M. Nelson on October 7, 2018, during a visit to Cambodia. The Phnom Penh Cambodia Temple will serve over 14,600 Latter-day Saints in the nation, marking a significant milestone for the local community.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:26.236148Z",
+  "__createTime": "2025-10-17T01:24:26.236148Z",
+  "info": {
+    "totalfloorarea": "10,000 square feet",
+    "site": "3.16 acres",
+    "elevation": "35 feet",
+    "rooms": {
+      "baptistry": 1,
+      "instruction": 1,
+      "sealing": 1
+    }
+  },
+  "location": {
+    "address": "Russian Confederation Street",
+    "officialLocation": "Phnom Penh, Cambodia",
+    "latitude": 11.569891,
+    "country": "Cambodia",
+    "postalCode": null,
+    "phone": null,
+    "city": "Phnom Penh",
+    "state": null,
+    "longitude": 104.895707
+  },
+  "closures": {},
+  "more": {
+    "flag": "🇰🇭",
+    "FHECode": "PHNOM",
+    "nativeName": "ភ្នំពេញកម្ពុជា វត្ត (Khmer)"
+  },
+  "links": {
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/phnom-penh-cambodia-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/phnom-penh-cambodia-temple?lang=eng",
+    "dedicatoryPrayer": null
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "October 7, 2018"
+    },
+    {
+      "date": "September 18, 2021",
+      "by": "Veasna Kuonno Neang",
+      "milestone": "Groundbreaking"
+    }
+  ],
+  "services": {
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "distributionCenter": false,
+    "templeClothing": false,
+    "cafeteria": false
+  },
+  "dedicatoryPrayer": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/9d83d7591234e310fff91e15df4051d176a22708/full/800%2C/0/default",
+      "caption": "Phnom Penh Cambodia Temple",
+      "type": "photograph",
+      "full": "https://www.churchofjesuschrist.org/imgs/9d83d7591234e310fff91e15df4051d176a22708/full/1600%2C/0/default",
+      "subject": "cover"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-7340.jpg",
+      "subject": "official",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2019, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-7340-thumb.jpg"
+    },
+    {
+      "caption": "5 September 2025 Courtesy of Eng Bunhuoch",
+      "type": "photograph",
+      "credit": "5 September 2025 | Eng Bunhuoch",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-64052.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-64052-thumb.jpg"
+    },
+    {
+      "caption": "5 September 2025 Courtesy of Eng Bunhuoch",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-63993-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-63993.jpg",
+      "subject": "construction",
+      "credit": "5 September 2025 | Eng Bunhuoch",
+      "type": "photograph"
+    },
+    {
+      "credit": "3 September 2025 | Jhaira Salvador Ramos",
+      "caption": "3 September 2025 Courtesy of Jhaira Salvador Ramos",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-64291-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-64291.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-64292-thumb.jpg",
+      "subject": "construction",
+      "caption": "3 September 2025 Courtesy of Jhaira Salvador Ramos",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-64292.jpg",
+      "credit": "3 September 2025 | Jhaira Salvador Ramos"
+    },
+    {
+      "type": "photograph",
+      "credit": "3 September 2025 | Jhaira Salvador Ramos",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-64293.jpg",
+      "caption": "3 September 2025 Courtesy of Jhaira Salvador Ramos",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-64293-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "caption": "3 September 2025 Courtesy of Jhaira Salvador Ramos",
+      "credit": "3 September 2025 | Jhaira Salvador Ramos",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-64294-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-64294.jpg"
+    },
+    {
+      "caption": "3 September 2025 Courtesy of Jhaira Salvador Ramos",
+      "credit": "3 September 2025 | Jhaira Salvador Ramos",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-64295-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-64295.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": "17 July 2025 Courtesy of Eng Bunhuoch",
+      "credit": "17 July 2025 | Eng Bunhuoch",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-63016-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-63016.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "17 July 2025 Courtesy of Eng Bunhuoch",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-63017.jpg",
+      "credit": "17 July 2025 | Eng Bunhuoch",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-63017-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-63018.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-63018-thumb.jpg",
+      "caption": "17 July 2025 Courtesy of Eng Bunhuoch",
+      "credit": "17 July 2025 | Eng Bunhuoch",
+      "type": "photograph"
+    },
+    {
+      "caption": "17 July 2025 Courtesy of Eng Bunhuoch",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-63019.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-63019-thumb.jpg",
+      "credit": "17 July 2025 | Eng Bunhuoch",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-63020-thumb.jpg",
+      "type": "photograph",
+      "caption": "17 July 2025 Courtesy of Eng Bunhuoch",
+      "credit": "17 July 2025 | Eng Bunhuoch",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-63020.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-63021.jpg",
+      "caption": "17 July 2025 Courtesy of Eng Bunhuoch",
+      "credit": "17 July 2025 | Eng Bunhuoch",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-63021-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-63022-thumb.jpg",
+      "credit": "17 July 2025 | Eng Bunhuoch",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-63022.jpg",
+      "subject": "construction",
+      "caption": "17 July 2025 Courtesy of Eng Bunhuoch"
+    },
+    {
+      "caption": "17 July 2025 Courtesy of Eng Bunhuoch",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-63023-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-63023.jpg",
+      "credit": "17 July 2025 | Eng Bunhuoch",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "credit": "17 June 2025 | The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61325.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61325-thumb.jpg",
+      "caption": "17 June 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61326-thumb.jpg",
+      "type": "photograph",
+      "caption": "17 June 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "credit": "17 June 2025 | The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61326.jpg"
+    },
+    {
+      "caption": "17 June 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "credit": "17 June 2025 | The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61327.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61327-thumb.jpg"
+    },
+    {
+      "credit": "17 June 2025 | The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61328-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61328.jpg",
+      "caption": "17 June 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Cambodia"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61329-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61329.jpg",
+      "credit": "17 June 2025 | The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "caption": "17 June 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Cambodia"
+    },
+    {
+      "caption": "17 June 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61330.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61330-thumb.jpg",
+      "subject": "construction",
+      "credit": "17 June 2025 | The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61331.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61331-thumb.jpg",
+      "credit": "17 June 2025 | The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "caption": "17 June 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Cambodia"
+    },
+    {
+      "subject": "construction",
+      "caption": "17 June 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "type": "photograph",
+      "credit": "17 June 2025 | The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61332-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61332.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "17 June 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61333-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61333.jpg",
+      "credit": "17 June 2025 | The Church of Jesus Christ of Latter-day Saints - Cambodia"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61334-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61334.jpg",
+      "caption": "17 June 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "credit": "17 June 2025 | The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "subject": "construction"
+    },
+    {
+      "credit": "17 June 2025 | The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61335-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61335.jpg",
+      "caption": "17 June 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "type": "photograph"
+    },
+    {
+      "caption": "17 June 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61336-thumb.jpg",
+      "credit": "17 June 2025 | The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61336.jpg"
+    },
+    {
+      "credit": "17 June 2025 | The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61337-thumb.jpg",
+      "caption": "17 June 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61337.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61338.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61338-thumb.jpg",
+      "subject": "construction",
+      "credit": "17 June 2025 | The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "caption": "17 June 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Cambodia"
+    },
+    {
+      "subject": "construction",
+      "caption": "17 June 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61339.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61339-thumb.jpg",
+      "credit": "17 June 2025 | The Church of Jesus Christ of Latter-day Saints - Cambodia"
+    },
+    {
+      "caption": "17 June 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "17 June 2025 | The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61340-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61340.jpg"
+    },
+    {
+      "caption": "17 June 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "type": "photograph",
+      "credit": "17 June 2025 | The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61341-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61341.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "17 June 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61342.jpg",
+      "subject": "construction",
+      "credit": "17 June 2025 | The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61342-thumb.jpg"
+    },
+    {
+      "credit": "12 June 2025 | Mike Furuto",
+      "subject": "construction",
+      "caption": "12 June 2025 Courtesy of Mike Furuto",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61143-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61143.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61144-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61144.jpg",
+      "type": "photograph",
+      "credit": "12 June 2025 | Mike Furuto",
+      "caption": "12 June 2025 Courtesy of Mike Furuto"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61145-thumb.jpg",
+      "subject": "construction",
+      "credit": "12 June 2025 | Mike Furuto",
+      "caption": "12 June 2025 Courtesy of Mike Furuto",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-61145.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "24 May 2025 Courtesy of Sharon Remata Idanan",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-60873.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-60873-thumb.jpg",
+      "subject": "construction",
+      "credit": "24 May 2025 | Sharon Remata Idanan",
+      "type": "photograph"
+    },
+    {
+      "caption": "24 May 2025 Courtesy of Sharon Remata Idanan",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-60874.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-60874-thumb.jpg",
+      "credit": "24 May 2025 | Sharon Remata Idanan",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "credit": "24 May 2025 | Sharon Remata Idanan",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-60875-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-60875.jpg",
+      "subject": "construction",
+      "caption": "24 May 2025 Courtesy of Sharon Remata Idanan"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-60069.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-60069-thumb.jpg",
+      "credit": "25 March 2025 | The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "caption": "25 March 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Cambodia"
+    },
+    {
+      "credit": "25 March 2025 | The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "25 March 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-60070.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-60070-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-60071-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-60071.jpg",
+      "caption": "25 March 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "credit": "25 March 2025 | The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "type": "photograph"
+    },
+    {
+      "credit": "25 March 2025 | The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "subject": "construction",
+      "caption": "25 March 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-60072-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-60072.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-60073.jpg",
+      "caption": "25 March 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "credit": "25 March 2025 | The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-60073-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-60074.jpg",
+      "type": "photograph",
+      "caption": "25 March 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-60074-thumb.jpg",
+      "subject": "construction",
+      "credit": "25 March 2025 | The Church of Jesus Christ of Latter-day Saints - Cambodia"
+    },
+    {
+      "credit": "25 March 2025 | The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-60075-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "25 March 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-60075.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-60076-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-60076.jpg",
+      "credit": "25 March 2025 | The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "caption": "25 March 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Cambodia"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-60077-thumb.jpg",
+      "caption": "25 March 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "credit": "25 March 2025 | The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-60077.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-60078.jpg",
+      "credit": "25 March 2025 | The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "caption": "25 March 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-60078-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-60079-thumb.jpg",
+      "caption": "25 March 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-60079.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "25 March 2025 | The Church of Jesus Christ of Latter-day Saints - Cambodia"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-60080.jpg",
+      "subject": "construction",
+      "caption": "25 March 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Cambodia",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-60080-thumb.jpg",
+      "credit": "25 March 2025 | The Church of Jesus Christ of Latter-day Saints - Cambodia"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-59527.jpg",
+      "caption": "19 March 2025 Courtesy of Eng Bunhuoch",
+      "type": "photograph",
+      "credit": "19 March 2025 | Eng Bunhuoch",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-59527-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-59529-thumb.jpg",
+      "credit": "19 March 2025 | Eng Bunhuoch",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-59529.jpg",
+      "caption": "19 March 2025 Courtesy of Eng Bunhuoch",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "credit": "19 March 2025 | Eng Bunhuoch",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-59530-thumb.jpg",
+      "caption": "19 March 2025 Courtesy of Eng Bunhuoch",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-59530.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-59531.jpg",
+      "caption": "19 March 2025 Courtesy of Eng Bunhuoch",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-59531-thumb.jpg",
+      "credit": "19 March 2025 | Eng Bunhuoch",
+      "subject": "construction"
+    },
+    {
+      "caption": "19 March 2025 Courtesy of Eng Bunhuoch",
+      "subject": "construction",
+      "credit": "19 March 2025 | Eng Bunhuoch",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-59532-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-59532.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-59533-thumb.jpg",
+      "caption": "19 March 2025 Courtesy of Eng Bunhuoch",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-59533.jpg",
+      "subject": "construction",
+      "credit": "19 March 2025 | Eng Bunhuoch"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-59534-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-59534.jpg",
+      "caption": "19 March 2025 Courtesy of Eng Bunhuoch",
+      "type": "photograph",
+      "credit": "19 March 2025 | Eng Bunhuoch"
+    },
+    {
+      "caption": "19 March 2025 Courtesy of Eng Bunhuoch",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-59535-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-59535.jpg",
+      "subject": "construction",
+      "credit": "19 March 2025 | Eng Bunhuoch"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-59536.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-59536-thumb.jpg",
+      "credit": "19 March 2025 | Eng Bunhuoch",
+      "caption": "19 March 2025 Courtesy of Eng Bunhuoch"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-59537.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-59537-thumb.jpg",
+      "credit": "19 March 2025 | Eng Bunhuoch",
+      "caption": "19 March 2025 Courtesy of Eng Bunhuoch"
+    },
+    {
+      "caption": "19 March 2025 Courtesy of Eng Bunhuoch",
+      "credit": "19 March 2025 | Eng Bunhuoch",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-59538-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-59538.jpg"
+    },
+    {
+      "caption": "19 March 2025 Courtesy of Eng Bunhuoch",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-59539-thumb.jpg",
+      "subject": "construction",
+      "credit": "19 March 2025 | Eng Bunhuoch",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-59539.jpg"
+    },
+    {
+      "caption": "19 March 2025 Courtesy of Eng Bunhuoch",
+      "credit": "19 March 2025 | Eng Bunhuoch",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-59540-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-59540.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-59541.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "19 March 2025 Courtesy of Eng Bunhuoch",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-59541-thumb.jpg",
+      "credit": "19 March 2025 | Eng Bunhuoch"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-57770.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-57770-thumb.jpg",
+      "caption": "23 February 2025 Courtesy of Matthew Christensen View from the 16th floor of TK La Cozii looking southwest",
+      "credit": "23 February 2025 | Matthew Christensen",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-57771.jpg",
+      "credit": "23 February 2025 | Matthew Christensen",
+      "type": "photograph",
+      "caption": "23 February 2025 Courtesy of Matthew Christensen View from the 16th floor of TK La Cozii looking southwest",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-57771-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-57772.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-57772-thumb.jpg",
+      "credit": "23 February 2025 | Matthew Christensen",
+      "caption": "23 February 2025 Courtesy of Matthew Christensen View from the 16th floor of TK La Cozii looking southwest"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-57773.jpg",
+      "credit": "23 February 2025 | Matthew Christensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-57773-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "23 February 2025 Courtesy of Matthew Christensen View from the 16th floor of TK La Cozii looking southwest"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-57774-thumb.jpg",
+      "caption": "23 February 2025 Courtesy of Matthew Christensen View from the 16th floor of TK La Cozii looking southwest",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-57774.jpg",
+      "credit": "23 February 2025 | Matthew Christensen",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-57775.jpg",
+      "caption": "23 February 2025 Courtesy of Matthew Christensen View from the 16th floor of TK La Cozii looking southwest",
+      "credit": "23 February 2025 | Matthew Christensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-57775-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-57776-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-57776.jpg",
+      "type": "photograph",
+      "caption": "23 February 2025 Courtesy of Matthew Christensen View from the 16th floor of TK La Cozii looking southwest",
+      "credit": "23 February 2025 | Matthew Christensen"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-57777.jpg",
+      "credit": "23 February 2025 | Matthew Christensen",
+      "caption": "23 February 2025 Courtesy of Matthew Christensen View from the 16th floor of TK La Cozii looking southwest",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-57777-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-57778.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-57778-thumb.jpg",
+      "caption": "23 February 2025 Courtesy of Matthew Christensen View from the 16th floor of TK La Cozii looking southwest",
+      "credit": "23 February 2025 | Matthew Christensen"
+    },
+    {
+      "caption": "23 February 2025 Courtesy of Matthew Christensen View from the 16th floor of TK La Cozii looking southwest",
+      "type": "photograph",
+      "credit": "23 February 2025 | Matthew Christensen",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-57779-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-57779.jpg"
+    },
+    {
+      "caption": "21 February 2025 Courtesy of Matthew Christensen",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-57671.jpg",
+      "type": "photograph",
+      "credit": "21 February 2025 | Matthew Christensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-57671-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "21 February 2025 Courtesy of Matthew Christensen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-57673.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-57673-thumb.jpg",
+      "credit": "21 February 2025 | Matthew Christensen",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-57674.jpg",
+      "caption": "21 February 2025 Courtesy of Matthew Christensen",
+      "subject": "construction",
+      "credit": "21 February 2025 | Matthew Christensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-57674-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-57675.jpg",
+      "subject": "construction",
+      "credit": "21 February 2025 | Matthew Christensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-57675-thumb.jpg",
+      "type": "photograph",
+      "caption": "21 February 2025 Courtesy of Matthew Christensen"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-57676.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-57676-thumb.jpg",
+      "credit": "21 February 2025 | Matthew Christensen",
+      "subject": "construction",
+      "caption": "21 February 2025 Courtesy of Matthew Christensen",
+      "type": "photograph"
+    },
+    {
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "type": "photograph",
+      "caption": null,
+      "subject": "unofficial",
+      "thumb": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/phnom-penh-cambodia-temple/phnom-penh-cambodia-temple-7340-main.jpg"
+    },
+    {
+      "subject": "3d model",
+      "youtubeID": "0RqhTHXklbE",
+      "caption": "3D Model created by Brian Olson",
+      "type": "video"
+    },
+    {
+      "caption": "Groundbreaking highlights video created by The Church of Jesus Christ of Latter-day Saints",
+      "subject": "other",
+      "youtubeID": "KZYaGBu-JPA",
+      "type": "video"
+    },
+    {
+      "subject": "other",
+      "youtubeID": "3WJpHa2hs8c",
+      "type": "video",
+      "caption": "Rendering unveiling video created by The Church of Jesus Christ of Latter-day Saints"
+    }
+  ]
+}

@@ -1,0 +1,820 @@
+{
+  "id": "edmonton-alberta-temple",
+  "name": "Edmonton Alberta Temple",
+  "description": "The Edmonton Alberta Temple is the fifth temple established in Canada and the second in Alberta, following the Cardston Alberta Temple built in 1923. Located in Alberta's capital city, the temple features designs inspired by the province's wild rose and wheat, visible from Whitemud Freeway. Although the Church had a presence in Edmonton since 1920, the first official meeting occurred in 1933, with the first dedicated building following in 1951. The temple was announced on August 11, 1998, and its dedication marked a significant milestone for the local community, fostering unity among Church members across northern Alberta. The temple, constructed with light gray granite from Quebec, includes a single spire topped with an angel Moroni statue.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:10.458858Z",
+  "__createTime": "2025-10-17T01:24:10.458858Z",
+  "info": {
+    "totalfloorarea": "10,700 square feet",
+    "site": "1 acres",
+    "elevation": "2,205 feet",
+    "numberDedicated": 67,
+    "rooms": {
+      "instruction": 2,
+      "sealing": 2,
+      "baptistry": 1
+    }
+  },
+  "location": {
+    "officialLocation": "Edmonton, Alberta, Canada",
+    "country": "Canada",
+    "longitude": -113.570538,
+    "postalCode": "T6H 5G6",
+    "address": "14335 53rd Ave NW",
+    "city": "Edmonton",
+    "latitude": 53.489593,
+    "phone": "(+1) 780-434-7436",
+    "state": "Alberta"
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "August 11, 1998"
+    },
+    {
+      "by": "Yoshihiko Kikuchi",
+      "date": "February 27, 1999",
+      "milestone": "Groundbreaking"
+    },
+    {
+      "date": "December 11, 1999",
+      "milestone": "Dedicated",
+      "by": "Gordon B. Hinckley"
+    },
+    {
+      "milestone": "Open House",
+      "date": "3–7 December 1999"
+    }
+  ],
+  "dedicatoryPrayer": {
+    "text": "Almighty God, God of our Fathers, we call on Thee in humble prayer. We are met in sacred assembly to dedicate this holy temple. It is our offering to Thee, dear Father.\nActing in the authority of the everlasting priesthood which has come from Thee, and in the name of Thine Only Begotten Son, we dedicate to Thee and to Him this the Edmonton Alberta Temple of The Church of Jesus Christ of Latter-day Saints. With holiness unto Thee, it now becomes the house of the Lord.\nWe dedicate the surrounding grounds that beauty may emanate therefrom. We dedicate the building from its footings to the figure of Moroni. We dedicate all of the interior facilities and furnishings, including the Baptistry, the rooms accommodating the initiatory ordinances and the endowment service, the beautiful Celestial Room, the sealing rooms with their sacred altars, and all other facilities of this hallowed house. \"May it stand secure when the storms of winter blow upon it. May it be safeguarded from the destructive hands of vandals and pranksters. May all who look upon it recognize it as a place of holiness deserving of reverence and respect unto Thee.\nFollowing this dedication may only those who are worthy in Thy sight cross the portals of this Thy house. When they enter herein, may they do so knowing that they come as Thy guests, here to feel the presence of Thy Holy Spirit. Enlighten their minds with an understanding of the sacred ordinances in which they will participate.\nSanctify, O Father, these beautiful premises to the accomplishment of Thine eternal purposes concerning Thy children of all the generations of mankind.\nThis temple has been made possible by the tithes of Thy faithful Saints throughout the world. Wilt Thou bless them as keepers of the covenants which they make with Thee. Shower Thy gifts upon them. Prosper them in their various endeavors, and let Thy nurturing hand reach out to them to lead them in ways of peace. Bless the husbands and the wives, the parents and the children that love may abide in the homes of Thy people, and that they may look to Thee as their Father and their God.\nLet Thy providence be felt in this great nation of Canada that it shall continue to be a land where Thy sons and daughters enjoy the precious boon of freedom of assembly and worship. Bless those who govern that they shall look with favor upon Thy people, and may Thy work grow in numbers, in majesty, and in strength in this good land.\nMay \"Thy servants go forth from this house armed with Thy power, and that Thy name may be upon them, and Thy glory be round about them, and Thine angels have charge over them\" (D&amp;C 109:22).\nHoly Father, we pray for Thy work wherever it may be established, that the doors of the nations may be opened and that Thy servants may be welcomed into the homes of the people.\nWe invoke Thy special blessings upon all who shall serve in this house, upon the temple presidency, the matron and her assistants, and all who have to do with the ordinance work, that they shall not weary or tire, but that they may be given strength for the task at hand.\nBless those who come as patrons that the solemnities of Thy work may rest upon and bring peace into their hearts.\nBless Thy work in all the earth. Let Thy Holy Spirit come upon Thy people. Prosper them in their labors. Strengthen them for the work of each day. May their rest at night be sweet and untroubled.\nAll that we have and are we place in Thy hands, dear Father. Accept of our labors. Accept of our love. May the covenants we have made with Thee remain ever bright in our memories, that we may walk the straight and narrow path that leads to Thy divine presence.\nFor all that Thou hast done for us we thank Thee, and seek Thy blessings upon us in the name of our Savior and Redeemer, Thy divine Son, even the Lord Jesus Christ, amen.",
+    "heading": "Dedicated 11–12 December 1999 by Gordon B. Hinckley"
+  },
+  "more": {
+    "flag": "🇨🇦",
+    "nativeName": "Templo de Edmonton, Alberta (English)",
+    "FHECode": "EDMON"
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/edmonton-alberta-temple?lang=eng",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=36558",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/edmonton-alberta-temple/1999-12-11?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/edmonton-alberta-temple/"
+  },
+  "services": {
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "distributionCenter": true,
+    "visitorsCenter": false,
+    "templeClothing": false
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Wednesday, December 24, 2025 - Friday, December 26, 2025",
+      "Wednesday, December 31, 2025 (Limited Operations)"
+    ],
+    "2026": [
+      "Thursday, January 1, 2026",
+      "Monday, February 23, 2026 - Monday, March 9, 2026",
+      "Saturday, April 4, 2026",
+      "Wednesday, July 1, 2026",
+      "Monday, August 10, 2026 - Monday, August 24, 2026",
+      "Saturday, October 3, 2026",
+      "Thursday, December 24, 2026 - Saturday, December 26, 2026",
+      "Thursday, December 31, 2026 (Limited Operations)"
+    ],
+    "2027": [
+      "Friday, January 1, 2027"
+    ]
+  },
+  "presidents": [
+    {
+      "years": "2023–2023",
+      "matron": "Sherry Lynn Peterson",
+      "president": "Ronald Joseph Peterson"
+    },
+    {
+      "matron": "Dixie Marie Cahoon Mendenhall",
+      "president": "Robert Wayne Mendenhall",
+      "years": "2020–2023"
+    },
+    {
+      "matron": "Janet Dianne Taylor Henderson",
+      "years": "2017–2020",
+      "president": "David James Henderson"
+    },
+    {
+      "matron": "Janae Wright Harker",
+      "president": "Darrel Bruce Harker",
+      "years": "2014–2017"
+    },
+    {
+      "matron": "Kathryn Watson Card",
+      "president": "Bryce Dean Card",
+      "years": "2010–2014"
+    },
+    {
+      "years": "2007–2010",
+      "president": "Jack Morris Holt",
+      "matron": "Rita Ackroyd Holt"
+    },
+    {
+      "years": "2004–2007",
+      "matron": "Belva Emily Orr Patterson",
+      "president": "Robert Steven Patterson"
+    },
+    {
+      "matron": "Gertrude Joyce Jacobs Salmon",
+      "years": "1999–2004",
+      "president": "Donald Dahl Salmon"
+    }
+  ],
+  "districts": [
+    {
+      "type": "stake",
+      "name": "Beaumont Alberta Stake"
+    },
+    {
+      "name": "Edmonton Alberta Bonnie Doon Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Edmonton Alberta Gateway Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Edmonton Alberta North Stake"
+    },
+    {
+      "name": "Edmonton Alberta Riverbend Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Edmonton Alberta YSA Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Grande Prairie Alberta Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Red Deer Alberta Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Sherwood Park Alberta Stake"
+    }
+  ],
+  "media": [
+    {
+      "caption": "Edmonton Alberta Temple",
+      "type": "photograph",
+      "subject": "cover",
+      "full": "https://www.churchofjesuschrist.org/imgs/eed1439015e47d43916bc7c9701d9c32e71c67cc/full/1600%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/eed1439015e47d43916bc7c9701d9c32e71c67cc/full/800%2C/0/default"
+    },
+    {
+      "caption": "© 27 June 2025, Mike Petersen.",
+      "credit": "27 June 2025 | Mike Petersen",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-61952.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-61952-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-61949-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-61949.jpg",
+      "credit": "27 June 2025 | Mike Petersen",
+      "caption": "© 27 June 2025, Mike Petersen."
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-61950-thumb.jpg",
+      "subject": "gallery",
+      "credit": "27 June 2025 | Mike Petersen",
+      "caption": "© 27 June 2025, Mike Petersen.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-61950.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-61951-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 27 June 2025, Mike Petersen.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-61951.jpg",
+      "credit": "27 June 2025 | Mike Petersen"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-51155.jpg",
+      "caption": "© 2 August 2024, Linda Purnell.",
+      "credit": "2 August 2024 | Linda Purnell",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-51155-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 15 December 2023, Val Camp. Nativity display",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-43878.jpg",
+      "credit": "15 December 2023 | Val Camp",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-43878-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 1 October 2023, Linda Purnell.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-41447.jpg",
+      "credit": "1 October 2023 | Linda Purnell",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-41447-thumb.jpg"
+    },
+    {
+      "credit": "25 September 2021 | Ron Peterson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-34702-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-34702.jpg",
+      "caption": "© 25 September 2021, Ron Peterson.",
+      "type": "photograph"
+    },
+    {
+      "credit": "4 February 2016 | Tracy Crump",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13134.jpg",
+      "type": "photograph",
+      "caption": "© 4 February 2016, Tracy Crump.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13134-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13135-thumb.jpg",
+      "caption": "© 4 February 2016, Tracy Crump.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13135.jpg",
+      "credit": "4 February 2016 | Tracy Crump",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13136.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13136-thumb.jpg",
+      "caption": "© 4 February 2016, Tracy Crump.",
+      "credit": "4 February 2016 | Tracy Crump",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 4 February 2016, Tracy Crump.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13137-thumb.jpg",
+      "credit": "4 February 2016 | Tracy Crump",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13137.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13138.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13138-thumb.jpg",
+      "caption": "© 4 February 2016, Tracy Crump.",
+      "subject": "gallery",
+      "credit": "4 February 2016 | Tracy Crump",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2016, Sara-Jayne Johnson.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13133-thumb.jpg",
+      "credit": "2016 | Sara-Jayne Johnson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13133.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 5 July 2015, Linda Purnell.",
+      "type": "photograph",
+      "credit": "5 July 2015 | Linda Purnell",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-4777-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-4777.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13131.jpg",
+      "type": "photograph",
+      "credit": "18 June 2015 | Rocky Pilisko",
+      "subject": "gallery",
+      "caption": "© 18 June 2015, Rocky Pilisko.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13131-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13132-thumb.jpg",
+      "credit": "18 June 2015 | Rocky Pilisko",
+      "caption": "© 18 June 2015, Rocky Pilisko.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13132.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13124-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 2014, Jessica Schepens.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13124.jpg",
+      "type": "photograph",
+      "credit": "2014 | Jessica Schepens"
+    },
+    {
+      "caption": "© 2014, Jessica Schepens.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13125.jpg",
+      "subject": "gallery",
+      "credit": "2014 | Jessica Schepens",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13125-thumb.jpg"
+    },
+    {
+      "caption": "© 2014, Jessica Schepens.",
+      "credit": "2014 | Jessica Schepens",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13126-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13126.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13127-thumb.jpg",
+      "caption": "© 2014, Jessica Schepens.",
+      "credit": "2014 | Jessica Schepens",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13127.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2014, Jessica Schepens.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13128.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13128-thumb.jpg",
+      "subject": "gallery",
+      "credit": "2014 | Jessica Schepens"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13129.jpg",
+      "credit": "2014 | Jessica Schepens",
+      "caption": "© 2014, Jessica Schepens.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13129-thumb.jpg"
+    },
+    {
+      "credit": "2014 | Jessica Schepens",
+      "caption": "© 2014, Jessica Schepens.",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13130.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13130-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13111.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13111-thumb.jpg",
+      "credit": "15 September 2010 | Aaron Nuffer",
+      "caption": "© 15 September 2010, Aaron Nuffer.",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13112.jpg",
+      "credit": "15 September 2010 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13112-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 15 September 2010, Aaron Nuffer."
+    },
+    {
+      "credit": "15 September 2010 | Aaron Nuffer",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13113.jpg",
+      "caption": "© 15 September 2010, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13113-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13114.jpg",
+      "credit": "15 September 2010 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13114-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 15 September 2010, Aaron Nuffer."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13115-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 15 September 2010, Aaron Nuffer.",
+      "type": "photograph",
+      "credit": "15 September 2010 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13115.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13116.jpg",
+      "credit": "15 September 2010 | Aaron Nuffer",
+      "caption": "© 15 September 2010, Aaron Nuffer.",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13116-thumb.jpg"
+    },
+    {
+      "credit": "15 September 2010 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13117-thumb.jpg",
+      "caption": "© 15 September 2010, Aaron Nuffer.",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13117.jpg"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 15 September 2010, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13118-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13118.jpg",
+      "type": "photograph",
+      "credit": "15 September 2010 | Aaron Nuffer"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13119.jpg",
+      "type": "photograph",
+      "caption": "© 15 September 2010, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13119-thumb.jpg",
+      "subject": "gallery",
+      "credit": "15 September 2010 | Aaron Nuffer"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 15 September 2010, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13120-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13120.jpg",
+      "subject": "gallery",
+      "credit": "15 September 2010 | Aaron Nuffer"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13121.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "15 September 2010 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13121-thumb.jpg",
+      "caption": "© 15 September 2010, Aaron Nuffer."
+    },
+    {
+      "caption": "© 15 September 2010, Aaron Nuffer.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13122-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13122.jpg",
+      "type": "photograph",
+      "credit": "15 September 2010 | Aaron Nuffer"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "15 September 2010 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13123.jpg",
+      "caption": "© 15 September 2010, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13123-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13613-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13613.jpg",
+      "caption": "© 5 September 2007, Anita Satterfield.",
+      "credit": "5 September 2007 | Anita Satterfield",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13614-thumb.jpg",
+      "credit": "5 September 2007 | Anita Satterfield",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 5 September 2007, Anita Satterfield.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13614.jpg"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 5 September 2007, Anita Satterfield.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13615.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13615-thumb.jpg",
+      "credit": "5 September 2007 | Anita Satterfield"
+    },
+    {
+      "caption": "© 5 September 2007, Anita Satterfield.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13616-thumb.jpg",
+      "type": "photograph",
+      "credit": "5 September 2007 | Anita Satterfield",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13616.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13149-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13149.jpg",
+      "caption": "© 5 September 2007, Rick Satterfield.",
+      "credit": "5 September 2007 | Rick Satterfield"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "5 September 2007 | Rick Satterfield",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13150.jpg",
+      "caption": "© 5 September 2007, Rick Satterfield.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13150-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13151.jpg",
+      "caption": "© 5 September 2007, Rick Satterfield.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13151-thumb.jpg",
+      "credit": "5 September 2007 | Rick Satterfield"
+    },
+    {
+      "credit": "5 September 2007 | Rick Satterfield",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13156.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13156-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 5 September 2007, Rick Satterfield."
+    },
+    {
+      "credit": "5 September 2007 | Rick Satterfield",
+      "caption": "© 5 September 2007, Rick Satterfield.",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13157.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13157-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "5 September 2007 | Rick Satterfield",
+      "caption": "© 5 September 2007, Rick Satterfield.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13158.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13158-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13159-thumb.jpg",
+      "credit": "5 September 2007 | Rick Satterfield",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13159.jpg",
+      "caption": "© 5 September 2007, Rick Satterfield."
+    },
+    {
+      "caption": "© 5 September 2007, Rick Satterfield.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13160.jpg",
+      "credit": "5 September 2007 | Rick Satterfield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13160-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "credit": "5 September 2007 | Rick Satterfield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13161-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13161.jpg",
+      "type": "photograph",
+      "caption": "© 5 September 2007, Rick Satterfield."
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13162.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13162-thumb.jpg",
+      "credit": "5 September 2007 | Rick Satterfield",
+      "type": "photograph",
+      "caption": "© 5 September 2007, Rick Satterfield."
+    },
+    {
+      "caption": "© 5 September 2007, Rick Satterfield.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13163-thumb.jpg",
+      "subject": "gallery",
+      "credit": "5 September 2007 | Rick Satterfield",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13163.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13617-thumb.jpg",
+      "caption": "© 4 September 2007, Anita Satterfield.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13617.jpg",
+      "credit": "4 September 2007 | Anita Satterfield"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 4 September 2007, Anita Satterfield.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13618.jpg",
+      "credit": "4 September 2007 | Anita Satterfield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13618-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "4 September 2007 | Anita Satterfield",
+      "type": "photograph",
+      "caption": "© 4 September 2007, Anita Satterfield.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13619-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13619.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13620.jpg",
+      "subject": "gallery",
+      "caption": "© 4 September 2007, Anita Satterfield.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13620-thumb.jpg",
+      "credit": "4 September 2007 | Anita Satterfield",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13621.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13621-thumb.jpg",
+      "credit": "4 September 2007 | Anita Satterfield",
+      "caption": "© 4 September 2007, Anita Satterfield."
+    },
+    {
+      "subject": "gallery",
+      "credit": "4 September 2007 | Anita Satterfield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13622-thumb.jpg",
+      "caption": "© 4 September 2007, Anita Satterfield.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13622.jpg"
+    },
+    {
+      "credit": "4 September 2007 | Anita Satterfield",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13623.jpg",
+      "subject": "gallery",
+      "caption": "© 4 September 2007, Anita Satterfield.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13623-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13624-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13624.jpg",
+      "credit": "4 September 2007 | Anita Satterfield",
+      "subject": "gallery",
+      "caption": "© 4 September 2007, Anita Satterfield."
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "4 September 2007 | Anita Satterfield",
+      "caption": "© 4 September 2007, Anita Satterfield.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13625.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13625-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13147.jpg",
+      "caption": "© 4 September 2007, Rick Satterfield.",
+      "credit": "4 September 2007 | Rick Satterfield",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13147-thumb.jpg"
+    },
+    {
+      "credit": "4 September 2007 | Rick Satterfield",
+      "caption": "© 4 September 2007, Rick Satterfield.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13152-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13152.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13153-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 4 September 2007, Rick Satterfield.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13153.jpg",
+      "credit": "4 September 2007 | Rick Satterfield"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13154.jpg",
+      "credit": "4 September 2007 | Rick Satterfield",
+      "caption": "© 4 September 2007, Rick Satterfield.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13154-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13155-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13155.jpg",
+      "credit": "4 September 2007 | Rick Satterfield",
+      "caption": "© 4 September 2007, Rick Satterfield.",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "credit": "2005 | Roger B. Fitzpatrick",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13144-thumb.jpg",
+      "caption": "© 2005, Roger B. Fitzpatrick.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13144.jpg",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13145-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2005, Roger B. Fitzpatrick.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13145.jpg",
+      "credit": "2005 | Roger B. Fitzpatrick"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13146.jpg",
+      "type": "photograph",
+      "caption": "© 2005, Roger B. Fitzpatrick.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13146-thumb.jpg",
+      "credit": "2005 | Roger B. Fitzpatrick",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 2000, Judy White.",
+      "credit": "2000 | Judy White",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13139-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13139.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "2000 | Judy White",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13140.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13140-thumb.jpg",
+      "caption": "© 2000, Judy White."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13141-thumb.jpg",
+      "credit": "2000 | Judy White",
+      "caption": "© 2000, Judy White.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13141.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13142-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 2000, Judy White.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13142.jpg",
+      "type": "photograph",
+      "credit": "2000 | Judy White"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13143-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 2000, Judy White.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-13143.jpg",
+      "credit": "2000 | Judy White",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-22583-thumb.jpg",
+      "caption": "4 October 2021 Courtesy of Robert Mendenhall and Paul Jensen",
+      "credit": "4 October 2021 | Robert Mendenhall and Paul Jensen",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-22583.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-22584.jpg",
+      "credit": "4 October 2021 | Robert Mendenhall and Paul Jensen",
+      "caption": "4 October 2021 Courtesy of Robert Mendenhall and Paul Jensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-22584-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-22585-thumb.jpg",
+      "caption": "4 October 2021 Courtesy of Robert Mendenhall and Paul Jensen",
+      "credit": "4 October 2021 | Robert Mendenhall and Paul Jensen",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-22585.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "4 October 2021 | Robert Mendenhall and Paul Jensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-22586-thumb.jpg",
+      "caption": "4 October 2021 Courtesy of Robert Mendenhall and Paul Jensen",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-22586.jpg"
+    },
+    {
+      "subject": "unofficial",
+      "credit": "© Linda Purnell. All rights reserved.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/edmonton-alberta-temple/edmonton-alberta-temple-51155-main.jpg",
+      "caption": null,
+      "thumb": null,
+      "type": "photograph"
+    },
+    {
+      "type": "video",
+      "youtubeID": "ODzOAcgfvKA",
+      "subject": "3d model",
+      "caption": "3D Model created by Brian Olson"
+    }
+  ]
+}

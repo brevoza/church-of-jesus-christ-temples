@@ -1,0 +1,586 @@
+{
+  "id": "caracas-venezuela-temple",
+  "name": "Caracas Venezuela Temple",
+  "description": "The Caracas Venezuela Temple is the first temple established in Venezuela. Announced on May 23, 1998, it was designed as part of a new generation of smaller temples initiated by President Gordon B. Hinckley. This temple serves approximately 85,000 members across sixteen stakes and eleven districts, significantly reducing the distance to a temple from the previous closest one, the Lima Peru Temple, which is about 2,000 miles away. The groundbreaking ceremony was led by Elder Francisco J. Viñas, who emphasized the importance of personal preparation and the responsibility of members to maintain the temple. The Caracas Venezuela Temple, featuring a granite exterior and a single spire topped with an angel Moroni statue, is the 96th temple dedicated by the Church.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:05.147804Z",
+  "__createTime": "2025-10-17T01:24:05.147804Z",
+  "info": {
+    "site": "0.5 acres",
+    "rooms": {
+      "instruction": 2,
+      "sealing": 2,
+      "baptistry": 1
+    },
+    "numberDedicated": 96,
+    "elevation": "2,865 feet",
+    "totalfloorarea": "15,332 square feet"
+  },
+  "location": {
+    "postalCode": null,
+    "country": "Venezuela",
+    "officialLocation": "Caracas, Dependencias Federales, Venezuela",
+    "address": "Urb Caurimare Avenida. C con Calle C-1",
+    "state": "Dependencias Federales",
+    "phone": "(+58) 212-985-3051",
+    "city": "Caracas 1062-A",
+    "latitude": 10.470849,
+    "longitude": -66.837293
+  },
+  "closures": {
+    "2025": [
+      "Monday, October 6, 2025 - Monday, October 20, 2025"
+    ]
+  },
+  "links": {
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=68",
+    "official": "https://www.churchofjesuschrist.org/temples/details/caracas-venezuela-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/caracas-venezuela-temple/",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/caracas-venezuela-temple/2000-08-20?lang=eng"
+  },
+  "dedicatoryPrayer": {
+    "text": "Almighty Father, Thou great Elohim, we bow our heads before Thee in solemn prayer on this day of dedication. We are met to present unto Thee and to Thy Beloved Son this beautiful temple which has been erected as the House of the Lord. We are grateful for its presence. We thank Thee that we have been found worthy to have this sacred edifice in our midst.\nOur hearts are filled with gratitude for the restored gospel of Jesus Christ with all of the blessings that flow therefrom. We thank Thee for the fulness of the everlasting priesthood, by which authority we act this day.\nIn the name of the Lord Jesus Christ, and in the authority of this priesthood we dedicate unto Thee, our Father and our God, and to our Savior, Thy Beloved Son, this the Caracas Venezuela Temple of The Church of Jesus Christ of Latter-day Saints. We consecrate it for thy divine purposes and pray that Thou wilt accept it and let Thy favor rest upon it.\nWe dedicate the grounds which surround it, the footings and the foundation, the walls and windows, the figure of Moroni which crowns the steeple, the beautiful Baptistry, the endowment rooms, the sacred celestial room, the sealing rooms with their altars, and every other facility in this Thy house.\nWe pray that it may ever be sacred to all who look upon it and to all who serve within its walls. May it be reverenced as Thy divine abode. May it be sanctified as Thy dwelling place. May it be used in furthering Thy divine, eternal work in behalf of the living and the dead.\nMay the ordinances which are administered here be held sacred by all who receive them. Increase the understanding of and appreciation for these great and sacred activities which are eternal in all of their consequences.\nMay all who serve in the Baptistry, whether they be workers or patrons, do so with reverence and respect for those who have gone before. May they recognize Thy divine providence in providing for those beyond the veil of death, even those who were denied while they lived, the blessings of baptism and confirmation administered under proper authority.\nMay all who participate in the endowment service have added to their understanding concerning this most significant gift from Thee. May the covenants which they make be binding upon them as promises made unto Thee. May all who kneel at the altars of this Thy house and receive the sealing ordinances of the gospel recognize the everlasting consequences of that which they do. May they ever after live worthy of the great blessings which will flow therefrom.\nDear Father, please endow with power from on high those who come to this house before going out into the world to preach Thine everlasting gospel. May the endowment which they receive bring them power and understanding, and the companionship of Thy Holy Spirit as they go across the earth to teach that which Thou has restored in this the dispensation of the fulness of times.\nBless all who serve in this Thy house. May the president and his counselors, the matron and her assistants, be granted strength and vitality to carry forward and direct the great work to be performed here. May the workers and all who contribute in any way to the solemnity and spirit of Thy house be blessed in their ministry. Touch the hearts of all who come as patrons that they may recognize that they stand in holy places as they serve in Thine abode.\nWe pray for this great nation of Venezuela. May it hold its place among the sovereign nations of the earth. May its people be blessed and prospered. May they enjoy freedom to worship Thee without molestation of any kind. Bless the leaders of the nation with wisdom and understanding, and a great desire to serve the needs of the people.\nWe pray for Thy work wherever it may be established. May it grow and strengthen. May its numbers be increased, and its influence be felt throughout the world. Wilt Thou bring it forth \"out of the wilderness of darkness,\" that it may \"shine forth fair as the moon, clear as the sun, and terrible as an army with banners\" (D&amp;C 109:73).\nSmile with favor upon us we humbly ask Thee. Wilt Thou watch over us and lead us gently and with love as a shepherd leads his sheep we humbly pray as Thy thankful children, in the name of our Redeemer, even the Lord Jesus Christ, amen.",
+    "heading": "Dedicated 20 August 2000 by Gordon B. Hinckley"
+  },
+  "timeline": [
+    {
+      "date": "September 30, 1995",
+      "milestone": "Announced"
+    },
+    {
+      "by": "Francisco J. Viñas",
+      "date": "January 10, 1999",
+      "milestone": "Groundbreaking"
+    },
+    {
+      "by": "Gordon B. Hinckley",
+      "milestone": "Dedicated",
+      "date": "August 20, 2000"
+    },
+    {
+      "milestone": "Open House",
+      "date": "5–12 August 2000"
+    }
+  ],
+  "services": {
+    "templeClothing": false,
+    "arrivalCenter": true,
+    "distributionCenter": true,
+    "templeHousing": false,
+    "visitorsCenter": false
+  },
+  "more": {
+    "FHECode": "CARAC",
+    "nativeName": "Templo de Caracas, Venezuela (Spanish)",
+    "flag": null
+  },
+  "presidents": [
+    {
+      "president": "Abrahan Eulogio Quero Pernalete",
+      "matron": "Alirica Alfonsa Oroño Villasmil de Quero",
+      "years": "2023–2023"
+    },
+    {
+      "president": "Luis Eugenio Verguez Rodríguez",
+      "years": "2020–2023",
+      "matron": "Norys Violeta Silva Flores de Verguez"
+    },
+    {
+      "president": "José Ignacio Rivero Sequera",
+      "years": "2017–2020",
+      "matron": "Alida Coromoto Moreno de Rivero"
+    },
+    {
+      "matron": "María Coromoto León Rincón de Pineda",
+      "years": "2014–2017",
+      "president": "Álvaro José Pineda Reyes"
+    },
+    {
+      "matron": "Juana Bautista Pimentel González de Petit",
+      "president": "Luis Manuel Petit",
+      "years": "2010–2014"
+    },
+    {
+      "president": "Teodoro Hoffmann Ilica",
+      "matron": "Estela Margarita Aumaitre de Hoffmann",
+      "years": "2007–2010"
+    },
+    {
+      "years": "2004–2007",
+      "matron": "Diane Tuttle Hoopes",
+      "president": "David Craig Hoopes"
+    },
+    {
+      "president": "Ralph Raymond Barnes",
+      "matron": "Chloris Bowman Barnes",
+      "years": "2002–2004"
+    },
+    {
+      "years": "2000–2002",
+      "matron": "Carol Elizabeth Clark Call",
+      "president": "Mac Rey Call"
+    }
+  ],
+  "districts": [
+    {
+      "type": "stake",
+      "name": "Barcelona Venezuela Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Barinas Venezuela Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Barquisimeto Venezuela Obelisco Stake"
+    },
+    {
+      "name": "Barquisimeto Venezuela Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Cabimas Venezuela Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Cagua Venezuela Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Caracas Venezuela Los Teques Stake"
+    },
+    {
+      "name": "Caracas Venezuela Palo Verde Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Caracas Venezuela Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Caracas Venezuela Urdaneta Stake",
+      "type": "stake"
+    },
+    {
+      "type": "district",
+      "name": "Carúpano Venezuela District"
+    },
+    {
+      "type": "stake",
+      "name": "Ciudad Bolívar Venezuela Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Ciudad Ojeda Venezuela Stake"
+    },
+    {
+      "name": "Coro Venezuela Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Cumaná Venezuela Stake",
+      "type": "stake"
+    },
+    {
+      "name": "El Rosario Venezuela District",
+      "type": "district"
+    },
+    {
+      "name": "El Tigre Venezuela Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Guacára Venezuela Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Guarenas Venezuela Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Guayana Venezuela Stake",
+      "type": "stake"
+    },
+    {
+      "name": "La Fría Venezuela District",
+      "type": "district"
+    },
+    {
+      "name": "La Pascua Venezuela District",
+      "type": "district"
+    },
+    {
+      "name": "Maracaibo Venezuela Centro Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Maracaibo Venezuela South Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Maracaibo Venezuela Stake"
+    },
+    {
+      "name": "Maracaibo Venezuela West Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Maracay Venezuela Stake"
+    },
+    {
+      "name": "Maturín Venezuela Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Mérida Venezuela Stake"
+    },
+    {
+      "name": "Ocumare del Tuy Venezuela Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Porlamar Venezuela District",
+      "type": "district"
+    },
+    {
+      "type": "stake",
+      "name": "Puerto La Cruz Venezuela Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Punto Fijo Venezuela Stake"
+    },
+    {
+      "name": "San Cristóbal Venezuela Pirineos Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "San Félix Venezuela Stake"
+    },
+    {
+      "name": "San Francisco Venezuela Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Valencia Venezuela Candelaria Stake"
+    },
+    {
+      "name": "Valencia Venezuela Los Sauces Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Valera Venezuela District",
+      "type": "district"
+    }
+  ],
+  "media": [
+    {
+      "type": "photograph",
+      "subject": "cover",
+      "full": "https://churchofjesuschrist.org/imgs/5358fcd9eafe59917f2deaccb97c6b6308640b7a/full/1600%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://churchofjesuschrist.org/imgs/5358fcd9eafe59917f2deaccb97c6b6308640b7a/full/800%2C/0/default",
+      "caption": "Caracas Venezuela Temple"
+    },
+    {
+      "credit": "2000 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-6078.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-6078-thumb.jpg",
+      "caption": "© 2000, Intellectual Reserve, Inc. Sealing Room",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "2000 | Intellectual Reserve, Inc.",
+      "caption": "© 2000, Intellectual Reserve, Inc. Celestial Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-6080.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-6080-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-6081-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2000, Intellectual Reserve, Inc. Instruction Room",
+      "credit": "2000 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-6081.jpg",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-6082.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-6082-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2000, Intellectual Reserve, Inc. Baptistry",
+      "credit": "2000 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 6 December 2024, Jonathan J. Carrillo.",
+      "credit": "6 December 2024 | Jonathan J. Carrillo",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55701.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55701-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "6 December 2024 | Jonathan J. Carrillo",
+      "caption": "© 6 December 2024, Jonathan J. Carrillo.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55702.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55702-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55703-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55703.jpg",
+      "credit": "6 December 2024 | Jonathan J. Carrillo",
+      "caption": "© 6 December 2024, Jonathan J. Carrillo.",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "credit": "6 December 2024 | Jonathan J. Carrillo",
+      "caption": "© 6 December 2024, Jonathan J. Carrillo.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55704-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55704.jpg",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 6 December 2024, Jonathan J. Carrillo.",
+      "credit": "6 December 2024 | Jonathan J. Carrillo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55705.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55705-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "credit": "6 December 2024 | Jonathan J. Carrillo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55706.jpg",
+      "caption": "© 6 December 2024, Jonathan J. Carrillo.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55706-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55707-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55707.jpg",
+      "caption": "© 6 December 2024, Jonathan J. Carrillo.",
+      "credit": "6 December 2024 | Jonathan J. Carrillo"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55708.jpg",
+      "credit": "6 December 2024 | Jonathan J. Carrillo",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55708-thumb.jpg",
+      "caption": "© 6 December 2024, Jonathan J. Carrillo."
+    },
+    {
+      "credit": "6 December 2024 | Jonathan J. Carrillo",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55709-thumb.jpg",
+      "caption": "© 6 December 2024, Jonathan J. Carrillo.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55709.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55710.jpg",
+      "credit": "6 December 2024 | Jonathan J. Carrillo",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55710-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 6 December 2024, Jonathan J. Carrillo.",
+      "subject": "gallery"
+    },
+    {
+      "credit": "6 December 2024 | Jonathan J. Carrillo",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55711-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 6 December 2024, Jonathan J. Carrillo.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55711.jpg"
+    },
+    {
+      "caption": "© 6 December 2024, Jonathan J. Carrillo.",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55712-thumb.jpg",
+      "credit": "6 December 2024 | Jonathan J. Carrillo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55712.jpg"
+    },
+    {
+      "credit": "6 December 2024 | Jonathan J. Carrillo",
+      "type": "photograph",
+      "caption": "© 6 December 2024, Jonathan J. Carrillo.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55713.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55713-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55714-thumb.jpg",
+      "type": "photograph",
+      "credit": "6 December 2024 | Jonathan J. Carrillo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55714.jpg",
+      "caption": "© 6 December 2024, Jonathan J. Carrillo."
+    },
+    {
+      "type": "photograph",
+      "caption": "© 6 December 2024, Jonathan J. Carrillo.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55715-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55715.jpg",
+      "credit": "6 December 2024 | Jonathan J. Carrillo",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 6 December 2024, Jonathan J. Carrillo.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55716.jpg",
+      "credit": "6 December 2024 | Jonathan J. Carrillo",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55716-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 6 December 2024, Jonathan J. Carrillo.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55717-thumb.jpg",
+      "credit": "6 December 2024 | Jonathan J. Carrillo",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55717.jpg"
+    },
+    {
+      "caption": "© 6 December 2024, Jonathan J. Carrillo.",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55718.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55718-thumb.jpg",
+      "credit": "6 December 2024 | Jonathan J. Carrillo"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 6 December 2024, Jonathan J. Carrillo.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55719-thumb.jpg",
+      "subject": "gallery",
+      "credit": "6 December 2024 | Jonathan J. Carrillo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55719.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55720.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55720-thumb.jpg",
+      "credit": "6 December 2024 | Jonathan J. Carrillo",
+      "caption": "© 6 December 2024, Jonathan J. Carrillo.",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55721-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55721.jpg",
+      "caption": "© 6 December 2024, Jonathan J. Carrillo.",
+      "credit": "6 December 2024 | Jonathan J. Carrillo"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55722.jpg",
+      "caption": "© 6 December 2024, Jonathan J. Carrillo.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55722-thumb.jpg",
+      "credit": "6 December 2024 | Jonathan J. Carrillo",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "credit": "6 December 2024 | Jonathan J. Carrillo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55723.jpg",
+      "caption": "© 6 December 2024, Jonathan J. Carrillo.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-55723-thumb.jpg"
+    },
+    {
+      "caption": "© 28 December 2023, Cesar Bonito.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-60380.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-60380-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "28 December 2023 | Cesar Bonito"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-60379-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-60379.jpg",
+      "credit": "17 November 2023 | Cesar Bonito",
+      "caption": "© 17 November 2023, Cesar Bonito.",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-6077-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-6077.jpg",
+      "subject": "gallery",
+      "credit": "2019 | Honorio A. Rodriguez M.",
+      "caption": "© 2019, Honorio A. Rodriguez M."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-6083-thumb.jpg",
+      "caption": "© 2019, Honorio A. Rodriguez M.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-6083.jpg",
+      "subject": "gallery",
+      "credit": "2019 | Honorio A. Rodriguez M."
+    },
+    {
+      "caption": "© 2019, Honorio A. Rodriguez M.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-6084.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-6084-thumb.jpg",
+      "subject": "gallery",
+      "credit": "2019 | Honorio A. Rodriguez M.",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2019, Honorio A. Rodriguez M.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-6085-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-6085.jpg",
+      "credit": "2019 | Honorio A. Rodriguez M."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-6086-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2019, Honorio A. Rodriguez M.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-6086.jpg",
+      "subject": "gallery",
+      "credit": "2019 | Honorio A. Rodriguez M."
+    },
+    {
+      "caption": "© 25 September 2009, Honorio A. Rodriguez M.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-6079-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caracas-venezuela-temple/caracas-venezuela-temple-6079.jpg",
+      "type": "photograph",
+      "credit": "25 September 2009 | Honorio A. Rodriguez M."
+    },
+    {
+      "type": "photograph",
+      "subject": "unofficial",
+      "credit": "© 2007, Stevens Contreras. All rights reserved.",
+      "caption": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/_temp/096-Caracas-Venezuela-Temple.jpg",
+      "thumb": null
+    },
+    {
+      "caption": "3D Model created by Brian Olson",
+      "subject": "3d model",
+      "youtubeID": "YX3L4E8DGvs",
+      "type": "video"
+    }
+  ]
+}

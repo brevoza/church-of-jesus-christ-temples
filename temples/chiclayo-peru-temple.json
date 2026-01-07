@@ -1,0 +1,65 @@
+{
+  "id": "chiclayo-peru-temple",
+  "name": "Chiclayo Peru Temple",
+  "description": "The Chiclayo Peru Temple is in the planning phase, with no groundbreaking date or site location announced yet. President Russell M. Nelson revealed the intention to build this temple during the October 2022 General Conference. It will be the sixth temple in Peru, a country with approximately 625,000 Latter-day Saints across 780 congregations. Chiclayo is situated in northern Peru, a short distance from the Pacific coast. Other temples either in operation or under construction include the Arequipa Peru Temple, Cusco Peru Temple, Lima Peru Temple, Trujillo Peru Temple, and Lima Peru Los Olivos Temple.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:06.132446Z",
+  "__createTime": "2025-10-17T01:24:06.132446Z",
+  "location": {
+    "city": "Chiclayo",
+    "address": null,
+    "officialLocation": "Peru",
+    "country": "Peru",
+    "phone": null,
+    "state": null,
+    "postalCode": null,
+    "longitude": null,
+    "latitude": null
+  },
+  "dedicatoryPrayer": {},
+  "more": {
+    "flag": "🇵🇪",
+    "FHECode": "CHICL",
+    "nativeName": "Templo de Chiclayo (Spanish)"
+  },
+  "closures": {},
+  "services": {
+    "distributionCenter": false,
+    "cafeteria": false,
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "templeClothing": false
+  },
+  "links": {
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/chiclayo-peru-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/chiclayo-peru-temple/",
+    "dedicatoryPrayer": null
+  },
+  "timeline": [
+    {
+      "date": "October 2, 2022",
+      "milestone": "Announced"
+    }
+  ],
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/chiclayo-peru-temple/chiclayo-peru-temple-30923.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/chiclayo-peru-temple/chiclayo-peru-temple-30923.jpg",
+      "credit": "churchofjesuschrist.org",
+      "subject": "cover",
+      "type": "photograph",
+      "caption": "Chiclayo Peru Temple"
+    },
+    {
+      "credit": "February 2022 | Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/chiclayo-peru-temple/chiclayo-peru-temple-30923-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/chiclayo-peru-temple/chiclayo-peru-temple-30923.jpg",
+      "caption": "February 2022 Courtesy of Google",
+      "subject": "construction"
+    }
+  ]
+}

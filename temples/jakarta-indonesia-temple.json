@@ -1,0 +1,70 @@
+{
+  "id": "jakarta-indonesia-temple",
+  "name": "Jakarta Indonesia Temple",
+  "description": "The Jakarta Indonesia Temple is currently in the planning phase, with no groundbreaking date announced yet. The temple will be situated on a 1.33-acre site at Synthesis Square, Jalan Gatot Subroto, No. 177a in the Tebet District of South Jakarta. It is designed to be a four-story structure covering approximately 40,350 square feet. President Russell M. Nelson announced the construction plans during the April 2023 General Conference, marking it as the first temple in Indonesia. As of the announcement, there were over 7,500 Latter-day Saints in nearly 25 congregations across the country.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:15.643819Z",
+  "__createTime": "2025-10-17T01:24:15.643819Z",
+  "info": {
+    "totalfloorarea": "40,350 square feet",
+    "site": "1.33 acres",
+    "elevation": "68 feet"
+  },
+  "location": {
+    "country": "Indonesia",
+    "longitude": 106.83779,
+    "address": "Synthesis Square Jalan Gatot Subroto No. 177A Tebet District South Jakarta City",
+    "postalCode": null,
+    "latitude": -6.24105589,
+    "officialLocation": "Indonesia",
+    "state": null,
+    "city": "Jakarta",
+    "phone": null
+  },
+  "timeline": [
+    {
+      "date": "April 2, 2023",
+      "milestone": "Announced"
+    }
+  ],
+  "dedicatoryPrayer": {},
+  "services": {
+    "arrivalCenter": false,
+    "cafeteria": false,
+    "templeHousing": false,
+    "templeClothing": false,
+    "distributionCenter": false
+  },
+  "more": {
+    "flag": "🇮🇩",
+    "FHECode": "JAKAR",
+    "nativeName": "Templo de Yakarta (Indonesian)"
+  },
+  "closures": {},
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/jakarta-indonesia-temple/",
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/jakarta-indonesia-temple?lang=eng",
+    "appointment": null
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "subject": "cover",
+      "caption": "Jakarta Indonesia Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jakarta-indonesia-temple/jakarta-indonesia-temple-64529.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jakarta-indonesia-temple/jakarta-indonesia-temple-64529.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jakarta-indonesia-temple/jakarta-indonesia-temple-64529-thumb.jpg",
+      "caption": "April 2025 Courtesy of Google Temple site",
+      "credit": "April 2025 | Google",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jakarta-indonesia-temple/jakarta-indonesia-temple-64529.jpg"
+    }
+  ]
+}

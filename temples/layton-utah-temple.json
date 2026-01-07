@@ -1,0 +1,1712 @@
+{
+  "id": "layton-utah-temple",
+  "name": "Layton Utah Temple",
+  "description": "The Layton Utah Temple is the twenty-second temple constructed in Utah and the second in Davis County, following the Bountiful Utah Temple. The groundbreaking took place on May 23, 2020, a week earlier than planned, due to COVID-19 restrictions. President Russell M. Nelson announced the temple's construction during the 188th Annual General Conference. The temple was dedicated on June 16, 2024, by Elder David A. Bednar, with a public open house held from April 19 to June 1, 2024. The design incorporates elements from the area's agricultural heritage and Art Nouveau style, featuring motifs of fruit trees and flowers throughout its architecture and landscaping.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:17.666597Z",
+  "__createTime": "2025-10-17T01:24:17.666597Z",
+  "info": {
+    "rooms": {
+      "baptistry": 1,
+      "instruction": 4,
+      "sealing": 6
+    },
+    "height": "215 feet",
+    "totalfloorarea": "93,539 square feet",
+    "site": "11.8 acres",
+    "elevation": "4,468 feet",
+    "numberDedicated": 195
+  },
+  "location": {
+    "phone": "(+1) 385-306-5910",
+    "longitude": -111.938379,
+    "address": "1400 Oak Hills Dr",
+    "latitude": 41.061699,
+    "officialLocation": "Layton, Utah, United States",
+    "city": "Layton",
+    "postalCode": "84040",
+    "country": "United States",
+    "state": "Utah"
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Monday, October 6, 2025 - Monday, October 20, 2025",
+      "Wednesday, November 26, 2025 - Thursday, November 27, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025"
+    ],
+    "2026": [
+      "Monday, April 6, 2026 - Monday, April 20, 2026",
+      "Monday, October 5, 2026 - Monday, October 19, 2026"
+    ]
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 16 June 2024 by David A. Bednar",
+    "text": "O God, the Eternal Father, our hearts are filled with gratitude and our souls are stirred by the power of the Holy Ghost as we commence this prayer of dedication. We thank Thee for this special day and sacred event.\nWe thank Thee for Thy great plan of happiness and for Thy Beloved and Only Begotten Son, Jesus Christ. We thank Thee for Thy Son’s atoning and redeeming roles in Thy eternal plan and reverence Him as our Savior.\nWe thank Thee for the Restoration of the gospel of Thy Son through the Prophet Joseph Smith. We thank Thee for the Book of Mormon, even another testament of Jesus Christ. We thank Thee for the return of priesthood authority and keys, for the establishment of Thy Son’s Church in the latter days, and for the sacred ordinances that enable each of us to have a covenant connection with Thee and Thy Son.\nWe thank Thee for the blessings and consecrated resources that make it possible today for houses of the Lord to dot the earth. We are grateful to live in this special season of the dispensation of the fullness of times and to stand as witnesses of the ongoing Restoration.\nWe are grateful for the faithfulness of Thy Saints and for their tithes and offerings that have made this house of the Lord possible. Please bless them, open the windows of heaven and shower down upon them every needful gift.\nWe acknowledge and thank Thee today for the pioneers who over many decades helped to establish Thy Son’s restored Church in the communities that comprise the Layton Utah Temple District. The faithfulness and consecrated service of these noble souls continues to bless and strengthen each of us and our families. We gratefully remember the righteous examples of those marvelous Saints who gave all their hearts, minds and strength to the Lord with wisdom and vision so clear.\nBeloved Heavenly Father, in the name of Thy Son, Jesus Christ, and acting in the authority of the holy Melchizedek Priesthood and with the authorization of the President of Thy Son’s restored Church, we dedicate and consecrate unto Thee and unto Thy Beloved Son the Layton Utah Temple of The Church of Jesus Christ of Latter-day Saints.\nWe pray Thou wilt accept and visit this holy house. We ask Thee to bless this sacred sanctuary with Thy Spirit today and always.\nWe dedicate every space and feature of the structure from the footings to the top of the steeples. We dedicate the grounds, the ancillary facilities, the landscaping and the decorations for the accomplishment of Thy divine purposes.\nWe dedicate the baptismal font and the initiatory, endowment, sealing and celestial rooms for the blessing of individuals and families on both sides of the veil.\nWe ask Thee to watch over and protect this temple from the disruptive and destructive forces of nature and all acts of evil.\nMay the power of godliness that is made manifest in the ordinances of the holy priesthood draw all of Thy covenant children to this holy house. We ask Thee to help each of us to appreciate more fully and strengthen our covenant connection with Thee and Thy Beloved Son.\nWe especially ask Thee to bless the children and youth of the rising generation. May they strive diligently to grow up in Thee, to cherish the gift of the Holy Ghost, to be armed with Thy power and protection, and to be prepared to obtain every needful spiritual blessing and gift. Please guide and inspire parents and leaders as they help children and youth to learn for themselves, understand, live and love the doctrine of Thy Son’s gospel.\nWe ask Thee to safeguard and bless the patrons and leaders who will worship and serve in this house of the Lord. May all people who shall enter upon the threshold of this temple feel Thy power — and feel constrained to acknowledge that Thou hast sanctified this house as a place of holiness. May the spiritual lessons learned in this sacred place bless and transform individuals, families, homes and communities.\nHoly Father, we love Thee. We thank Thee for Thy love and for Thy Beloved Son. Please hear our prayer on this day of dedication, we sincerely ask in the sacred name of Thy Son, even the Lord Jesus Christ, amen."
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 1, 2018"
+    },
+    {
+      "by": "Craig C. Christensen",
+      "milestone": "Groundbreaking",
+      "date": "May 23, 2020"
+    },
+    {
+      "milestone": "Site Dedication",
+      "date": "23 May 2020",
+      "by": "Randy D. Funk"
+    },
+    {
+      "milestone": "Dedicated",
+      "date": "June 16, 2024",
+      "by": "David A. Bednar"
+    },
+    {
+      "milestone": "Open House",
+      "date": "19 April–1 June 2024"
+    }
+  ],
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/layton-utah-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/layton-utah-temple?lang=eng",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/layton-utah-temple/2024-06-16?lang=eng",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4108674"
+  },
+  "services": {
+    "templeHousing": false,
+    "distributionCenter": false,
+    "visitorsCenter": false,
+    "templeClothing": true,
+    "arrivalCenter": false
+  },
+  "more": {
+    "nativeName": "Layton Utah Temple (English)",
+    "flag": "🇺🇸",
+    "FHECode": "LAYTO"
+  },
+  "presidents": [
+    {
+      "years": "2024–2024",
+      "matron": "Kathleen Rich Bangerter",
+      "president": "Jay Ronald Bangerter"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Fruit Heights Utah Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Kaysville Utah Central Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Kaysville Utah Crestwood Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Kaysville Utah Deseret Mill Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Kaysville Utah East Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Kaysville Utah Haight Creek Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Kaysville Utah South Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Kaysville Utah Stake"
+    },
+    {
+      "name": "Kaysville Utah West Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Layton Utah Creekside Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Layton Utah East Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Layton Utah Holmes Creek Stake"
+    },
+    {
+      "name": "Layton Utah Kays Creek Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Layton Utah Layton Hills Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Layton Utah Legacy Stake"
+    },
+    {
+      "name": "Layton Utah North Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Layton Utah Northridge Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Layton Utah Shoreline Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Layton Utah South Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Layton Utah Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Layton Utah Valley View Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Layton Utah West Stake"
+    },
+    {
+      "name": "Layton Utah YSA Stake",
+      "type": "stake"
+    }
+  ],
+  "media": [
+    {
+      "full": "https://www.churchofjesuschrist.org/imgs/529738f2aff311eea33eeeeeac1e3460ceb07401/full/1600%2C/0/default",
+      "caption": "Layton Utah Temple",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/529738f2aff311eea33eeeeeac1e3460ceb07401/full/800%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "subject": "cover",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc. Chapel",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47157.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47157-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47158.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47158-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Grand Staircase",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47159-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47159.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Waiting Area",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc. Instruction Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47160-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47160.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc. Foyer",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47161-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47161.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47162.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Sealing Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47162-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47163-thumb.jpg",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47163.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47164-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47164.jpg",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47165-thumb.jpg",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47165.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47166-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47166.jpg",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47167.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47167-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47168.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47168-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc. Baptistry Artwork Detail",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc. Hallway",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47169-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47169.jpg",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47170-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47170.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Chandelier Detail"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47171.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Baptistry",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47171-thumb.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc. Celestial Room",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47172.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47172-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc. Celestial Room",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47173.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47173-thumb.jpg"
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc. Celestial Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47174.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47174-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc. Tiffany Studio stained-glass window, circa 1915, purchased from a United Presbyterian Church in Armenia, New York, entitled “The Resurrection”",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47176-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47176.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc. Bride's Room",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47181.jpg",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47181-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47328.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Celestial Room",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47328-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47329.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47329-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Celestial Room",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-46349.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-46349-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "caption": "© 2019, Intellectual Reserve, Inc. Exterior Rendering",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-6932-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-6932.jpg"
+    },
+    {
+      "caption": "© 22 August 2025, Bryson Farley.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-63480.jpg",
+      "credit": "22 August 2025 | Bryson Farley",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-63480-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-62997.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-62997-thumb.jpg",
+      "credit": "7 August 2025 | Brayden Barney",
+      "type": "photograph",
+      "caption": "© 7 August 2025, Brayden Barney. Beautiful sunset at the Layton Utah Temple"
+    },
+    {
+      "caption": "© 7 August 2025, Brayden Barney. Beautiful sunset at the Layton Utah Temple",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-62998-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-62998.jpg",
+      "subject": "gallery",
+      "credit": "7 August 2025 | Brayden Barney"
+    },
+    {
+      "credit": "7 August 2025 | Brayden Barney",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-62999-thumb.jpg",
+      "caption": "© 7 August 2025, Brayden Barney. Beautiful sunset at the Layton Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-62999.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-63000-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-63000.jpg",
+      "caption": "© 7 August 2025, Brayden Barney. Beautiful sunset at the Layton Utah Temple",
+      "type": "photograph",
+      "credit": "7 August 2025 | Brayden Barney"
+    },
+    {
+      "credit": "3 June 2025 | Mike Petersen",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-61249.jpg",
+      "subject": "gallery",
+      "caption": "© 3 June 2025, Mike Petersen.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-61249-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-60521.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-60521-thumb.jpg",
+      "caption": "© 20 May 2025, Stephen Kent Ehat.",
+      "subject": "gallery",
+      "credit": "20 May 2025 | Stephen Kent Ehat",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-60424-thumb.jpg",
+      "credit": "17 May 2025 | Mike Petersen",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-60424.jpg",
+      "caption": "© 17 May 2025, Mike Petersen."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-60014-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-60014.jpg",
+      "credit": "30 April 2025 | Josh Beynon",
+      "caption": "© 30 April 2025, Josh Beynon. Layton Utah Temple as seen from Adams Canyon",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-55930.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-55930-thumb.jpg",
+      "subject": "gallery",
+      "credit": "8 December 2024 | Bryson Farley",
+      "caption": "© 8 December 2024, Bryson Farley.",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-55983-thumb.jpg",
+      "caption": "© 22 November 2024, Bryson Farley.",
+      "type": "photograph",
+      "credit": "22 November 2024 | Bryson Farley",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-55983.jpg"
+    },
+    {
+      "credit": "4 November 2024 | Kyle Israelsen",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54898.jpg",
+      "caption": "© 4 November 2024, Kyle Israelsen.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54898-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54899-thumb.jpg",
+      "caption": "© 4 November 2024, Kyle Israelsen.",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "4 November 2024 | Kyle Israelsen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54899.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54900.jpg",
+      "credit": "4 November 2024 | Kyle Israelsen",
+      "caption": "© 4 November 2024, Kyle Israelsen.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54900-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "credit": "4 November 2024 | Kyle Israelsen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54915.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54915-thumb.jpg",
+      "caption": "© 4 November 2024, Kyle Israelsen ."
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-52651.jpg",
+      "type": "photograph",
+      "credit": "10 September 2024 | Kyle Israelsen",
+      "caption": "© 10 September 2024, Kyle Israelsen.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-52651-thumb.jpg"
+    },
+    {
+      "caption": "© 10 September 2024, Kyle Israelsen.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-52652.jpg",
+      "credit": "10 September 2024 | Kyle Israelsen",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-52652-thumb.jpg"
+    },
+    {
+      "credit": "10 September 2024 | Kyle Israelsen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-52653-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-52653.jpg",
+      "type": "photograph",
+      "caption": "© 10 September 2024, Kyle Israelsen.",
+      "subject": "gallery"
+    },
+    {
+      "credit": "6 September 2024 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-52700.jpg",
+      "caption": "© 6 September 2024, Frank Lewis. Enchanting Moments – 45 Minutes Before Sunset at the Layton Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-52700-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-52701-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-52701.jpg",
+      "credit": "6 September 2024 | Frank Lewis",
+      "caption": "© 6 September 2024, Frank Lewis. Enchanting Moments – 45 Minutes Before Sunset at the Layton Utah Temple"
+    },
+    {
+      "credit": "6 September 2024 | Frank Lewis",
+      "type": "photograph",
+      "caption": "© 6 September 2024, Frank Lewis. Enchanting Moments – 45 Minutes Before Sunset at the Layton Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-52702.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-52702-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-52703-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-52703.jpg",
+      "credit": "6 September 2024 | Frank Lewis",
+      "caption": "© 6 September 2024, Frank Lewis. Enchanting Moments – 45 Minutes Before Sunset at the Layton Utah Temple"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-51901-thumb.jpg",
+      "credit": "25 August 2024 | Frank Lewis",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-51901.jpg",
+      "caption": "© 25 August 2024, Frank Lewis. A pastel sunset sky backdrops the Layton Utah Temple",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-51935-thumb.jpg",
+      "caption": "© 25 August 2024, Frank Lewis. A vibrant sunset at the Layton Utah Temple",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-51935.jpg",
+      "subject": "gallery",
+      "credit": "25 August 2024 | Frank Lewis"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-51936.jpg",
+      "caption": "© 25 August 2024, Frank Lewis. A vibrant sunset at the Layton Utah Temple",
+      "credit": "25 August 2024 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-51936-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-51937-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-51937.jpg",
+      "caption": "© 25 August 2024, Frank Lewis. A vibrant sunset at the Layton Utah Temple",
+      "type": "photograph",
+      "credit": "25 August 2024 | Frank Lewis"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 10 August 2024, Frank Lewis. Late night by the reflective water feature at the Layton Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-52341.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-52341-thumb.jpg",
+      "credit": "10 August 2024 | Frank Lewis",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-52342.jpg",
+      "credit": "10 August 2024 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-52342-thumb.jpg",
+      "caption": "© 10 August 2024, Frank Lewis. Late night by the reflective water feature at the Layton Utah Temple",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 10 August 2024, Frank Lewis. Late night by the reflective water feature at the Layton Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-52343-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-52343.jpg",
+      "subject": "gallery",
+      "credit": "10 August 2024 | Frank Lewis"
+    },
+    {
+      "credit": "9 August 2024 | Frank Lewis",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-51810.jpg",
+      "caption": "© 9 August 2024, Frank Lewis. Twilight Serenity with Reflective Water Feature at the Layton Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-51810-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-51811-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-51811.jpg",
+      "caption": "© 8 August 2024, Frank Lewis. Twilight Serenity on a Summer Night at the Layton Utah Temple",
+      "credit": "8 August 2024 | Frank Lewis"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-51056-thumb.jpg",
+      "caption": "© 30 July 2024, Frank Lewis. A smoky summer morning at the Layton Utah Temple",
+      "credit": "30 July 2024 | Frank Lewis",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-51056.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-51057-thumb.jpg",
+      "credit": "30 July 2024 | Frank Lewis",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-51057.jpg",
+      "caption": "© 30 July 2024, Frank Lewis. A smoky summer morning at the Layton Utah Temple"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-51058.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-51058-thumb.jpg",
+      "credit": "30 July 2024 | Frank Lewis",
+      "caption": "© 30 July 2024, Frank Lewis. A smoky summer morning at the Layton Utah Temple"
+    },
+    {
+      "credit": "30 July 2024 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-51060.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-51060-thumb.jpg",
+      "caption": "© 30 July 2024, Frank Lewis. A sunburst through the smoky sky at the Layton Utah Temple"
+    },
+    {
+      "caption": "© 30 July 2024, Frank Lewis. A sunburst through the smoky sky at the Layton Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-51061.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-51061-thumb.jpg",
+      "credit": "30 July 2024 | Frank Lewis"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-51062.jpg",
+      "subject": "gallery",
+      "caption": "© 30 July 2024, Frank Lewis. A sunburst through the smoky sky at the Layton Utah Temple",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-51062-thumb.jpg",
+      "credit": "30 July 2024 | Frank Lewis"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-51071.jpg",
+      "subject": "gallery",
+      "caption": "© 30 July 2024, Frank Lewis. A beautiful smoke-filled summer day at the Layton Utah Temple",
+      "type": "photograph",
+      "credit": "30 July 2024 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-51071-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-51072.jpg",
+      "credit": "30 July 2024 | Frank Lewis",
+      "caption": "© 30 July 2024, Frank Lewis. A beautiful smoke-filled summer day at the Layton Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-51072-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "credit": "30 July 2024 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-51073.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-51073-thumb.jpg",
+      "caption": "© 30 July 2024, Frank Lewis. A beautiful smoke-filled summer day at the Layton Utah Temple"
+    },
+    {
+      "caption": "© 12 July 2024, Nathan Pratt .",
+      "type": "photograph",
+      "credit": "12 July 2024 | Nathan Pratt",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50504-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50504.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "12 July 2024 | Nathan Pratt",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50505.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50505-thumb.jpg",
+      "caption": "© 12 July 2024, Nathan Pratt ."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50506-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50506.jpg",
+      "type": "photograph",
+      "caption": "© 12 July 2024, Nathan Pratt .",
+      "subject": "gallery",
+      "credit": "12 July 2024 | Nathan Pratt"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50507.jpg",
+      "caption": "© 12 July 2024, Nathan Pratt .",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50507-thumb.jpg",
+      "subject": "gallery",
+      "credit": "12 July 2024 | Nathan Pratt",
+      "type": "photograph"
+    },
+    {
+      "credit": "12 July 2024 | Nathan Pratt",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50508.jpg",
+      "caption": "© 12 July 2024, Nathan Pratt .",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50508-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50509.jpg",
+      "caption": "© 12 July 2024, Nathan Pratt .",
+      "credit": "12 July 2024 | Nathan Pratt",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50509-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "credit": "12 July 2024 | Nathan Pratt",
+      "caption": "© 12 July 2024, Nathan Pratt .",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50510-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50510.jpg"
+    },
+    {
+      "credit": "12 July 2024 | Nathan Pratt",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50511-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 12 July 2024, Nathan Pratt .",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50511.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50512-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50512.jpg",
+      "credit": "12 July 2024 | Nathan Pratt",
+      "subject": "gallery",
+      "caption": "© 12 July 2024, Nathan Pratt .",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50513.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50513-thumb.jpg",
+      "caption": "© 12 July 2024, Nathan Pratt .",
+      "credit": "12 July 2024 | Nathan Pratt",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50514-thumb.jpg",
+      "caption": "© 12 July 2024, Nathan Pratt .",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "12 July 2024 | Nathan Pratt",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50514.jpg"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 12 July 2024, Nathan Pratt .",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50515.jpg",
+      "credit": "12 July 2024 | Nathan Pratt",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50515-thumb.jpg"
+    },
+    {
+      "caption": "© 27 June 2024, LuAnn Thaxton.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-51470-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-51470.jpg",
+      "credit": "27 June 2024 | LuAnn Thaxton",
+      "subject": "gallery"
+    },
+    {
+      "credit": "21 June 2024 | Miles Belnap",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54311-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54311.jpg",
+      "caption": "© 21 June 2024, Miles Belnap.",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 21 June 2024, Miles Belnap.",
+      "subject": "gallery",
+      "credit": "21 June 2024 | Miles Belnap",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54312-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54312.jpg"
+    },
+    {
+      "caption": "© 21 June 2024, Miles Belnap.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54313.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54313-thumb.jpg",
+      "subject": "gallery",
+      "credit": "21 June 2024 | Miles Belnap"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 21 June 2024, Miles Belnap.",
+      "credit": "21 June 2024 | Miles Belnap",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54314.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54314-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54315-thumb.jpg",
+      "credit": "21 June 2024 | Miles Belnap",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54315.jpg",
+      "subject": "gallery",
+      "caption": "© 21 June 2024, Miles Belnap."
+    },
+    {
+      "type": "photograph",
+      "caption": "© 21 June 2024, Miles Belnap.",
+      "credit": "21 June 2024 | Miles Belnap",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54316-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54316.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54317-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54317.jpg",
+      "credit": "21 June 2024 | Miles Belnap",
+      "caption": "© 21 June 2024, Miles Belnap."
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54318.jpg",
+      "caption": "© 21 June 2024, Miles Belnap.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54318-thumb.jpg",
+      "credit": "21 June 2024 | Miles Belnap",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54319.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 21 June 2024, Miles Belnap.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54319-thumb.jpg",
+      "credit": "21 June 2024 | Miles Belnap"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54320-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54320.jpg",
+      "credit": "21 June 2024 | Miles Belnap",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 21 June 2024, Miles Belnap."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54321.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 21 June 2024, Miles Belnap.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54321-thumb.jpg",
+      "credit": "21 June 2024 | Miles Belnap"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54322.jpg",
+      "caption": "© 21 June 2024, Miles Belnap.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54322-thumb.jpg",
+      "credit": "21 June 2024 | Miles Belnap"
+    },
+    {
+      "credit": "21 June 2024 | Miles Belnap",
+      "caption": "© 21 June 2024, Miles Belnap.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54323.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54323-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54324.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54324-thumb.jpg",
+      "caption": "© 21 June 2024, Miles Belnap.",
+      "credit": "21 June 2024 | Miles Belnap",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 21 June 2024, Miles Belnap.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54325.jpg",
+      "credit": "21 June 2024 | Miles Belnap",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54325-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "21 June 2024 | Miles Belnap",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54326-thumb.jpg",
+      "caption": "© 21 June 2024, Miles Belnap.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54326.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54327.jpg",
+      "credit": "21 June 2024 | Miles Belnap",
+      "subject": "gallery",
+      "caption": "© 21 June 2024, Miles Belnap.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54327-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54328.jpg",
+      "caption": "© 21 June 2024, Miles Belnap.",
+      "credit": "21 June 2024 | Miles Belnap",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54328-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54329.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54329-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 21 June 2024, Miles Belnap.",
+      "credit": "21 June 2024 | Miles Belnap"
+    },
+    {
+      "credit": "21 June 2024 | Miles Belnap",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54330-thumb.jpg",
+      "caption": "© 21 June 2024, Miles Belnap.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-54330.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50000-thumb.jpg",
+      "caption": "© 14 June 2024, David Vandivere.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50000.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "14 June 2024 | David Vandivere"
+    },
+    {
+      "caption": "© 14 June 2024, David Vandivere.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50001-thumb.jpg",
+      "type": "photograph",
+      "credit": "14 June 2024 | David Vandivere",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50001.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50002.jpg",
+      "caption": "© 14 June 2024, David Vandivere.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50002-thumb.jpg",
+      "subject": "gallery",
+      "credit": "14 June 2024 | David Vandivere"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50003-thumb.jpg",
+      "caption": "© 14 June 2024, David Vandivere.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50003.jpg",
+      "credit": "14 June 2024 | David Vandivere",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "credit": "14 June 2024 | David Vandivere",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50004-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-50004.jpg",
+      "caption": "© 14 June 2024, David Vandivere.",
+      "type": "photograph"
+    },
+    {
+      "credit": "26 April 2024 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48207-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 26 April 2024, Frank Lewis. A view through the tulips at the Layton Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48207.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47920.jpg",
+      "caption": "© 22 April 2024, Josh Beynon.",
+      "credit": "22 April 2024 | Josh Beynon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47920-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "16 June 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49732.jpg",
+      "credit": "16 June 2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49732-thumb.jpg"
+    },
+    {
+      "credit": "16 June 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49733-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49733.jpg",
+      "caption": "16 June 2024 Courtesy of Intellectual Reserve, Inc. Dedication day"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49734-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49734.jpg",
+      "caption": "16 June 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "16 June 2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49735.jpg",
+      "credit": "16 June 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "16 June 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49735-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49736.jpg",
+      "caption": "16 June 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph",
+      "credit": "16 June 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49736-thumb.jpg"
+    },
+    {
+      "credit": "16 June 2024 | Intellectual Reserve, Inc.",
+      "caption": "16 June 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49737-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49737.jpg"
+    },
+    {
+      "credit": "16 June 2024 | Don Savage",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49821-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49821.jpg",
+      "caption": "16 June 2024 Courtesy of Don Savage Dedication day",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "credit": "15 June 2024 | Clayton Ingram",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49741-thumb.jpg",
+      "caption": "15 June 2024 Courtesy of Clayton Ingram",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49741.jpg"
+    },
+    {
+      "caption": "15 June 2024 Courtesy of Clayton Ingram",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "15 June 2024 | Clayton Ingram",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49742-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49742.jpg"
+    },
+    {
+      "credit": "15 June 2024 | Clayton Ingram",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49743-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "15 June 2024 Courtesy of Clayton Ingram",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49743.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49744-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49744.jpg",
+      "caption": "15 June 2024 Courtesy of Clayton Ingram",
+      "credit": "15 June 2024 | Clayton Ingram",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "15 June 2024 Courtesy of Clayton Ingram",
+      "subject": "construction",
+      "credit": "15 June 2024 | Clayton Ingram",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49745-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49745.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "9 June 2024 | Marshall Thompson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49654.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49654-thumb.jpg",
+      "caption": "9 June 2024 Courtesy of Marshall Thompson One week prior to dedication"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49655-thumb.jpg",
+      "caption": "9 June 2024 Courtesy of Marshall Thompson One week prior to dedication",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49655.jpg",
+      "credit": "9 June 2024 | Marshall Thompson"
+    },
+    {
+      "type": "photograph",
+      "caption": "9 June 2024 Courtesy of Marshall Thompson One week prior to dedication",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49656.jpg",
+      "subject": "construction",
+      "credit": "9 June 2024 | Marshall Thompson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49656-thumb.jpg"
+    },
+    {
+      "credit": "9 June 2024 | Marshall Thompson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49657-thumb.jpg",
+      "caption": "9 June 2024 Courtesy of Marshall Thompson One week prior to dedication",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49657.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49658.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49658-thumb.jpg",
+      "caption": "9 June 2024 Courtesy of Marshall Thompson One week prior to dedication",
+      "credit": "9 June 2024 | Marshall Thompson"
+    },
+    {
+      "type": "photograph",
+      "credit": "9 June 2024 | Marshall Thompson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49659.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49659-thumb.jpg",
+      "caption": "9 June 2024 Courtesy of Marshall Thompson One week prior to dedication"
+    },
+    {
+      "credit": "9 June 2024 | Marshall Thompson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49660.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49660-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "9 June 2024 Courtesy of Marshall Thompson One week prior to dedication"
+    },
+    {
+      "credit": "9 June 2024 | Marshall Thompson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49661-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49661.jpg",
+      "caption": "9 June 2024 Courtesy of Marshall Thompson One week prior to dedication"
+    },
+    {
+      "caption": "6 June 2024 Courtesy of Clayton Ingram",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "6 June 2024 | Clayton Ingram",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49516.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49516-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49517-thumb.jpg",
+      "caption": "6 June 2024 Courtesy of Clayton Ingram",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49517.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "6 June 2024 | Clayton Ingram"
+    },
+    {
+      "caption": "6 June 2024 Courtesy of Clayton Ingram",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49518.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49518-thumb.jpg",
+      "credit": "6 June 2024 | Clayton Ingram",
+      "subject": "construction"
+    },
+    {
+      "credit": "6 June 2024 | Clayton Ingram",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49519-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49519.jpg",
+      "subject": "construction",
+      "caption": "6 June 2024 Courtesy of Clayton Ingram",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49520.jpg",
+      "caption": "6 June 2024 Courtesy of Clayton Ingram",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49520-thumb.jpg",
+      "credit": "6 June 2024 | Clayton Ingram"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "6 June 2024 Courtesy of Clayton Ingram",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49521-thumb.jpg",
+      "credit": "6 June 2024 | Clayton Ingram",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49521.jpg"
+    },
+    {
+      "credit": "16 May 2024 | Randy Christensen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48948.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48948-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "16 May 2024 Courtesy of Randy Christensen"
+    },
+    {
+      "type": "photograph",
+      "credit": "16 May 2024 | Randy Christensen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48949.jpg",
+      "caption": "16 May 2024 Courtesy of Randy Christensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48949-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "caption": "16 May 2024 Courtesy of Randy Christensen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48950.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48950-thumb.jpg",
+      "type": "photograph",
+      "credit": "16 May 2024 | Randy Christensen"
+    },
+    {
+      "caption": "13 May 2024 Courtesy of Norma Jean McVey",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48816-thumb.jpg",
+      "credit": "13 May 2024 | Norma Jean McVey",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48816.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "13 May 2024 | Norma Jean McVey",
+      "caption": "13 May 2024 Courtesy of Norma Jean McVey",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48817-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48817.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "13 May 2024 Courtesy of Norma Jean McVey",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48818-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "13 May 2024 | Norma Jean McVey",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48818.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48822-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48822.jpg",
+      "caption": "13 May 2024 Courtesy of Talon Cope",
+      "credit": "13 May 2024 | Talon Cope",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "caption": "13 May 2024 Courtesy of Talon Cope",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48823-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48823.jpg",
+      "type": "photograph",
+      "credit": "13 May 2024 | Talon Cope"
+    },
+    {
+      "caption": "13 May 2024 Courtesy of Talon Cope",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48825-thumb.jpg",
+      "credit": "13 May 2024 | Talon Cope",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48825.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "13 May 2024 Courtesy of Talon Cope",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48826.jpg",
+      "type": "photograph",
+      "credit": "13 May 2024 | Talon Cope",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48826-thumb.jpg"
+    },
+    {
+      "caption": "11 May 2024 Courtesy of Sophia DiMucci",
+      "credit": "11 May 2024 | Sophia DiMucci",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48772.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48772-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "6 May 2024 Courtesy of Randy Christensen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48951.jpg",
+      "credit": "6 May 2024 | Randy Christensen",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48951-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48952-thumb.jpg",
+      "type": "photograph",
+      "caption": "6 May 2024 Courtesy of Randy Christensen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48952.jpg",
+      "subject": "construction",
+      "credit": "6 May 2024 | Randy Christensen"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48953-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48953.jpg",
+      "credit": "6 May 2024 | Randy Christensen",
+      "caption": "6 May 2024 Courtesy of Randy Christensen",
+      "subject": "construction"
+    },
+    {
+      "credit": "6 May 2024 | Randy Christensen",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48954.jpg",
+      "caption": "6 May 2024 Courtesy of Randy Christensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48954-thumb.jpg"
+    },
+    {
+      "credit": "6 May 2024 | Randy Christensen",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48955.jpg",
+      "subject": "construction",
+      "caption": "6 May 2024 Courtesy of Randy Christensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48955-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48956.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48956-thumb.jpg",
+      "caption": "6 May 2024 Courtesy of Randy Christensen",
+      "credit": "6 May 2024 | Randy Christensen"
+    },
+    {
+      "caption": "6 May 2024 Courtesy of Jonathon Floyd",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48622.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48622-thumb.jpg",
+      "credit": "6 May 2024 | Jonathon Floyd",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48434.jpg",
+      "caption": "2 May 2024 Courtesy of Mark T. Willians",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48434-thumb.jpg",
+      "credit": "2 May 2024 | Mark T. Willians"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48435.jpg",
+      "credit": "2 May 2024 | Mark T. Willians",
+      "caption": "2 May 2024 Courtesy of Mark T. Willians",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48435-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48436.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "2 May 2024 | Mark T. Willians",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48436-thumb.jpg",
+      "caption": "2 May 2024 Courtesy of Mark T. Willians"
+    },
+    {
+      "credit": "2 May 2024 | Mark T. Willians",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "2 May 2024 Courtesy of Mark T. Willians",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48437-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48437.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "2 May 2024 Courtesy of Mark T. Willians",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48438.jpg",
+      "credit": "2 May 2024 | Mark T. Willians",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48438-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "2 May 2024 Courtesy of Mark T. Willians",
+      "credit": "2 May 2024 | Mark T. Willians",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48439.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48439-thumb.jpg"
+    },
+    {
+      "caption": "2 May 2024 Courtesy of Mark T. Willians",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48440.jpg",
+      "credit": "2 May 2024 | Mark T. Willians",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48440-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48441.jpg",
+      "credit": "2 May 2024 | Mark T. Willians",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48441-thumb.jpg",
+      "type": "photograph",
+      "caption": "2 May 2024 Courtesy of Mark T. Willians",
+      "subject": "construction"
+    },
+    {
+      "caption": "2 May 2024 Courtesy of Mark T. Willians",
+      "credit": "2 May 2024 | Mark T. Willians",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48442-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48442.jpg"
+    },
+    {
+      "caption": "2 May 2024 Courtesy of Mark T. Willians",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48443.jpg",
+      "credit": "2 May 2024 | Mark T. Willians",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48443-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "caption": "27 April 2024 Courtesy of Amy Hoagland",
+      "type": "photograph",
+      "credit": "27 April 2024 | Amy Hoagland",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48213-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48213.jpg"
+    },
+    {
+      "credit": "27 April 2024 | Clayton Ingram",
+      "subject": "construction",
+      "caption": "27 April 2024 Courtesy of Clayton Ingram",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48587.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48587-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48588.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48588-thumb.jpg",
+      "type": "photograph",
+      "credit": "27 April 2024 | Clayton Ingram",
+      "caption": "27 April 2024 Courtesy of Clayton Ingram"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48589.jpg",
+      "credit": "27 April 2024 | Clayton Ingram",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48589-thumb.jpg",
+      "subject": "construction",
+      "caption": "27 April 2024 Courtesy of Clayton Ingram"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48590.jpg",
+      "type": "photograph",
+      "caption": "27 April 2024 Courtesy of Clayton Ingram",
+      "subject": "construction",
+      "credit": "27 April 2024 | Clayton Ingram",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48590-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48591-thumb.jpg",
+      "subject": "construction",
+      "caption": "27 April 2024 Courtesy of Clayton Ingram",
+      "credit": "27 April 2024 | Clayton Ingram",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48591.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48592.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48592-thumb.jpg",
+      "subject": "construction",
+      "caption": "27 April 2024 Courtesy of Clayton Ingram",
+      "credit": "27 April 2024 | Clayton Ingram"
+    },
+    {
+      "subject": "construction",
+      "caption": "27 April 2024 Courtesy of Clayton Ingram",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48593-thumb.jpg",
+      "credit": "27 April 2024 | Clayton Ingram",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48593.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "27 April 2024 | Clayton Ingram",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48594.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48594-thumb.jpg",
+      "caption": "27 April 2024 Courtesy of Clayton Ingram"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48595.jpg",
+      "caption": "27 April 2024 Courtesy of Clayton Ingram",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48595-thumb.jpg",
+      "type": "photograph",
+      "credit": "27 April 2024 | Clayton Ingram"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48596.jpg",
+      "credit": "27 April 2024 | Clayton Ingram",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "27 April 2024 Courtesy of Clayton Ingram",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48596-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "26 April 2024 Courtesy of Galen Anderson",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49114-thumb.jpg",
+      "credit": "26 April 2024 | Galen Anderson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-49114.jpg"
+    },
+    {
+      "caption": "24 April 2024 Courtesy of Amy Hoagland",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47785.jpg",
+      "type": "photograph",
+      "credit": "24 April 2024 | Amy Hoagland",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47785-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48195-thumb.jpg",
+      "credit": "23 April 2024 | Kaysville Utah Central Stake",
+      "subject": "construction",
+      "caption": "23 April 2024 Courtesy of Kaysville Utah Central Stake Youth and leaders from the Kaysville Utah Central Stake attend the open house of the Layton Utah Temple Smaller Group Photo - Youth and Leaders from the Kaysville 2nd Ward.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48195.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48196.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48196-thumb.jpg",
+      "credit": "23 April 2024 | Kaysville Utah Central Stake",
+      "subject": "construction",
+      "caption": "23 April 2024 Courtesy of Kaysville Utah Central Stake Youth and leaders from the Kaysville Utah Central Stake attend the open house of the Layton Utah Temple",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "caption": "19 April 2024 Courtesy of Isaac Emett",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48534-thumb.jpg",
+      "credit": "19 April 2024 | Isaac Emett",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-48534.jpg"
+    },
+    {
+      "caption": "19 April 2024 Courtesy of Dan Roth Morning glow for the beginning of the open house",
+      "type": "photograph",
+      "credit": "19 April 2024 | Dan Roth",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47539.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47539-thumb.jpg"
+    },
+    {
+      "caption": "17 April 2024 Courtesy of Jane Night view of the temple from the Morgan farm",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47265-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47265.jpg",
+      "credit": "17 April 2024 | Jane",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "13 April 2024 | Rory Wallwork",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47062.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47062-thumb.jpg",
+      "caption": "13 April 2024 Courtesy of Rory Wallwork"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47063.jpg",
+      "type": "photograph",
+      "caption": "13 April 2024 Courtesy of Rory Wallwork",
+      "credit": "13 April 2024 | Rory Wallwork",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47063-thumb.jpg"
+    },
+    {
+      "caption": "13 April 2024 Courtesy of Rory Wallwork",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47064-thumb.jpg",
+      "type": "photograph",
+      "credit": "13 April 2024 | Rory Wallwork",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47064.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "13 April 2024 | Rory Wallwork",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47065.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47065-thumb.jpg",
+      "caption": "13 April 2024 Courtesy of Rory Wallwork",
+      "type": "photograph"
+    },
+    {
+      "caption": "13 April 2024 Courtesy of Rory Wallwork",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47066.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47066-thumb.jpg",
+      "subject": "construction",
+      "credit": "13 April 2024 | Rory Wallwork"
+    },
+    {
+      "credit": "13 April 2024 | Rory Wallwork",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47067-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47067.jpg",
+      "caption": "13 April 2024 Courtesy of Rory Wallwork",
+      "subject": "construction"
+    },
+    {
+      "credit": "13 April 2024 | Rory Wallwork",
+      "type": "photograph",
+      "caption": "13 April 2024 Courtesy of Rory Wallwork",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47068-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47068.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47069-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-47069.jpg",
+      "type": "photograph",
+      "caption": "13 April 2024 Courtesy of Rory Wallwork",
+      "credit": "13 April 2024 | Rory Wallwork",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "thumb": null,
+      "subject": "unofficial",
+      "credit": "© Greg Farley. All rights reserved.",
+      "caption": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/layton-utah-temple/layton-utah-temple-45417-main.jpg"
+    },
+    {
+      "caption": "3D Model created by Brian Olson",
+      "type": "video",
+      "subject": "3d model",
+      "youtubeID": "C0Me_XDRxCQ"
+    },
+    {
+      "subject": "virtual tour",
+      "type": "video",
+      "caption": "Virtual Tour created by The Church of Jesus Christ of Latter-day Saints",
+      "youtubeID": "WKeoktcl8vE"
+    },
+    {
+      "youtubeID": "vJUs8mUdyNw",
+      "subject": "other",
+      "type": "video",
+      "caption": "Media day video created by The Church of Jesus Christ of Latter-day Saints"
+    },
+    {
+      "caption": "Miracle of a Temple video created by Church News",
+      "youtubeID": "hkVJLbsMde8",
+      "type": "video",
+      "subject": "other"
+    },
+    {
+      "subject": "other",
+      "youtubeID": "mIPVDCbTmUU",
+      "type": "video",
+      "caption": "Groundbreaking video created by The Church of Jesus Christ of Latter-day Saints"
+    }
+  ]
+}

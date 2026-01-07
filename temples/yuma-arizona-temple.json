@@ -1,0 +1,81 @@
+{
+  "id": "yuma-arizona-temple",
+  "name": "Yuma Arizona Temple",
+  "description": "The Yuma Arizona Temple is in the planning phase, with no groundbreaking date or official site location announced yet. President Russell M. Nelson revealed the intention to build the temple during the 194th Annual General Conference on April 7, 2024. This temple will be the seventh in Arizona, joining existing temples such as the Gilbert, Mesa, Phoenix, Snowflake, Gila Valley, and Tucson Arizona Temples. Arizona is home to over 440,000 Latter-day Saints organized into approximately 925 congregations. The Mesa Arizona Temple, dedicated in October 1927, was the first temple established in the state.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:39.319785Z",
+  "__createTime": "2025-10-17T01:24:39.319785Z",
+  "location": {
+    "state": "Arizona",
+    "postalCode": null,
+    "officialLocation": "Arizona, United States",
+    "city": "Yuma",
+    "latitude": null,
+    "country": "United States",
+    "phone": null,
+    "address": null,
+    "longitude": null
+  },
+  "closures": {},
+  "dedicatoryPrayer": {},
+  "services": {
+    "distributionCenter": false,
+    "templeClothing": false,
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "cafeteria": false
+  },
+  "more": {
+    "flag": "🇺🇸",
+    "FHECode": "YUMA",
+    "nativeName": "Yuma Arizona Temple (English)"
+  },
+  "links": {
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/yuma-arizona-temple/",
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/yuma-arizona-temple?lang=eng"
+  },
+  "timeline": [
+    {
+      "date": "April 7, 2024",
+      "milestone": "Announced"
+    }
+  ],
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "type": "photograph",
+      "caption": "Yuma Arizona Temple",
+      "credit": "churchofjesuschrist.org",
+      "subject": "cover",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yuma-arizona-temple/yuma-arizona-temple-46864.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yuma-arizona-temple/yuma-arizona-temple-46864.jpg"
+    },
+    {
+      "caption": "18 February 2024 Courtesy of Google",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yuma-arizona-temple/yuma-arizona-temple-46864.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yuma-arizona-temple/yuma-arizona-temple-46864-thumb.jpg",
+      "type": "photograph",
+      "credit": "18 February 2024 | Google"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yuma-arizona-temple/yuma-arizona-temple-47488.jpg",
+      "credit": "April 2023 | Google",
+      "caption": "April 2023 Courtesy of Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yuma-arizona-temple/yuma-arizona-temple-47488-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yuma-arizona-temple/yuma-arizona-temple-46988-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yuma-arizona-temple/yuma-arizona-temple-46988.jpg",
+      "caption": "April 2023 Courtesy of Google A beautiful meetinghouse near Yuma",
+      "credit": "April 2023 | Google",
+      "subject": "construction"
+    }
+  ]
+}

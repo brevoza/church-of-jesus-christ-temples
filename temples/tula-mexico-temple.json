@@ -1,0 +1,73 @@
+{
+  "id": "tula-mexico-temple",
+  "name": "Tula Mexico Temple",
+  "description": "The Tula Mexico Temple is in the planning phase, with no groundbreaking date or official site location announced. An official rendering of the temple has yet to be made public. President Russell M. Nelson revealed the plans for the Tula Mexico Temple during the October 2022 General Conference. Tula, or Tula de Allende, is an ancient city in Hidalgo, Mexico, situated approximately 60 miles north of Mexico City and home to around 100,000 residents. This temple will be the second in Hidalgo, a region historically recognized as the capital of the Toltec empire.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:36.778886Z",
+  "__createTime": "2025-10-17T01:24:36.778886Z",
+  "location": {
+    "postalCode": null,
+    "state": null,
+    "phone": null,
+    "officialLocation": "Mexico",
+    "latitude": null,
+    "address": null,
+    "country": "Mexico",
+    "city": "Tula",
+    "longitude": null
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/tula-mexico-temple?lang=eng",
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/tula-mexico-temple/",
+    "dedicatoryPrayer": null
+  },
+  "closures": {},
+  "timeline": [
+    {
+      "date": "October 2, 2022",
+      "milestone": "Announced"
+    }
+  ],
+  "services": {
+    "cafeteria": false,
+    "templeClothing": false,
+    "distributionCenter": false,
+    "arrivalCenter": false,
+    "templeHousing": false
+  },
+  "dedicatoryPrayer": {},
+  "more": {
+    "nativeName": "Templo de Tula, México (Spanish)",
+    "flag": "🇲🇽",
+    "FHECode": "TULA"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "subject": "cover",
+      "caption": "Tula Mexico Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tula-mexico-temple/tula-mexico-temple-33822.jpg",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tula-mexico-temple/tula-mexico-temple-33822.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tula-mexico-temple/tula-mexico-temple-33822-thumb.jpg",
+      "credit": "November 2022 | Google",
+      "caption": "November 2022 Courtesy of Google A tree-lined field in Tula",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tula-mexico-temple/tula-mexico-temple-33822.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tula-mexico-temple/tula-mexico-temple-30936-thumb.jpg",
+      "caption": "13 February 2021 Courtesy of Google",
+      "subject": "construction",
+      "credit": "13 February 2021 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tula-mexico-temple/tula-mexico-temple-30936.jpg",
+      "type": "photograph"
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "id": "singapore-temple",
+  "name": "Singapore Temple",
+  "description": "The Singapore Temple will have its groundbreaking ceremony presided over by Elder Kelly R. Johnson, First Counselor in the Asia Area Presidency, on June 28, 2025. It will be situated on a one-acre plot at 233 Pasir Panjang Road, where a previous building has been demolished. This temple marks the first of its kind in Singapore, which is home to over 3,200 Latter-day Saints. Plans for the temple were announced by President Russell M. Nelson during the 191st Annual General Conference on April 4, 2021. Additionally, a meetinghouse with an arrival center will be constructed behind the temple.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:33.389258Z",
+  "__createTime": "2025-10-17T01:24:33.389258Z",
+  "info": {
+    "elevation": "18 feet",
+    "site": "1 acres"
+  },
+  "location": {
+    "latitude": 1.27995248,
+    "phone": null,
+    "state": null,
+    "postalCode": null,
+    "longitude": 103.784842,
+    "city": "Singapore",
+    "officialLocation": "Singapore",
+    "address": "233 Pasir Panjang Road",
+    "country": "Singapore"
+  },
+  "services": {
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "cafeteria": false,
+    "distributionCenter": false,
+    "templeClothing": false
+  },
+  "more": {
+    "nativeName": "Singapore Temple (English)",
+    "FHECode": "SINGA",
+    "flag": "🇸🇬"
+  },
+  "closures": {},
+  "links": {
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/singapore-temple/",
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/singapore-temple?lang=eng"
+  },
+  "dedicatoryPrayer": {},
+  "timeline": [
+    {
+      "date": "April 4, 2021",
+      "milestone": "Announced"
+    },
+    {
+      "by": "Kelly R. Johnson",
+      "milestone": "Groundbreaking",
+      "date": "June 28, 2025"
+    }
+  ],
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "type": "photograph",
+      "subject": "cover",
+      "full": "https://churchofjesuschrist.org/imgs/9cc254eeb3b411edb462eeeeac1e8b71c425eaeb/full/1600%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "caption": "Singapore Temple",
+      "thumb": "https://churchofjesuschrist.org/imgs/9cc254eeb3b411edb462eeeeac1e8b71c425eaeb/full/800%2C/0/default"
+    },
+    {
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-60423-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-60423.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "credit": "2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-32827.jpg",
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-32827-thumb.jpg",
+      "caption": "© 2022, Intellectual Reserve, Inc. Original rendering",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61733-thumb.jpg",
+      "subject": "construction",
+      "credit": "28 June 2025 | Intellectual Reserve, Inc.",
+      "caption": "28 June 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61733.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61734.jpg",
+      "credit": "28 June 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61734-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "28 June 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61735.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61735-thumb.jpg",
+      "subject": "construction",
+      "credit": "28 June 2025 | Intellectual Reserve, Inc.",
+      "caption": "28 June 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "type": "photograph",
+      "caption": "28 June 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61736.jpg",
+      "credit": "28 June 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61736-thumb.jpg"
+    },
+    {
+      "credit": "28 June 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61737-thumb.jpg",
+      "caption": "28 June 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61737.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61738.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61738-thumb.jpg",
+      "subject": "construction",
+      "credit": "28 June 2025 | Intellectual Reserve, Inc.",
+      "caption": "28 June 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "caption": "28 June 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61739.jpg",
+      "subject": "construction",
+      "credit": "28 June 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61739-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "28 June 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "28 June 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61740.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61740-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61741.jpg",
+      "caption": "28 June 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "28 June 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61741-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "28 June 2025 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61742.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61742-thumb.jpg",
+      "caption": "28 June 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61743.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61743-thumb.jpg",
+      "credit": "28 June 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "28 June 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "caption": "28 June 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "28 June 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61744-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61744.jpg"
+    },
+    {
+      "caption": "28 June 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61745-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61745.jpg",
+      "type": "photograph",
+      "credit": "28 June 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "28 June 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61746-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "28 June 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61746.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61747-thumb.jpg",
+      "subject": "construction",
+      "credit": "28 June 2025 | Intellectual Reserve, Inc.",
+      "caption": "28 June 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61747.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61748.jpg",
+      "caption": "28 June 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61748-thumb.jpg",
+      "credit": "28 June 2025 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61749-thumb.jpg",
+      "credit": "28 June 2025 | Intellectual Reserve, Inc.",
+      "caption": "28 June 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61749.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "28 June 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61750.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61750-thumb.jpg",
+      "caption": "28 June 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction"
+    },
+    {
+      "credit": "28 June 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61751.jpg",
+      "caption": "28 June 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61751-thumb.jpg"
+    },
+    {
+      "caption": "28 June 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61752-thumb.jpg",
+      "credit": "28 June 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61752.jpg"
+    },
+    {
+      "caption": "28 June 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61753.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61753-thumb.jpg",
+      "credit": "28 June 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61754-thumb.jpg",
+      "credit": "28 June 2025 | Intellectual Reserve, Inc.",
+      "caption": "28 June 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61754.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "credit": "28 June 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61755.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61755-thumb.jpg",
+      "subject": "construction",
+      "caption": "28 June 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "credit": "27 May 2025 | Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61258-thumb.jpg",
+      "caption": "27 May 2025 Courtesy of Google Temple site cleared ahead of groundbreaking",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-61258.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-55832.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-55832-thumb.jpg",
+      "subject": "construction",
+      "caption": "10 December 2024 Courtesy of Michael Ang Demolition of the existing structures on temple site begins",
+      "credit": "10 December 2024 | Michael Ang"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-55833-thumb.jpg",
+      "subject": "construction",
+      "caption": "10 December 2024 Courtesy of Michael Ang Demolition of the existing structures on temple site begins",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-55833.jpg",
+      "type": "photograph",
+      "credit": "10 December 2024 | Michael Ang"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-55834-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "10 December 2024 | Michael Ang",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-55834.jpg",
+      "caption": "10 December 2024 Courtesy of Michael Ang Demolition of the existing structures on temple site begins"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-55835.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-55835-thumb.jpg",
+      "caption": "10 December 2024 Courtesy of Michael Ang Demolition of the existing structures on temple site begins",
+      "type": "photograph",
+      "credit": "10 December 2024 | Michael Ang"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-55836-thumb.jpg",
+      "credit": "10 December 2024 | Michael Ang",
+      "subject": "construction",
+      "caption": "10 December 2024 Courtesy of Michael Ang Demolition of the existing structures on temple site begins",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-55836.jpg"
+    },
+    {
+      "caption": "10 December 2024 Courtesy of Michael Ang Demolition of the existing structures on temple site begins",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-55837-thumb.jpg",
+      "type": "photograph",
+      "credit": "10 December 2024 | Michael Ang",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-55837.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "10 December 2024 Courtesy of Michael Ang Demolition of the existing structures on temple site begins",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-55838.jpg",
+      "type": "photograph",
+      "credit": "10 December 2024 | Michael Ang",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-55838-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "21 May 2024 | Sean Foley",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-49103.jpg",
+      "subject": "construction",
+      "caption": "21 May 2024 Courtesy of Sean Foley",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-49103-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-49158-thumb.jpg",
+      "type": "photograph",
+      "credit": "February 2024 | Google",
+      "caption": "February 2024 Courtesy of Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-49158.jpg"
+    },
+    {
+      "credit": "May 2022 | Google",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "May 2022 Courtesy of Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-49157.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-49157-thumb.jpg"
+    },
+    {
+      "thumb": null,
+      "caption": null,
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/singapore-temple/singapore-temple-60423-main.jpg",
+      "subject": "unofficial",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved."
+    },
+    {
+      "caption": "3D Model created by Brian Olson",
+      "subject": "3d model",
+      "youtubeID": "8Pmnabl8ZaE",
+      "type": "video"
+    },
+    {
+      "caption": "Groundbreaking highlights video created by The Church of Jesus Christ of Latter-day Saints",
+      "youtubeID": "0sZeYSaisaw",
+      "type": "video",
+      "subject": "other"
+    },
+    {
+      "subject": "other",
+      "type": "video",
+      "youtubeID": "mI54cue67lM",
+      "caption": "Groundbreaking video created by The Church of Jesus Christ of Latter-day Saints"
+    }
+  ]
+}

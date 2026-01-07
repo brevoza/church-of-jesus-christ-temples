@@ -1,0 +1,529 @@
+{
+  "id": "madrid-spain-temple",
+  "name": "Madrid Spain Temple",
+  "description": "The Madrid Spain Temple is the first temple constructed in Spain and the seventh in Europe. It is part of a complex that includes a stake center and patron housing, often called the \"Temple Square of Madrid.\" Missionary efforts in Spain began following the passage of a religious liberty law in 1967, which allowed the Church to gain official recognition. Among the first missionaries sent to Spain was Clark Hinckley, the son of President Gordon B. Hinckley. The temple features an exterior of Italian Carrara Marble and includes a single central spire topped with a statue of the angel Moroni.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:19.536340Z",
+  "__createTime": "2025-10-17T01:24:19.536340Z",
+  "info": {
+    "totalfloorarea": "45,800 square feet",
+    "site": "3.5 acres",
+    "numberDedicated": 56,
+    "elevation": "2,236 feet",
+    "rooms": {
+      "instruction": 4,
+      "baptistry": 1,
+      "sealing": 4
+    }
+  },
+  "location": {
+    "state": null,
+    "officialLocation": "Madrid, Madrid, Spain",
+    "postalCode": "28030",
+    "longitude": -3.63158,
+    "city": "Madrid",
+    "phone": "(+34) 91-214-2607",
+    "address": "Calle del Templo N°2 Madrid",
+    "country": "Spain",
+    "latitude": 40.40009
+  },
+  "services": {
+    "arrivalCenter": true,
+    "templeClothing": true,
+    "distributionCenter": true,
+    "visitorsCenter": false,
+    "templeHousing": true
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 19–21 March 1999 by Gordon B. Hinckley",
+    "text": "Almighty God, our Eternal Father, we come before Thee in humble prayer. Our hearts are filled with gratitude for the precious opportunity of assembling to dedicate this beautiful temple.\nWe have erected in this Christian nation this House of the Lord. Now, acting in the authority of the priesthood which comes from Thee, we dedicate and consecrate the Madrid Spain Temple of The Church of Jesus Christ of Latter-day Saints. We present it to Thee and to Thy Divine Son. Please accept our offering given with love by Thy thankful sons and daughters. We honor and reverence it as Thine abode. May Thy Holy Spirit dwell here at all times and in all seasons.\nWe dedicate the grounds of this and adjoining facilities with their flowers, shrubs, trees, and grass. We dedicate the structure of the temple from the footings to the figure of Moroni. We dedicate every room and facility, and invoke a particular blessing upon those areas used in administering the everlasting ordinances for both the living and the dead.\nMay Thy faithful Saints come worthily to this Thy holy house to receive the higher ordinances of the gospel, to enter into covenants with Thee, and to seal together their families for time and all eternity.\n\"Plant in the hearts of the children the promises made to the fathers,\" and cause that \"the hearts of the children shall turn to their fathers,\" that the earth may not be wasted at the coming of Thy Son (D&amp;C 2:2-3).\nWe pray that Thou wilt safeguard this structure by Thy divine power. Save it from desecration or damage by unclean hands. Bless it that it may stand through the generations to come. In sunshine and storm, shield it by Thy watchful care. May no evil or unclean thing enter within these walls. May it, in very deed, be Thy holy house, O God, our Father.\nWe thank Thee for Thine ancient gospel restored in this the fulness of times through the instrumentality of the Prophet Joseph Smith. We thank Thee for its spread over the earth through the faithful labors of the messengers of truth who have gone forth to the nations. Open the doors and the hearts of the people on whom they call wherever they may be sent. Safeguard them from harm and evil.\nWe thank Thee for this great kingdom of Spain which has been hospitable to Thy Saints. Bless this land. We are mindful that it was from these shores that Columbus sailed to discover America as foretold in the Book of Mormon. Bless the King and the Queen. Bless those who govern in any capacity in this nation and in other nations from which Thy people will come to this House. May they be friendly and generous toward Thy cause and kingdom. Bless this Thy work that it shall flourish and grow in wondrous splendor, touching for everlasting good the hearts of people everywhere.\n\"Remember all thy church, O Lord, with all their families,...That thy church may come forth out of the wilderness of darkness, and shine forth fair as the moon, clear as the sun, and terrible as an army with banners\" (D&amp;C 109:72,73).\nNow, our Beloved Father, we dedicate not only this temple, but the other associated structures built on this square. We dedicate the beautiful and commodious stake center with all of its facilities. May it be a treasured house of learning, where faith is taught and nurtured. May Thy word, spoken from the chapel pulpit, kindle as a fire, testimonies of the eternal truth of this Thy holy work. May those who meet in these sacred premises partake with reverence the emblems of the flesh and blood of Thy divine Son who gave His life to atone for the sins of mankind. May the cultural hall be a place of sociality where Thy people can mingle in pleasant friendship. May Thy eternal truths be taught in the classrooms, that faith might increase among all who worship here.\nWe dedicate the building which houses the Missionary Training Center and housing, the Temple Patron Housing, the Distribution Center, the Family History Library, and the underground parking.\nAll have been constructed to serve the purposes of Thy Church and Kingdom. May each facility do so according to Thy divine plan and purpose. May Thy word be taught here and go forth to the peoples of the earth for the establishment of Zion and the building up of the kingdom of God. These facilities have all been made possible by the tithing of Thy faithful Saints. Open the windows of heaven and shower down blessings upon them. Sustain them. Provide for them. Prosper them as they serve Thee in righteousness.\nOur Father and our God, Thou great Elohim, how thankful unto Thee we feel. Accept of the gratitude of our hearts and let Thy blessings distill upon us, Thy children, as the dews from heaven, we humbly ask in the name of our Redeemer, even the Lord Jesus Christ, Thy Beloved Son, who was chosen before the foundation of the world, amen."
+  },
+  "more": {
+    "flag": "🇪🇸",
+    "nativeName": "Templo de Madrid (Spanish)",
+    "FHECode": "MADRI"
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025 (Limited Operations)",
+      "Wednesday, December 24, 2025 (Limited Operations)",
+      "Thursday, December 25, 2025 (Limited Operations)",
+      "Wednesday, December 31, 2025 (Limited Operations)"
+    ],
+    "2026": [
+      "Thursday, January 1, 2026",
+      "Tuesday, January 6, 2026",
+      "Monday, January 12, 2026 - Monday, January 26, 2026",
+      "Saturday, April 4, 2026 (Limited Operations)",
+      "Monday, June 8, 2026 - Monday, June 22, 2026",
+      "Saturday, October 3, 2026 (Limited Operations)",
+      "Thursday, December 24, 2026",
+      "Friday, December 25, 2026",
+      "Thursday, December 31, 2026"
+    ]
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 4, 1993"
+    },
+    {
+      "date": "June 11, 1996",
+      "milestone": "Groundbreaking",
+      "by": "Gordon B. Hinckley"
+    },
+    {
+      "by": "Gordon B. Hinckley",
+      "milestone": "Dedicated",
+      "date": "March 19, 1999"
+    },
+    {
+      "milestone": "Open House",
+      "date": "20 February–13 March 1999"
+    }
+  ],
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/madrid-spain-temple?lang=eng",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/madrid-spain-temple/1999-03-19?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/madrid-spain-temple/",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=27"
+  },
+  "presidents": [
+    {
+      "president": "Rafael Muñoz Campos",
+      "matron": "Vicenta Teresa Moreno Toledo",
+      "years": "2025–2025"
+    },
+    {
+      "years": "2022–2025",
+      "matron": "Angels Moreno de Hernández",
+      "president": "José Luis Hernandez Oliver"
+    },
+    {
+      "years": "2020–2022",
+      "president": "Kenneth David Lovell",
+      "matron": "Susan Sydenham Lovell"
+    },
+    {
+      "matron": "Teresa Richardson Gardner",
+      "years": "2017–2020",
+      "president": "Wayne Leroy Gardner"
+    },
+    {
+      "matron": "Rosario García González de Somoza",
+      "president": "Carlos Jesús Somoza Díaz",
+      "years": "2014–2017"
+    },
+    {
+      "years": "2011–2014",
+      "president": "Donald Palmer Tenney",
+      "matron": "Terry Ann Milne Tenney"
+    },
+    {
+      "years": "2008–2011",
+      "matron": "LaNell Lines Moore",
+      "president": "Garry Keith Moore"
+    },
+    {
+      "matron": "Caroline Heise Howard",
+      "years": "2005–2008",
+      "president": "Fred Burton Howard"
+    },
+    {
+      "years": "2002–2005",
+      "matron": "Joanne Bushman Doxey",
+      "president": "David Watson Doxey"
+    },
+    {
+      "years": "1999–2002",
+      "matron": "Jean Louise Kasparek Barney",
+      "president": "William Clive Barney"
+    }
+  ],
+  "districts": [
+    {
+      "name": "A Coruña Spain Stake",
+      "type": "stake"
+    },
+    {
+      "type": "district",
+      "name": "Baleares Spain District"
+    },
+    {
+      "name": "Barcelona Spain Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Cádiz Spain Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Cartagena Spain Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Elche Spain Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Granada Spain Stake"
+    },
+    {
+      "name": "Hospitalet Spain Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Las Palmas Spain Stake"
+    },
+    {
+      "name": "Lleida Spain Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Madrid Spain Central Stake"
+    },
+    {
+      "name": "Madrid Spain East Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Madrid Spain West Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Seville Spain Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Valencia Spain Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Vitoria Spain Stake"
+    }
+  ],
+  "media": [
+    {
+      "type": "photograph",
+      "full": "https://www.churchofjesuschrist.org/imgs/93fe327ea5a8f82b20a48e283e51dc32f57ba148/full/1600%2C/0/default",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/93fe327ea5a8f82b20a48e283e51dc32f57ba148/full/800%2C/0/default",
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org",
+      "caption": "Madrid Spain Temple"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43925-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43925.jpg",
+      "caption": "© 1999, Intellectual Reserve, Inc. Welcome Desk",
+      "subject": "official",
+      "type": "photograph",
+      "credit": "1999 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 1999, Intellectual Reserve, Inc. Waiting Area",
+      "type": "photograph",
+      "credit": "1999 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43926.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43926-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "caption": "© 1999, Intellectual Reserve, Inc. Celestial Room",
+      "type": "photograph",
+      "credit": "1999 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43927.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43927-thumb.jpg"
+    },
+    {
+      "credit": "1999 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43928.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43928-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 1999, Intellectual Reserve, Inc. Artwork",
+      "subject": "official"
+    },
+    {
+      "credit": "1999 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43929-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 1999, Intellectual Reserve, Inc. Celestial Room",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43929.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "1999 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 1999, Intellectual Reserve, Inc. Sealing Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43930.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43930-thumb.jpg"
+    },
+    {
+      "credit": "1999 | Intellectual Reserve, Inc.",
+      "caption": "© 1999, Intellectual Reserve, Inc. Waiting Area",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43931-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43931.jpg",
+      "subject": "official"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43932-thumb.jpg",
+      "credit": "1999 | Intellectual Reserve, Inc.",
+      "caption": "© 1999, Intellectual Reserve, Inc. Bride's Room",
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43932.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43933-thumb.jpg",
+      "credit": "1999 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43933.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 1999, Intellectual Reserve, Inc. Furniture Grouping"
+    },
+    {
+      "credit": "1999 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43934.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43934-thumb.jpg",
+      "caption": "© 1999, Intellectual Reserve, Inc. Instruction Room"
+    },
+    {
+      "caption": "© 1999, Intellectual Reserve, Inc. Baptistry",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43935.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43935-thumb.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "1999 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "gallery",
+      "credit": "26 May 2024 | Miles Belnap",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-54286.jpg",
+      "caption": "© 26 May 2024, Miles Belnap.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-54286-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-54287.jpg",
+      "caption": "© 26 May 2024, Miles Belnap.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-54287-thumb.jpg",
+      "credit": "26 May 2024 | Miles Belnap",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-54291-thumb.jpg",
+      "credit": "25 May 2024 | Miles Belnap",
+      "caption": "© 25 May 2024, Miles Belnap.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-54291.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-54292-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 25 May 2024, Miles Belnap.",
+      "credit": "25 May 2024 | Miles Belnap",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-54292.jpg"
+    },
+    {
+      "caption": "© 25 May 2024, Miles Belnap.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-54293.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-54293-thumb.jpg",
+      "credit": "25 May 2024 | Miles Belnap",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "25 May 2024 | Miles Belnap",
+      "caption": "© 25 May 2024, Miles Belnap.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-54294-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-54294.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "credit": "17 February 2024 | Carter Dalby",
+      "subject": "gallery",
+      "caption": "© 17 February 2024, Carter Dalby.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-45153-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-45153.jpg"
+    },
+    {
+      "credit": "22 December 2023 | Dr Rachel Smith",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43830-thumb.jpg",
+      "caption": "© 22 December 2023, Dr Rachel Smith. Christmas lights on display at sunrise",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43830.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43831.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43831-thumb.jpg",
+      "caption": "© 22 December 2023, Dr Rachel Smith. Christmas lights on display at sunrise",
+      "credit": "22 December 2023 | Dr Rachel Smith"
+    },
+    {
+      "credit": "22 December 2023 | Dr Rachel Smith",
+      "caption": "© 22 December 2023, Dr Rachel Smith. Nativity display at sunrise",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43832.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43832-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43833-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43833.jpg",
+      "caption": "© 22 December 2023, Dr Rachel Smith. Temple exterior at sunrise",
+      "credit": "22 December 2023 | Dr Rachel Smith"
+    },
+    {
+      "type": "photograph",
+      "credit": "21 December 2023 | Dr Rachel Smith",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43834.jpg",
+      "caption": "© 21 December 2023, Dr Rachel Smith. View of temple from the street on a cold but sunny day at Christmastime",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43834-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "credit": "21 December 2023 | Dr Rachel Smith",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 21 December 2023, Dr Rachel Smith.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43835.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43835-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43836-thumb.jpg",
+      "credit": "21 December 2023 | Dr Rachel Smith",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43836.jpg",
+      "caption": "© 21 December 2023, Dr Rachel Smith. Nativity display",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "credit": "21 December 2023 | Dr Rachel Smith",
+      "caption": "© 21 December 2023, Dr Rachel Smith. Nativity display on the temple grounds",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43837-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43837.jpg"
+    },
+    {
+      "caption": "© 21 December 2023, Dr Rachel Smith. Winter flowerbeds",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43838-thumb.jpg",
+      "credit": "21 December 2023 | Dr Rachel Smith",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43838.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43839.jpg",
+      "subject": "gallery",
+      "caption": "© 21 December 2023, Dr Rachel Smith. Water fountain feature",
+      "type": "photograph",
+      "credit": "21 December 2023 | Dr Rachel Smith",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43839-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43841-thumb.jpg",
+      "caption": "© 21 December 2023, Dr Rachel Smith. Winter flowerbeds",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43841.jpg",
+      "type": "photograph",
+      "credit": "21 December 2023 | Dr Rachel Smith"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43843-thumb.jpg",
+      "subject": "gallery",
+      "credit": "21 December 2023 | Dr Rachel Smith",
+      "caption": "© 21 December 2023, Dr Rachel Smith. Winter flowerbeds",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43843.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43844-thumb.jpg",
+      "credit": "21 December 2023 | Dr Rachel Smith",
+      "caption": "© 21 December 2023, Dr Rachel Smith. Stained-glass window",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43844.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43845.jpg",
+      "type": "photograph",
+      "caption": "© 21 December 2023, Dr Rachel Smith. Family-themed sculpture",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-43845-thumb.jpg",
+      "credit": "21 December 2023 | Dr Rachel Smith",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-62270-thumb.jpg",
+      "caption": "© 23 March 2023, Ryan Yates. Family statue with the Madrid Spain Temple in the background",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-62270.jpg",
+      "subject": "gallery",
+      "credit": "23 March 2023 | Ryan Yates"
+    },
+    {
+      "caption": "© 14 September 2022, Ruthann Bartschi.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-30724-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-30724.jpg",
+      "credit": "14 September 2022 | Ruthann Bartschi",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 20 February 2022, Jeremy Hunt.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-25171.jpg",
+      "type": "photograph",
+      "credit": "20 February 2022 | Jeremy Hunt",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-25171-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "credit": "23 January 2017 | Juan Zurita",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-27298-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-27298.jpg",
+      "type": "photograph",
+      "caption": "© 23 January 2017, Juan Zurita."
+    },
+    {
+      "caption": "© December 2016, Benjamin Pitman.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-1439.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/madrid-spain-temple/madrid-spain-temple-1439-thumb.jpg",
+      "credit": "December 2016 | Benjamin Pitman",
+      "subject": "gallery"
+    },
+    {
+      "subject": "unofficial",
+      "thumb": null,
+      "caption": null,
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/_temp/056-Madrid-Spain-Temple.jpg",
+      "credit": "© 2005, Ángel José Gómez García. All rights reserved."
+    },
+    {
+      "type": "video",
+      "subject": "3d model",
+      "youtubeID": "ep4TGiZEmys",
+      "caption": "3D Model created by Brian Olson"
+    }
+  ]
+}

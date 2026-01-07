@@ -1,0 +1,736 @@
+{
+  "id": "meridian-idaho-temple",
+  "name": "Meridian Idaho Temple",
+  "description": "The Meridian Idaho Temple is located at the northern end of Meridian, near the Boise River and North Linder Road. Its design is influenced by early Church temples, particularly the Cardston Alberta Temple. The temple shares its site with a meetinghouse and features well-maintained grounds that include two large ponds and a spacious east lawn. Announced on April 2, 2011, during the 181st Annual General Conference, it is the fifth temple in Idaho, following the Idaho Falls, Boise, Rexburg, and Twin Falls temples. The temple was dedicated on November 19, 2017, by President Dieter F. Uchtdorf, and it features a distinctive gold dome topped with a statue of the angel Moroni.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:21.298505Z",
+  "__createTime": "2025-10-17T01:24:21.298505Z",
+  "info": {
+    "site": "15.73 acres",
+    "rooms": {
+      "instruction": 3,
+      "sealing": 5,
+      "baptistry": 1
+    },
+    "elevation": "2,563 feet",
+    "totalfloorarea": "67,331 square feet",
+    "numberDedicated": 158,
+    "height": "120 feet 2 inches"
+  },
+  "location": {
+    "longitude": -116.415115,
+    "address": "7355 N Linder Rd",
+    "postalCode": "83646",
+    "officialLocation": "Meridian, Idaho, United States",
+    "city": "Meridian",
+    "country": "United States",
+    "latitude": 43.671022,
+    "state": "Idaho",
+    "phone": "(+1) 208-957-7300"
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 19 November 2017 by Dieter F. Uchtdorf",
+    "text": "O God, our Eternal Father, we bow before Thee this blessed and historic day with reverence, humility, and love. Our gratitude for the completion of this sacred and holy house fills our hearts with joy and praise to Thee.\nWe ask for Thy Holy Spirit to attend us during the dedication of the Meridian Idaho Temple.\nWe are deeply grateful for Thy Beloved Son, Jesus Christ, and for the restored gospel. We thank Thee for the Prophet Joseph Smith, through whom Thou hast revealed eternal gospel principles and practices, including the ordinances of Thy holy house. We thank Thee for a living prophet in our days, even President Thomas S. Monson. O Father, we love President Monson, we sustain him, and we pray for him.\nWe thank Thee for the generations of faithful Saints who have gone before in this sacred work; for their sacrifices, courage, and faith. We are grateful for all who are building Thy work and kingdom today.\nWe give thanks and pray for a blessing for the many who were instrumental in building this beautiful house of the Lord. May Thy blessings remind them of Thy goodness and the sacredness of this work.\nWe ask Thee to touch the lives and hearts of the people who live in this temple district and beyond, that they will seek out and hearken to the message of truth and come into the fold of Christ. Please continue to bring about the miracle of conversion among the great and good people of this land.\nThou hast sent Thy prophet Elijah, to turn the hearts of the fathers to the children and the hearts of the children to their fathers. This holy temple opens the gates to eternity that these purposes may be fulfilled.\nDearest Father, forgive us our many shortcomings. Strengthen our faith and fortify us against weakness. Give us power to resist the deceits of the adversary. May love for Thee and Thy Son grow in our hearts, and may it be expressed in our kindness and love to one another as Thy covenant sons and daughters.\nAnd now, acting in the authority of the everlasting priesthood, and as Thy humble servants, we dedicate to Thee and Thy Beloved Son the Meridian Idaho Temple of The Church of Jesus Christ of Latter-day Saints.\nWe dedicate the grounds on which it stands with all its vegetation. We dedicate the building from the footings to the top of the dome with its crowning figure of Moroni. We dedicate the walls and windows that they may stand firm against the storms of nature and be looked upon with reverence and respect. We dedicate the interior structure, the baptistry, the endowment rooms, the celestial room, and the sealing rooms with their sacred altars. We dedicate all of the halls and spaces, the offices, and other facilities in this temple.\nWilt Thou accept this Thy holy house as the gift of our hearts and hands. Wilt Thou honor it with Thy presence. May Thy Holy Spirit dwell here at all times and be felt by all who come within its portals. May a mantle of holiness come upon this sacred edifice. May it stand as a beacon of everlasting truth and light and as an invitation to come unto Thee. Wilt Thou protect this temple from any harm or defilement.\nMay all who enter do so worthily. Wilt Thou seal upon them an endowment of righteousness that will become a guardian throughout their lives.\nBless the youth of Thy church that they will receive an understanding of the eternity and divinity of Thy work. May they be true and faithful throughout their lives.\nBless all who attend this temple as patrons, workers, or in any other capacity that Thy sacred covenants and ordinances may be deeply anchored in their minds and hearts. May they know that the service they give is service unto Thee and may they find joy therein.\nWe pray for the temple president and his counselors and for the matron and her assistants.\nWe thank Thee for faithful tithe payers throughout the world whose consecrated offerings have made possible this and other temples. Open the windows of heaven and shower down blessings upon them. May they feel Thy love and may Thine encircling arms of mercy be round about them.\nOur Father in heaven, we love Thee and Thy Beloved Son. We thank Thee for His atoning sacrifice. All of the blessings of this temple rest upon that great divine act of the love of Thy Son, the Savior of all mankind.\nAccept our thanks and love, dear Father. We dedicate this temple and its surroundings unto Thee, and we rededicate ourselves to Thee and Thy service in the name of our Redeemer, the Lord Jesus Christ, amen."
+  },
+  "more": {
+    "flag": "🇺🇸",
+    "FHECode": "MIDAH",
+    "nativeName": "Meridian Idaho Temple (English)"
+  },
+  "services": {
+    "templeClothing": false,
+    "visitorsCenter": false,
+    "templeHousing": false,
+    "distributionCenter": false,
+    "arrivalCenter": false
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 2, 2011"
+    },
+    {
+      "by": "David A. Bednar",
+      "milestone": "Groundbreaking",
+      "date": "August 23, 2014"
+    },
+    {
+      "date": "November 19, 2017",
+      "by": "Dieter F. Uchtdorf",
+      "milestone": "Dedicated"
+    },
+    {
+      "milestone": "Open House",
+      "date": "21 October–11 November 2017"
+    }
+  ],
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Monday, November 3, 2025 - Monday, November 17, 2025",
+      "Wednesday, November 26, 2025 - Thursday, November 27, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025"
+    ],
+    "2026": [
+      "Thursday, January 1, 2026",
+      "Saturday, April 4, 2026",
+      "Monday, June 1, 2026 - Monday, June 15, 2026",
+      "Saturday, July 4, 2026",
+      "Saturday, October 3, 2026",
+      "Monday, November 2, 2026 - Monday, November 16, 2026",
+      "Wednesday, November 25, 2026 - Thursday, November 26, 2026",
+      "Thursday, December 24, 2026 - Friday, December 25, 2026",
+      "Thursday, December 31, 2026"
+    ]
+  },
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/meridian-idaho-temple/",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/meridian-idaho-temple/2017-11-19?lang=eng",
+    "official": "https://www.churchofjesuschrist.org/temples/details/meridian-idaho-temple?lang=eng",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4010938"
+  },
+  "presidents": [
+    {
+      "years": "2023–2023",
+      "matron": "Julia Dickerson Hobbs",
+      "president": "Bruce Edward Hobbs"
+    },
+    {
+      "years": "2020–2023",
+      "president": "Robert Howard Sainsbury",
+      "matron": "Marlies Christine Hirschi Sainsbury"
+    },
+    {
+      "president": "James Ralph McCauley",
+      "years": "2017–2020",
+      "matron": "Arlene Fielding McCauley"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Caldwell Idaho East Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Caldwell Idaho Snake River Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Caldwell Idaho Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Eagle Idaho Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Emmett Idaho Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Meridian Idaho Fuller Park Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Meridian Idaho Linder Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Meridian Idaho North Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Meridian Idaho Settlers Park Stake"
+    },
+    {
+      "name": "Meridian Idaho Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Meridian Idaho West Stake"
+    },
+    {
+      "name": "Middleton Idaho East Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Middleton Idaho Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Nampa Idaho North Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Nampa Idaho Ridgevue Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Nampa Idaho YSA Stake"
+    },
+    {
+      "name": "Nyssa Oregon Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Ontario Oregon Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Star Idaho Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Weiser Idaho Stake",
+      "type": "stake"
+    }
+  ],
+  "media": [
+    {
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/109c78e75c462bdf08ec79e081104043b065d34f/full/800%2C/0/default",
+      "full": "https://www.churchofjesuschrist.org/imgs/109c78e75c462bdf08ec79e081104043b065d34f/full/1600%2C/0/default",
+      "type": "photograph",
+      "caption": "Meridian Idaho Temple"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-3293-thumb.jpg",
+      "caption": "© 2017, Intellectual Reserve, Inc. Baptistry",
+      "subject": "official",
+      "credit": "2017 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-3293.jpg"
+    },
+    {
+      "credit": "2017 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-3294.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2017, Intellectual Reserve, Inc. Carpet detail",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-3294-thumb.jpg"
+    },
+    {
+      "caption": "© 2017, Intellectual Reserve, Inc. Exterior detail",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-3295.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2017 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-3295-thumb.jpg"
+    },
+    {
+      "caption": "© 2017, Intellectual Reserve, Inc. Foyer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-3296.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-3296-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "credit": "2017 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2017, Intellectual Reserve, Inc. Welcome Desk",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-3297-thumb.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2017 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-3297.jpg"
+    },
+    {
+      "credit": "2017 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-3298-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-3298.jpg",
+      "caption": "© 2017, Intellectual Reserve, Inc. Angel Moroni",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-3299.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2017 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-3299-thumb.jpg",
+      "caption": "© 2017, Intellectual Reserve, Inc. Instruction Room"
+    },
+    {
+      "credit": "2017 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-3300.jpg",
+      "caption": "© 2017, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-3300-thumb.jpg"
+    },
+    {
+      "caption": "© 2017, Intellectual Reserve, Inc.",
+      "credit": "2017 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-3301-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-3301.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-3302.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-3302-thumb.jpg",
+      "credit": "2017 | Intellectual Reserve, Inc.",
+      "caption": "© 2017, Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2017 | Intellectual Reserve, Inc.",
+      "caption": "© 2017, Intellectual Reserve, Inc. Sealing Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-3303.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-3303-thumb.jpg",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "caption": "© 2017, Intellectual Reserve, Inc. Stained Glass",
+      "credit": "2017 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-3304.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-3304-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2017, Intellectual Reserve, Inc. Bride's Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-3305-thumb.jpg",
+      "credit": "2017 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-3305.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "2017 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-11019-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-11019.jpg",
+      "subject": "official",
+      "caption": "© 2017, Intellectual Reserve, Inc. Celestial Room"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2017, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-11021.jpg",
+      "credit": "2017 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-11021-thumb.jpg"
+    },
+    {
+      "caption": "© 2017, Intellectual Reserve, Inc. Instruction Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-11023.jpg",
+      "credit": "2017 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-11023-thumb.jpg",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-11024-thumb.jpg",
+      "caption": "© 2017, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-11024.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "credit": "2017 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-48.jpg",
+      "credit": "2013 | Intellectual Reserve, Inc.",
+      "caption": "© 2013, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-48-thumb.jpg",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "credit": "2013 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-35911.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-35911-thumb.jpg",
+      "caption": "© 2013, Intellectual Reserve, Inc. Concept site plan",
+      "subject": "official"
+    },
+    {
+      "credit": "28 June 2025 | Jessica Nielsen",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-62038-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 28 June 2025, Jessica Nielsen.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-62038.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-62039-thumb.jpg",
+      "caption": "© 28 June 2025, Jessica Nielsen.",
+      "credit": "28 June 2025 | Jessica Nielsen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-62039.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-62040-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-62040.jpg",
+      "credit": "28 June 2025 | Jessica Nielsen",
+      "caption": "© 28 June 2025, Jessica Nielsen."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-57591.jpg",
+      "credit": "15 February 2025 | Lucas Barnes",
+      "type": "photograph",
+      "caption": "© 15 February 2025, Lucas Barnes.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-57591-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "10 January 2025 | Horace Hallenberger",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-60248-thumb.jpg",
+      "caption": "© 10 January 2025, Horace Hallenberger. Meridian Idaho Temple at sunrise",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-60248.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-60956.jpg",
+      "credit": "31 October 2024 | Jude Hendricks",
+      "type": "photograph",
+      "caption": "© 31 October 2024, Jude Hendricks.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-60956-thumb.jpg"
+    },
+    {
+      "credit": "8 September 2024 | Nickie Volkers",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-52490.jpg",
+      "caption": "© 8 September 2024, Nickie Volkers.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-52490-thumb.jpg"
+    },
+    {
+      "caption": "© 8 September 2024, Nickie Volkers.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-52491-thumb.jpg",
+      "credit": "8 September 2024 | Nickie Volkers",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-52491.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-52492.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-52492-thumb.jpg",
+      "credit": "8 September 2024 | Nickie Volkers",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 8 September 2024, Nickie Volkers."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-50970.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-50970-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 28 July 2024, Mark Worthen.",
+      "credit": "28 July 2024 | Mark Worthen"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-50269.jpg",
+      "credit": "3 July 2024 | Tyler Kimball",
+      "caption": "© 3 July 2024, Tyler Kimball.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-50269-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-49769-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-49769.jpg",
+      "credit": "16 June 2024 | Mark Worthen",
+      "caption": "© 16 June 2024, Mark Worthen."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-46597-thumb.jpg",
+      "caption": "© 31 March 2024, Bryant Redd.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-46597.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "31 March 2024 | Bryant Redd"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-46598.jpg",
+      "credit": "31 March 2024 | Bryant Redd",
+      "caption": "© 31 March 2024, Bryant Redd.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-46598-thumb.jpg"
+    },
+    {
+      "caption": "© 31 March 2024, Bryant Redd.",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-46599-thumb.jpg",
+      "credit": "31 March 2024 | Bryant Redd",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-46599.jpg"
+    },
+    {
+      "credit": "31 March 2024 | Abraham Soto",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 31 March 2024, Abraham Soto.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-46605.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-46605-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-46606-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-46606.jpg",
+      "subject": "gallery",
+      "credit": "31 March 2024 | Abraham Soto",
+      "caption": "© 31 March 2024, Abraham Soto."
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-42807.jpg",
+      "caption": "© 19 September 2023, Jonathan E West.",
+      "credit": "19 September 2023 | Jonathan E West",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-42807-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 19 September 2023, Jonathan E West.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-42808.jpg",
+      "credit": "19 September 2023 | Jonathan E West",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-42808-thumb.jpg"
+    },
+    {
+      "credit": "19 September 2023 | Jonathan E West",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 19 September 2023, Jonathan E West.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-42809.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-42809-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-28892.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-28892-thumb.jpg",
+      "credit": "20 July 2022 | R. Taylor Abegg",
+      "caption": "© 20 July 2022, R. Taylor Abegg."
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-28893.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-28893-thumb.jpg",
+      "credit": "20 July 2022 | R. Taylor Abegg",
+      "caption": "© 20 July 2022, R. Taylor Abegg.",
+      "subject": "gallery"
+    },
+    {
+      "credit": "20 July 2022 | R. Taylor Abegg",
+      "caption": "© 20 July 2022, R. Taylor Abegg.",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-28894.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-28894-thumb.jpg"
+    },
+    {
+      "credit": "20 July 2022 | R. Taylor Abegg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-28895.jpg",
+      "caption": "© 20 July 2022, R. Taylor Abegg.",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-28895-thumb.jpg"
+    },
+    {
+      "credit": "17 June 2022 | Clark Draney",
+      "caption": "© 17 June 2022, Clark Draney.",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-26944-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-26944.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "17 June 2022 | Clark Draney",
+      "caption": "© 17 June 2022, Clark Draney.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-26945.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-26945-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "17 June 2022 | Luke Davenport",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-28017-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-28017.jpg",
+      "caption": "© 17 June 2022, Luke Davenport."
+    },
+    {
+      "credit": "12 September 2021 | Chad Mendenhall",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-53462-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-53462.jpg",
+      "subject": "gallery",
+      "caption": "© 12 September 2021, Chad Mendenhall."
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-31508.jpg",
+      "caption": "© 1 May 2021, Julee Steenblik.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-31508-thumb.jpg",
+      "credit": "1 May 2021 | Julee Steenblik"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "1 February 2020 | Barney Hadden",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-8060-thumb.jpg",
+      "caption": "© 1 February 2020, Barney Hadden.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-8060.jpg"
+    },
+    {
+      "caption": "© 8 July 2019, Richard Winkler.",
+      "credit": "8 July 2019 | Richard Winkler",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-18051-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-18051.jpg"
+    },
+    {
+      "credit": "6 August 2018 | Aaron Finney",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-5264.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-5264-thumb.jpg",
+      "caption": "© 6 August 2018, Aaron Finney.",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-1297.jpg",
+      "subject": "gallery",
+      "caption": "© 2018, Maryann Watrous.",
+      "type": "photograph",
+      "credit": "2018 | Maryann Watrous",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-1297-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 2018, Dale A Parkes.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-1093-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-1093.jpg",
+      "credit": "2018 | Dale A Parkes",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2018, Maryann Watrous.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-1357.jpg",
+      "credit": "2018 | Maryann Watrous",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-1357-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-1508-thumb.jpg",
+      "caption": "© 2018, Dale A Parkes.",
+      "credit": "2018 | Dale A Parkes",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-1508.jpg",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-1509.jpg",
+      "credit": "2018 | Dale A Parkes",
+      "caption": "© 2018, Dale A Parkes.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-1509-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-337.jpg",
+      "caption": "© 8 June 2017, Dale Edwards.",
+      "type": "photograph",
+      "credit": "8 June 2017 | Dale Edwards",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-337-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© Dale A Parkes.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-1082.jpg",
+      "credit": "| Dale A Parkes",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-1082-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "| Dale A Parkes",
+      "type": "photograph",
+      "caption": "© Dale A Parkes.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-1083.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-1083-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-1084-thumb.jpg",
+      "type": "photograph",
+      "credit": "2017 | Dale A Parkes",
+      "caption": "© 2017, Dale A Parkes.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-1084.jpg",
+      "subject": "gallery"
+    },
+    {
+      "credit": "2017 | Dale A Parkes",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-1085-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-1085.jpg",
+      "type": "photograph",
+      "caption": "© 2017, Dale A Parkes."
+    },
+    {
+      "caption": "9 October 2017 Courtesy of Aaron Finney Open house",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-7533.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-7533-thumb.jpg",
+      "credit": "9 October 2017 | Aaron Finney"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/meridian-idaho-temple/meridian-idaho-temple-60248-main.jpg",
+      "thumb": null,
+      "caption": null,
+      "credit": "© Horace Hallenberger. All rights reserved.",
+      "subject": "unofficial"
+    },
+    {
+      "caption": "3D Model created by Brian Olson",
+      "type": "video",
+      "youtubeID": "TlsicFUlfh0",
+      "subject": "3d model"
+    },
+    {
+      "caption": "Virtual Tour created by The Church of Jesus Christ of Latter-day Saints",
+      "type": "video",
+      "youtubeID": "tx83JNqdwEI",
+      "subject": "virtual tour"
+    },
+    {
+      "type": "video",
+      "subject": "other",
+      "caption": "Aerial flyover video created by Caleb Bryant",
+      "youtubeID": "jQ9vT8eE5nM"
+    },
+    {
+      "caption": "Cornerstone ceremony video created by The Church of Jesus Christ of Latter-day Saints",
+      "subject": "other",
+      "type": "video",
+      "youtubeID": "cBC6OFMdQuA"
+    },
+    {
+      "type": "video",
+      "caption": "Youth Cultural Celebration video created by The Church of Jesus Christ of Latter-day Saints",
+      "subject": "other",
+      "youtubeID": "y834VKhvKQQ"
+    }
+  ]
+}

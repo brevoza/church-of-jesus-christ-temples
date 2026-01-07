@@ -1,0 +1,1237 @@
+{
+  "id": "urdaneta-philippines-temple",
+  "name": "Urdaneta Philippines Temple",
+  "description": "The Urdaneta Philippines Temple will be dedicated by President Dallin H. Oaks, First Counselor in the First Presidency, on Sunday, April 28, 2024, with two dedicatory sessions at 10:00 a.m. and 1:30 p.m. Public tours of the temple will take place from March 15 to March 30, 2024, following a media day and guest tours in mid-March. Groundbreaking for the temple occurred on January 16, 2019, presided over by Elder Jeffrey R. Holland. This temple, the third in the Philippines, is located off the MacArthur Highway near Urdaneta City and will serve over 100 stakes and districts in the Luzon Island Group. The temple features a golden sand granite exterior, inspired by Spanish colonial architecture, and includes intricate designs that reflect Filipino cultural motifs.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:37.229589Z",
+  "__createTime": "2025-10-17T01:24:37.229589Z",
+  "info": {
+    "totalfloorarea": "32,604 square feet",
+    "numberDedicated": 190,
+    "site": "15.34 acres",
+    "elevation": "93 feet",
+    "height": "136 feet",
+    "rooms": {
+      "baptistry": 1,
+      "instruction": 2,
+      "sealing": 3
+    }
+  },
+  "location": {
+    "country": "Philippines",
+    "state": "Pangasinan",
+    "city": "Urdaneta City",
+    "phone": "(+63) 075-204-6600",
+    "postalCode": "2428",
+    "address": "MacArthur Highway Barangay Nancayasan",
+    "officialLocation": "Urdaneta, Pangasinan, Philippines",
+    "longitude": 120.581762,
+    "latitude": 15.938567
+  },
+  "more": {
+    "nativeName": "Templo de Urdaneta (Spanish)",
+    "flag": null,
+    "FHECode": "URDAN"
+  },
+  "services": {
+    "templeHousing": true,
+    "arrivalCenter": true,
+    "visitorsCenter": false,
+    "distributionCenter": true,
+    "templeClothing": true
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 28 April 2024 by Dallin H. Oaks",
+    "text": "Our Father in Heaven: As Thy grateful children, we approach thee in prayer on this sacred occasion when, by the power of Thy Holy Priesthood, we will dedicate this Urdaneta Philippines Temple unto Thee and Thy beloved Son.\nWe thank Thee for the plan Thou hast established for the eternal life of Thy children. We thank Thee for Thine Only Begotten Son, the Lord Jesus Christ, for His Resurrection for our immortality, for His Atonement for our repented sins and for His experiencing all of our pains and infirmities that He may strengthen us in our infirmities.\nWe thank Thee for the Restoration of the gospel, beginning with Thy appearance with Thine only Begotten Son to the Prophet Joseph Smith, whom Thou hast called to bring forth the Book of Mormon as another witness of Thy Son and of Thy plan of happiness for Thy children.\nWe thank Thee for Thy blessings to this Philippine nation and its citizens and pray that Thou wilt inspire and strengthen its leaders and all who seek to preserve its independence and administer its government with wisdom and justice for all.\nWe thank Thee for the faith and devotion of those who initiated Thy work in this nation and for their posterity and others whose righteous living and growing numbers have firmly established it here.\nWe pray for our missionaries and for the rising generation — that they may teach the truths of Thy gospel and manifest them in wise choices and activities.\nWe thank Thee for Thy Prophet, President Russell M. Nelson, from whom we have heard in this meeting. Please prolong his life and continue to reveal to him Thy will for the progress of Thy work among Thy covenant children and all Thy other children throughout the world.\nPlease bless the president of this temple, the matron who works at his side, his counselors and her assistants and all others who work under their direction as they exercise the authority of Thy holy priesthood in this house of the Lord.\nWe pray that Thou wilt protect this temple and all of its surrounding facilities from every destructive influence of any kind.\nNow, Beloved Father in Heaven, by the authority of the holy Melchizedek Priesthood, we dedicate and consecrate unto Thee this Urdaneta Philippines Temple of The Church of Jesus Christ of Latter-day Saints. We dedicate unto Thee this sacred structure and its surroundings for their holy purposes, including the ancillary facilities, including the welcome and distribution centers, housing, grounds and landscaping. We dedicate this entire temple to perform its sacred functions, the baptistry, the ordinance and sealing rooms, the celestial room and all the other locations in this holy house. We invoke Thy power to assure that Thy Spirit and Thy glory will always be present here and upon all Thy sacred work that will be done here.\nAnd now we dedicate and consecrate this house of the Lord, which we now present unto Thee and to Thy Beloved Son, in the name of Jesus Christ, amen."
+  },
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/urdaneta-philippines-temple/",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4009691",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/urdaneta-philippines-temple/2024-04-28?lang=eng",
+    "official": "https://www.churchofjesuschrist.org/temples/details/urdaneta-philippines-temple?lang=eng"
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 11, 2025",
+      "Wednesday, December 24, 2025",
+      "Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025"
+    ],
+    "2026": [
+      "Thursday, January 1, 2026"
+    ]
+  },
+  "timeline": [
+    {
+      "date": "October 2, 2010",
+      "milestone": "Announced"
+    },
+    {
+      "by": "Jeffrey R. Holland",
+      "milestone": "Groundbreaking",
+      "date": "January 16, 2019"
+    },
+    {
+      "milestone": "Dedicated",
+      "date": "April 28, 2024",
+      "by": "Dallin H. Oaks"
+    },
+    {
+      "date": "18–30 March 2024",
+      "milestone": "Open House"
+    }
+  ],
+  "presidents": [
+    {
+      "president": "Roberto Baylon Yu",
+      "years": "2024–2024",
+      "matron": "Ofelia Garin Manarin Yu"
+    }
+  ],
+  "districts": [
+    {
+      "type": "stake",
+      "name": "Agoo Philippines Stake"
+    },
+    {
+      "name": "Aguilar Philippines Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Alaminos Philippines District",
+      "type": "district"
+    },
+    {
+      "type": "stake",
+      "name": "Alicia Philippines Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Aparri Philippines Stake"
+    },
+    {
+      "name": "Baguio Philippines Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Baler Philippines District",
+      "type": "district"
+    },
+    {
+      "name": "Ballesteros Philippines Stake",
+      "type": "stake"
+    },
+    {
+      "type": "district",
+      "name": "Bambang Philippines District"
+    },
+    {
+      "name": "Bangued Philippines District",
+      "type": "district"
+    },
+    {
+      "name": "Bangui Philippines District",
+      "type": "district"
+    },
+    {
+      "name": "Batac Philippines Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Bauang Philippines District",
+      "type": "district"
+    },
+    {
+      "name": "Bayambang Philippines Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Bongabon Philippines District",
+      "type": "district"
+    },
+    {
+      "type": "stake",
+      "name": "Cabanatuan Philippines Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Calasiao Philippines Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Camiling Philippines Stake"
+    },
+    {
+      "name": "Candon Philippines Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Cauayan Philippines Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Dagupan Philippines Stake"
+    },
+    {
+      "name": "Gapan Philippines Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Gonzaga Philippines District",
+      "type": "district"
+    },
+    {
+      "type": "stake",
+      "name": "Iba Philippines Stake"
+    },
+    {
+      "name": "Ilagan Philippines Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Laoag Philippines Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Lingayen Philippines Stake"
+    },
+    {
+      "name": "Mabalacat Philippines Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Mangaldan Philippines Stake"
+    },
+    {
+      "name": "Muñoz Philippines Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Olongapo Philippines Stake"
+    },
+    {
+      "name": "Paniqui Philippines Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Rosales Philippines Stake"
+    },
+    {
+      "type": "district",
+      "name": "Roxas Philippines Isabela District"
+    },
+    {
+      "type": "stake",
+      "name": "San Antonio Philippines Stake"
+    },
+    {
+      "type": "stake",
+      "name": "San Fernando La Union Philippines Stake"
+    },
+    {
+      "type": "stake",
+      "name": "San Jose Nueva Ecija Philippines Stake"
+    },
+    {
+      "name": "Santa Cruz Zambales Philippines Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Santa Ignacia Philippines Stake"
+    },
+    {
+      "name": "Santiago Philippines North Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Santiago Philippines Stake"
+    },
+    {
+      "name": "Solano Philippines District",
+      "type": "district"
+    },
+    {
+      "type": "stake",
+      "name": "Tarlac Philippines South Stake"
+    },
+    {
+      "name": "Tarlac Philippines Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Tuguegarao Philippines North Stake"
+    },
+    {
+      "name": "Tuguegarao Philippines South Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Tumauini Philippines Stake"
+    },
+    {
+      "name": "Urdaneta Philippines Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Vigan Philippines Stake"
+    }
+  ],
+  "media": [
+    {
+      "type": "photograph",
+      "subject": "cover",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/46910789b4c911eeaf5feeeeac1ed77e9a30ef3f/full/800%2C/0/default",
+      "full": "https://www.churchofjesuschrist.org/imgs/46910789b4c911eeaf5feeeeac1ed77e9a30ef3f/full/1600%2C/0/default",
+      "caption": "Urdaneta Philippines Temple",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45853-thumb.jpg",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45853.jpg",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc. Waiting Room"
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc. Welcome Desk",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45854.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45854-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45855-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Waiting Area",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45855.jpg",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45856.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45856-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc. Chapel",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45857-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45857.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45858-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc. Sealing Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45858.jpg",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45859.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45859-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Bride's Room"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45860-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45860.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc. Celestial Room"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45861-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45861.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Celestial Room",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45862-thumb.jpg",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45862.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Instruction Room"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45863-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45863.jpg"
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45864.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45864-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45865.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45865-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45866-thumb.jpg",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45866.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45867.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45867-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Art Glass Detail",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45868-thumb.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc. Flower Arrangement",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45868.jpg"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45869.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45869-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc. Chair Detail",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45870.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Baptistry",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45870-thumb.jpg",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc. Baptismal Font Oxen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45871-thumb.jpg",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45871.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45872.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45872-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45873.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45873-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45874-thumb.jpg",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45874.jpg",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45875-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45875.jpg",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45876.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45876-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45877.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45877-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Chandelier Detail",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc. Celestial Room Centerpiece",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45878.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45878-thumb.jpg"
+    },
+    {
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-43551.jpg",
+      "caption": "© 2018, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-43551-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-56138.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 9 November 2024, Arfe G. Castillo.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-56138-thumb.jpg",
+      "credit": "9 November 2024 | Arfe G. Castillo"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 9 November 2024, Arfe G. Castillo.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-56139-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-56139.jpg",
+      "credit": "9 November 2024 | Arfe G. Castillo"
+    },
+    {
+      "credit": "5 October 2024 | Crisanto Coloma",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 5 October 2024, Crisanto Coloma.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-59511.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-59511-thumb.jpg"
+    },
+    {
+      "caption": "© 5 October 2024, Crisanto Coloma.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-59512.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-59512-thumb.jpg",
+      "credit": "5 October 2024 | Crisanto Coloma",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 5 October 2024, Crisanto Coloma.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-59514.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-59514-thumb.jpg",
+      "credit": "5 October 2024 | Crisanto Coloma",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-49874-thumb.jpg",
+      "caption": "© 14 June 2024, Reggie Pistanio.",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "14 June 2024 | Reggie Pistanio",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-49874.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 13 June 2024, Reggie Pistanio.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-49873.jpg",
+      "credit": "13 June 2024 | Reggie Pistanio",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-49873-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "28 April 2024 | Intellectual Reserve, Inc.",
+      "caption": "28 April 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-48184-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-48184.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "28 April 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction",
+      "credit": "28 April 2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-48185.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-48185-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-48186-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-48186.jpg",
+      "type": "photograph",
+      "caption": "28 April 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "credit": "28 April 2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "28 April 2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-48187-thumb.jpg",
+      "type": "photograph",
+      "caption": "28 April 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-48187.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "28 April 2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-48188-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-48188.jpg",
+      "caption": "28 April 2024 Courtesy of Intellectual Reserve, Inc. Dedication day"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-48190.jpg",
+      "type": "photograph",
+      "caption": "28 April 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-48190-thumb.jpg",
+      "credit": "28 April 2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-48191-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-48191.jpg",
+      "caption": "28 April 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "credit": "28 April 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction"
+    },
+    {
+      "caption": "28 April 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-48193.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-48193-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "28 April 2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "28 April 2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-48194.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-48194-thumb.jpg",
+      "caption": "28 April 2024 Courtesy of Intellectual Reserve, Inc. Dedication day"
+    },
+    {
+      "credit": "29 March 2024 | Carrbi Blue M. Blancaver",
+      "type": "photograph",
+      "caption": "29 March 2024 Courtesy of Carrbi Blue M. Blancaver",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-46536-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-46536.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-46537.jpg",
+      "caption": "29 March 2024 Courtesy of Carrbi Blue M. Blancaver",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-46537-thumb.jpg",
+      "credit": "29 March 2024 | Carrbi Blue M. Blancaver"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-46538-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-46538.jpg",
+      "type": "photograph",
+      "credit": "29 March 2024 | Carrbi Blue M. Blancaver",
+      "subject": "construction",
+      "caption": "29 March 2024 Courtesy of Carrbi Blue M. Blancaver"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-46539-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-46539.jpg",
+      "caption": "29 March 2024 Courtesy of Carrbi Blue M. Blancaver",
+      "credit": "29 March 2024 | Carrbi Blue M. Blancaver"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-46540.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-46540-thumb.jpg",
+      "caption": "29 March 2024 Courtesy of Carrbi Blue M. Blancaver",
+      "credit": "29 March 2024 | Carrbi Blue M. Blancaver"
+    },
+    {
+      "subject": "construction",
+      "caption": "29 March 2024 Courtesy of Carrbi Blue M. Blancaver",
+      "credit": "29 March 2024 | Carrbi Blue M. Blancaver",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-46541-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-46541.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-46542.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "29 March 2024 Courtesy of Carrbi Blue M. Blancaver",
+      "credit": "29 March 2024 | Carrbi Blue M. Blancaver",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-46542-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-46543-thumb.jpg",
+      "credit": "29 March 2024 | Carrbi Blue M. Blancaver",
+      "caption": "29 March 2024 Courtesy of Carrbi Blue M. Blancaver",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-46543.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "20 March 2024 | Urdaneta Philippines Temple Open House and Dedication Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-46108.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-46108-thumb.jpg",
+      "subject": "construction",
+      "caption": "20 March 2024 Courtesy of Urdaneta Philippines Temple Open House and Dedication Facebook page"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-46128.jpg",
+      "caption": "16 March 2024 Courtesy of Family Matters - For Time and all Eternity Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-46128-thumb.jpg",
+      "type": "photograph",
+      "credit": "16 March 2024 | Family Matters - For Time and all Eternity Facebook page"
+    },
+    {
+      "caption": "16 March 2024 Courtesy of Family Matters - For Time and all Eternity Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-46129.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-46129-thumb.jpg",
+      "subject": "construction",
+      "credit": "16 March 2024 | Family Matters - For Time and all Eternity Facebook page"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-46130.jpg",
+      "type": "photograph",
+      "caption": "16 March 2024 Courtesy of Family Matters - For Time and all Eternity Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-46130-thumb.jpg",
+      "credit": "16 March 2024 | Family Matters - For Time and all Eternity Facebook page",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45513-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "28 February 2024 Courtesy of Jean Pelaez",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45513.jpg",
+      "credit": "28 February 2024 | Jean Pelaez"
+    },
+    {
+      "credit": "14 February 2024 | Stella Baluyot",
+      "type": "photograph",
+      "caption": "14 February 2024 Courtesy of Stella Baluyot",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45093-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45093.jpg"
+    },
+    {
+      "credit": "11 February 2024 | Alexandra Faith Duldulao",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "11 February 2024 Courtesy of Alexandra Faith Duldulao",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45096.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45096-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-44860.jpg",
+      "credit": "6 February 2024 | Marilou Vidal Tinte",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-44860-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "6 February 2024 Courtesy of Marilou Vidal Tinte"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-44696-thumb.jpg",
+      "caption": "21 January 2024 Courtesy of Mel Sydney Guevara Ampit",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-44696.jpg",
+      "credit": "21 January 2024 | Mel Sydney Guevara Ampit"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-44113-thumb.jpg",
+      "type": "photograph",
+      "caption": "1 January 2024 Courtesy of Sol Ursula C Hidalgo",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-44113.jpg",
+      "credit": "1 January 2024 | Sol Ursula C Hidalgo"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-44071-thumb.jpg",
+      "caption": "30 December 2023 Courtesy of Glad Ji",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-44071.jpg",
+      "subject": "construction",
+      "credit": "30 December 2023 | Glad Ji"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-44072.jpg",
+      "caption": "30 December 2023 Courtesy of Glad Ji",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-44072-thumb.jpg",
+      "subject": "construction",
+      "credit": "30 December 2023 | Glad Ji"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-44073.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-44073-thumb.jpg",
+      "subject": "construction",
+      "credit": "30 December 2023 | Glad Ji",
+      "caption": "30 December 2023 Courtesy of Glad Ji",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-44074.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-44074-thumb.jpg",
+      "caption": "30 December 2023 Courtesy of Glad Ji",
+      "credit": "30 December 2023 | Glad Ji"
+    },
+    {
+      "credit": "30 December 2023 | Glad Ji",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "30 December 2023 Courtesy of Glad Ji",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-44075.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-44075-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-44076.jpg",
+      "type": "photograph",
+      "caption": "30 December 2023 Courtesy of Glad Ji",
+      "credit": "30 December 2023 | Glad Ji",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-44076-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-44077-thumb.jpg",
+      "caption": "30 December 2023 Courtesy of Glad Ji",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-44077.jpg",
+      "subject": "construction",
+      "credit": "30 December 2023 | Glad Ji"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-44078-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-44078.jpg",
+      "caption": "30 December 2023 Courtesy of Glad Ji",
+      "type": "photograph",
+      "credit": "30 December 2023 | Glad Ji",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-44079.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-44079-thumb.jpg",
+      "credit": "30 December 2023 | Glad Ji",
+      "type": "photograph",
+      "caption": "30 December 2023 Courtesy of Glad Ji",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-44080.jpg",
+      "subject": "construction",
+      "caption": "30 December 2023 Courtesy of Glad Ji",
+      "credit": "30 December 2023 | Glad Ji",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-44080-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-43539.jpg",
+      "subject": "construction",
+      "credit": "6 December 2023 | Jennifer Aguinaldo Barcenilla",
+      "caption": "6 December 2023 Courtesy of Jennifer Aguinaldo Barcenilla",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-43539-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "6 December 2023 Courtesy of Jennifer Aguinaldo Barcenilla",
+      "credit": "6 December 2023 | Jennifer Aguinaldo Barcenilla",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-43540.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-43540-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-43541-thumb.jpg",
+      "caption": "6 December 2023 Courtesy of Jennifer Aguinaldo Barcenilla",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-43541.jpg",
+      "credit": "6 December 2023 | Jennifer Aguinaldo Barcenilla",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "6 December 2023 | Jennifer Aguinaldo Barcenilla",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-43542.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-43542-thumb.jpg",
+      "caption": "6 December 2023 Courtesy of Jennifer Aguinaldo Barcenilla"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-43543.jpg",
+      "caption": "6 December 2023 Courtesy of Jennifer Aguinaldo Barcenilla",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-43543-thumb.jpg",
+      "credit": "6 December 2023 | Jennifer Aguinaldo Barcenilla",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-43033-thumb.jpg",
+      "type": "photograph",
+      "caption": "18 November 2023 Courtesy of Nephi Guillermo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-43033.jpg",
+      "credit": "18 November 2023 | Nephi Guillermo"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-43377-thumb.jpg",
+      "credit": "17 November 2023 | Lybert Lungay Santizo",
+      "caption": "17 November 2023 Courtesy of Lybert Lungay Santizo",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-43377.jpg"
+    },
+    {
+      "credit": "15 October 2023 | Quenie Cortez",
+      "caption": "15 October 2023 Courtesy of Quenie Cortez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-41888-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-41888.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-41889-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-41889.jpg",
+      "credit": "14 October 2023 | Carcosia Jerry",
+      "caption": "14 October 2023 Courtesy of Carcosia Jerry",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "14 October 2023 | Carcosia Jerry",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-41890-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-41890.jpg",
+      "subject": "construction",
+      "caption": "14 October 2023 Courtesy of Carcosia Jerry"
+    },
+    {
+      "credit": "7 October 2023 | Lyney Mae Mate",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-41655.jpg",
+      "caption": "7 October 2023 Courtesy of Lyney Mae Mate",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-41655-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-41429-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-41429.jpg",
+      "caption": "1 October 2023 Courtesy of Gina Blanco",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "1 October 2023 | Gina Blanco"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-41075.jpg",
+      "type": "photograph",
+      "caption": "28 September 2023 Courtesy of Elder Johnden Marcus C. Abogado Panoramic view of the temple and accommodation center",
+      "credit": "28 September 2023 | Elder Johnden Marcus C. Abogado",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-41075-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-41059-thumb.jpg",
+      "credit": "16 September 2023 | Armand Loyola",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-41059.jpg",
+      "type": "photograph",
+      "caption": "16 September 2023 Courtesy of Armand Loyola"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-40666-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-40666.jpg",
+      "type": "photograph",
+      "credit": "14 September 2023 | Crisanto O. Coloma",
+      "caption": "14 September 2023 Courtesy of Crisanto O. Coloma",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-40667-thumb.jpg",
+      "caption": "14 September 2023 Courtesy of Crisanto O. Coloma",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-40667.jpg",
+      "subject": "construction",
+      "credit": "14 September 2023 | Crisanto O. Coloma",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "credit": "14 September 2023 | Crisanto O. Coloma",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-40668-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-40668.jpg",
+      "caption": "14 September 2023 Courtesy of Crisanto O. Coloma"
+    },
+    {
+      "type": "photograph",
+      "credit": "14 September 2023 | Crisanto O. Coloma",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-40669-thumb.jpg",
+      "caption": "14 September 2023 Courtesy of Crisanto O. Coloma",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-40669.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-40670-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "14 September 2023 | Crisanto O. Coloma",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-40670.jpg",
+      "caption": "14 September 2023 Courtesy of Crisanto O. Coloma"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-40671.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-40671-thumb.jpg",
+      "caption": "14 September 2023 Courtesy of Crisanto O. Coloma",
+      "subject": "construction",
+      "credit": "14 September 2023 | Crisanto O. Coloma",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-40524-thumb.jpg",
+      "caption": "8 September 2023 Courtesy of Alfonso Mina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-40524.jpg",
+      "credit": "8 September 2023 | Alfonso Mina",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-40259-thumb.jpg",
+      "subject": "construction",
+      "credit": "30 August 2023 | Gus Pendleton",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-40259.jpg",
+      "caption": "30 August 2023 Courtesy of Gus Pendleton",
+      "type": "photograph"
+    },
+    {
+      "caption": "17 August 2023 Courtesy of Shane Myers",
+      "credit": "17 August 2023 | Shane Myers",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-40260-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-40260.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-40261-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-40261.jpg",
+      "subject": "construction",
+      "caption": "17 August 2023 Courtesy of Shane Myers",
+      "credit": "17 August 2023 | Shane Myers"
+    },
+    {
+      "caption": "14 August 2023 Courtesy of IAHPHOTOGRAPHY",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-39631-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-39631.jpg",
+      "credit": "14 August 2023 | IAHPHOTOGRAPHY"
+    },
+    {
+      "credit": "14 August 2023 | IAHPHOTOGRAPHY",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-39632.jpg",
+      "subject": "construction",
+      "caption": "14 August 2023 Courtesy of IAHPHOTOGRAPHY",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-39632-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-39633-thumb.jpg",
+      "subject": "construction",
+      "caption": "14 August 2023 Courtesy of IAHPHOTOGRAPHY",
+      "type": "photograph",
+      "credit": "14 August 2023 | IAHPHOTOGRAPHY",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-39633.jpg"
+    },
+    {
+      "credit": "14 August 2023 | IAHPHOTOGRAPHY",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-39634-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-39634.jpg",
+      "caption": "14 August 2023 Courtesy of IAHPHOTOGRAPHY",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-39635.jpg",
+      "caption": "14 August 2023 Courtesy of IAHPHOTOGRAPHY",
+      "credit": "14 August 2023 | IAHPHOTOGRAPHY",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-39635-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "14 August 2023 | IAHPHOTOGRAPHY",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-39636.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-39636-thumb.jpg",
+      "subject": "construction",
+      "caption": "14 August 2023 Courtesy of IAHPHOTOGRAPHY"
+    },
+    {
+      "subject": "construction",
+      "caption": "14 August 2023 Courtesy of IAHPHOTOGRAPHY",
+      "credit": "14 August 2023 | IAHPHOTOGRAPHY",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-39637-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-39637.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "14 August 2023 Courtesy of IAHPHOTOGRAPHY",
+      "credit": "14 August 2023 | IAHPHOTOGRAPHY",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-39638.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-39638-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-39639-thumb.jpg",
+      "credit": "14 August 2023 | IAHPHOTOGRAPHY",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-39639.jpg",
+      "subject": "construction",
+      "caption": "14 August 2023 Courtesy of IAHPHOTOGRAPHY"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-39640.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-39640-thumb.jpg",
+      "credit": "14 August 2023 | IAHPHOTOGRAPHY",
+      "type": "photograph",
+      "caption": "14 August 2023 Courtesy of IAHPHOTOGRAPHY",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-39641-thumb.jpg",
+      "caption": "14 August 2023 Courtesy of IAHPHOTOGRAPHY",
+      "credit": "14 August 2023 | IAHPHOTOGRAPHY",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-39641.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-39642-thumb.jpg",
+      "credit": "14 August 2023 | IAHPHOTOGRAPHY",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "14 August 2023 Courtesy of IAHPHOTOGRAPHY",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-39642.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-39643.jpg",
+      "caption": "3 August 2023 Courtesy of Diosalin Javier",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-39643-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "3 August 2023 | Diosalin Javier"
+    },
+    {
+      "subject": "construction",
+      "caption": "3 August 2023 Courtesy of Diosalin Javier",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-39644.jpg",
+      "credit": "3 August 2023 | Diosalin Javier",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-39644-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-39261-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-39261.jpg",
+      "subject": "construction",
+      "caption": "30 July 2023 Courtesy of Daisy Gelvezon Lavilles",
+      "credit": "30 July 2023 | Daisy Gelvezon Lavilles",
+      "type": "photograph"
+    },
+    {
+      "caption": "24 July 2023 Courtesy of Mondero Moon Estrella",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-39003.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-39003-thumb.jpg",
+      "subject": "construction",
+      "credit": "24 July 2023 | Mondero Moon Estrella",
+      "type": "photograph"
+    },
+    {
+      "caption": "15 July 2023 Courtesy of The Church of Jesus Christ of Latter-day Saints - Philippines",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-38807.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-38807-thumb.jpg",
+      "credit": "15 July 2023 | The Church of Jesus Christ of Latter-day Saints - Philippines"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-38542-thumb.jpg",
+      "credit": "6 July 2023 | Elder Johnden Marcus C. Abogado",
+      "caption": "6 July 2023 Courtesy of Elder Johnden Marcus C. Abogado",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-38542.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "6 July 2023 Courtesy of Elder Johnden Marcus C. Abogado",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-38543-thumb.jpg",
+      "credit": "6 July 2023 | Elder Johnden Marcus C. Abogado",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-38543.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/urdaneta-philippines-temple/urdaneta-philippines-temple-45874-main.jpg",
+      "subject": "unofficial",
+      "thumb": null,
+      "caption": null,
+      "type": "photograph",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved."
+    },
+    {
+      "type": "video",
+      "caption": "3D Model created by Brian Olson",
+      "youtubeID": "VJNp9N9JEd0",
+      "subject": "3d model"
+    },
+    {
+      "type": "video",
+      "caption": "Celebration of 2,000,000 accident-free man hours video created by The Church of Jesus Christ in the Philippines",
+      "youtubeID": "rmISgYHhjuw",
+      "subject": "other"
+    },
+    {
+      "type": "video",
+      "caption": "Construction update video created by Crisanto O. Coloma",
+      "youtubeID": "lyvKbIYNYQI",
+      "subject": "other"
+    }
+  ]
+}

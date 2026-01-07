@@ -1,0 +1,734 @@
+{
+  "id": "cagayan-de-oro-philippines-temple",
+  "name": "Cagayan de Oro Philippines Temple",
+  "description": "The Cagayan de Oro Philippines Temple is set to begin construction following a groundbreaking ceremony on August 31, 2024, attended by leaders from The Church of Jesus Christ of Latter-day Saints and local community representatives. Elder Carlos G. Revillo Jr., President of the Philippines Area, presided over the event. This temple will be the second on Mindanao, joining the Davao Philippines Temple, which is currently being built. Located on a 4.9-acre site on Rosario Limketkai Avenue in Cagayan de Oro City, the two-story temple will encompass approximately 18,449 square feet and include an ancillary building with an arrival center, patron housing, and a distribution center. The Cagayan de Oro Philippines Temple will be the seventh temple in the Philippines, complementing existing temples in Manila and Cebu City, with additional temples planned for Urdaneta and the greater Manila area.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:03.939997Z",
+  "__createTime": "2025-10-17T01:24:03.939997Z",
+  "info": {
+    "site": "4.9 acres",
+    "totalfloorarea": "18,449 square feet",
+    "elevation": "28 feet"
+  },
+  "location": {
+    "state": "Misamis",
+    "officialLocation": "Philippines",
+    "longitude": 124.6598511,
+    "postalCode": null,
+    "country": "Philippines",
+    "latitude": 8.47908926,
+    "phone": null,
+    "city": "Cagayan de Oro City",
+    "address": "Lot 2163-c and Lot 2163-d Rosario Limketkai Avenue"
+  },
+  "closures": {},
+  "timeline": [
+    {
+      "date": "April 1, 2018",
+      "milestone": "Announced"
+    },
+    {
+      "milestone": "Groundbreaking",
+      "by": "Carlos G. Revillo Jr.",
+      "date": "August 31, 2024"
+    }
+  ],
+  "dedicatoryPrayer": {},
+  "services": {
+    "templeHousing": false,
+    "arrivalCenter": false,
+    "cafeteria": false,
+    "templeClothing": false,
+    "distributionCenter": false
+  },
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/cagayan-de-oro-philippines-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/cagayan-de-oro-philippines-temple?lang=eng",
+    "appointment": null,
+    "dedicatoryPrayer": null
+  },
+  "more": {
+    "flag": null,
+    "nativeName": "Cagayan de Oro Philippines Temple (English)"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "full": "https://www.churchofjesuschrist.org/imgs/T1nfgg1nB94o9v85n1RkmBGk1G7Tu9N1bd46r9Mo/full/1600%2C/0/default",
+      "caption": "Cagayan de Oro Philippines Temple",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/T1nfgg1nB94o9v85n1RkmBGk1G7Tu9N1bd46r9Mo/full/800%2C/0/default",
+      "subject": "cover",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-50369.jpg",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-50369-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "2 September 2025 Courtesy of AJ McIndab",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-63917.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-63917-thumb.jpg",
+      "credit": "2 September 2025 | AJ McIndab"
+    },
+    {
+      "credit": "2 September 2025 | AJ McIndab",
+      "caption": "2 September 2025 Courtesy of AJ McIndab",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-63918.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-63918-thumb.jpg"
+    },
+    {
+      "caption": "2 September 2025 Courtesy of AJ McIndab",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-63919-thumb.jpg",
+      "credit": "2 September 2025 | AJ McIndab",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-63919.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-63920-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-63920.jpg",
+      "subject": "construction",
+      "credit": "2 September 2025 | AJ McIndab",
+      "type": "photograph",
+      "caption": "2 September 2025 Courtesy of AJ McIndab"
+    },
+    {
+      "subject": "construction",
+      "caption": "2 September 2025 Courtesy of AJ McIndab",
+      "credit": "2 September 2025 | AJ McIndab",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-63921.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-63921-thumb.jpg"
+    },
+    {
+      "credit": "2 September 2025 | AJ McIndab",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-63922-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-63922.jpg",
+      "caption": "2 September 2025 Courtesy of AJ McIndab",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-63923.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-63923-thumb.jpg",
+      "caption": "2 September 2025 Courtesy of AJ McIndab",
+      "credit": "2 September 2025 | AJ McIndab",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-62933-thumb.jpg",
+      "subject": "construction",
+      "caption": "5 August 2025 Courtesy of AJ McIndab",
+      "credit": "5 August 2025 | AJ McIndab",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-62933.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-62934.jpg",
+      "credit": "5 August 2025 | AJ McIndab",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-62934-thumb.jpg",
+      "subject": "construction",
+      "caption": "5 August 2025 Courtesy of AJ McIndab"
+    },
+    {
+      "type": "photograph",
+      "caption": "5 August 2025 Courtesy of AJ McIndab",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-62935-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-62935.jpg",
+      "credit": "5 August 2025 | AJ McIndab",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-62936-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-62936.jpg",
+      "caption": "5 August 2025 Courtesy of AJ McIndab",
+      "credit": "5 August 2025 | AJ McIndab",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-62937-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-62937.jpg",
+      "type": "photograph",
+      "caption": "5 August 2025 Courtesy of AJ McIndab",
+      "credit": "5 August 2025 | AJ McIndab"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-62938.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-62938-thumb.jpg",
+      "type": "photograph",
+      "caption": "5 August 2025 Courtesy of AJ McIndab",
+      "subject": "construction",
+      "credit": "5 August 2025 | AJ McIndab"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-63369-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-63369.jpg",
+      "subject": "construction",
+      "caption": "28 July 2025 Courtesy of TRip ni ToniO",
+      "credit": "28 July 2025 | TRip ni ToniO"
+    },
+    {
+      "type": "photograph",
+      "caption": "22 July 2025 Courtesy of Latagaw Cagayan",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-62588.jpg",
+      "credit": "22 July 2025 | Latagaw Cagayan",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-62588-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "7 July 2025 Courtesy of AJ McIndab",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-62109-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-62109.jpg",
+      "credit": "7 July 2025 | AJ McIndab",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-62110.jpg",
+      "caption": "7 July 2025 Courtesy of AJ McIndab",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-62110-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "7 July 2025 | AJ McIndab"
+    },
+    {
+      "credit": "7 July 2025 | AJ McIndab",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-62111-thumb.jpg",
+      "caption": "7 July 2025 Courtesy of AJ McIndab",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-62111.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-62112.jpg",
+      "credit": "7 July 2025 | AJ McIndab",
+      "caption": "7 July 2025 Courtesy of AJ McIndab",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-62112-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-62113-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-62113.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "7 July 2025 | AJ McIndab",
+      "caption": "7 July 2025 Courtesy of AJ McIndab"
+    },
+    {
+      "caption": "15 June 2025 Courtesy of AJ McIndab",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-61587.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-61587-thumb.jpg",
+      "credit": "15 June 2025 | AJ McIndab"
+    },
+    {
+      "credit": "15 June 2025 | AJ McIndab",
+      "caption": "15 June 2025 Courtesy of AJ McIndab",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-61588-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-61588.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "15 June 2025 Courtesy of AJ McIndab",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-61589-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-61589.jpg",
+      "credit": "15 June 2025 | AJ McIndab"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "2 June 2025 Courtesy of TRip ni ToniO",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-60890-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-60890.jpg",
+      "credit": "2 June 2025 | TRip ni ToniO"
+    },
+    {
+      "credit": "May 2025 | Boom Cagayan de Oro",
+      "type": "photograph",
+      "caption": "May 2025 Courtesy of Boom Cagayan de Oro",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-60089.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-60089-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-60090-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-60090.jpg",
+      "caption": "May 2025 Courtesy of Boom Cagayan de Oro",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "May 2025 | Boom Cagayan de Oro"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-58723.jpg",
+      "caption": "30 March 2025 Courtesy of TRip ni ToniO",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "30 March 2025 | TRip ni ToniO",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-58723-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-58724.jpg",
+      "credit": "30 March 2025 | TRip ni ToniO",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-58724-thumb.jpg",
+      "caption": "30 March 2025 Courtesy of TRip ni ToniO",
+      "subject": "construction"
+    },
+    {
+      "credit": "30 March 2025 | TRip ni ToniO",
+      "caption": "30 March 2025 Courtesy of TRip ni ToniO",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-58725-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-58725.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-58571-thumb.jpg",
+      "subject": "construction",
+      "caption": "17 February 2025 Courtesy of AJ McIndab",
+      "credit": "17 February 2025 | AJ McIndab",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-58571.jpg"
+    },
+    {
+      "credit": "17 February 2025 | AJ McIndab",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-58572-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-58572.jpg",
+      "subject": "construction",
+      "caption": "17 February 2025 Courtesy of AJ McIndab"
+    },
+    {
+      "credit": "January 2025 | Suroy Ta",
+      "subject": "construction",
+      "caption": "January 2025 Courtesy of Suroy Ta",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-57249.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-57249-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-57250-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-57250.jpg",
+      "type": "photograph",
+      "credit": "January 2025 | Suroy Ta",
+      "caption": "January 2025 Courtesy of Suroy Ta"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "January 2025 Courtesy of Suroy Ta",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-57251-thumb.jpg",
+      "credit": "January 2025 | Suroy Ta",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-57251.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "November 2024 Courtesy of TRip ni ToniO",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-55135-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-55135.jpg",
+      "credit": "November 2024 | TRip ni ToniO",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-55136.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-55136-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "November 2024 | TRip ni ToniO",
+      "caption": "November 2024 Courtesy of TRip ni ToniO"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-54766.jpg",
+      "credit": "31 October 2024 | Boom Cagayan de Oro",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-54766-thumb.jpg",
+      "caption": "31 October 2024 Courtesy of Boom Cagayan de Oro Tower crane installed",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "credit": "31 August 2024 | The Church of Jesus Christ of Latter-day Saints - Philippines",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52165-thumb.jpg",
+      "caption": "31 August 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - Philippines Groundbreaking day",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52165.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52166.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52166-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "31 August 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - Philippines Groundbreaking day",
+      "credit": "31 August 2024 | The Church of Jesus Christ of Latter-day Saints - Philippines"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52167.jpg",
+      "type": "photograph",
+      "credit": "31 August 2024 | The Church of Jesus Christ of Latter-day Saints - Philippines",
+      "caption": "31 August 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - Philippines Groundbreaking day",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52167-thumb.jpg"
+    },
+    {
+      "credit": "31 August 2024 | The Church of Jesus Christ of Latter-day Saints - Philippines",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52168.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52168-thumb.jpg",
+      "caption": "31 August 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - Philippines Groundbreaking day",
+      "subject": "construction"
+    },
+    {
+      "caption": "31 August 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - Philippines Groundbreaking day",
+      "credit": "31 August 2024 | The Church of Jesus Christ of Latter-day Saints - Philippines",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52169.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52169-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52170-thumb.jpg",
+      "caption": "31 August 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - Philippines Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52170.jpg",
+      "credit": "31 August 2024 | The Church of Jesus Christ of Latter-day Saints - Philippines"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52171-thumb.jpg",
+      "caption": "31 August 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - Philippines Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52171.jpg",
+      "credit": "31 August 2024 | The Church of Jesus Christ of Latter-day Saints - Philippines",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "31 August 2024 | The Church of Jesus Christ of Latter-day Saints - Philippines",
+      "caption": "31 August 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - Philippines Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52172.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52172-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "31 August 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - Philippines Groundbreaking day",
+      "credit": "31 August 2024 | The Church of Jesus Christ of Latter-day Saints - Philippines",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52173.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52173-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52174-thumb.jpg",
+      "credit": "31 August 2024 | The Church of Jesus Christ of Latter-day Saints - Philippines",
+      "subject": "construction",
+      "caption": "31 August 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - Philippines Groundbreaking day",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52174.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52175.jpg",
+      "caption": "31 August 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - Philippines Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52175-thumb.jpg",
+      "credit": "31 August 2024 | The Church of Jesus Christ of Latter-day Saints - Philippines",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "31 August 2024 | The Church of Jesus Christ of Latter-day Saints - Philippines",
+      "caption": "31 August 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - Philippines Groundbreaking day",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52176-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52176.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52177-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52177.jpg",
+      "caption": "31 August 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - Philippines Groundbreaking day",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "31 August 2024 | The Church of Jesus Christ of Latter-day Saints - Philippines"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52178.jpg",
+      "credit": "31 August 2024 | The Church of Jesus Christ of Latter-day Saints - Philippines",
+      "type": "photograph",
+      "caption": "31 August 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - Philippines Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52178-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52179.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52179-thumb.jpg",
+      "credit": "31 August 2024 | The Church of Jesus Christ of Latter-day Saints - Philippines",
+      "caption": "31 August 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - Philippines Groundbreaking day",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52180-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52180.jpg",
+      "credit": "31 August 2024 | The Church of Jesus Christ of Latter-day Saints - Philippines",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "31 August 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - Philippines Groundbreaking day"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52181-thumb.jpg",
+      "credit": "31 August 2024 | The Church of Jesus Christ of Latter-day Saints - Philippines",
+      "subject": "construction",
+      "caption": "31 August 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - Philippines Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52181.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "31 August 2024 | The Church of Jesus Christ of Latter-day Saints - Philippines",
+      "caption": "31 August 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - Philippines Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52182-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52182.jpg"
+    },
+    {
+      "credit": "31 August 2024 | The Church of Jesus Christ of Latter-day Saints - Philippines",
+      "caption": "31 August 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - Philippines Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52183.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52183-thumb.jpg"
+    },
+    {
+      "caption": "31 August 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - Philippines Groundbreaking day",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52184.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52184-thumb.jpg",
+      "credit": "31 August 2024 | The Church of Jesus Christ of Latter-day Saints - Philippines",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52185.jpg",
+      "caption": "31 August 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - Philippines Groundbreaking day",
+      "credit": "31 August 2024 | The Church of Jesus Christ of Latter-day Saints - Philippines",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52185-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52186.jpg",
+      "caption": "31 August 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - Philippines Groundbreaking day",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "31 August 2024 | The Church of Jesus Christ of Latter-day Saints - Philippines",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52186-thumb.jpg"
+    },
+    {
+      "caption": "31 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52187.jpg",
+      "type": "photograph",
+      "credit": "31 August 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52187-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52188.jpg",
+      "type": "photograph",
+      "caption": "31 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "31 August 2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52188-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52189.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52189-thumb.jpg",
+      "caption": "31 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "31 August 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52190.jpg",
+      "type": "photograph",
+      "caption": "31 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "31 August 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52190-thumb.jpg"
+    },
+    {
+      "credit": "31 August 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "31 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52191.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52191-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52192.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52192-thumb.jpg",
+      "credit": "31 August 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "caption": "31 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52193.jpg",
+      "type": "photograph",
+      "caption": "31 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52193-thumb.jpg",
+      "subject": "construction",
+      "credit": "31 August 2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52097-thumb.jpg",
+      "credit": "30 August 2024 | The Church of Jesus Christ of Latter-day Saints - Philippines",
+      "caption": "30 August 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - Philippines Preparations underway for the groundbreaking ceremony",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52097.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "30 August 2024 | The Church of Jesus Christ of Latter-day Saints - Philippines",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52098-thumb.jpg",
+      "subject": "construction",
+      "caption": "30 August 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - Philippines Preparations underway for the groundbreaking ceremony",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52098.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52099-thumb.jpg",
+      "subject": "construction",
+      "credit": "30 August 2024 | The Church of Jesus Christ of Latter-day Saints - Philippines",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52099.jpg",
+      "caption": "30 August 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - Philippines Preparations underway for the groundbreaking ceremony"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52100-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52100.jpg",
+      "caption": "30 August 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - Philippines Preparations underway for the groundbreaking ceremony",
+      "type": "photograph",
+      "credit": "30 August 2024 | The Church of Jesus Christ of Latter-day Saints - Philippines"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52101-thumb.jpg",
+      "type": "photograph",
+      "caption": "30 August 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - Philippines Preparations underway for the groundbreaking ceremony",
+      "credit": "30 August 2024 | The Church of Jesus Christ of Latter-day Saints - Philippines",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52101.jpg"
+    },
+    {
+      "credit": "30 August 2024 | The Church of Jesus Christ of Latter-day Saints - Philippines",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52102.jpg",
+      "caption": "30 August 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - Philippines Preparations underway for the groundbreaking ceremony",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52102-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52103.jpg",
+      "credit": "30 August 2024 | The Church of Jesus Christ of Latter-day Saints - Philippines",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52103-thumb.jpg",
+      "caption": "30 August 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - Philippines Preparations underway for the groundbreaking ceremony"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52104.jpg",
+      "subject": "construction",
+      "credit": "30 August 2024 | The Church of Jesus Christ of Latter-day Saints - Philippines",
+      "caption": "30 August 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - Philippines Preparations underway for the groundbreaking ceremony",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52104-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52105-thumb.jpg",
+      "credit": "30 August 2024 | The Church of Jesus Christ of Latter-day Saints - Philippines",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52105.jpg",
+      "caption": "30 August 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - Philippines Preparations underway for the groundbreaking ceremony"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52106.jpg",
+      "subject": "construction",
+      "credit": "30 August 2024 | The Church of Jesus Christ of Latter-day Saints - Philippines",
+      "caption": "30 August 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - Philippines Preparations underway for the groundbreaking ceremony",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-52106-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-49371.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-49371-thumb.jpg",
+      "credit": "Late May 2024 | Philippines Area-Wide Devotional",
+      "caption": "Late May 2024 Courtesy of Philippines Area-Wide Devotional Elder Stevenson visits the temple site",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-42745.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-42745-thumb.jpg",
+      "subject": "construction",
+      "caption": "8 November 2023 Courtesy of TRip ni ToniO Temple site",
+      "type": "photograph",
+      "credit": "8 November 2023 | TRip ni ToniO"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-41039-thumb.jpg",
+      "type": "photograph",
+      "credit": "September 2022 | Google",
+      "caption": "September 2022 Courtesy of Google Temple site",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-41039.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-33754.jpg",
+      "caption": "September 2022 Courtesy of Google Temple site",
+      "type": "photograph",
+      "credit": "September 2022 | Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-33754-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "unofficial",
+      "caption": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cagayan-de-oro-philippines-temple/cagayan-de-oro-philippines-temple-50369-main.jpg",
+      "thumb": null
+    },
+    {
+      "youtubeID": "hTYyYNzw6kM",
+      "caption": "Groundbreaking video created by The Church of Jesus Christ of Latter-day Saints",
+      "subject": "other",
+      "type": "video"
+    },
+    {
+      "subject": "other",
+      "youtubeID": "KEvRu5L_d1A",
+      "caption": "Video Presentation created by The Church of Jesus Christ of Latter-day Saints",
+      "type": "video"
+    }
+  ]
+}

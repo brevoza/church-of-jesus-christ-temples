@@ -1,0 +1,734 @@
+{
+  "id": "teton-river-idaho-temple",
+  "name": "Teton River Idaho Temple",
+  "description": "The Teton River Idaho Temple will have its groundbreaking ceremony presided over by Elder Ricardo P. Giménez on June 1, 2024. This temple will be situated on a 16.6-acre site in Rexburg, northwest of Second East and 2000 North, and will feature a three-story building of approximately 100,000 square feet. The temple's location was announced on September 19, 2022, and its exterior rendering was revealed on February 20, 2024. Announced by President Russell M. Nelson during the October 2021 General Conference, the Teton River Idaho Temple will be the ninth temple in Idaho. Rexburg, with a population of around 39,500, will become the sixth city globally to host more than one temple, alongside the existing Rexburg Idaho Temple.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:35.790578Z",
+  "__createTime": "2025-10-17T01:24:35.790578Z",
+  "info": {
+    "totalfloorarea": "100,000 square feet",
+    "rooms": {
+      "sealing": 6,
+      "instruction": 4,
+      "baptistry": 1
+    },
+    "site": "16.6 acres",
+    "elevation": "4,876 feet"
+  },
+  "location": {
+    "state": "Idaho",
+    "longitude": -111.7814,
+    "postalCode": "83440",
+    "address": "111 Teton River Temple St",
+    "latitude": 43.86071465,
+    "city": "Rexburg",
+    "phone": null,
+    "officialLocation": "Idaho, United States",
+    "country": "United States"
+  },
+  "services": {
+    "cafeteria": false,
+    "distributionCenter": false,
+    "templeClothing": false,
+    "arrivalCenter": false,
+    "templeHousing": false
+  },
+  "dedicatoryPrayer": {},
+  "more": {
+    "FHECode": "TETON",
+    "flag": "🇺🇸",
+    "nativeName": "Teton River Idaho Temple (English)"
+  },
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/teton-river-idaho-temple/",
+    "dedicatoryPrayer": null,
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/teton-river-idaho-temple?lang=eng"
+  },
+  "timeline": [
+    {
+      "date": "October 3, 2021",
+      "milestone": "Announced"
+    },
+    {
+      "date": "June 1, 2024",
+      "by": "Ricardo P. Giménez",
+      "milestone": "Groundbreaking"
+    }
+  ],
+  "closures": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "caption": "Teton River Idaho Temple",
+      "credit": "churchofjesuschrist.org",
+      "subject": "cover",
+      "type": "photograph",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/d789b5c713a611ef8b13eeeeac1eb849771546df/full/800%2C/0/default",
+      "full": "https://www.churchofjesuschrist.org/imgs/d789b5c713a611ef8b13eeeeac1eb849771546df/full/1600%2C/0/default"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-45310-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-45310.jpg"
+    },
+    {
+      "caption": "29 September 2025 Courtesy of Timothy Lofthouse Structural framing at sunset",
+      "credit": "29 September 2025 | Timothy Lofthouse",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-64769.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-64769-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-64770-thumb.jpg",
+      "credit": "29 September 2025 | Timothy Lofthouse",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-64770.jpg",
+      "caption": "29 September 2025 Courtesy of Timothy Lofthouse Structural framing at sunset"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-64549.jpg",
+      "type": "photograph",
+      "credit": "19 September 2025 | Kimberly Thueson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-64549-thumb.jpg",
+      "subject": "construction",
+      "caption": "19 September 2025 Courtesy of Kimberly Thueson"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-64280.jpg",
+      "caption": "3 September 2025 Courtesy of Scott Martin",
+      "credit": "3 September 2025 | Scott Martin",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-64280-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "23 August 2025 Courtesy of Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-63437.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-63437-thumb.jpg",
+      "credit": "23 August 2025 | Aaron Nuffer"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-63438-thumb.jpg",
+      "subject": "construction",
+      "credit": "23 August 2025 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-63438.jpg",
+      "caption": "23 August 2025 Courtesy of Aaron Nuffer",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-63439-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-63439.jpg",
+      "type": "photograph",
+      "caption": "23 August 2025 Courtesy of Aaron Nuffer",
+      "subject": "construction",
+      "credit": "23 August 2025 | Aaron Nuffer"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-63440-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-63440.jpg",
+      "subject": "construction",
+      "caption": "23 August 2025 Courtesy of Aaron Nuffer",
+      "type": "photograph",
+      "credit": "23 August 2025 | Aaron Nuffer"
+    },
+    {
+      "caption": "23 August 2025 Courtesy of Aaron Nuffer",
+      "type": "photograph",
+      "credit": "23 August 2025 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-63441.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-63441-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62987-thumb.jpg",
+      "credit": "7 August 2025 | Gehrig Pratt",
+      "type": "photograph",
+      "caption": "7 August 2025 Courtesy of Gehrig Pratt",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62987.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62988.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62988-thumb.jpg",
+      "credit": "7 August 2025 | Gehrig Pratt",
+      "type": "photograph",
+      "caption": "7 August 2025 Courtesy of Gehrig Pratt"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62989.jpg",
+      "type": "photograph",
+      "caption": "7 August 2025 Courtesy of Gehrig Pratt",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62989-thumb.jpg",
+      "subject": "construction",
+      "credit": "7 August 2025 | Gehrig Pratt"
+    },
+    {
+      "credit": "7 August 2025 | Gehrig Pratt",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62990.jpg",
+      "type": "photograph",
+      "caption": "7 August 2025 Courtesy of Gehrig Pratt",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62990-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62968.jpg",
+      "caption": "7 August 2025 Courtesy of Gehrig Pratt",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62968-thumb.jpg",
+      "credit": "7 August 2025 | Gehrig Pratt"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62969-thumb.jpg",
+      "caption": "7 August 2025 Courtesy of Gehrig Pratt",
+      "type": "photograph",
+      "credit": "7 August 2025 | Gehrig Pratt",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62969.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "7 August 2025 Courtesy of Gehrig Pratt",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62970.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62970-thumb.jpg",
+      "credit": "7 August 2025 | Gehrig Pratt"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62910.jpg",
+      "subject": "construction",
+      "credit": "2 August 2025 | Colter Hinckley",
+      "caption": "2 August 2025 Courtesy of Colter Hinckley",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62910-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62669.jpg",
+      "caption": "25 July 2025 Courtesy of Ryan Keim Structural framing of the center front sections of the second and third floors underway",
+      "credit": "25 July 2025 | Ryan Keim",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62669-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": "25 July 2025 Courtesy of Ryan Keim Structural framing of the center front sections of the second and third floors underway",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62670-thumb.jpg",
+      "credit": "25 July 2025 | Ryan Keim",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62670.jpg"
+    },
+    {
+      "caption": "25 July 2025 Courtesy of Ryan Keim Structural framing of the center front sections of the second and third floors underway",
+      "subject": "construction",
+      "credit": "25 July 2025 | Ryan Keim",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62671-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62671.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "25 July 2025 | Ryan Keim",
+      "caption": "25 July 2025 Courtesy of Ryan Keim Structural framing of the center front sections of the second and third floors underway",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62672-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62672.jpg"
+    },
+    {
+      "credit": "25 July 2025 | Ryan Keim",
+      "caption": "25 July 2025 Courtesy of Ryan Keim Structural framing of the center front sections of the second and third floors underway",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62673-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62673.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62674.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62674-thumb.jpg",
+      "caption": "25 July 2025 Courtesy of Ryan Keim Structural framing of the center front sections of the second and third floors underway",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "25 July 2025 | Ryan Keim"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62675.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62675-thumb.jpg",
+      "caption": "25 July 2025 Courtesy of Ryan Keim Structural framing of the center front sections of the second and third floors underway",
+      "credit": "25 July 2025 | Ryan Keim"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62639.jpg",
+      "credit": "22 July 2025 | Ben Keller",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62639-thumb.jpg",
+      "caption": "22 July 2025 Courtesy of Ben Keller"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62562-thumb.jpg",
+      "credit": "18 July 2025 | Clayton Ingram",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62562.jpg",
+      "caption": "18 July 2025 Courtesy of Clayton Ingram",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "credit": "18 July 2025 | Clayton Ingram",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62563-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62563.jpg",
+      "caption": "18 July 2025 Courtesy of Clayton Ingram",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62256-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62256.jpg",
+      "credit": "13 July 2025 | Brayden Barney",
+      "caption": "13 July 2025 Courtesy of Brayden Barney"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62023-thumb.jpg",
+      "caption": "29 June 2025 Courtesy of Loretta Coombs Byington",
+      "credit": "29 June 2025 | Loretta Coombs Byington",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-62023.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-61947.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-61947-thumb.jpg",
+      "caption": "29 June 2025 Courtesy of Gehrig Pratt",
+      "credit": "29 June 2025 | Gehrig Pratt"
+    },
+    {
+      "credit": "29 June 2025 | Gehrig Pratt",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-61948.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-61948-thumb.jpg",
+      "type": "photograph",
+      "caption": "29 June 2025 Courtesy of Gehrig Pratt",
+      "subject": "construction"
+    },
+    {
+      "credit": "20 June 2025 | Timothy Lofthouse",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-61452.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-61452-thumb.jpg",
+      "subject": "construction",
+      "caption": "20 June 2025 Courtesy of Timothy Lofthouse Structural framing underway"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-61453-thumb.jpg",
+      "credit": "20 June 2025 | Timothy Lofthouse",
+      "caption": "20 June 2025 Courtesy of Timothy Lofthouse Structural framing underway",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-61453.jpg"
+    },
+    {
+      "caption": "20 June 2025 Courtesy of Timothy Lofthouse Structural framing underway",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-61454.jpg",
+      "credit": "20 June 2025 | Timothy Lofthouse",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-61454-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-61493-thumb.jpg",
+      "credit": "19 June 2025 | Brian Olson",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-61493.jpg",
+      "caption": "19 June 2025 Courtesy of Brian Olson",
+      "type": "photograph"
+    },
+    {
+      "caption": "19 June 2025 Courtesy of Brian Olson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-61494-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-61494.jpg",
+      "credit": "19 June 2025 | Brian Olson"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-61495-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "19 June 2025 | Brian Olson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-61495.jpg",
+      "caption": "19 June 2025 Courtesy of Brian Olson"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60958.jpg",
+      "type": "photograph",
+      "caption": "7 June 2025 Courtesy of Miles Belnap",
+      "credit": "7 June 2025 | Miles Belnap",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60958-thumb.jpg"
+    },
+    {
+      "caption": "7 June 2025 Courtesy of Miles Belnap",
+      "subject": "construction",
+      "credit": "7 June 2025 | Miles Belnap",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60959-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60959.jpg"
+    },
+    {
+      "credit": "7 June 2025 | Miles Belnap",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60960.jpg",
+      "caption": "7 June 2025 Courtesy of Miles Belnap",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60960-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60932-thumb.jpg",
+      "credit": "5 June 2025 | David B.",
+      "subject": "construction",
+      "caption": "5 June 2025 Courtesy of David B. Temple going vertical",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60932.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "5 June 2025 | David B.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60933-thumb.jpg",
+      "caption": "5 June 2025 Courtesy of David B. Temple going vertical",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60933.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60912.jpg",
+      "type": "photograph",
+      "credit": "4 June 2025 | Rick Satterfield",
+      "caption": "4 June 2025 Courtesy of Rick Satterfield Structural framing begins",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60912-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60913.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60913-thumb.jpg",
+      "caption": "4 June 2025 Courtesy of Rick Satterfield Structural framing begins",
+      "subject": "construction",
+      "credit": "4 June 2025 | Rick Satterfield"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60914.jpg",
+      "caption": "4 June 2025 Courtesy of Rick Satterfield Structural framing begins",
+      "credit": "4 June 2025 | Rick Satterfield",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60914-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60883.jpg",
+      "caption": "30 May 2025 Courtesy of Tango Call",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60883-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "30 May 2025 | Tango Call"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60884-thumb.jpg",
+      "type": "photograph",
+      "caption": "30 May 2025 Courtesy of Tango Call",
+      "credit": "30 May 2025 | Tango Call",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60884.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60766.jpg",
+      "caption": "26 May 2025 Courtesy of Bonnie Warne",
+      "credit": "26 May 2025 | Bonnie Warne",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60766-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60553.jpg",
+      "subject": "construction",
+      "credit": "21 May 2025 | Spencer Vick",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60553-thumb.jpg",
+      "caption": "21 May 2025 Courtesy of Spencer Vick"
+    },
+    {
+      "subject": "construction",
+      "caption": "21 May 2025 Courtesy of Spencer Vick",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60554-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60554.jpg",
+      "credit": "21 May 2025 | Spencer Vick"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "21 May 2025 | Spencer Vick",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60555-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60555.jpg",
+      "caption": "21 May 2025 Courtesy of Spencer Vick"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "21 May 2025 Courtesy of Spencer Vick",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60556.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60556-thumb.jpg",
+      "credit": "21 May 2025 | Spencer Vick"
+    },
+    {
+      "credit": "21 May 2025 | Spencer Vick",
+      "caption": "21 May 2025 Courtesy of Spencer Vick",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60557-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60557.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60463-thumb.jpg",
+      "caption": "16 May 2025 Courtesy of Tango Call",
+      "subject": "construction",
+      "credit": "16 May 2025 | Tango Call",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-60463.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "6 April 2025 | Amanda",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-58986.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-58986-thumb.jpg",
+      "caption": "6 April 2025 Courtesy of Amanda"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-58987-thumb.jpg",
+      "caption": "6 April 2025 Courtesy of Amanda",
+      "credit": "6 April 2025 | Amanda",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-58987.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-58989.jpg",
+      "credit": "6 April 2025 | Amanda",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-58989-thumb.jpg",
+      "caption": "6 April 2025 Courtesy of Amanda",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "credit": "25 March 2025 | Rick Satterfield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-58598-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-58598.jpg",
+      "caption": "25 March 2025 Courtesy of Rick Satterfield"
+    },
+    {
+      "caption": "25 March 2025 Courtesy of Rick Satterfield",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-58599-thumb.jpg",
+      "type": "photograph",
+      "credit": "25 March 2025 | Rick Satterfield",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-58599.jpg"
+    },
+    {
+      "credit": "11 March 2025 | Robert Parkinson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-58275-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-58275.jpg",
+      "caption": "11 March 2025 Courtesy of Robert Parkinson",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "caption": "11 March 2025 Courtesy of Robert Parkinson",
+      "credit": "11 March 2025 | Robert Parkinson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-58276.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-58276-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-58277.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-58277-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "11 March 2025 | Robert Parkinson",
+      "caption": "11 March 2025 Courtesy of Robert Parkinson"
+    },
+    {
+      "subject": "construction",
+      "caption": "11 March 2025 Courtesy of Robert Parkinson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-58278.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-58278-thumb.jpg",
+      "credit": "11 March 2025 | Robert Parkinson"
+    },
+    {
+      "subject": "construction",
+      "credit": "12 February 2025 | Gehrig Pratt",
+      "caption": "12 February 2025 Courtesy of Gehrig Pratt",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-57670.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-57670-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "caption": "27 December 2024 Courtesy of George Strobel",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-56289.jpg",
+      "credit": "27 December 2024 | George Strobel",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-56289-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "5 December 2024 | Vick Productions",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-55840-thumb.jpg",
+      "caption": "5 December 2024 Courtesy of Vick Productions",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-55840.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "5 December 2024 | Vick Productions",
+      "caption": "5 December 2024 Courtesy of Vick Productions",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-55841.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-55841-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "5 December 2024 Courtesy of Vick Productions",
+      "credit": "5 December 2024 | Vick Productions",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-55842.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-55842-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-55843.jpg",
+      "credit": "5 December 2024 | Vick Productions",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-55843-thumb.jpg",
+      "caption": "5 December 2024 Courtesy of Vick Productions"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-55844-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "5 December 2024 Courtesy of Vick Productions",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-55844.jpg",
+      "credit": "5 December 2024 | Vick Productions"
+    },
+    {
+      "caption": "5 December 2024 Courtesy of Vick Productions",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-55845-thumb.jpg",
+      "subject": "construction",
+      "credit": "5 December 2024 | Vick Productions",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-55845.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "5 December 2024 Courtesy of Vick Productions",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-55846-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-55846.jpg",
+      "credit": "5 December 2024 | Vick Productions"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-54767.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-54767-thumb.jpg",
+      "caption": "17 October 2024 Courtesy of Terri Sorensen",
+      "type": "photograph",
+      "credit": "17 October 2024 | Terri Sorensen"
+    },
+    {
+      "credit": "15 October 2024 | Brian Olson",
+      "caption": "15 October 2024 Courtesy of Brian Olson",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-54385-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-54385.jpg"
+    },
+    {
+      "credit": "15 October 2024 | Brian Olson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-54386-thumb.jpg",
+      "subject": "construction",
+      "caption": "15 October 2024 Courtesy of Brian Olson",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-54386.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-54387-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-54387.jpg",
+      "caption": "15 October 2024 Courtesy of Brian Olson",
+      "credit": "15 October 2024 | Brian Olson",
+      "subject": "construction"
+    },
+    {
+      "caption": "15 October 2024 Courtesy of Brian Olson",
+      "type": "photograph",
+      "credit": "15 October 2024 | Brian Olson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-54388.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-54388-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-54389.jpg",
+      "caption": "15 October 2024 Courtesy of Brian Olson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-54389-thumb.jpg",
+      "type": "photograph",
+      "credit": "15 October 2024 | Brian Olson",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-51899.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-51899-thumb.jpg",
+      "caption": "24 August 2024 Courtesy of Clayton Ingram",
+      "type": "photograph",
+      "credit": "24 August 2024 | Clayton Ingram"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-51900.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-51900-thumb.jpg",
+      "subject": "construction",
+      "credit": "24 August 2024 | Clayton Ingram",
+      "caption": "24 August 2024 Courtesy of Clayton Ingram",
+      "type": "photograph"
+    },
+    {
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "thumb": null,
+      "subject": "unofficial",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teton-river-idaho-temple/teton-river-idaho-temple-45310-main.jpg",
+      "caption": null
+    },
+    {
+      "type": "video",
+      "subject": "3d model",
+      "youtubeID": "rlZjKYM1VBk",
+      "caption": "3D Model created by Brian Olson"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "monrovia-liberia-temple",
+  "name": "Monrovia Liberia Temple",
+  "description": "The Monrovia Liberia Temple is in the planning phase, with no groundbreaking date or site location announced yet. Renderings and site plans have not been publicly shared. President Russell M. Nelson revealed the intention to build this temple during the October 2021 General Conference, marking it as the first temple in Liberia. The country is home to approximately 15,000 Latter-day Saints and over 50 congregations. Monrovia, the capital city, has seen missionary work since 1987.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:22.139319Z",
+  "__createTime": "2025-10-17T01:24:22.139319Z",
+  "location": {
+    "latitude": null,
+    "longitude": null,
+    "city": "Monrovia",
+    "country": "Liberia",
+    "postalCode": null,
+    "state": null,
+    "phone": null,
+    "address": null,
+    "officialLocation": "Liberia"
+  },
+  "more": {
+    "nativeName": "Templo de Monrovia, Liberia (English)",
+    "FHECode": "MONRO",
+    "flag": "🇱🇷"
+  },
+  "services": {
+    "templeClothing": false,
+    "templeHousing": false,
+    "cafeteria": false,
+    "arrivalCenter": false,
+    "distributionCenter": false
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "October 3, 2021"
+    }
+  ],
+  "dedicatoryPrayer": {},
+  "closures": {},
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/monrovia-liberia-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/monrovia-liberia-temple?lang=eng",
+    "appointment": null,
+    "dedicatoryPrayer": null
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "type": "photograph",
+      "caption": "Monrovia Liberia Temple",
+      "subject": "cover",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/monrovia-liberia-temple/monrovia-liberia-temple-22347.jpg",
+      "credit": "churchofjesuschrist.org",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/monrovia-liberia-temple/monrovia-liberia-temple-22347.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "23 March 2021 | Google",
+      "caption": "23 March 2021 Courtesy of Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/monrovia-liberia-temple/monrovia-liberia-temple-22347-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/monrovia-liberia-temple/monrovia-liberia-temple-22347.jpg",
+      "type": "photograph"
+    }
+  ]
+}

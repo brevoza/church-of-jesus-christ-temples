@@ -1,0 +1,81 @@
+{
+  "id": "maracaibo-venezuela-temple",
+  "name": "Maracaibo Venezuela Temple",
+  "description": "The Maracaibo Venezuela Temple is in the planning phase, with no groundbreaking date or site location announced. On April 7, 2024, President Russell M. Nelson revealed plans for the temple during the 194th Annual General Conference, marking it as the second temple in Venezuela. The Caracas Venezuela Temple was dedicated in 2000 by President Gordon B. Hinckley. At the time of the announcement, Venezuela had over 175,000 Latter-day Saints in 230 congregations. The first official congregation was established in 1966, and the first baptism occurred in 1967.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:20.384812Z",
+  "__createTime": "2025-10-17T01:24:20.384812Z",
+  "location": {
+    "longitude": -71.604347,
+    "officialLocation": "Venezuela",
+    "latitude": 10.6693532,
+    "postalCode": null,
+    "phone": null,
+    "address": null,
+    "country": "Venezuela",
+    "state": null,
+    "city": "Maracaibo"
+  },
+  "timeline": [
+    {
+      "date": "April 7, 2024",
+      "milestone": "Announced"
+    }
+  ],
+  "dedicatoryPrayer": {},
+  "more": {
+    "nativeName": "Templo de Maracaibo (Spanish)",
+    "flag": null,
+    "FHECode": "MARAC"
+  },
+  "closures": {},
+  "links": {
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/maracaibo-venezuela-temple?lang=eng",
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/maracaibo-venezuela-temple/"
+  },
+  "services": {
+    "cafeteria": false,
+    "distributionCenter": false,
+    "templeClothing": false,
+    "arrivalCenter": false,
+    "templeHousing": false
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "subject": "cover",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/maracaibo-venezuela-temple/maracaibo-venezuela-temple-46961.jpg",
+      "caption": "Maracaibo Venezuela Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/maracaibo-venezuela-temple/maracaibo-venezuela-temple-46961.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/maracaibo-venezuela-temple/maracaibo-venezuela-temple-46961-thumb.jpg",
+      "credit": "7 April 2024 | Carlos Carvajel",
+      "caption": "7 April 2024 Courtesy of Carlos Carvajel Missionaries at the candidate temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/maracaibo-venezuela-temple/maracaibo-venezuela-temple-46961.jpg"
+    },
+    {
+      "caption": "Courtesy of Rebeca Merritt Acevedo A Church-owned property in Maracaibo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/maracaibo-venezuela-temple/maracaibo-venezuela-temple-46874.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/maracaibo-venezuela-temple/maracaibo-venezuela-temple-46874-thumb.jpg",
+      "credit": "| Rebeca Merritt Acevedo"
+    },
+    {
+      "caption": "26 February 2024 Courtesy of Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/maracaibo-venezuela-temple/maracaibo-venezuela-temple-46869.jpg",
+      "credit": "26 February 2024 | Google",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/maracaibo-venezuela-temple/maracaibo-venezuela-temple-46869-thumb.jpg"
+    }
+  ]
+}

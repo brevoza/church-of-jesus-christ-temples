@@ -1,0 +1,322 @@
+{
+  "id": "kyiv-ukraine-temple",
+  "name": "Kyiv Ukraine Temple",
+  "description": "The Kyiv Ukraine Temple is the first temple established in Ukraine and the former Soviet Union, and it is the eleventh temple in Europe. Elder Boyd K. Packer offered a prayer of dedication for Ukraine on September 12, 1991. President Thomas S. Monson dedicated the temple on August 29, 2010, marking a significant moment for the Church in Eastern Europe. The temple received an award for the best religious building in Ukraine in 2010, presented by the Ministry of Regional Development. Groundbreaking occurred on June 23, 2007, and the temple features a single spire topped with a statue of Moroni.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:17.036347Z",
+  "__createTime": "2025-10-17T01:24:17.036347Z",
+  "info": {
+    "rooms": {
+      "instruction": 2,
+      "sealing": 2,
+      "baptistry": 1
+    },
+    "elevation": "562 feet",
+    "numberDedicated": 134,
+    "site": "12.35 acres",
+    "totalfloorarea": "22,184 square feet",
+    "height": "137 feet 9 inches"
+  },
+  "location": {
+    "address": "1 Yabluneva Street v. Sofiivs'ka Borshchagivka",
+    "latitude": 50.404517,
+    "officialLocation": "Kyevo-Sviatoshyns’ky Rayon, Kyiv, Ukraine",
+    "city": "Kyevo-Sviatoshyns'ky Rayon",
+    "state": "Kyivs'ka Oblast",
+    "postalCode": "08131",
+    "longitude": 30.395565,
+    "phone": "(+380) 44-371-4088",
+    "country": "Ukraine"
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 29 August 2010 by Thomas S. Monson",
+    "text": "O God, our Eternal Father, to whom we bow with reverence and love, we come before Thee this sacred and blessed day with full hearts and humble spirits.\nWe pray to Thee, our Father, in the name of Thy Beloved Son, Jesus Christ the Lord. We know that if we are obedient to Thy divine commandments, we may return to Thee and be blessed with life eternal in Thy exalted presence.\nWe are grateful for the completion of this beautiful temple, Thy Holy House. We ask that Thou wilt bless all who have made possible its building — the officers of the government, the architects and the builders, and all who have contributed to this glorious day of dedication, including faithful members here and throughout the world who have imparted their tithes.\nWe offer profound gratitude that Thou sent to this earth Thine Only Begotten Son, who gave His life as our Savior and our Redeemer. The Atonement brought about by Thy Son gives purpose to our being and turns our thoughts heavenward.\nWe thank Thee for the Restoration of the gospel through Thy Prophet, Joseph Smith, bringing back to the world the knowledge of Thee and Thy Son and Thy holy purposes.\nWe thank Thee for the sacred sealing power, so that in this temple and all Thy other holy houses Thy faithful Saints may be endowed with power from on high and may enter into those everlasting covenants which open the door to the receipt of all of the blessings of Abraham, Isaac and Jacob and all the holy prophets.\nThe Plan of Salvation, taught in the temple with simplicity yet power, will be as a never-failing beacon of divine light to guide our footsteps and keep them constantly on the pathway to eternal life.\nWe seek to be like Thee; we seek to pattern our lives after the life of Thy Son; we desire righteousness for ourselves and our children and our children''s children. We plead with Thee to make us worthy to inherit the fulness of those blessings found only in Thy Holy Temples — even those blessings which grow out of a continuation of the family unit forever.\nWe seek Thy help, Father, to make our homes havens of peace and safety and happiness. In our families, may we pray with purpose and study Thy gospel with determination.\nFather in Heaven we pray that Thou wilt bless, with Thy guiding influence and inspiration, the President of the Church and his counselors who comprise the First Presidency, the Quorum of the Twelve Apostles, the Quorums of the Seventy and the Presiding Bishopric.\nBless the president of this temple and his counselors, together with their wives, and all who will assist in the operation of this temple.\nWe express our gratitude for all who have participated in the preparations for this glorious day of dedication, as well as for those who made possible the successful open house event. We ask Thy blessings to attend that vast throng who walked within these sacred walls and felt stirring thoughts course through their minds and hearts. May the spirit of the temple continue with them.\nNow, our Beloved Father, acting in the authority of the Holy Priesthood and in the sacred name of Jesus Christ, we dedicate unto Thee and unto Thy Son this, the Kyiv Ukraine Temple of The Church of Jesus Christ of Latter-day Saints. We dedicate it as a house of baptism, a house of endowment, a house of sealing, a house of righteousness for the living and for the dead.\nWe pray that Thou wilt accept this edifice and let Thy blessings be upon it. May Thy spirit attend and guide all who officiate herein, that holiness will prevail in every room. May all who enter have clean hands and pure hearts. May they be built up in their faith and depart with a feeling of peace, praising Thy holy name.\nWe dedicate the ground on which this temple stands. We dedicate this beautiful structure, from the unseen footings to the majestic figure of Moroni crowning its highest point. We dedicate the baptistry, all of the facilities for administering the sacred ordinances, the endowment rooms, the sealing rooms with their sacred altars, and the lovely celestial room, together with all ancillary facilities and the beautiful grounds with their lawns, flowers, trees and shrubs. Protect all from any devastating influence, destruction or defacement.\nMay this House provide a spirit of peace to all who observe its majesty, and especially to those who enter for their own sacred ordinances and to perform the work for their loved ones beyond the veil. Let them feel of Thy divine love and mercy.\nAs we dedicate this sacred edifice, we rededicate our very lives to Thee and to Thy work.\nShield us, we pray, from selfishness or sin and provide the power that we might rise above all that is below the dignity of Thy children.\nWe now dedicate this temple as an abode for Thee and Thy Son. Let Thy glorious light ever shine upon it. Wilt Thou place Thy ratifying seal of approval upon this dedicatory service and upon all we have done and will do in this, Thy Holy House, which we now present to Thee.\nMay we, Thy children, merit Thy bounteous blessings and Thy watchful care, we pray, in the name of Thy Beloved Son, even the name of Jesus Christ, the Lord, Amen."
+  },
+  "closures": {
+    "2026": [
+      "Monday, March 2, 2026 - Monday, March 16, 2026",
+      "Monday, August 31, 2026 - Monday, September 14, 2026"
+    ]
+  },
+  "more": {
+    "FHECode": "KYIV",
+    "nativeName": "Київський храм, Україна (Ukrainian)",
+    "flag": "🇺🇦"
+  },
+  "services": {
+    "arrivalCenter": false,
+    "distributionCenter": true,
+    "templeHousing": true,
+    "visitorsCenter": false,
+    "templeClothing": false
+  },
+  "links": {
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=36563",
+    "unofficial": "https://churchofjesuschristtemples.org/kyiv-ukraine-temple/",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/kyiv-ukraine-temple/2010-08-29?lang=eng",
+    "official": "https://www.churchofjesuschrist.org/temples/details/kyiv-ukraine-temple?lang=eng"
+  },
+  "timeline": [
+    {
+      "date": "July 20, 1998",
+      "milestone": "Announced"
+    },
+    {
+      "milestone": "Groundbreaking",
+      "date": "June 23, 2007",
+      "by": "Paul B. Pieper"
+    },
+    {
+      "milestone": "Dedicated",
+      "by": "Thomas S. Monson",
+      "date": "August 29, 2010"
+    },
+    {
+      "milestone": "Open House",
+      "date": "7–21 August 2010"
+    }
+  ],
+  "presidents": [
+    {
+      "matron": "Alla Ivanovna Savitskaya Vishnevskaia",
+      "president": "Borys Evgen’evich Vyshnevskyi",
+      "years": "2022–2022"
+    },
+    {
+      "president": "Scott Lewis Roti",
+      "matron": "Sonja Kathy Reddick Roti",
+      "years": "2019–2022"
+    },
+    {
+      "years": "2016–2019",
+      "president": "Gerold Roth",
+      "matron": "Gertraud Schmidinger Roth"
+    },
+    {
+      "president": "Frank Vernon Trythall",
+      "years": "2013–2016",
+      "matron": "Nancy Lou Winkell Trythall"
+    },
+    {
+      "years": "2010–2013",
+      "president": "Bruce John Galbraith",
+      "matron": "Carol Jean Bingham Galbraith"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Donetsk Ukraine District",
+      "type": "district"
+    },
+    {
+      "name": "Kharkiv Ukraine Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Kyiv Ukraine Stake",
+      "type": "stake"
+    },
+    {
+      "type": "district",
+      "name": "L'viv Ukraine District"
+    },
+    {
+      "name": "Odessa Ukraine District",
+      "type": "district"
+    }
+  ],
+  "media": [
+    {
+      "thumb": "https://www.churchofjesuschrist.org/imgs/d0508e0ecf1c6d995baee78f23989e4871b613e6/full/800%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "full": "https://www.churchofjesuschrist.org/imgs/d0508e0ecf1c6d995baee78f23989e4871b613e6/full/1600%2C/0/default",
+      "caption": "Kyiv Ukraine Temple",
+      "subject": "cover"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2010, Intellectual Reserve, Inc. Celestial Room",
+      "credit": "2010 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-3982.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-3982-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-3983-thumb.jpg",
+      "credit": "2010 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2010, Intellectual Reserve, Inc. Welcome Desk",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-3983.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-3984-thumb.jpg",
+      "type": "photograph",
+      "credit": "2010 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2010, Intellectual Reserve, Inc. Instruction Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-3984.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2010, Intellectual Reserve, Inc. Instruction Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-3985-thumb.jpg",
+      "credit": "2010 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-3985.jpg"
+    },
+    {
+      "caption": "© 2010, Intellectual Reserve, Inc. Sealing Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-3986-thumb.jpg",
+      "credit": "2010 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-3986.jpg",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-3987.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-3987-thumb.jpg",
+      "credit": "2010 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2010, Intellectual Reserve, Inc. Light Fixture",
+      "subject": "official"
+    },
+    {
+      "caption": "© 2010, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-3988.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-3988-thumb.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2010 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2010 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-3989.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-3989-thumb.jpg",
+      "caption": "© 2010, Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2010, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-3990.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-3990-thumb.jpg",
+      "credit": "2010 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2010 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2010, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-3991-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-3991.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "2010 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-3992.jpg",
+      "caption": "© 2010, Intellectual Reserve, Inc. Baptismal Font Oxen",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-3992-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-3993-thumb.jpg",
+      "credit": "2010 | Intellectual Reserve, Inc.",
+      "caption": "© 2010, Intellectual Reserve, Inc. Grand Staircase",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-3993.jpg",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-3994.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-3994-thumb.jpg",
+      "caption": "© 2010, Intellectual Reserve, Inc. Waiting Area",
+      "credit": "2010 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-3995.jpg",
+      "caption": "© 2010, Intellectual Reserve, Inc. Baptistry",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-3995-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "credit": "2010 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2007, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-33565-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-33565.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "credit": "2007 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "23 May 2022 | Jason Stout",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-28530.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-28530-thumb.jpg",
+      "caption": "© 23 May 2022, Jason Stout."
+    },
+    {
+      "type": "photograph",
+      "caption": "© 21 November 2018, Rizza.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-2259-thumb.jpg",
+      "credit": "21 November 2018 | Rizza",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-2259.jpg",
+      "subject": "gallery"
+    },
+    {
+      "credit": "4 June 2017 | Cathy L Krimme",
+      "caption": "© 4 June 2017, Cathy L Krimme.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-50606-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-50606.jpg"
+    },
+    {
+      "credit": "4 June 2017 | Cathy L Krimme",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-50607.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 4 June 2017, Cathy L Krimme.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kyiv-ukraine-temple/kyiv-ukraine-temple-50607-thumb.jpg"
+    },
+    {
+      "caption": null,
+      "thumb": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/_temp/134-Kyiv-Ukraine-Temple.jpg",
+      "credit": "© 2012, Ivan Majc. All rights reserved.",
+      "subject": "unofficial",
+      "type": "photograph"
+    },
+    {
+      "youtubeID": "qr9CS8KIMPk",
+      "caption": "3D Model created by Brian Olson",
+      "type": "video",
+      "subject": "3d model"
+    },
+    {
+      "youtubeID": "EZQnl-i3eq8",
+      "type": "video",
+      "subject": "virtual tour",
+      "caption": "Virtual Tour created by The Church News"
+    },
+    {
+      "subject": "other",
+      "youtubeID": "6WQA2Mc7qqU",
+      "caption": "Video Presentation created by The Church of Jesus Christ of Latter-day Saints",
+      "type": "video"
+    },
+    {
+      "type": "video",
+      "caption": "Video Presentation created by The Church of Jesus Christ of Latter-day Saints",
+      "subject": "other",
+      "youtubeID": "kAwL7-Ev0yU"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "luanda-angola-temple",
+  "name": "Luanda Angola Temple",
+  "description": "The Luanda Angola Temple is currently in the planning phase, with no groundbreaking date or official site location announced. President Russell M. Nelson revealed plans for the temple during the October 2023 General Conference. This temple will be the first in Angola, a Portuguese-speaking country in southwestern Africa. Luanda, the capital and largest city, has an estimated population of 9.3 million. As of the announcement, there were nearly 5,000 Latter-day Saints in Angola, organized into about 20 congregations since the first was established in 1996.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:19.201950Z",
+  "__createTime": "2025-10-17T01:24:19.201950Z",
+  "location": {
+    "country": "Angola",
+    "address": null,
+    "phone": null,
+    "latitude": null,
+    "city": "Luanda",
+    "officialLocation": "Angola",
+    "postalCode": null,
+    "longitude": null,
+    "state": null
+  },
+  "more": {
+    "nativeName": "Templo de Luanda (Portuguese)",
+    "FHECode": "LUAND",
+    "flag": "🇦🇴"
+  },
+  "closures": {},
+  "services": {
+    "arrivalCenter": false,
+    "templeClothing": false,
+    "templeHousing": false,
+    "cafeteria": false,
+    "distributionCenter": false
+  },
+  "timeline": [
+    {
+      "date": "October 1, 2023",
+      "milestone": "Announced"
+    }
+  ],
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/luanda-angola-temple/",
+    "dedicatoryPrayer": null,
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/luanda-angola-temple?lang=eng"
+  },
+  "dedicatoryPrayer": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/luanda-angola-temple/luanda-angola-temple-41355.jpg",
+      "subject": "cover",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/luanda-angola-temple/luanda-angola-temple-41355.jpg",
+      "credit": "churchofjesuschrist.org",
+      "caption": "Luanda Angola Temple"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/luanda-angola-temple/luanda-angola-temple-41355-thumb.jpg",
+      "type": "photograph",
+      "credit": "11 July 2023 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/luanda-angola-temple/luanda-angola-temple-41355.jpg",
+      "caption": "11 July 2023 Courtesy of Google",
+      "subject": "construction"
+    }
+  ]
+}

@@ -1,0 +1,868 @@
+{
+  "id": "winter-quarters-nebraska-temple",
+  "name": "Winter Quarters Nebraska Temple",
+  "description": "The Winter Quarters Nebraska Temple is the first temple established in Nebraska. It shares a design with the Snowflake Arizona Temple and has a similar core plan to the Quetzaltenango Guatemala Temple, with some exterior changes. This temple is one of three built on historically significant sites for the early Church, alongside the Palmyra New York Temple and the Nauvoo Illinois Temple. The groundbreaking ceremony took place near a pioneer cemetery in Historic Winter Quarters, Omaha, presided over by Elder Hugh W. Pinnock. The temple's dedicatory services were broadcast across North America, marking a significant moment for the Church and its members.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:39.016506Z",
+  "__createTime": "2025-10-17T01:24:39.016506Z",
+  "info": {
+    "totalfloorarea": "16,000 square feet",
+    "height": "86 feet",
+    "numberDedicated": 104,
+    "elevation": "1,158 feet",
+    "rooms": {
+      "instruction": 2,
+      "baptistry": 1,
+      "sealing": 2
+    },
+    "site": "1.92 acres"
+  },
+  "location": {
+    "officialLocation": "Omaha, Nebraska, United States",
+    "latitude": 41.334075,
+    "country": "United States",
+    "state": "Nebraska",
+    "phone": "(+1) 402-453-3406",
+    "address": "8283 N 34th St",
+    "longitude": -95.96619,
+    "postalCode": "68112",
+    "city": "Omaha"
+  },
+  "more": {
+    "nativeName": "Winter Quarters Nebraska Temple (English)",
+    "flag": "🇺🇸",
+    "FHECode": "WINTE"
+  },
+  "dedicatoryPrayer": {
+    "text": "O God our Eternal Father, Thou Great Elohim, we bow before Thee in humility and with gratitude to dedicate this Thy holy house. The ground on which this sacred structure stands was hallowed a century and a half ago by the suffering of Thy Saints. Here they stopped temporarily, hundreds and thousands of them on both sides of the Missouri River, while moving westward from their homes in Nauvoo, or from the British Isles and Europe to the valley of the Great Salt Lake. Many of them died here and are buried in the cemetery adjacent to this holy house. Great were their trials. Tremendous their sacrifice.\nAs we meet together, we envision the wagons and the boats pulling in from the East and the South, while others were leaving these grounds to make the long march up the Elk Horn, along the waters of the Platte, up the valley of the Sweet Water, over the Continental Divide, and finally to the valley of the Great Salt Lake. All of this area, including Council Bluffs across the river and Florence on this side, was once a place of great industry. Here wagons and handcarts were built. Here oxen, cows, and other animals, seeds and plants were gathered together to move to the West. There was, at times, much of levity here. There was also much of sorrow.\nNow the generations have come and gone. Our people left here. Then for reasons of employment they slowly returned. Today we have stakes and wards with large congregations. Songs of thanksgiving fill our hearts. Crowning all is the presence of a temple on this hallowed ground.\nActing in the authority of the holy priesthood in us vested and in the name of Jesus Christ, we dedicate this the Winter Quarters Nebraska Temple of The Church of Jesus Christ of Latter-day Saints. We dedicate it unto Thee and unto Thy Son as Thy holy house for the accomplishment of Thy work. We dedicate the ground on which it stands, ground which has already been made holy by those who long ago were buried here. We make the cemetery a part of these grounds, together with all of the vegetation growing thereon. We dedicate the temple from the footings to the top of the steeple with its figure of Moroni.\nWe dedicate the walls and roof and pray that they may be strong and firm against the storms of nature.\nWe dedicate the interior of the building, the beautiful baptistry, the endowment rooms, the Celestial Room, and the sealing rooms with their sacred altars. We dedicate all of the halls and spaces and offices within this sacred structure. We pray that Thou wilt accept of them and that Thou wilt visit them with Thy holy presence. Let Thy Spirit dwell here and touch the hearts of all who enter these portals. Save this building from the hands of any disposed to mar or destroy. May it stand through the years as a place of holiness, a house sanctified unto Thee, a place of eternal ordinances.\nWe pray for all who will serve here, whether they be workers or patrons. May the hearts of all who live within this temple district turn to this sacred structure. May Thy people so live as to be worthy to labor here. We pray for those who will serve in the presidency of the temple and those in the office of matron and assistants to the matron. We pray for all who serve here in any capacity and ask that Thou wilt touch the hearts of Thy people with a great desire to come frequently to Thy holy house.\nWe thank Thee for faithful tithe payers throughout the world, whose contributions have made possible the construction of this and the many other temples now enjoyed by Thy people. Pour out Thy blessings upon the faithful Latter-day Saints wherever they may be. May blessings come down from heaven upon them. May their lives be enriched. May they be prospered in their affairs. May they be cradled in Thy strong arms as they walk in faith before Thee.\nWe thank Thee for the Prophet Joseph Smith to whom the temple ordinances were revealed. Let Thy blessings rest upon the Presidency of Thy Church, the Quorum of the Twelve, the Seventy, the Presiding Bishopric, and all who serve in any capacity whatever throughout the world.\nBless the officials of the City of Omaha, who have worked cooperatively with us in this sacred undertaking. Bless all of the citizens of the States of Nebraska and Iowa. Bless this nation of which we are a part that it shall remain ever free and that its people may always be blessed with liberty to worship according to the dictates of conscience.\nDear Father, accept of our thanks for every blessing. On this sacred and historic day, we resolve within our hearts to serve Thee with greater dedication. We ask it as Thy humble children with thanksgiving and gratitude in the name of Thy Beloved Son, even the Lord Jesus Christ, our Redeemer, amen.",
+    "heading": "Dedicated 22 April 2001 by Gordon B. Hinckley"
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/winter-quarters-nebraska-temple?lang=eng",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/winter-quarters-nebraska-temple/2001-04-22?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/winter-quarters-nebraska-temple/",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=40202"
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "June 14, 1999"
+    },
+    {
+      "milestone": "Groundbreaking",
+      "date": "November 28, 1999",
+      "by": "Hugh W. Pinnock"
+    },
+    {
+      "date": "April 22, 2001",
+      "milestone": "Dedicated",
+      "by": "Gordon B. Hinckley"
+    },
+    {
+      "date": "30 March–14 April 2001",
+      "milestone": "Open House"
+    }
+  ],
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Monday, October 13, 2025 - Monday, October 27, 2025",
+      "Thursday, November 27, 2025",
+      "Wednesday, December 24, 2025",
+      "Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025"
+    ],
+    "2026": [
+      "Monday, April 20, 2026 - Monday, June 29, 2026",
+      "Monday, October 19, 2026 - Monday, November 2, 2026"
+    ]
+  },
+  "services": {
+    "visitorsCenter": true,
+    "templeClothing": false,
+    "templeHousing": false,
+    "distributionCenter": true,
+    "arrivalCenter": false
+  },
+  "presidents": [
+    {
+      "matron": "Anita Kay Amor Eichmann",
+      "years": "2025–2025",
+      "president": "Dale Leonard Eichmann"
+    },
+    {
+      "president": "David Garth Pincock",
+      "years": "2022–2025",
+      "matron": "FaDene Booth Pincock"
+    },
+    {
+      "matron": "Diana LeSueur Bartlett",
+      "president": "Randall David Bartlett",
+      "years": "2019–2022"
+    },
+    {
+      "president": "Donald David Deshler",
+      "matron": "Carol Ann Payne Deshler",
+      "years": "2016–2019"
+    },
+    {
+      "years": "2013–2016",
+      "president": "Theodore Hisao Okiishi",
+      "matron": "Rae Weimers Okiishi"
+    },
+    {
+      "matron": "M. Joan Zitzman Schooff",
+      "president": "Maury Wintle Schooff",
+      "years": "2010–2013"
+    },
+    {
+      "president": "Merrill Clayton Oaks",
+      "matron": "Josephine Ann Christensen Oaks",
+      "years": "2007–2010"
+    },
+    {
+      "years": "2004–2007",
+      "president": "Robert B Harbertson",
+      "matron": "Rene Noyce Rhead Harbertson"
+    },
+    {
+      "matron": "Doris Jane Book Butler",
+      "president": "Evan Louis Butler",
+      "years": "2001–2004"
+    }
+  ],
+  "districts": [
+    {
+      "type": "stake",
+      "name": "Ames Iowa Stake"
+    },
+    {
+      "name": "Council Bluffs Iowa Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Des Moines Iowa Mount Pisgah Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Des Moines Iowa Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Sioux City Iowa Stake"
+    }
+  ],
+  "media": [
+    {
+      "thumb": "https://www.churchofjesuschrist.org/imgs/cc1ed5eb420f25a1bf6338781592eb9b8bbdb437/full/800%2C/0/default",
+      "subject": "cover",
+      "type": "photograph",
+      "caption": "Winter Quarters Nebraska Temple",
+      "credit": "churchofjesuschrist.org",
+      "full": "https://www.churchofjesuschrist.org/imgs/cc1ed5eb420f25a1bf6338781592eb9b8bbdb437/full/1600%2C/0/default"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-57695-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-57695.jpg",
+      "caption": "© 21 February 2025, K. Packer.",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "21 February 2025 | K. Packer"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-57696.jpg",
+      "caption": "© 21 February 2025, K. Packer.",
+      "credit": "21 February 2025 | K. Packer",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-57696-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-50592.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-50592-thumb.jpg",
+      "caption": "© 19 June 2024, Greg Farley.",
+      "credit": "19 June 2024 | Greg Farley",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-46784-thumb.jpg",
+      "credit": "5 April 2024 | Heather Mylan-Mains",
+      "caption": "© 5 April 2024, Heather Mylan-Mains.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-46784.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "5 April 2024 | Heather Mylan-Mains",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-46785-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-46785.jpg",
+      "caption": "© 5 April 2024, Heather Mylan-Mains.",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 5 April 2024, Heather Mylan-Mains.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-46786-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-46786.jpg",
+      "credit": "5 April 2024 | Heather Mylan-Mains"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-46787.jpg",
+      "credit": "5 April 2024 | Heather Mylan-Mains",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-46787-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 5 April 2024, Heather Mylan-Mains."
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-46788-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 5 April 2024, Heather Mylan-Mains.",
+      "credit": "5 April 2024 | Heather Mylan-Mains",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-46788.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-46789.jpg",
+      "caption": "© 5 April 2024, Heather Mylan-Mains.",
+      "credit": "5 April 2024 | Heather Mylan-Mains",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-46789-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-46790-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-46790.jpg",
+      "credit": "5 April 2024 | Heather Mylan-Mains",
+      "type": "photograph",
+      "caption": "© 5 April 2024, Heather Mylan-Mains.",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 5 April 2024, Heather Mylan-Mains.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-46791.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-46791-thumb.jpg",
+      "credit": "5 April 2024 | Heather Mylan-Mains"
+    },
+    {
+      "subject": "gallery",
+      "credit": "5 April 2024 | Heather Mylan-Mains",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-46792.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-46792-thumb.jpg",
+      "caption": "© 5 April 2024, Heather Mylan-Mains."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-20243.jpg",
+      "caption": "© 14 June 2021, Josh Blair.",
+      "credit": "14 June 2021 | Josh Blair",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-20243-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-20244.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-20244-thumb.jpg",
+      "caption": "© 14 June 2021, Josh Blair.",
+      "credit": "14 June 2021 | Josh Blair"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-20245.jpg",
+      "credit": "14 June 2021 | Josh Blair",
+      "caption": "© 14 June 2021, Josh Blair.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-20245-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 14 June 2021, Josh Blair.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-20246-thumb.jpg",
+      "credit": "14 June 2021 | Josh Blair",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-20246.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "2 May 2021 | Kara Genaw",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-36309-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-36309.jpg",
+      "caption": "© 2 May 2021, Kara Genaw."
+    },
+    {
+      "caption": "© 12 December 2020, Eric Timperley.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-15689.jpg",
+      "credit": "12 December 2020 | Eric Timperley",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-15689-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-15690-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-15690.jpg",
+      "type": "photograph",
+      "caption": "© 12 December 2020, Eric Timperley.",
+      "credit": "12 December 2020 | Eric Timperley"
+    },
+    {
+      "caption": "© 2 May 2020, Eric Timperley.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-15691-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-15691.jpg",
+      "credit": "2 May 2020 | Eric Timperley"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-10111.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-10111-thumb.jpg",
+      "credit": "24 December 2019 | Carol Michaelis",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 24 December 2019, Carol Michaelis."
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-6586-thumb.jpg",
+      "caption": "© 5 September 2019, Chris West.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-6586.jpg",
+      "credit": "5 September 2019 | Chris West"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-6587.jpg",
+      "caption": "© 5 September 2019, Chris West.",
+      "subject": "gallery",
+      "credit": "5 September 2019 | Chris West",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-6587-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "5 May 2019 | Eric J Timperley",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-4960.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-4960-thumb.jpg",
+      "caption": "© 5 May 2019, Eric J Timperley."
+    },
+    {
+      "credit": "5 May 2019 | Eric J Timperley",
+      "caption": "© 5 May 2019, Eric J Timperley.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-4964-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-4964.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "credit": "5 May 2019 | Eric J Timperley",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-4965.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-4965-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 5 May 2019, Eric J Timperley."
+    },
+    {
+      "credit": "5 May 2019 | Eric J Timperley",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-4975-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 5 May 2019, Eric J Timperley.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-4975.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-4976.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 5 May 2019, Eric J Timperley.",
+      "credit": "5 May 2019 | Eric J Timperley",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-4976-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-4977-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-4977.jpg",
+      "subject": "gallery",
+      "caption": "© 5 May 2019, Eric J Timperley.",
+      "credit": "5 May 2019 | Eric J Timperley"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-317.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-317-thumb.jpg",
+      "caption": "© 2018, Michael Provard.",
+      "credit": "2018 | Michael Provard"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-47704-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 18 September 2018, Melissa Moon.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-47704.jpg",
+      "credit": "18 September 2018 | Melissa Moon"
+    },
+    {
+      "caption": "© 18 September 2018, Melissa Moon.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-47705-thumb.jpg",
+      "subject": "gallery",
+      "credit": "18 September 2018 | Melissa Moon",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-47705.jpg"
+    },
+    {
+      "caption": "© 17 November 2017, Alexis Railling.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14861-thumb.jpg",
+      "credit": "17 November 2017 | Alexis Railling",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14861.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-36467.jpg",
+      "subject": "gallery",
+      "caption": "© 4 May 2017, Neal Hendricks.",
+      "type": "photograph",
+      "credit": "4 May 2017 | Neal Hendricks",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-36467-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-36468-thumb.jpg",
+      "credit": "4 May 2017 | Neal Hendricks",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-36468.jpg",
+      "subject": "gallery",
+      "caption": "© 4 May 2017, Neal Hendricks.",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-36469-thumb.jpg",
+      "credit": "4 May 2017 | Neal Hendricks",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-36469.jpg",
+      "type": "photograph",
+      "caption": "© 4 May 2017, Neal Hendricks."
+    },
+    {
+      "caption": "© 4 May 2017, Neal Hendricks.",
+      "credit": "4 May 2017 | Neal Hendricks",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-36470.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-36470-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14869.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14869-thumb.jpg",
+      "subject": "gallery",
+      "credit": "3 May 2017 | Eric Timperley",
+      "caption": "© 3 May 2017, Eric Timperley."
+    },
+    {
+      "credit": "3 May 2017 | Eric Timperley",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14870-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14870.jpg",
+      "caption": "© 3 May 2017, Eric Timperley."
+    },
+    {
+      "credit": "3 May 2017 | Eric Timperley",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 3 May 2017, Eric Timperley.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14871-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14871.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14872.jpg",
+      "credit": "6 February 2016 | Eric Timperley",
+      "caption": "© 6 February 2016, Eric Timperley.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14872-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 6 February 2016, Eric Timperley.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14876-thumb.jpg",
+      "credit": "6 February 2016 | Eric Timperley",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14876.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "6 February 2016 | Eric Timperley",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14877.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14877-thumb.jpg",
+      "caption": "© 6 February 2016, Eric Timperley."
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14868.jpg",
+      "credit": "31 May 2015 | Gary Bernard",
+      "caption": "© 31 May 2015, Gary Bernard.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14868-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14862-thumb.jpg",
+      "caption": "© 17 July 2014, Leslie G Honeycutt.",
+      "credit": "17 July 2014 | Leslie G Honeycutt",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14862.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14863-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14863.jpg",
+      "caption": "© 17 July 2014, Leslie G Honeycutt.",
+      "type": "photograph",
+      "credit": "17 July 2014 | Leslie G Honeycutt",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14864-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14864.jpg",
+      "credit": "17 July 2014 | Leslie G Honeycutt",
+      "type": "photograph",
+      "caption": "© 17 July 2014, Leslie G Honeycutt."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14853.jpg",
+      "type": "photograph",
+      "credit": "11 July 2014 | Aaron Nuffer",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14853-thumb.jpg",
+      "caption": "© 11 July 2014, Aaron Nuffer."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14854-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14854.jpg",
+      "caption": "© 11 July 2014, Aaron Nuffer.",
+      "subject": "gallery",
+      "credit": "11 July 2014 | Aaron Nuffer",
+      "type": "photograph"
+    },
+    {
+      "credit": "11 July 2014 | Aaron Nuffer",
+      "type": "photograph",
+      "caption": "© 11 July 2014, Aaron Nuffer.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14855.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14855-thumb.jpg"
+    },
+    {
+      "caption": "© 11 July 2014, Aaron Nuffer.",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14856.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14856-thumb.jpg",
+      "credit": "11 July 2014 | Aaron Nuffer"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14857.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14857-thumb.jpg",
+      "caption": "© 11 July 2014, Aaron Nuffer.",
+      "type": "photograph",
+      "credit": "11 July 2014 | Aaron Nuffer"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14858.jpg",
+      "subject": "gallery",
+      "credit": "11 July 2014 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14858-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 11 July 2014, Aaron Nuffer."
+    },
+    {
+      "credit": "11 July 2014 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14859-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 11 July 2014, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14859.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14860.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 11 July 2014, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14860-thumb.jpg",
+      "credit": "11 July 2014 | Aaron Nuffer"
+    },
+    {
+      "credit": "26 February 2014 | Aaron Nuffer",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14839-thumb.jpg",
+      "caption": "© 26 February 2014, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14839.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14840-thumb.jpg",
+      "credit": "26 February 2014 | Aaron Nuffer",
+      "caption": "© 26 February 2014, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14840.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 26 February 2014, Aaron Nuffer.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14841-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14841.jpg",
+      "credit": "26 February 2014 | Aaron Nuffer"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14842.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14842-thumb.jpg",
+      "subject": "gallery",
+      "credit": "26 February 2014 | Aaron Nuffer",
+      "caption": "© 26 February 2014, Aaron Nuffer.",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14843.jpg",
+      "caption": "© 26 February 2014, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14843-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "26 February 2014 | Aaron Nuffer"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14844-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14844.jpg",
+      "credit": "26 February 2014 | Aaron Nuffer",
+      "subject": "gallery",
+      "caption": "© 26 February 2014, Aaron Nuffer."
+    },
+    {
+      "credit": "25 August 2012 | Carl V Larson",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 25 August 2012, Carl V Larson.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14851.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14851-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14852.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14852-thumb.jpg",
+      "credit": "25 August 2012 | Carl V Larson",
+      "subject": "gallery",
+      "caption": "© 25 August 2012, Carl V Larson."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14845-thumb.jpg",
+      "type": "photograph",
+      "credit": "21 July 2012 | Andy Kelly Nelson",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14845.jpg",
+      "caption": "© 21 July 2012, Andy Kelly Nelson."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14846.jpg",
+      "caption": "© 21 July 2012, Andy Kelly Nelson.",
+      "type": "photograph",
+      "credit": "21 July 2012 | Andy Kelly Nelson",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14846-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-4970.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-4970-thumb.jpg",
+      "credit": "14 April 2012 | Chontel Burger",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 14 April 2012, Chontel Burger."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-4971-thumb.jpg",
+      "type": "photograph",
+      "credit": "14 April 2012 | Chontel Burger",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-4971.jpg",
+      "caption": "© 14 April 2012, Chontel Burger.",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14880-thumb.jpg",
+      "credit": "13 April 2012 | Natasha Watson",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 13 April 2012, Natasha Watson.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14880.jpg"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 13 April 2012, Natasha Watson.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14881-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14881.jpg",
+      "credit": "13 April 2012 | Natasha Watson"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14882.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14882-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 13 April 2012, Natasha Watson.",
+      "credit": "13 April 2012 | Natasha Watson"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14848-thumb.jpg",
+      "caption": "© 16 July 2011, Angela Burton.",
+      "subject": "gallery",
+      "credit": "16 July 2011 | Angela Burton",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14848.jpg"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 16 July 2011, Angela Burton.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14849.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14849-thumb.jpg",
+      "credit": "16 July 2011 | Angela Burton",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14850.jpg",
+      "credit": "16 July 2011 | Angela Burton",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14850-thumb.jpg",
+      "caption": "© 16 July 2011, Angela Burton.",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "credit": "16 July 2011 | Angela Burton",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14847.jpg",
+      "subject": "gallery",
+      "caption": "© 16 July 2011, Angela Burton.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14847-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14885.jpg",
+      "credit": "7 October 2010 | Eric J. Larson",
+      "type": "photograph",
+      "caption": "© 7 October 2010, Eric J. Larson.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14885-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 7 October 2010, Eric J. Larson.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14886-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14886.jpg",
+      "credit": "7 October 2010 | Eric J. Larson"
+    },
+    {
+      "caption": "© 22 June 2008, Derek Sorrells.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14887-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14887.jpg",
+      "subject": "gallery",
+      "credit": "22 June 2008 | Derek Sorrells",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14890-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14890.jpg",
+      "type": "photograph",
+      "caption": "© 22 June 2008, Derek Sorrells.",
+      "credit": "22 June 2008 | Derek Sorrells",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 22 June 2008, Derek Sorrells.",
+      "credit": "22 June 2008 | Derek Sorrells",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14892-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14892.jpg"
+    },
+    {
+      "caption": "© 22 June 2008, Derek Sorrells.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14893.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-14893-thumb.jpg",
+      "subject": "gallery",
+      "credit": "22 June 2008 | Derek Sorrells"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-41841.jpg",
+      "caption": "14 October 2023 Courtesy of George Strobel Renovations underway during extended maintenance",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-41841-thumb.jpg",
+      "credit": "14 October 2023 | George Strobel",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-41842.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-41842-thumb.jpg",
+      "credit": "14 October 2023 | George Strobel",
+      "type": "photograph",
+      "caption": "14 October 2023 Courtesy of George Strobel Renovations underway during extended maintenance"
+    },
+    {
+      "credit": "14 October 2023 | George Strobel",
+      "caption": "14 October 2023 Courtesy of George Strobel Renovations underway during extended maintenance",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-41843.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-41843-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-41844.jpg",
+      "credit": "14 October 2023 | George Strobel",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-41844-thumb.jpg",
+      "subject": "construction",
+      "caption": "14 October 2023 Courtesy of George Strobel Renovations underway during extended maintenance"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-41845.jpg",
+      "caption": "14 October 2023 Courtesy of George Strobel Renovations underway during extended maintenance",
+      "credit": "14 October 2023 | George Strobel",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-41845-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-41846-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-41846.jpg",
+      "credit": "14 October 2023 | George Strobel",
+      "type": "photograph",
+      "caption": "14 October 2023 Courtesy of George Strobel Renovations underway during extended maintenance"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winter-quarters-nebraska-temple/winter-quarters-nebraska-temple-317-main.jpg",
+      "thumb": null,
+      "type": "photograph",
+      "caption": null,
+      "subject": "unofficial",
+      "credit": "© Michael Provard. All rights reserved."
+    },
+    {
+      "youtubeID": "U2fJ4ohht1Y",
+      "subject": "3d model",
+      "caption": "3D Model created by Brian Olson",
+      "type": "video"
+    }
+  ]
+}

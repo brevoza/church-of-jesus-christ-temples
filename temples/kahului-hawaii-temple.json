@@ -1,0 +1,81 @@
+{
+  "id": "kahului-hawaii-temple",
+  "name": "Kahului Hawaii Temple",
+  "description": "The Kahului Hawaii Temple is in the planning phase, with no groundbreaking date or official site location announced. President Russell M. Nelson revealed plans for the temple during the October 2023 General Conference, marking it as the first temple to be constructed in Maui. At the time of the announcement, Hawaii had two existing temples: the Kona Hawaii Temple, dedicated in 2000 and undergoing renovation, and the Laie Hawaii Temple, dedicated in 1919. The Church of Jesus Christ of Latter-day Saints has a significant presence in Hawaii, with nearly 75,000 members across 145 congregations, including over 4,500 on Maui. The Church has also provided extensive support for relief efforts following the devastating wildfire in Lahaina in August.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:16.080916Z",
+  "__createTime": "2025-10-17T01:24:16.080916Z",
+  "location": {
+    "state": "Hawaii",
+    "city": "Kahului",
+    "phone": null,
+    "address": null,
+    "latitude": null,
+    "postalCode": null,
+    "officialLocation": "Hawaii, United States",
+    "longitude": null,
+    "country": "United States"
+  },
+  "closures": {},
+  "timeline": [
+    {
+      "date": "October 1, 2023",
+      "milestone": "Announced"
+    }
+  ],
+  "dedicatoryPrayer": {},
+  "links": {
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/kahului-hawaii-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/kahului-hawaii-temple?lang=eng",
+    "dedicatoryPrayer": null
+  },
+  "services": {
+    "templeClothing": false,
+    "templeHousing": false,
+    "arrivalCenter": false,
+    "distributionCenter": false,
+    "cafeteria": false
+  },
+  "more": {
+    "FHECode": "KAHUL",
+    "flag": "🇺🇸",
+    "nativeName": "Kahului Hawaii Temple (English)"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kahului-hawaii-temple/kahului-hawaii-temple-57201.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kahului-hawaii-temple/kahului-hawaii-temple-57201.jpg",
+      "caption": "Kahului Hawaii Temple",
+      "subject": "cover",
+      "type": "photograph"
+    },
+    {
+      "credit": "21 January 2025 | Ken Hardman",
+      "caption": "21 January 2025 Courtesy of Ken Hardman View of the city of Kahului from the west hills",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kahului-hawaii-temple/kahului-hawaii-temple-57201.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kahului-hawaii-temple/kahului-hawaii-temple-57201-thumb.jpg"
+    },
+    {
+      "credit": "October 2019 | Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kahului-hawaii-temple/kahului-hawaii-temple-41369-thumb.jpg",
+      "caption": "October 2019 Courtesy of Google Church-owned property next to the meetinghouse on Maui Lani Parkway",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kahului-hawaii-temple/kahului-hawaii-temple-41369.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "15 June 2019 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kahului-hawaii-temple/kahului-hawaii-temple-41341.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kahului-hawaii-temple/kahului-hawaii-temple-41341-thumb.jpg",
+      "caption": "15 June 2019 Courtesy of Google"
+    }
+  ]
+}

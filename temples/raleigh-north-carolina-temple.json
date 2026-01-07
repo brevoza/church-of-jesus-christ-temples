@@ -1,0 +1,1260 @@
+{
+  "id": "raleigh-north-carolina-temple",
+  "name": "Raleigh North Carolina Temple",
+  "description": "The Raleigh North Carolina Temple was the first temple established in North Carolina. It closed on January 7, 2018, for significant renovations, which included upgrades to mechanical and electrical systems, ADA compliance, and modifications to the floor plan. The temple was dedicated shortly before the 194th anniversary of Joseph Smith's birth, serving as a meaningful gift for local Latter-day Saints. The dedication was attended by notable figures, including Cecil Reese, the first stake president in North Carolina, and community members who expressed their emotional connection to the temple. The temple features a beige limestone exterior and a single spire topped with an angel Moroni statue.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:28.857248Z",
+  "__createTime": "2025-10-17T01:24:28.857248Z",
+  "info": {
+    "elevation": "447 feet",
+    "rooms": {
+      "sealing": 2,
+      "instruction": 2,
+      "baptistry": 1
+    },
+    "totalfloorarea": "12,864 square feet",
+    "numberDedicated": 68,
+    "height": "83 feet 9 inches",
+    "site": "3.17 acres"
+  },
+  "location": {
+    "officialLocation": "Apex, North Carolina, United States",
+    "phone": "(+1) 919-362-4135",
+    "postalCode": "27502-4127",
+    "state": "North Carolina",
+    "latitude": 35.732111,
+    "address": "574 Bryan Dr",
+    "country": "United States",
+    "longitude": -78.861542,
+    "city": "Apex"
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 18–19 December 1999 by Gordon B. Hinckley",
+    "text": "Dedicatory Prayer\n13 October 2019\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tOur gracious Father, Thou Almighty Elohim, we approach Thee in solemn prayer. We are met to dedicate Thy Holy House. It has been constructed as an offering unto Thee and to Thy Beloved Son, for the accomplishment of Thy holy purposes.\nWe thank Thee for this day of dedication, for the opportunity to gather as Thy thankful sons and daughters. We are partakers of those wondrous blessings promised in words of revelation. Thou hast said: \"For I deign to reveal unto my church things which have been kept hid from before the foundation of the world, things that pertain to the dispensation of the fulness of times,...even the fulness of the priesthood\" (D&amp;C 124:41, 28).\nIn the authority of this priesthood and in the name of Jesus Christ we dedicate unto Thee and to Thy beloved Son this the Raleigh North Carolina Temple of The Church of Jesus Christ of Latter-day Saints.\nWilt Thou accept it, Father, and accept our gratitude for having it in our midst. May Thy Holy Spirit constantly dwell herein and may it refresh and nourish the lives of all who enter Thy house.\nWe dedicate the grounds and the entire structure with all of its facilities and furnishings. We dedicate the Baptistry where a great work will be done in behalf of those beyond the veil of death. We dedicate each of the ordinance rooms wherein eternal covenants will be made with Thee, covenants binding upon both the living and the dead. We dedicate the sacred altars of this Thy house, where promises will be made concerning sanctified and eternal relationships within the human family. We dedicate the crowning figure of Moroni whose prophetic role was seen by John the Revelator, who declared: \"And I saw another angel fly in the midst of heaven, having the everlasting gospel to preach to them that dwell upon the earth, and to every nation, and kindred, and tongue, and people\" (Revelations 14:6).\nDear Father, bless Thy work in all the earth. Bless all whose tithes have made possible this Holy house. Open the windows of heaven and shower blessings upon them. Bless them in their basket and in their store. Bless them in their faith and give strength to their testimonies. Nurture their children and their children''s children with a love for the gospel of Thy divine Son.\nPour out Thy blessings upon those who will go from this house as messengers of eternal truth to the nations of the earth. Endow them with power in their proclamations and give voice to their witness of the living reality of Thee and Thy Son, our Redeemer.\nWe pray for all who enter Thy house that they may be pure and clean in heart and hand. May they here \"feel thy power, and feel constrained to acknowledge that thou hast sanctified it, and that it is thy house, a place of thy holiness\" (D&amp;C 109:13).\nMay all who come as patrons to this temple know that they are dealing with the things of eternity, and that the relationships here entered into are everlasting. Bless all who are here sealed in the bonds of eternal marriage that they may live together with love and respect for one another. Bless the fathers and mothers that they may rear their children as Thy children, in a spirit of kindness and encouragement, that the encircling hand of love may bind together the relationships of the family.\nWe invoke Thy special blessings upon the temple presidency and the matron and her assistants, and upon all who give generously of their time and talents in consecrated effort as workers in this hallowed edifice. Now dear Father, as we dedicate Thy house we ask that Thou wilt protect it from the machinations of any evil hand. May it be looked upon as a place of holiness with respect and reverence. We pray that the elements may be kind to it, that it shall stand against the storms of nature.\nAlmighty God, we bow before Thee with love and with love for Thine Only Begotten Son. Forgive our sins. Give us strength to live above our weaknesses and to walk above our faults, we humbly pray as Thy thankful children in the name of the Redeemer of the world, even the Lord Jesus Christ, amen."
+  },
+  "links": {
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/raleigh-north-carolina-temple/1999-12-18?lang=eng",
+    "official": "https://www.churchofjesuschrist.org/temples/details/raleigh-north-carolina-temple?lang=eng",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=36603",
+    "unofficial": "https://churchofjesuschristtemples.org/raleigh-north-carolina-temple/"
+  },
+  "more": {
+    "FHECode": "RALEI",
+    "flag": "🇺🇸",
+    "nativeName": "Raleigh North Carolina Temple (English)"
+  },
+  "closures": {
+    "2025": [
+      "Monday, September 8, 2025 - Monday, November 3, 2025",
+      "Wednesday, November 26, 2025 - Thursday, November 27, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025"
+    ],
+    "2026": [
+      "Monday, May 4, 2026 - Monday, May 18, 2026",
+      "Monday, November 9, 2026 - Monday, November 23, 2026"
+    ]
+  },
+  "services": {
+    "templeClothing": false,
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "distributionCenter": false,
+    "visitorsCenter": false
+  },
+  "timeline": [
+    {
+      "date": "September 3, 1998",
+      "milestone": "Announced"
+    },
+    {
+      "milestone": "Groundbreaking",
+      "by": "Loren C. Dunn",
+      "date": "February 6, 1999"
+    },
+    {
+      "date": "December 18, 1999",
+      "by": "Gordon B. Hinckley",
+      "milestone": "Dedicated"
+    },
+    {
+      "date": "October 13, 2019",
+      "by": "M. Russell Ballard",
+      "milestone": "Rededicated"
+    },
+    {
+      "date": "21–28 September 2019",
+      "milestone": "Open House"
+    }
+  ],
+  "presidents": [
+    {
+      "president": "Matthew Scott Harding",
+      "matron": "Reneé Roy Harding",
+      "years": "2023–2023"
+    },
+    {
+      "years": "2020–2023",
+      "president": "Mark Alan Amacher",
+      "matron": "Patricia Allen Amacher"
+    },
+    {
+      "matron": "Ann Jones Lee",
+      "president": "Kerry Lamont Lee",
+      "years": "2016–2020"
+    },
+    {
+      "matron": "Marilyn Whitehead Taggart",
+      "president": "John Charles Taggart",
+      "years": "2013–2016"
+    },
+    {
+      "years": "2010–2013",
+      "president": "James Mitchel Scott",
+      "matron": "Zelma Sue Langston Scott"
+    },
+    {
+      "president": "Kenneth Max Stainback",
+      "years": "2007–2010",
+      "matron": "Claire Sue Holloway Stainback"
+    },
+    {
+      "years": "2004–2007",
+      "matron": "Genevieve Bryant Barnes",
+      "president": "Grady Lynn Barnes"
+    },
+    {
+      "matron": "Jean Robbins Lee",
+      "years": "1999–2004",
+      "president": "Richard Dan Lee"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Apex North Carolina Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Durham North Carolina Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Fayetteville North Carolina Stake"
+    },
+    {
+      "name": "Goldsboro North Carolina Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Greensboro North Carolina Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Greenville North Carolina Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "High Point North Carolina Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Morehead City North Carolina Stake"
+    },
+    {
+      "name": "Raleigh North Carolina South Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Raleigh North Carolina Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Sandhills North Carolina Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Wake Forest North Carolina Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Wilmington North Carolina Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Winston-Salem North Carolina Stake"
+    }
+  ],
+  "media": [
+    {
+      "thumb": "https://churchofjesuschrist.org/imgs/83ddf01d389928892e38cac8f2865b16a8649e17/full/800%2C/0/default",
+      "subject": "cover",
+      "caption": "Raleigh North Carolina Temple",
+      "full": "https://churchofjesuschrist.org/imgs/83ddf01d389928892e38cac8f2865b16a8649e17/full/1600%2C/0/default",
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2019, Intellectual Reserve, Inc. Instruction Room",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6714.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6714-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6715-thumb.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc.",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6715.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6716-thumb.jpg",
+      "subject": "official",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2019, Intellectual Reserve, Inc. Bride's Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6716.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6717.jpg",
+      "type": "photograph",
+      "caption": "© 2019, Intellectual Reserve, Inc. Instruction Room",
+      "subject": "official",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6717-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6718.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6718-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2019, Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6719.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6719-thumb.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2019, Intellectual Reserve, Inc. Bride's Room"
+    },
+    {
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2019, Intellectual Reserve, Inc. Art Glass Detail",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6720-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6720.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2019, Intellectual Reserve, Inc. Instruction Room",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6721.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6721-thumb.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "caption": "© 2019, Intellectual Reserve, Inc. Bannister Detail",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6722-thumb.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6722.jpg"
+    },
+    {
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6723-thumb.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Baptistry",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6723.jpg",
+      "subject": "official"
+    },
+    {
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6724-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6724.jpg",
+      "subject": "official",
+      "caption": "© 2019, Intellectual Reserve, Inc. Celestial Room"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2019, Intellectual Reserve, Inc. Sealing Room",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6725.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6725-thumb.jpg"
+    },
+    {
+      "caption": "© 2019, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6726.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6726-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6727.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6727-thumb.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6728.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2019, Intellectual Reserve, Inc. Bride's Room Vanity",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6728-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6729-thumb.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "caption": "© 2019, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6729.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6730.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6730-thumb.jpg",
+      "type": "photograph",
+      "credit": "2019 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6731.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6731-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2019, Intellectual Reserve, Inc. Sealing Room",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6732.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6732-thumb.jpg",
+      "subject": "official",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "caption": "© 2019, Intellectual Reserve, Inc. Celestial Room"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6733.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Waiting Area",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6733-thumb.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2019, Intellectual Reserve, Inc. Instruction Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6734.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6734-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6735.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6735-thumb.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2019, Intellectual Reserve, Inc. Celestial Room"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6736-thumb.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "caption": "© 2019, Intellectual Reserve, Inc. Tower",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6736.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6737-thumb.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Chair Detail",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6737.jpg"
+    },
+    {
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "caption": "© 2019, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6738.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6738-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6739.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6739-thumb.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Instruction Room"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6740.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6740-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2019, Intellectual Reserve, Inc. Furniture Grouping"
+    },
+    {
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6741-thumb.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6741.jpg",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2019, Intellectual Reserve, Inc. Welcome Desk",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6742.jpg",
+      "subject": "official",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6742-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-3133.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-3133-thumb.jpg",
+      "type": "photograph",
+      "credit": "2017 | Intellectual Reserve, Inc.",
+      "caption": "© 2017, Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-62540.jpg",
+      "subject": "gallery",
+      "credit": "21 July 2025 | Mike Petersen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-62540-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 21 July 2025, Mike Petersen."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-62541.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-62541-thumb.jpg",
+      "caption": "© 21 July 2025, Mike Petersen.",
+      "credit": "21 July 2025 | Mike Petersen"
+    },
+    {
+      "type": "photograph",
+      "credit": "21 July 2025 | Mike Petersen",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-62542.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-62542-thumb.jpg",
+      "caption": "© 21 July 2025, Mike Petersen."
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 21 July 2025, Mike Petersen.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-62545-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-62545.jpg",
+      "credit": "21 July 2025 | Mike Petersen"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-62546.jpg",
+      "credit": "21 July 2025 | Mike Petersen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-62546-thumb.jpg",
+      "caption": "© 21 July 2025, Mike Petersen."
+    },
+    {
+      "credit": "21 July 2025 | Mike Petersen",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-62548.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-62548-thumb.jpg",
+      "caption": "© 21 July 2025, Mike Petersen."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-62549-thumb.jpg",
+      "subject": "gallery",
+      "credit": "21 July 2025 | Mike Petersen",
+      "caption": "© 21 July 2025, Mike Petersen.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-62549.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "21 July 2025 | Mike Petersen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-62550.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-62550-thumb.jpg",
+      "caption": "© 21 July 2025, Mike Petersen."
+    },
+    {
+      "credit": "21 July 2025 | Mike Petersen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-62551.jpg",
+      "caption": "© 21 July 2025, Mike Petersen.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-62551-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-62634.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-62634-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 21 July 2025, Mike Petersen.",
+      "credit": "21 July 2025 | Mike Petersen"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-62635-thumb.jpg",
+      "caption": "© 21 July 2025, Mike Petersen.",
+      "credit": "21 July 2025 | Mike Petersen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-62635.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-62636-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-62636.jpg",
+      "type": "photograph",
+      "caption": "© 21 July 2025, Mike Petersen.",
+      "credit": "21 July 2025 | Mike Petersen"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-62661.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 21 July 2025, Mike Petersen.",
+      "credit": "21 July 2025 | Mike Petersen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-62661-thumb.jpg"
+    },
+    {
+      "caption": "© 16 July 2022, Allen Blodgett.",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-28927.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-28927-thumb.jpg",
+      "credit": "16 July 2022 | Allen Blodgett"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 27 October 2019, Pam Burt.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-14121.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-14121-thumb.jpg",
+      "subject": "gallery",
+      "credit": "27 October 2019 | Pam Burt"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-14122.jpg",
+      "credit": "27 October 2019 | Pam Burt",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-14122-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 27 October 2019, Pam Burt."
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-36456.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-36456-thumb.jpg",
+      "caption": "© 25 March 2017, Neal Hendricks.",
+      "credit": "25 March 2017 | Neal Hendricks",
+      "subject": "gallery"
+    },
+    {
+      "credit": "25 March 2017 | Neal Hendricks",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-36457-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-36457.jpg",
+      "subject": "gallery",
+      "caption": "© 25 March 2017, Neal Hendricks.",
+      "type": "photograph"
+    },
+    {
+      "credit": "25 March 2017 | Neal Hendricks",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-36458.jpg",
+      "caption": "© 25 March 2017, Neal Hendricks.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-36458-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-1056-thumb.jpg",
+      "credit": "2017 | Michael Provard",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 2017, Michael Provard.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-1056.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6750.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "21 September 2019 Courtesy of LouAnn Williams Brady",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6750-thumb.jpg",
+      "credit": "21 September 2019 | LouAnn Williams Brady"
+    },
+    {
+      "credit": "21 September 2019 | LouAnn Williams Brady",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6749.jpg",
+      "caption": "21 September 2019 Courtesy of LouAnn Williams Brady",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6749-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6751.jpg",
+      "caption": "21 September 2019 Courtesy of LouAnn Williams Brady",
+      "type": "photograph",
+      "credit": "21 September 2019 | LouAnn Williams Brady",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6751-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "21 September 2019 Courtesy of LouAnn Williams Brady",
+      "credit": "21 September 2019 | LouAnn Williams Brady",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6752.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6752-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6643-thumb.jpg",
+      "caption": "2 September 2019 Courtesy of Raleigh South Stake Community Network President Robert Joaquin Foster and two of his children finish the 5K Run at the temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6643.jpg",
+      "credit": "2 September 2019 | Raleigh South Stake Community Network",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": "24 August 2019 Courtesy of LouAnn Williams Brady",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6461.jpg",
+      "subject": "construction",
+      "credit": "24 August 2019 | LouAnn Williams Brady",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6461-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6462.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6462-thumb.jpg",
+      "subject": "construction",
+      "caption": "24 August 2019 Courtesy of LouAnn Williams Brady",
+      "type": "photograph",
+      "credit": "24 August 2019 | LouAnn Williams Brady"
+    },
+    {
+      "caption": "24 August 2019 Courtesy of LouAnn Williams Brady",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6464.jpg",
+      "subject": "construction",
+      "credit": "24 August 2019 | LouAnn Williams Brady",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6464-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6465.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6465-thumb.jpg",
+      "credit": "24 August 2019 | LouAnn Williams Brady",
+      "caption": "24 August 2019 Courtesy of LouAnn Williams Brady"
+    },
+    {
+      "subject": "construction",
+      "caption": "24 August 2019 Courtesy of LouAnn Williams Brady",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6466-thumb.jpg",
+      "type": "photograph",
+      "credit": "24 August 2019 | LouAnn Williams Brady",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6466.jpg"
+    },
+    {
+      "credit": "24 August 2019 | LouAnn Williams Brady",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6467-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "24 August 2019 Courtesy of LouAnn Williams Brady",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6467.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "20 August 2019 | Elias E Schnegelberger",
+      "caption": "20 August 2019 Courtesy of Elias E Schnegelberger Nighttime view from the roadway to the stake center",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6514.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6514-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6396.jpg",
+      "caption": "4 August 2019 Courtesy of Lindsey Gill",
+      "type": "photograph",
+      "credit": "4 August 2019 | Lindsey Gill",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6396-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6148-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "26 July 2019 | LouAnn Williams Brady",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6148.jpg",
+      "caption": "26 July 2019 Courtesy of LouAnn Williams Brady"
+    },
+    {
+      "caption": "26 July 2019 Courtesy of LouAnn Williams Brady",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6149.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6149-thumb.jpg",
+      "credit": "26 July 2019 | LouAnn Williams Brady"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6150.jpg",
+      "credit": "26 July 2019 | LouAnn Williams Brady",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6150-thumb.jpg",
+      "caption": "26 July 2019 Courtesy of LouAnn Williams Brady"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6151-thumb.jpg",
+      "caption": "26 July 2019 Courtesy of LouAnn Williams Brady",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6151.jpg",
+      "credit": "26 July 2019 | LouAnn Williams Brady"
+    },
+    {
+      "type": "photograph",
+      "caption": "23 July 2019 Courtesy of Elias E Schnegelberger",
+      "subject": "construction",
+      "credit": "23 July 2019 | Elias E Schnegelberger",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6512.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6512-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6513.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6513-thumb.jpg",
+      "caption": "23 July 2019 Courtesy of Elias E Schnegelberger",
+      "credit": "23 July 2019 | Elias E Schnegelberger",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "caption": "13 July 2019 Courtesy of LouAnn Williams Brady",
+      "credit": "13 July 2019 | LouAnn Williams Brady",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5963.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5963-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5964-thumb.jpg",
+      "credit": "13 July 2019 | LouAnn Williams Brady",
+      "caption": "13 July 2019 Courtesy of LouAnn Williams Brady",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5964.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5966.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5966-thumb.jpg",
+      "caption": "13 July 2019 Courtesy of LouAnn Williams Brady",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "13 July 2019 | LouAnn Williams Brady"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5967.jpg",
+      "subject": "construction",
+      "credit": "13 July 2019 | LouAnn Williams Brady",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5967-thumb.jpg",
+      "caption": "13 July 2019 Courtesy of LouAnn Williams Brady"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5968.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5968-thumb.jpg",
+      "credit": "13 July 2019 | LouAnn Williams Brady",
+      "caption": "13 July 2019 Courtesy of LouAnn Williams Brady"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5928.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "5 July 2019 | LouAnn Williams Brady",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5928-thumb.jpg",
+      "caption": "5 July 2019 Courtesy of LouAnn Williams Brady"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "29 June 2019 Courtesy of John Elihu Mullinex",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5847.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5847-thumb.jpg",
+      "credit": "29 June 2019 | John Elihu Mullinex"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5858.jpg",
+      "caption": "27 June 2019 Courtesy of LouAnn Williams Brady",
+      "type": "photograph",
+      "credit": "27 June 2019 | LouAnn Williams Brady",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5858-thumb.jpg"
+    },
+    {
+      "caption": "27 June 2019 Courtesy of LouAnn Williams Brady",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5859-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5859.jpg",
+      "credit": "27 June 2019 | LouAnn Williams Brady"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5860-thumb.jpg",
+      "type": "photograph",
+      "credit": "27 June 2019 | LouAnn Williams Brady",
+      "caption": "27 June 2019 Courtesy of LouAnn Williams Brady",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5860.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5861.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5861-thumb.jpg",
+      "type": "photograph",
+      "caption": "27 June 2019 Courtesy of LouAnn Williams Brady",
+      "credit": "27 June 2019 | LouAnn Williams Brady"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5863-thumb.jpg",
+      "caption": "27 June 2019 Courtesy of LouAnn Williams Brady",
+      "credit": "27 June 2019 | LouAnn Williams Brady",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5863.jpg"
+    },
+    {
+      "credit": "27 June 2019 | LouAnn Williams Brady",
+      "subject": "construction",
+      "caption": "27 June 2019 Courtesy of LouAnn Williams Brady",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5865.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5865-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "19 June 2019 | LouAnn Williams Brady",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5794.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5794-thumb.jpg",
+      "caption": "19 June 2019 Courtesy of LouAnn Williams Brady"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5795.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5795-thumb.jpg",
+      "caption": "19 June 2019 Courtesy of LouAnn Williams Brady",
+      "credit": "19 June 2019 | LouAnn Williams Brady"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5796-thumb.jpg",
+      "caption": "19 June 2019 Courtesy of LouAnn Williams Brady",
+      "credit": "19 June 2019 | LouAnn Williams Brady",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5796.jpg"
+    },
+    {
+      "credit": "13 June 2019 | LouAnn Williams Brady",
+      "type": "photograph",
+      "caption": "13 June 2019 Courtesy of LouAnn Williams Brady Parklike grounds",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5698.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5698-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5699.jpg",
+      "caption": "13 June 2019 Courtesy of LouAnn Williams Brady Windows installed in spire",
+      "type": "photograph",
+      "credit": "13 June 2019 | LouAnn Williams Brady",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5699-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5702-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "13 June 2019 Courtesy of LouAnn Williams Brady Stained-glass windows installed",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5702.jpg",
+      "credit": "13 June 2019 | LouAnn Williams Brady"
+    },
+    {
+      "subject": "construction",
+      "credit": "13 June 2019 | LouAnn Williams Brady",
+      "type": "photograph",
+      "caption": "13 June 2019 Courtesy of LouAnn Williams Brady Driveway asphalt laid, trees planted",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5704.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5704-thumb.jpg"
+    },
+    {
+      "caption": "13 June 2019 Courtesy of LouAnn Williams Brady Treating the exterior stone",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5705.jpg",
+      "credit": "13 June 2019 | LouAnn Williams Brady",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5705-thumb.jpg"
+    },
+    {
+      "credit": "13 June 2019 | LouAnn Williams Brady",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5706.jpg",
+      "caption": "13 June 2019 Courtesy of LouAnn Williams Brady",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5706-thumb.jpg"
+    },
+    {
+      "caption": "13 June 2019 Courtesy of Rachael Boyle",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5792-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5792.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "13 June 2019 | Rachael Boyle"
+    },
+    {
+      "caption": "13 June 2019 Courtesy of Rachael Boyle",
+      "credit": "13 June 2019 | Rachael Boyle",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5793.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5793-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5538.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5538-thumb.jpg",
+      "subject": "construction",
+      "credit": "29 May 2019 | LouAnn Williams Brady",
+      "caption": "29 May 2019 Courtesy of LouAnn Williams Brady",
+      "type": "photograph"
+    },
+    {
+      "caption": "29 May 2019 Courtesy of LouAnn Williams Brady",
+      "credit": "29 May 2019 | LouAnn Williams Brady",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5540.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5540-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "caption": "29 May 2019 Courtesy of LouAnn Williams Brady",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "29 May 2019 | LouAnn Williams Brady",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5541.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5541-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5543.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5543-thumb.jpg",
+      "type": "photograph",
+      "caption": "29 May 2019 Courtesy of LouAnn Williams Brady",
+      "credit": "29 May 2019 | LouAnn Williams Brady"
+    },
+    {
+      "caption": "29 May 2019 Courtesy of LouAnn Williams Brady",
+      "credit": "29 May 2019 | LouAnn Williams Brady",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5544.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5544-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5545-thumb.jpg",
+      "credit": "29 May 2019 | LouAnn Williams Brady",
+      "caption": "29 May 2019 Courtesy of LouAnn Williams Brady",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5545.jpg"
+    },
+    {
+      "credit": "21 May 2019 | LouAnn Williams Brady",
+      "subject": "construction",
+      "caption": "21 May 2019 Courtesy of LouAnn Williams Brady Landscaping progress",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5433.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5433-thumb.jpg"
+    },
+    {
+      "credit": "21 May 2019 | LouAnn Williams Brady",
+      "caption": "21 May 2019 Courtesy of LouAnn Williams Brady Entrance doors",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5434.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5434-thumb.jpg"
+    },
+    {
+      "caption": "21 May 2019 Courtesy of LouAnn Williams Brady Installing decorative fencing",
+      "subject": "construction",
+      "credit": "21 May 2019 | LouAnn Williams Brady",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5435.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5435-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5436-thumb.jpg",
+      "caption": "21 May 2019 Courtesy of LouAnn Williams Brady Lamp posts installed",
+      "subject": "construction",
+      "credit": "21 May 2019 | LouAnn Williams Brady",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5436.jpg"
+    },
+    {
+      "caption": "13 May 2019 Courtesy of Melissa Moon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-47756.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-47756-thumb.jpg",
+      "credit": "13 May 2019 | Melissa Moon",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-47757.jpg",
+      "subject": "construction",
+      "caption": "13 May 2019 Courtesy of Melissa Moon",
+      "credit": "13 May 2019 | Melissa Moon",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-47757-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-47758.jpg",
+      "caption": "13 May 2019 Courtesy of Melissa Moon",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-47758-thumb.jpg",
+      "credit": "13 May 2019 | Melissa Moon",
+      "subject": "construction"
+    },
+    {
+      "credit": "13 May 2019 | Melissa Moon",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-47759.jpg",
+      "type": "photograph",
+      "caption": "13 May 2019 Courtesy of Melissa Moon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-47759-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5124.jpg",
+      "caption": "9 May 2019 Courtesy of LouAnn Williams Brady Planting trees, pouring curbing",
+      "credit": "9 May 2019 | LouAnn Williams Brady",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5124-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5125.jpg",
+      "credit": "9 May 2019 | LouAnn Williams Brady",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5125-thumb.jpg",
+      "caption": "9 May 2019 Courtesy of LouAnn Williams Brady Installing entrance doors"
+    },
+    {
+      "caption": "9 May 2019 Courtesy of LouAnn Williams Brady Preparing cornerstone",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5126-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5126.jpg",
+      "type": "photograph",
+      "credit": "9 May 2019 | LouAnn Williams Brady",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "caption": "9 May 2019 Courtesy of LouAnn Williams Brady Newly planted trees",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5127.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5127-thumb.jpg",
+      "type": "photograph",
+      "credit": "9 May 2019 | LouAnn Williams Brady"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "9 May 2019 | LouAnn Williams Brady",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5128.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5128-thumb.jpg",
+      "caption": "9 May 2019 Courtesy of LouAnn Williams Brady New curbing and shrubs"
+    },
+    {
+      "credit": "9 May 2019 | LouAnn Williams Brady",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5131.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5131-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "9 May 2019 Courtesy of LouAnn Williams Brady"
+    },
+    {
+      "caption": "9 May 2019 Courtesy of LouAnn Williams Brady Rear side landscaping",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "9 May 2019 | LouAnn Williams Brady",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5132-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5132.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5133.jpg",
+      "caption": "9 May 2019 Courtesy of LouAnn Williams Brady New curbing",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-5133-thumb.jpg",
+      "subject": "construction",
+      "credit": "9 May 2019 | LouAnn Williams Brady"
+    },
+    {
+      "credit": "28 April 2019 | LouAnn Williams Brady",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-4760.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-4760-thumb.jpg",
+      "caption": "28 April 2019 Courtesy of LouAnn Williams Brady Cladding the entrance planters"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-4761.jpg",
+      "caption": "28 April 2019 Courtesy of LouAnn Williams Brady More planting in the rear garden areas",
+      "credit": "28 April 2019 | LouAnn Williams Brady",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-4761-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "28 April 2019 Courtesy of LouAnn Williams Brady",
+      "credit": "28 April 2019 | LouAnn Williams Brady",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-4762.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-4762-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-4763.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-4763-thumb.jpg",
+      "caption": "28 April 2019 Courtesy of LouAnn Williams Brady Monument sign",
+      "subject": "construction",
+      "credit": "28 April 2019 | LouAnn Williams Brady"
+    },
+    {
+      "caption": "21 April 2019 Courtesy of LouAnn Williams Brady New entrance walkways",
+      "credit": "21 April 2019 | LouAnn Williams Brady",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-4688-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-4688.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-4689.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-4689-thumb.jpg",
+      "caption": "21 April 2019 Courtesy of LouAnn Williams Brady Installing decorative fencing",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "21 April 2019 | LouAnn Williams Brady"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-4691-thumb.jpg",
+      "caption": "21 April 2019 Courtesy of LouAnn Williams Brady Landscaping progress",
+      "credit": "21 April 2019 | LouAnn Williams Brady",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-4691.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-4692-thumb.jpg",
+      "credit": "21 April 2019 | LouAnn Williams Brady",
+      "subject": "construction",
+      "caption": "21 April 2019 Courtesy of LouAnn Williams Brady Temple entrance",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-4692.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "21 April 2019 Courtesy of LouAnn Williams Brady Monument sign",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-4694.jpg",
+      "subject": "construction",
+      "credit": "21 April 2019 | LouAnn Williams Brady",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-4694-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-4697.jpg",
+      "credit": "21 April 2019 | LouAnn Williams Brady",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-4697-thumb.jpg",
+      "type": "photograph",
+      "caption": "21 April 2019 Courtesy of LouAnn Williams Brady Planting trees"
+    },
+    {
+      "caption": "6 April 2019 Courtesy of LouAnn Williams Brady Temple entrance",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-4444.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-4444-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "6 April 2019 | LouAnn Williams Brady"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-4442-thumb.jpg",
+      "caption": "6 April 2019 Courtesy of LouAnn Williams Brady Installing hard landscaping elements",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-4442.jpg",
+      "type": "photograph",
+      "credit": "6 April 2019 | LouAnn Williams Brady"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-4445.jpg",
+      "caption": "6 April 2019 Courtesy of LouAnn Williams Brady Laying rebar",
+      "credit": "6 April 2019 | LouAnn Williams Brady",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-4445-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-4441.jpg",
+      "credit": "6 April 2019 | LouAnn Williams Brady",
+      "caption": "6 April 2019 Courtesy of LouAnn Williams Brady Preparing base for new walkway",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-4441-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "6 April 2019 Courtesy of LouAnn Williams Brady Gravel beds for new walkways",
+      "subject": "construction",
+      "credit": "6 April 2019 | LouAnn Williams Brady",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-4443.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-4443-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/raleigh-north-carolina-temple/raleigh-north-carolina-temple-6727-main.jpg",
+      "thumb": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "type": "photograph",
+      "caption": null,
+      "subject": "unofficial"
+    },
+    {
+      "youtubeID": "BNSatF4_Z_c",
+      "caption": "3D Model created by Brian Olson",
+      "type": "video",
+      "subject": "3d model"
+    },
+    {
+      "subject": "other",
+      "type": "video",
+      "caption": "Video Presentation created by Raleigh Stake Public Affairs",
+      "youtubeID": "l6GAuuDUgwU"
+    }
+  ]
+}

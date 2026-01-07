@@ -1,0 +1,847 @@
+{
+  "id": "billings-montana-temple",
+  "name": "Billings Montana Temple",
+  "description": "The Billings Montana Temple is the first temple established in Montana. Located in Billings, the state's largest city, it serves as a significant religious center for eastern Montana and northern Wyoming. The temple features a distinctive exterior, including a spire topped with a statue of Angel Moroni and a stained-glass bay window. Inside, it efficiently incorporates amenities typical of larger temples, such as ordinance rooms and a chapel, all within a compact design. The temple's dedication was a momentous occasion for many local members, who previously faced long travel times to attend other temples.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:01.243775Z",
+  "__createTime": "2025-10-17T01:24:01.243775Z",
+  "info": {
+    "totalfloorarea": "33,800 square feet",
+    "elevation": "3,444 feet",
+    "rooms": {
+      "instruction": 2,
+      "baptistry": 1,
+      "sealing": 3
+    },
+    "numberDedicated": 66,
+    "site": "10 acres"
+  },
+  "location": {
+    "postalCode": "59106-1386",
+    "officialLocation": "Billings, Montana, United States",
+    "phone": "(+1) 406-655-0607",
+    "address": "3100 Rim Point Dr",
+    "longitude": -108.63939,
+    "state": "Montana",
+    "latitude": 45.800505,
+    "country": "United States",
+    "city": "Billings"
+  },
+  "timeline": [
+    {
+      "date": "August 30, 1996",
+      "milestone": "Announced"
+    },
+    {
+      "by": "Hugh W. Pinnock",
+      "date": "March 28, 1998",
+      "milestone": "Groundbreaking"
+    },
+    {
+      "by": "Gordon B. Hinckley",
+      "milestone": "Dedicated",
+      "date": "November 20, 1999"
+    },
+    {
+      "milestone": "Open House",
+      "date": "8–23 October 1999"
+    }
+  ],
+  "services": {
+    "templeHousing": false,
+    "visitorsCenter": false,
+    "arrivalCenter": false,
+    "distributionCenter": true,
+    "templeClothing": true
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Monday, October 13, 2025 - Monday, October 27, 2025",
+      "Wednesday, November 26, 2025 - Thursday, November 27, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025 (Limited Operations)"
+    ],
+    "2026": [
+      "Thursday, January 1, 2026",
+      "Saturday, April 4, 2026",
+      "Monday, May 4, 2026 - Monday, May 18, 2026",
+      "Saturday, July 4, 2026",
+      "Saturday, October 3, 2026",
+      "Monday, October 12, 2026 - Monday, October 26, 2026"
+    ]
+  },
+  "dedicatoryPrayer": {
+    "text": "Eternal Father in Heaven, Thou Almighty Elohim, in love and faith we bow before Thee on this day of dedication. Our hearts are filled with gratitude. Thou hast smiled with favor upon us. Thou hast multiplied our blessings. Thou hast granted us the gift of life. Thou hast given us knowledge of Thine eternal plan for Thy children. Thou hast blessed us with the everlasting priesthood restored to earth in this dispensation of the fulness of times.\nWe thank Thee for the Prophet Joseph Smith, Thy servant through whom has come revelation, principles, doctrines, keys and authority.\nActing in that authority, and in the sacred name of Thine Only Begotten, we dedicate unto Thee and unto Him this the Billings Montana Temple of The Church of Jesus Christ of Latter-day Saints.\nDear Father, wilt Thou accept it and consecrate and hallow it as Thy Holy House. Let Thy blessings rest upon it. Let Thy protecting care be over it. Soften the hearts of all who in the past have opposed its construction. Bless those who have worked so long and diligently in the face of opposition to obtain the necessary permits and to erect this sacred temple. May a glad acceptance now prevail concerning it, even a sense of gratitude for its presence. We pray that this area, in fact this whole city, may feel the Spirit that emanates from this hallowed structure. May it be looked upon as a house of holiness by all who view it.\nWe dedicate the grounds on which it stands, together with the structure and all of its furnishings. We dedicate the beautiful baptismal font wherein will be carried forward a great work in behalf of the dead. We dedicate the facilities for the initiatory ordinances, the bestowal of the holy priesthood, the sacred endowment rooms, the beautiful Celestial Room, the sealing rooms with their altars, all designed to carry forward Thy work in behalf of the living and those beyond the veil of death.\nGrant that Thy Holy Spirit may abide here at all times, touching the hearts of all who serve herein. We pray for the temple presidency and the matron and her assistants. Grant them strength to carry forward Thy work and bless all who labor with them in consecrated service.\nWe pray for all who will use this beautiful edifice in the accomplishment of Thine eternal purposes. May they not weary in their sacred service. May they know that they are the means of opening the prison doors beyond the veil, all of which is made possible through the great atoning sacrifice of Thy Beloved Son, the Lord Jesus Christ.\nSeal Thine eternal covenants upon Thy people who enter this house. Bind them to the promises they make in solemnity before Thee.\nThose of this area who are called to teach the gospel to the world will first come here to be endowed with power from on high. Lead them in their ministry to those who will accept their testimony of the divinity of Thy restored work.\nWe pray that all who enter Thy House may do so worthily, with clean hands and hearts that are pure before Thee. May \"this house . . . be a house of prayer, a house of fasting, a house of faith, a house of glory and of God, even thy house.\" (D&amp;C 109:16)\nThe building of this sacred temple has been made possible by faithful tithe payers throughout the world. Bless them for their devotion to Thy work and Thy cause. Keep Thine ancient promises concerning them and open the windows of heaven in their behalf. Bless Thy people throughout the earth that wherever they be established they may become as a city set upon a hill whose light cannot be hid, even as this temple standing on this eminence may be seen from afar.\nBeloved Father, we remember before Thee those called to direct the work of Thy kingdom. Lengthen their days and increase their strength that they shall run and not be weary and shall walk and not faint, and that the destroying angel shall pass them by.\nWe express our love for Thee and for Thine Only Begotten Son. May we walk acceptably before Thee at all times. May others, seeing our good works, be constrained to honor Thee and seek after Thee.\nAccept of our thanks, dear Father, and grant the blessings for which we pray we humbly ask in the name of our Divine Redeemer, even the Lord Jesus Christ, amen.",
+    "heading": "Dedicated 20–21 November 1999 by Gordon B. Hinckley"
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/billings-montana-temple?lang=eng",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/billings-montana-temple/1999-11-20?lang=eng",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=58",
+    "unofficial": "https://churchofjesuschristtemples.org/billings-montana-temple/"
+  },
+  "more": {
+    "nativeName": "Billings Montana Temple (English)",
+    "FHECode": "BILLI",
+    "flag": "🇺🇸"
+  },
+  "presidents": [
+    {
+      "matron": "Debra Lou Krammer Wilde",
+      "president": "Bradley Reed Wilde",
+      "years": "2024–2024"
+    },
+    {
+      "president": "Vernan Grant Hogge",
+      "matron": "Marjorie Hogge",
+      "years": "2021–2024"
+    },
+    {
+      "president": "Randall Aagard Gormley",
+      "years": "2018–2021",
+      "matron": "Laurie Greenwood Gormley"
+    },
+    {
+      "matron": "Dawn Lugene Schauerhamer Getz",
+      "years": "2015–2018",
+      "president": "Kenneth Dale Getz"
+    },
+    {
+      "matron": "Lesley Lynn Thaxton Jorden",
+      "president": "Edward Earl Jorden",
+      "years": "2012–2015"
+    },
+    {
+      "years": "2011–2012",
+      "matron": "D. Yvonne Hutchings Nielson",
+      "president": "Glenn William Nielson"
+    },
+    {
+      "matron": "Beverly Taylor Morrison",
+      "years": "2008–2011",
+      "president": "Ronald Mickelson Morrison"
+    },
+    {
+      "years": "2005–2008",
+      "president": "Robert M. Wilkes",
+      "matron": "Estella Woodruff Wilkes"
+    },
+    {
+      "president": "David William Pennington",
+      "matron": "Maryan Haymond Pennington",
+      "years": "2002–2005"
+    },
+    {
+      "matron": "Beverly J. Stone Stott",
+      "years": "1999–2002",
+      "president": "Stanley Stott"
+    }
+  ],
+  "districts": [
+    {
+      "type": "stake",
+      "name": "Billings Montana East Stake"
+    },
+    {
+      "name": "Billings Montana South Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Billings Montana Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Glendive Montana Stake"
+    }
+  ],
+  "media": [
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschrist.org/imgs/6dcc34be2bfb4a3c2fc01cefb08f51404ef65d4d/full/800%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "caption": "Billings Montana Temple",
+      "full": "https://churchofjesuschrist.org/imgs/6dcc34be2bfb4a3c2fc01cefb08f51404ef65d4d/full/1600%2C/0/default",
+      "subject": "cover"
+    },
+    {
+      "credit": "18 June 2025 | Mike Petersen",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-61359-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-61359.jpg",
+      "caption": "© 18 June 2025, Mike Petersen."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-61360-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-61360.jpg",
+      "caption": "© 18 June 2025, Mike Petersen.",
+      "credit": "18 June 2025 | Mike Petersen"
+    },
+    {
+      "credit": "18 June 2025 | Mike Petersen",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-61361.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-61361-thumb.jpg",
+      "caption": "© 18 June 2025, Mike Petersen.",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-61362-thumb.jpg",
+      "credit": "18 June 2025 | Mike Petersen",
+      "caption": "© 18 June 2025, Mike Petersen.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-61362.jpg",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-43633.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-43633-thumb.jpg",
+      "credit": "4 December 2023 | Jonathan E West",
+      "caption": "© 4 December 2023, Jonathan E West."
+    },
+    {
+      "type": "photograph",
+      "caption": "© 11 June 2023, Jonathan E West.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-41921.jpg",
+      "subject": "gallery",
+      "credit": "11 June 2023 | Jonathan E West",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-41921-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-30605-thumb.jpg",
+      "credit": "13 September 2022 | Roger FItzpatrick",
+      "subject": "gallery",
+      "caption": "© 13 September 2022, Roger FItzpatrick .",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-30605.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 2022, Brett T. Morrison.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-31624-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-31624.jpg",
+      "credit": "2022 | Brett T. Morrison"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-63747.jpg",
+      "caption": "© 30 November 2021, Steve Wells.",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-63747-thumb.jpg",
+      "credit": "30 November 2021 | Steve Wells"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 6 October 2021, Steve Wells.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-63748.jpg",
+      "type": "photograph",
+      "credit": "6 October 2021 | Steve Wells",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-63748-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-40964-thumb.jpg",
+      "caption": "© 10 July 2021, Aspen Boulter.",
+      "credit": "10 July 2021 | Aspen Boulter",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-40964.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8791.jpg",
+      "credit": "March 2020 | Scott C. Sorensen",
+      "caption": "© March 2020, Scott C. Sorensen.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8791-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "March 2020 | Scott C. Sorensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8792-thumb.jpg",
+      "caption": "© March 2020, Scott C. Sorensen.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8792.jpg"
+    },
+    {
+      "caption": "© March 2020, Scott C. Sorensen.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8793-thumb.jpg",
+      "credit": "March 2020 | Scott C. Sorensen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8793.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "credit": "March 2020 | Scott C. Sorensen",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8794.jpg",
+      "caption": "© March 2020, Scott C. Sorensen.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8794-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8796-thumb.jpg",
+      "type": "photograph",
+      "caption": "© March 2020, Scott C. Sorensen.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8796.jpg",
+      "credit": "March 2020 | Scott C. Sorensen"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8797-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "March 2020 | Scott C. Sorensen",
+      "caption": "© March 2020, Scott C. Sorensen.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8797.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8798-thumb.jpg",
+      "credit": "March 2020 | Scott C. Sorensen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8798.jpg",
+      "subject": "gallery",
+      "caption": "© March 2020, Scott C. Sorensen."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8799.jpg",
+      "caption": "© March 2020, Scott C. Sorensen.",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "March 2020 | Scott C. Sorensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8799-thumb.jpg"
+    },
+    {
+      "credit": "March 2020 | Scott C. Sorensen",
+      "caption": "© March 2020, Scott C. Sorensen.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8800.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8800-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "24 October 2019 | Brett T. Morrison",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-31627.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-31627-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 24 October 2019, Brett T. Morrison."
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-63746.jpg",
+      "caption": "© 8 October 2019, Steve Wells.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-63746-thumb.jpg",
+      "subject": "gallery",
+      "credit": "8 October 2019 | Steve Wells"
+    },
+    {
+      "credit": "13 September 2019 | Melissa Moon",
+      "caption": "© 13 September 2019, Melissa Moon.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-47800.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-47800-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-47801-thumb.jpg",
+      "caption": "© 13 September 2019, Melissa Moon.",
+      "credit": "13 September 2019 | Melissa Moon",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-47801.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-47802.jpg",
+      "type": "photograph",
+      "caption": "© 13 September 2019, Melissa Moon.",
+      "credit": "13 September 2019 | Melissa Moon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-47802-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-47803.jpg",
+      "credit": "13 September 2019 | Melissa Moon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-47803-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 13 September 2019, Melissa Moon."
+    },
+    {
+      "credit": "1 September 2019 | Steve Wells",
+      "caption": "© 1 September 2019, Steve Wells.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-63745-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-63745.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-63744-thumb.jpg",
+      "caption": "© 26 August 2019, Steve Wells.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-63744.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "26 August 2019 | Steve Wells"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 10 August 2019, Steve Wells.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-63743.jpg",
+      "credit": "10 August 2019 | Steve Wells",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-63743-thumb.jpg"
+    },
+    {
+      "credit": "13 February 2019 | Brett T. Morrison",
+      "caption": "© 13 February 2019, Brett T. Morrison.",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-31625-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-31625.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-31623-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 22 September 2018, Brett T. Morrison.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-31623.jpg",
+      "credit": "22 September 2018 | Brett T. Morrison",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-31628.jpg",
+      "subject": "gallery",
+      "caption": "© 29 June 2018, Brett T. Morrison.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-31628-thumb.jpg",
+      "type": "photograph",
+      "credit": "29 June 2018 | Brett T. Morrison"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-31629-thumb.jpg",
+      "credit": "12 June 2018 | Brett T. Morrison",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-31629.jpg",
+      "caption": "© 12 June 2018, Brett T. Morrison."
+    },
+    {
+      "caption": "© June 2018, Kevin Fuller.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-2799.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-2799-thumb.jpg",
+      "credit": "June 2018 | Kevin Fuller"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-31626-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-31626.jpg",
+      "subject": "gallery",
+      "credit": "25 July 2017 | Brett T. Morrison",
+      "caption": "© 25 July 2017, Brett T. Morrison.",
+      "type": "photograph"
+    },
+    {
+      "credit": "14 July 2017 | Lacee Bradshaw",
+      "caption": "© 14 July 2017, Lacee Bradshaw.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8835.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8835-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 14 July 2017, Lacee Bradshaw.",
+      "credit": "14 July 2017 | Lacee Bradshaw",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8836-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8836.jpg"
+    },
+    {
+      "caption": "© 14 July 2017, Lacee Bradshaw.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8837-thumb.jpg",
+      "credit": "14 July 2017 | Lacee Bradshaw",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8837.jpg",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8818.jpg",
+      "credit": "27 April 2017 | Brett T Morrison",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8818-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 27 April 2017, Brett T Morrison."
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "27 April 2017 | Brett T Morrison",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8819.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8819-thumb.jpg",
+      "caption": "© 27 April 2017, Brett T Morrison."
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8820.jpg",
+      "caption": "© 27 April 2017, Brett T Morrison.",
+      "credit": "27 April 2017 | Brett T Morrison",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8820-thumb.jpg"
+    },
+    {
+      "caption": "© 27 April 2017, Brett T Morrison.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8821-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8821.jpg",
+      "credit": "27 April 2017 | Brett T Morrison",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "credit": "27 April 2017 | Brett T Morrison",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8822-thumb.jpg",
+      "caption": "© 27 April 2017, Brett T Morrison.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8822.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8823.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8823-thumb.jpg",
+      "credit": "27 April 2017 | Brett T Morrison",
+      "caption": "© 27 April 2017, Brett T Morrison.",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8816.jpg",
+      "caption": "© 23 November 2016, Brett T Morrison.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8816-thumb.jpg",
+      "credit": "23 November 2016 | Brett T Morrison",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8817.jpg",
+      "caption": "© 23 November 2016, Brett T Morrison.",
+      "subject": "gallery",
+      "credit": "23 November 2016 | Brett T Morrison",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8817-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-39583.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-39583-thumb.jpg",
+      "credit": "2 September 2016 | Frank Lewis",
+      "subject": "gallery",
+      "caption": "© 2 September 2016, Frank Lewis.",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-39584-thumb.jpg",
+      "caption": "© 2 September 2016, Frank Lewis.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-39584.jpg",
+      "credit": "2 September 2016 | Frank Lewis"
+    },
+    {
+      "credit": "2 September 2016 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-39585-thumb.jpg",
+      "caption": "© 2 September 2016, Frank Lewis.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-39585.jpg",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 2 September 2016, Frank Lewis.",
+      "credit": "2 September 2016 | Frank Lewis",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-39586.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-39586-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "credit": "2 September 2016 | Frank Lewis",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-39587.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-39587-thumb.jpg",
+      "caption": "© 2 September 2016, Frank Lewis.",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8833-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2 June 2016, John R. Lewis.",
+      "credit": "2 June 2016 | John R. Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8833.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8826-thumb.jpg",
+      "credit": "30 April 2016 | Brett T. Morrison",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8826.jpg",
+      "caption": "© 30 April 2016, Brett T. Morrison."
+    },
+    {
+      "caption": "© 27 April 2016, Brett T. Morrison.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8827-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8827.jpg",
+      "credit": "27 April 2016 | Brett T. Morrison",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 27 April 2016, Brett T. Morrison.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8829-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8829.jpg",
+      "credit": "27 April 2016 | Brett T. Morrison",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 27 April 2016, Brett T. Morrison.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8830.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8830-thumb.jpg",
+      "type": "photograph",
+      "credit": "27 April 2016 | Brett T. Morrison"
+    },
+    {
+      "subject": "gallery",
+      "credit": "27 April 2016 | Brett T. Morrison",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8831-thumb.jpg",
+      "caption": "© 27 April 2016, Brett T. Morrison.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8831.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8832.jpg",
+      "credit": "27 April 2016 | Brett T. Morrison",
+      "caption": "© 27 April 2016, Brett T. Morrison.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8832-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 13 April 2016, Brett T. Morrison.",
+      "credit": "13 April 2016 | Brett T. Morrison",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8828.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8828-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "18 July 2015 | Brett T. Morrison",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8825-thumb.jpg",
+      "caption": "© 18 July 2015, Brett T. Morrison.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8825.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 21 August 2014, Brett T. Morrison.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8824-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8824.jpg",
+      "credit": "21 August 2014 | Brett T. Morrison",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8838-thumb.jpg",
+      "type": "photograph",
+      "credit": "July 2010 | Carl V. Larson",
+      "caption": "© July 2010, Carl V. Larson.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8838.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8839.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8839-thumb.jpg",
+      "type": "photograph",
+      "caption": "© July 2010, Carl V. Larson.",
+      "credit": "July 2010 | Carl V. Larson"
+    },
+    {
+      "credit": "July 2010 | Carl V. Larson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8840-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8840.jpg",
+      "type": "photograph",
+      "caption": "© July 2010, Carl V. Larson.",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© July 2010, Carl V. Larson.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8841.jpg",
+      "credit": "July 2010 | Carl V. Larson",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8841-thumb.jpg"
+    },
+    {
+      "credit": "1 October 2009 | Aaron Nuffer",
+      "caption": "© 1 October 2009, Aaron Nuffer.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8805-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8805.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8806-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8806.jpg",
+      "caption": "© 1 October 2009, Aaron Nuffer.",
+      "credit": "1 October 2009 | Aaron Nuffer"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8807-thumb.jpg",
+      "credit": "1 October 2009 | Aaron Nuffer",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8807.jpg",
+      "type": "photograph",
+      "caption": "© 1 October 2009, Aaron Nuffer."
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8808.jpg",
+      "subject": "gallery",
+      "credit": "1 October 2009 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8808-thumb.jpg",
+      "caption": "© 1 October 2009, Aaron Nuffer."
+    },
+    {
+      "credit": "1 October 2009 | Aaron Nuffer",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8809.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8809-thumb.jpg",
+      "caption": "© 1 October 2009, Aaron Nuffer.",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 1 October 2009, Aaron Nuffer.",
+      "credit": "1 October 2009 | Aaron Nuffer",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8810-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8810.jpg"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 1 October 2009, Aaron Nuffer.",
+      "credit": "1 October 2009 | Aaron Nuffer",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8811-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8811.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8812-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8812.jpg",
+      "caption": "© 1 October 2009, Aaron Nuffer.",
+      "credit": "1 October 2009 | Aaron Nuffer"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8813.jpg",
+      "caption": "© 1 October 2009, Aaron Nuffer.",
+      "subject": "gallery",
+      "credit": "1 October 2009 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8813-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8814-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "1 October 2009 | Aaron Nuffer",
+      "caption": "© 1 October 2009, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8814.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 1 October 2009, Aaron Nuffer.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8815-thumb.jpg",
+      "credit": "1 October 2009 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8815.jpg"
+    },
+    {
+      "credit": "2008 | Robert A. Webb",
+      "caption": "© 2008, Robert A. Webb.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8845-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8845.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 26 January 2007, J. Warren Taylor II.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8862.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8862-thumb.jpg",
+      "subject": "gallery",
+      "credit": "26 January 2007 | J. Warren Taylor II",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8847.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8847-thumb.jpg",
+      "credit": "2006 | Karen LeIsle Brown",
+      "caption": "© 2006, Karen LeIsle Brown."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8848-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8848.jpg",
+      "credit": "2006 | Karen LeIsle Brown",
+      "caption": "© 2006, Karen LeIsle Brown."
+    },
+    {
+      "credit": "1 November 2021 | Cole Morris",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-23179.jpg",
+      "caption": "1 November 2021 Courtesy of Cole Morris Angel Moroni removed from spire",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-23179-thumb.jpg"
+    },
+    {
+      "caption": "28 October 2021 Courtesy of Anita Colwell",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-23055.jpg",
+      "credit": "28 October 2021 | Anita Colwell",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-23055-thumb.jpg"
+    },
+    {
+      "caption": "28 October 2021 Courtesy of Anita Colwell",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-23056-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-23056.jpg",
+      "credit": "28 October 2021 | Anita Colwell",
+      "type": "photograph"
+    },
+    {
+      "thumb": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/billings-montana-temple/billings-montana-temple-8805-main.jpg",
+      "credit": "© Aaron Nuffer. All rights reserved.",
+      "subject": "unofficial",
+      "type": "photograph",
+      "caption": null
+    },
+    {
+      "type": "video",
+      "youtubeID": "qQADrhSm4L8",
+      "subject": "3d model",
+      "caption": "3D Model created by Brian Olson"
+    }
+  ]
+}

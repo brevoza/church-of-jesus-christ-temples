@@ -1,0 +1,254 @@
+{
+  "id": "west-jordan-utah-temple",
+  "name": "West Jordan Utah Temple",
+  "description": "The West Jordan Utah Temple is currently in the planning phase, with no groundbreaking date set. The temple's location was announced on April 22, 2024, as a 16.1-acre site west of Highway 111 at approximately 7148 South. An official exterior rendering was made public on April 14, 2025, and the temple is designed to be a multi-story structure of about 85,000 square feet, accompanied by a new meetinghouse. President Russell M. Nelson announced the construction plans during the 194th Annual General Conference on April 7, 2024. This temple will be the 29th in Utah, situated in West Jordan, a suburb of Salt Lake City.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:38.532985Z",
+  "__createTime": "2025-10-17T01:24:38.532985Z",
+  "info": {
+    "site": "16.1 acres",
+    "totalfloorarea": "85,000 square feet",
+    "elevation": "5,326 feet"
+  },
+  "location": {
+    "latitude": 40.62010686,
+    "country": "United States",
+    "longitude": -112.0686663,
+    "city": "West Jordan",
+    "postalCode": null,
+    "officialLocation": "Utah, United States",
+    "phone": null,
+    "state": "Utah",
+    "address": "Approximately 7148 South (west of Highway 111)"
+  },
+  "dedicatoryPrayer": {},
+  "services": {
+    "cafeteria": false,
+    "distributionCenter": false,
+    "arrivalCenter": false,
+    "templeClothing": false,
+    "templeHousing": false
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 7, 2024"
+    }
+  ],
+  "more": {
+    "nativeName": "West Jordan Utah Temple (English)",
+    "flag": "🇺🇸",
+    "FHECode": "WJORD"
+  },
+  "links": {
+    "appointment": null,
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/west-jordan-utah-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/west-jordan-utah-temple?lang=eng"
+  },
+  "closures": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-60824.jpg",
+      "caption": "West Jordan Utah Temple",
+      "subject": "cover",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-60824.jpg",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "caption": "© 2025, Intellectual Reserve, Inc. Concept site plan",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-60824.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-60824-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-59237-thumb.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-59237.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "caption": "© 2025, Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-64506-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-64506.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "22 September 2025 Courtesy of B Clark View to east from highest elevation on the 16-acre property for the temple",
+      "credit": "22 September 2025 | B Clark"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-64507-thumb.jpg",
+      "type": "photograph",
+      "caption": "22 September 2025 Courtesy of B Clark View to east from highest elevation on the 16-acre property for the temple",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-64507.jpg",
+      "credit": "22 September 2025 | B Clark"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-61564.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-61564-thumb.jpg",
+      "caption": "26 May 2025 Courtesy of Google Temple site",
+      "credit": "26 May 2025 | Google"
+    },
+    {
+      "caption": "13 April 2025 Courtesy of James Gammell View of the temple site in the background",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-60053-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-60053.jpg",
+      "credit": "13 April 2025 | James Gammell"
+    },
+    {
+      "caption": "9 March 2025 Courtesy of James Gammell View from the temple site",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-60052-thumb.jpg",
+      "credit": "9 March 2025 | James Gammell",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-60052.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-48556-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-48556.jpg",
+      "credit": "24 April 2024 | Scott C. Sorensen",
+      "caption": "24 April 2024 Courtesy of Scott C. Sorensen"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "24 April 2024 Courtesy of Scott C. Sorensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-48557-thumb.jpg",
+      "credit": "24 April 2024 | Scott C. Sorensen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-48557.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "24 April 2024 Courtesy of Scott C. Sorensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-48558-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-48558.jpg",
+      "type": "photograph",
+      "credit": "24 April 2024 | Scott C. Sorensen"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-47528-thumb.jpg",
+      "type": "photograph",
+      "caption": "22 April 2024 Courtesy of Benjamin A Williams Development near the temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-47528.jpg",
+      "subject": "construction",
+      "credit": "22 April 2024 | Benjamin A Williams"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-47529.jpg",
+      "subject": "construction",
+      "credit": "22 April 2024 | Benjamin A Williams",
+      "caption": "22 April 2024 Courtesy of Benjamin A Williams Development near the temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-47529-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-47530-thumb.jpg",
+      "caption": "22 April 2024 Courtesy of Benjamin A Williams Development near the temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-47530.jpg",
+      "credit": "22 April 2024 | Benjamin A Williams",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-47531.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "22 April 2024 Courtesy of Benjamin A Williams Mountain views from the area of the temple site",
+      "credit": "22 April 2024 | Benjamin A Williams",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-47531-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-47532.jpg",
+      "caption": "22 April 2024 Courtesy of Benjamin A Williams Development near the temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-47532-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "22 April 2024 | Benjamin A Williams"
+    },
+    {
+      "type": "photograph",
+      "credit": "22 April 2024 | Benjamin A Williams",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-47533.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-47533-thumb.jpg",
+      "caption": "22 April 2024 Courtesy of Benjamin A Williams View of the Oquirrh Mountain Utah Temple from the area of the temple site"
+    },
+    {
+      "caption": "22 April 2024 Courtesy of Benjamin A Williams View of the Jordan River Utah Temple from the area of the temple site",
+      "credit": "22 April 2024 | Benjamin A Williams",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-47534.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-47534-thumb.jpg"
+    },
+    {
+      "caption": "22 April 2024 Courtesy of Benjamin A Williams View of the Draper Utah Temple from the area of the temple site",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-47535-thumb.jpg",
+      "type": "photograph",
+      "credit": "22 April 2024 | Benjamin A Williams",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-47535.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-47536-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-47536.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "22 April 2024 Courtesy of Benjamin A Williams Development near the temple site",
+      "credit": "22 April 2024 | Benjamin A Williams"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-47537-thumb.jpg",
+      "caption": "22 April 2024 Courtesy of Benjamin A Williams Development near the temple site",
+      "credit": "22 April 2024 | Benjamin A Williams",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-47537.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-60058.jpg",
+      "credit": "7 April 2024 | James Gammell",
+      "caption": "7 April 2024 Courtesy of James Gammell Temple site on the day the temple was announced",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-60058-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-60059-thumb.jpg",
+      "credit": "7 April 2024 | James Gammell",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-60059.jpg",
+      "caption": "7 April 2024 Courtesy of James Gammell Temple site on the day the temple was announced"
+    },
+    {
+      "credit": "7 April 2024 | James Gammell",
+      "caption": "7 April 2024 Courtesy of James Gammell A beautiful view of West Jordan from the temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-46837.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-46837-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": null,
+      "caption": null,
+      "type": "photograph",
+      "subject": "unofficial",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/west-jordan-utah-temple/west-jordan-utah-temple-59237-main.jpg",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved."
+    }
+  ]
+}

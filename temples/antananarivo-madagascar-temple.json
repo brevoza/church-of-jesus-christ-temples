@@ -1,0 +1,200 @@
+{
+  "id": "antananarivo-madagascar-temple",
+  "name": "Antananarivo Madagascar Temple",
+  "description": "The Antananarivo Madagascar Temple will have its groundbreaking ceremony on March 15, 2025, presided over by Elder Denelson Silva, First Counselor in the Africa South Area Presidency. It will be constructed on a 9.8-acre site on Lalana Général Andrimahazo, where an existing meetinghouse is located in Fokontany Andranoro, Commune Ambohibao, Antehiroka, Antananarivo. The temple will be a single-story building of approximately 10,000 square feet, featuring patron housing and arrival facilities. This temple will be the first in Madagascar, where nearly 13,000 Church members are part of over 40 congregations. The announcement for its construction was made by President Russell M. Nelson during the October 2021 General Conference.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:23:57.911439Z",
+  "__createTime": "2025-10-17T01:23:57.911439Z",
+  "info": {
+    "elevation": "4,098 feet",
+    "site": "9.8 acres",
+    "totalfloorarea": "10,000 square feet",
+    "rooms": {
+      "sealing": 1,
+      "baptistry": 1,
+      "instruction": 1
+    }
+  },
+  "location": {
+    "country": "Madagascar",
+    "officialLocation": "Madagascar",
+    "phone": null,
+    "latitude": -18.85393042,
+    "state": null,
+    "longitude": 47.478333,
+    "city": "Antananarivo",
+    "postalCode": "105",
+    "address": "Lot 208 A Fokontany Andranoro Commune Ambohibao Antehiroka"
+  },
+  "dedicatoryPrayer": {},
+  "services": {
+    "templeClothing": false,
+    "templeHousing": false,
+    "distributionCenter": false,
+    "cafeteria": false,
+    "arrivalCenter": false
+  },
+  "closures": {},
+  "timeline": [
+    {
+      "date": "October 3, 2021",
+      "milestone": "Announced"
+    },
+    {
+      "by": "Denelson Silva",
+      "milestone": "Groundbreaking",
+      "date": "March 15, 2025"
+    }
+  ],
+  "links": {
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/antananarivo-madagascar-temple?lang=eng",
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/antananarivo-madagascar-temple/"
+  },
+  "more": {
+    "FHECode": "ANTAN",
+    "nativeName": "Templo de Antananarivo, Madagascar (French)",
+    "flag": "🇲🇬"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "caption": "Antananarivo Madagascar Temple",
+      "subject": "cover",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antananarivo-madagascar-temple/antananarivo-madagascar-temple-57245.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antananarivo-madagascar-temple/antananarivo-madagascar-temple-57245.jpg",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antananarivo-madagascar-temple/antananarivo-madagascar-temple-57245.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "credit": "3 February 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antananarivo-madagascar-temple/antananarivo-madagascar-temple-57245-thumb.jpg",
+      "caption": "© 3 February 2025, Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antananarivo-madagascar-temple/antananarivo-madagascar-temple-58355.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antananarivo-madagascar-temple/antananarivo-madagascar-temple-58355-thumb.jpg",
+      "caption": "15 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "15 March 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "15 March 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antananarivo-madagascar-temple/antananarivo-madagascar-temple-58356.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antananarivo-madagascar-temple/antananarivo-madagascar-temple-58356-thumb.jpg",
+      "caption": "15 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "caption": "15 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antananarivo-madagascar-temple/antananarivo-madagascar-temple-58357-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antananarivo-madagascar-temple/antananarivo-madagascar-temple-58357.jpg",
+      "credit": "15 March 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "15 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antananarivo-madagascar-temple/antananarivo-madagascar-temple-58358-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antananarivo-madagascar-temple/antananarivo-madagascar-temple-58358.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "15 March 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antananarivo-madagascar-temple/antananarivo-madagascar-temple-58359.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antananarivo-madagascar-temple/antananarivo-madagascar-temple-58359-thumb.jpg",
+      "subject": "construction",
+      "credit": "15 March 2025 | Intellectual Reserve, Inc.",
+      "caption": "15 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph"
+    },
+    {
+      "credit": "15 March 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antananarivo-madagascar-temple/antananarivo-madagascar-temple-58360.jpg",
+      "caption": "15 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antananarivo-madagascar-temple/antananarivo-madagascar-temple-58360-thumb.jpg"
+    },
+    {
+      "credit": "15 March 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antananarivo-madagascar-temple/antananarivo-madagascar-temple-58361-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antananarivo-madagascar-temple/antananarivo-madagascar-temple-58361.jpg",
+      "type": "photograph",
+      "caption": "15 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antananarivo-madagascar-temple/antananarivo-madagascar-temple-58362.jpg",
+      "subject": "construction",
+      "caption": "15 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "15 March 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antananarivo-madagascar-temple/antananarivo-madagascar-temple-58362-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antananarivo-madagascar-temple/antananarivo-madagascar-temple-58363.jpg",
+      "caption": "15 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antananarivo-madagascar-temple/antananarivo-madagascar-temple-58363-thumb.jpg",
+      "credit": "15 March 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "15 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antananarivo-madagascar-temple/antananarivo-madagascar-temple-58364-thumb.jpg",
+      "type": "photograph",
+      "credit": "15 March 2025 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antananarivo-madagascar-temple/antananarivo-madagascar-temple-58364.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antananarivo-madagascar-temple/antananarivo-madagascar-temple-57246.jpg",
+      "caption": "20 May 2024 Courtesy of Mary Richards | Church News Elder D. Todd Christofferson of the Quorum of the Twelve Apostles visits the temple site",
+      "credit": "20 May 2024 | Mary Richards | Church News",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antananarivo-madagascar-temple/antananarivo-madagascar-temple-57246-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antananarivo-madagascar-temple/antananarivo-madagascar-temple-57247.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antananarivo-madagascar-temple/antananarivo-madagascar-temple-57247-thumb.jpg",
+      "caption": "19 May 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints Antananarivo Madagascar Ivandry Stake Center",
+      "credit": "19 May 2024 | The Church of Jesus Christ of Latter-day Saints",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "caption": "May 2023 Courtesy of Hyacinthe Yauness Rakoto",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antananarivo-madagascar-temple/antananarivo-madagascar-temple-43550-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antananarivo-madagascar-temple/antananarivo-madagascar-temple-43550.jpg",
+      "credit": "May 2023 | Hyacinthe Yauness Rakoto",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "caption": "5 July 2021 Courtesy of Google Temple site",
+      "credit": "5 July 2021 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antananarivo-madagascar-temple/antananarivo-madagascar-temple-22966.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antananarivo-madagascar-temple/antananarivo-madagascar-temple-22966-thumb.jpg"
+    },
+    {
+      "subject": "unofficial",
+      "thumb": null,
+      "caption": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antananarivo-madagascar-temple/antananarivo-madagascar-temple-57245-main.jpg",
+      "type": "photograph",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved."
+    }
+  ]
+}

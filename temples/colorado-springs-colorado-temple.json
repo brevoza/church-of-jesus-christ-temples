@@ -1,0 +1,178 @@
+{
+  "id": "colorado-springs-colorado-temple",
+  "name": "Colorado Springs Colorado Temple",
+  "description": "The Colorado Springs Colorado Temple is in the planning phase, with no groundbreaking date set. An official exterior rendering was made public on May 5, 2025. The temple will be situated on an 18.6-acre site in the Northgate neighborhood, near the intersection of Flying Horse Club Drive and Barossa Valley Road. It is designed as a single-story structure of about 45,000 square feet, accompanied by a meetinghouse and a grounds maintenance building. Announced by President Russell M. Nelson on October 1, 2023, this temple will be the fourth in Colorado, joining the existing Denver and Fort Collins temples, while the Grand Junction temple is under construction.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:07.676269Z",
+  "__createTime": "2025-10-17T01:24:07.676269Z",
+  "info": {
+    "totalfloorarea": "45,000 square feet",
+    "rooms": {
+      "sealing": 3,
+      "instruction": 4,
+      "baptistry": 1
+    },
+    "site": "18.6 acres",
+    "elevation": "6,985 feet"
+  },
+  "location": {
+    "postalCode": null,
+    "city": "Colorado Springs",
+    "latitude": 39.01830571,
+    "address": "Flying Horse Club Drive and Barossa Valley Road",
+    "country": "United States",
+    "longitude": -104.784452,
+    "phone": null,
+    "state": "Colorado",
+    "officialLocation": "Colorado, United States"
+  },
+  "services": {
+    "templeClothing": false,
+    "templeHousing": false,
+    "arrivalCenter": false,
+    "cafeteria": false,
+    "distributionCenter": false
+  },
+  "timeline": [
+    {
+      "date": "October 1, 2023",
+      "milestone": "Announced"
+    }
+  ],
+  "more": {
+    "nativeName": "Colorado Springs Colorado Temple (English)",
+    "flag": "🇺🇸"
+  },
+  "links": {
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/colorado-springs-colorado-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/colorado-springs-colorado-temple/",
+    "appointment": null
+  },
+  "closures": {},
+  "dedicatoryPrayer": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "full": "https://www.churchofjesuschrist.org/imgs/d3x9rmdulew7u9evwnuhmb9vf7kpshov3pnwz9i0/full/1600%2C/0/default",
+      "type": "photograph",
+      "caption": "Colorado Springs Colorado Temple",
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/d3x9rmdulew7u9evwnuhmb9vf7kpshov3pnwz9i0/full/800%2C/0/default"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/colorado-springs-colorado-temple/colorado-springs-colorado-temple-60473-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/colorado-springs-colorado-temple/colorado-springs-colorado-temple-60473.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "caption": "© 2025, Intellectual Reserve, Inc. Concept site plan",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/colorado-springs-colorado-temple/colorado-springs-colorado-temple-59991-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/colorado-springs-colorado-temple/colorado-springs-colorado-temple-59991.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2025, Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "12 June 2025 | Aaron Nuffer",
+      "caption": "12 June 2025 Courtesy of Aaron Nuffer Temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/colorado-springs-colorado-temple/colorado-springs-colorado-temple-61206.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/colorado-springs-colorado-temple/colorado-springs-colorado-temple-61206-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/colorado-springs-colorado-temple/colorado-springs-colorado-temple-61207.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/colorado-springs-colorado-temple/colorado-springs-colorado-temple-61207-thumb.jpg",
+      "subject": "construction",
+      "caption": "12 June 2025 Courtesy of Aaron Nuffer Temple site",
+      "type": "photograph",
+      "credit": "12 June 2025 | Aaron Nuffer"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/colorado-springs-colorado-temple/colorado-springs-colorado-temple-61208.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/colorado-springs-colorado-temple/colorado-springs-colorado-temple-61208-thumb.jpg",
+      "caption": "12 June 2025 Courtesy of Aaron Nuffer Temple site",
+      "credit": "12 June 2025 | Aaron Nuffer",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "12 June 2025 Courtesy of Aaron Nuffer Temple site",
+      "credit": "12 June 2025 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/colorado-springs-colorado-temple/colorado-springs-colorado-temple-61209-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/colorado-springs-colorado-temple/colorado-springs-colorado-temple-61209.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "26 May 2025 Courtesy of Matt Martinich Development proposal notice posted at the temple site",
+      "credit": "26 May 2025 | Matt Martinich",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/colorado-springs-colorado-temple/colorado-springs-colorado-temple-60740-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/colorado-springs-colorado-temple/colorado-springs-colorado-temple-60740.jpg"
+    },
+    {
+      "caption": "2023 Courtesy of Matt Martinich Temple site",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "2023 | Matt Martinich",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/colorado-springs-colorado-temple/colorado-springs-colorado-temple-54877-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/colorado-springs-colorado-temple/colorado-springs-colorado-temple-54877.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "2023 | Matt Martinich",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/colorado-springs-colorado-temple/colorado-springs-colorado-temple-54878-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/colorado-springs-colorado-temple/colorado-springs-colorado-temple-54878.jpg",
+      "caption": "2023 Courtesy of Matt Martinich Temple site"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "2023 Courtesy of Matt Martinich Temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/colorado-springs-colorado-temple/colorado-springs-colorado-temple-54879.jpg",
+      "credit": "2023 | Matt Martinich",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/colorado-springs-colorado-temple/colorado-springs-colorado-temple-54879-thumb.jpg"
+    },
+    {
+      "credit": "2023 | Matt Martinich",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/colorado-springs-colorado-temple/colorado-springs-colorado-temple-54880-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/colorado-springs-colorado-temple/colorado-springs-colorado-temple-54880.jpg",
+      "caption": "2023 Courtesy of Matt Martinich Temple site"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/colorado-springs-colorado-temple/colorado-springs-colorado-temple-54881.jpg",
+      "caption": "2023 Courtesy of Matt Martinich Temple site",
+      "credit": "2023 | Matt Martinich",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/colorado-springs-colorado-temple/colorado-springs-colorado-temple-54881-thumb.jpg"
+    },
+    {
+      "credit": "May 2023 | Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/colorado-springs-colorado-temple/colorado-springs-colorado-temple-41365-thumb.jpg",
+      "caption": "May 2023 Courtesy of Google Temple site",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/colorado-springs-colorado-temple/colorado-springs-colorado-temple-41365.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "unofficial",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "thumb": null,
+      "caption": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/colorado-springs-colorado-temple/colorado-springs-colorado-temple-59991-main.jpg"
+    }
+  ]
+}

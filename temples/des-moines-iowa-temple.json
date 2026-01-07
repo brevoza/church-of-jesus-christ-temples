@@ -1,0 +1,115 @@
+{
+  "id": "des-moines-iowa-temple",
+  "name": "Des Moines Iowa Temple",
+  "description": "The Des Moines Iowa Temple is currently in the planning phase, with no groundbreaking date set. The temple's location was announced on April 29, 2024, as a 19.576-acre site at 9050 NW 62nd Avenue in Johnston. An official exterior rendering was made public on December 23, 2024. President Russell M. Nelson revealed plans for the temple during the 194th Annual General Conference on April 7, 2024. This temple will be the first in Iowa, a state with over 29,000 Latter-day Saints across approximately 70 congregations.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:09.460187Z",
+  "__createTime": "2025-10-17T01:24:09.460187Z",
+  "info": {
+    "elevation": "914 feet",
+    "totalfloorarea": "18,850 square feet",
+    "site": "19.576 acres",
+    "rooms": {
+      "sealing": 2,
+      "instruction": 1,
+      "baptistry": 1
+    }
+  },
+  "location": {
+    "postalCode": "50131",
+    "state": "Iowa",
+    "address": "9050 NW 62nd Avenue",
+    "country": "United States",
+    "city": "Johnston",
+    "longitude": -93.742485,
+    "latitude": 41.67117719,
+    "phone": null,
+    "officialLocation": "Iowa, United States"
+  },
+  "dedicatoryPrayer": {},
+  "more": {
+    "nativeName": "Des Moines Iowa Temple (English)",
+    "FHECode": "DMOIN",
+    "flag": "🇺🇸"
+  },
+  "services": {
+    "cafeteria": false,
+    "distributionCenter": false,
+    "templeClothing": false,
+    "templeHousing": false,
+    "arrivalCenter": false
+  },
+  "timeline": [
+    {
+      "date": "April 7, 2024",
+      "milestone": "Announced"
+    }
+  ],
+  "links": {
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/des-moines-iowa-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/des-moines-iowa-temple/",
+    "appointment": null
+  },
+  "closures": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "full": "https://www.churchofjesuschrist.org/imgs/t8gwgi7obe8nc4089fn9861vkxssgvcpf8bl3jwj/full/1600%2C/0/default",
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/t8gwgi7obe8nc4089fn9861vkxssgvcpf8bl3jwj/full/800%2C/0/default",
+      "caption": "Des Moines Iowa Temple",
+      "subject": "cover"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/des-moines-iowa-temple/des-moines-iowa-temple-56187.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/des-moines-iowa-temple/des-moines-iowa-temple-56187-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/des-moines-iowa-temple/des-moines-iowa-temple-62735-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/des-moines-iowa-temple/des-moines-iowa-temple-62735.jpg",
+      "credit": "28 July 2025 | Bennett LaBaugh",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "28 July 2025 Courtesy of Bennett LaBaugh"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/des-moines-iowa-temple/des-moines-iowa-temple-56216.jpg",
+      "type": "photograph",
+      "caption": "23 December 2024 Courtesy of Manfredo Mazariegos",
+      "subject": "construction",
+      "credit": "23 December 2024 | Manfredo Mazariegos",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/des-moines-iowa-temple/des-moines-iowa-temple-56216-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/des-moines-iowa-temple/des-moines-iowa-temple-48283-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/des-moines-iowa-temple/des-moines-iowa-temple-48283.jpg",
+      "subject": "construction",
+      "credit": "29 April 2024 | Alexander Zarkowski",
+      "caption": "29 April 2024 Courtesy of Alexander Zarkowski Temple site"
+    },
+    {
+      "subject": "construction",
+      "caption": "29 April 2024 Courtesy of Alexander Zarkowski Temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/des-moines-iowa-temple/des-moines-iowa-temple-48284.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/des-moines-iowa-temple/des-moines-iowa-temple-48284-thumb.jpg",
+      "credit": "29 April 2024 | Alexander Zarkowski",
+      "type": "photograph"
+    },
+    {
+      "subject": "unofficial",
+      "thumb": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/des-moines-iowa-temple/des-moines-iowa-temple-56187-main.jpg",
+      "caption": null
+    }
+  ]
+}

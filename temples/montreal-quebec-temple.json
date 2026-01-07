@@ -1,0 +1,696 @@
+{
+  "id": "montreal-quebec-temple",
+  "name": "Montreal Quebec Temple",
+  "description": "The Montreal Quebec Temple is the sixth temple established in Canada and the first in Quebec. It was dedicated on the same day as the San José Costa Rica Temple. On June 2, 2014, the temple closed for extensive renovations, which included reinforcing the structure with concrete and steel, addressing mold issues, and updating the interior and exterior aesthetics. The temple was rededicated on November 22, 2015. Its exterior features granite from Quebec, with art glass designed by VCBO Architecture, and the baptismal font is made of Crema Marfil stone with Jerusalem Gold accents.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:22.606764Z",
+  "__createTime": "2025-10-17T01:24:22.606764Z",
+  "info": {
+    "totalfloorarea": "11,550 square feet",
+    "elevation": "46 feet",
+    "numberDedicated": 86,
+    "rooms": {
+      "sealing": 2,
+      "instruction": 2,
+      "baptistry": 1
+    },
+    "height": "70 feet",
+    "site": "2.4 acres"
+  },
+  "location": {
+    "postalCode": "J4G 1A4",
+    "state": "Quebec",
+    "longitude": -73.490616,
+    "address": "1450 Blvd Marie-Victorin",
+    "country": "Canada",
+    "phone": "(+1) 450-646-5775",
+    "officialLocation": "Longueuil, Quebec, Canada",
+    "city": "Longueuil",
+    "latitude": 45.563335
+  },
+  "services": {
+    "visitorsCenter": false,
+    "arrivalCenter": false,
+    "templeClothing": false,
+    "templeHousing": false,
+    "distributionCenter": true
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 4 June 2000 by Gordon B. Hinckley",
+    "text": "Dedicatory Prayer\n22 November 2015\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tOur Eternal Father in Heaven, we Thy covenant children come unto Thee in solemn prayer. This is a day which will long be remembered by Thy faithful Saints in this choice part of Thy vineyard. We are met to dedicate unto Thee, Thou great Elohim, and to Thy Son, our Redeemer, this the Montréal Québec Temple of The Church of Jesus Christ of Latter-day Saints. It is our gift to Thee, dear Father. It is an expression of our love for Thee and for Thy divine Son.\nActing in the authority of the everlasting priesthood, that priesthood which is a precious bestowal from Thee, and in the name of our Redeemer, the Lord Jesus Christ, we dedicate and consecrate this holy house, the grounds on which it stands, and every facility of this temple. Bless the structure that it may stand against the storms of nature and against any act by unholy hands. We consecrate unto Thee the beautiful baptismal font, the endowment rooms, the celestial room, the sealing rooms with their sacred altars, and all other spaces and facilities found herein.\nMay all who enter the portals of Thy house be worthy to come as Thy guests and enjoy Thy rich and bounteous blessings. This is a house of salvation and exaltation for the living and the dead, made possible through the Atonement of the Savior of the world. Every ordinance performed herein, every blessing granted will be eternal in its consequences.\nThis house becomes a fulfillment of the promise that Thou, in Thy power, \"will reveal…the Priesthood by the hand of Elijah the prophet, before the coming of the great and dreadful day of the Lord.\n\"And he shall plant in the hearts of the children the promises made to the fathers, and the hearts of the children shall turn to their fathers.\n\"If it were not so, the whole earth would be utterly wasted at his coming\" (D&amp;C 2).\nHow wondrous are Thy ways, dear Father. Great are Thy promises, and certain is their fulfillment. These eternal keys have been restored through the prophet Elijah and will be exercised herein by those holding the fullness of the everlasting priesthood. Wonderful is our gratitude for the blessings of this sacred edifice.\nWe praise Thy holy name and speak words of thanks unto Thee for Thy generous blessings. Here we will enter into covenant with Thee. Here our families will be sealed together under divine authority that time cannot break and death cannot destroy. Here we will engage in a marvelous work in behalf of the dead, extending to them the wonderful blessings that have come to us.\nOh God, our gracious Father, we thank Thee and bow in reverence before Thee. Bless us to be worthy always of coming to this Thy house. Save us from evil and doubt. Bless us with righteousness and faith. May Thy holy Spirit be felt by all who come within these walls. May old men dream dreams and young men see visions as they contemplate the wonder and majesty of Thy divine and eternal plan for the salvation and exaltation of Thy sons and daughters of all generations.\nWe pray for all who shall serve here, be they workers or patrons. We pray for the temple presidency, for the matron and her assistants, and for all who labor in Thy service. May their burdens be light. May they have strength and energy. May gladness crown their efforts.\nWe thank Thee for the faithful tithe payers among Thy people throughout the world. It is they who have made all of this possible. Bless them for their faith and reward them for their consecrations. Bless Thy kingdom throughout the earth that it shall grow and multiply and fill the earth with righteousness.\nOn this historic day we sing Thy praises, dear Father. We speak words of thanksgiving. We look upward to Thee and pray that Thou wilt smile with favor upon us.\nWe are ever mindful that Thou art our God, the Father of our spirits, the Almighty governor of the universe, the judge of the nations. How thankful we are that we can come unto Thee in prayer with confidence that Thou wilt hear and answer. We so pray on this day of dedication as we renew our faith and strengthen our covenants, in the name of Him who is our Redeemer, our Savior, our Lord and our King, even Jesus Christ, amen."
+  },
+  "timeline": [
+    {
+      "date": "August 6, 1998",
+      "milestone": "Announced"
+    },
+    {
+      "date": "April 9, 1999",
+      "milestone": "Groundbreaking",
+      "by": "Gary J. Coleman"
+    },
+    {
+      "date": "June 4, 2000",
+      "milestone": "Dedicated",
+      "by": "Gordon B. Hinckley"
+    },
+    {
+      "milestone": "Rededicated",
+      "date": "November 22, 2015",
+      "by": "Henry B. Eyring"
+    },
+    {
+      "date": "5–14 November 2015",
+      "milestone": "Open House"
+    }
+  ],
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Wednesday, December 24, 2025 - Friday, December 26, 2025",
+      "Wednesday, December 31, 2025 - Thursday, January 1, 2026"
+    ],
+    "2026": [
+      "Monday, April 13, 2026 - Monday, April 27, 2026",
+      "Monday, September 14, 2026 - Monday, September 28, 2026"
+    ]
+  },
+  "more": {
+    "nativeName": "Templo de Montreal, Quebec (French)",
+    "flag": "🇨🇦",
+    "FHECode": "MONTR"
+  },
+  "links": {
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=36565",
+    "unofficial": "https://churchofjesuschristtemples.org/montreal-quebec-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/montreal-quebec-temple?lang=eng",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/montreal-quebec-temple/2000-06-04?lang=eng"
+  },
+  "presidents": [
+    {
+      "matron": "Greta del Rocío Hermosa Zambrano Dietze",
+      "years": "2025–2025",
+      "president": "Sterling Harrison Dietze"
+    },
+    {
+      "years": "2022–2025",
+      "matron": "Susanna Knopfel Arsenault",
+      "president": "E. Paul Arsenault"
+    },
+    {
+      "matron": "Suzie Elza Trottier Labbé",
+      "years": "2019–2022",
+      "president": "Joseph Ghislain Guy Labbé"
+    },
+    {
+      "years": "2016–2019",
+      "matron": "Danielle Delisle Carter",
+      "president": "Michel Joseph Jules Carter"
+    },
+    {
+      "president": "Luc Salm",
+      "years": "2012–2016",
+      "matron": "Marie-France Gabrielle LeBras Salm"
+    },
+    {
+      "years": "2009–2012",
+      "president": "David Brian Galbraith",
+      "matron": "Frieda Greta Lucile Kruger Galbraith"
+    },
+    {
+      "matron": "Elenor Margaret Bryant Rollins",
+      "president": "Terry Lee Rollins",
+      "years": "2006–2009"
+    },
+    {
+      "matron": "Huguette Marie Gilberte Dorothee Tanguay LaPlante",
+      "years": "2002–2006",
+      "president": "Conrad Joseph Alfred LaPlante"
+    },
+    {
+      "president": "Scott Hinckley Taggart",
+      "matron": "Lou Ceil Briggs Taggart",
+      "years": "2000–2002"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Longueuil Québec Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Montréal Québec Mount Royal Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Montréal Québec Stake",
+      "type": "stake"
+    },
+    {
+      "type": "district",
+      "name": "Québec City District"
+    }
+  ],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "full": "https://www.churchofjesuschrist.org/imgs/e7170d6c20f37f275c8df2082f67888b36c3dd01/full/1600%2C/0/default",
+      "subject": "cover",
+      "caption": "Montreal Quebec Temple",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/e7170d6c20f37f275c8df2082f67888b36c3dd01/full/800%2C/0/default"
+    },
+    {
+      "credit": "2015 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4132.jpg",
+      "caption": "© 2015, Intellectual Reserve, Inc. Baptistry",
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4132-thumb.jpg"
+    },
+    {
+      "credit": "2015 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2015, Intellectual Reserve, Inc. Celestial Room",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4133.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4133-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4134.jpg",
+      "caption": "© 2015, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "credit": "2015 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4134-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "2015 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4135-thumb.jpg",
+      "caption": "© 2015, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4135.jpg"
+    },
+    {
+      "subject": "official",
+      "type": "photograph",
+      "credit": "2015 | Intellectual Reserve, Inc.",
+      "caption": "© 2015, Intellectual Reserve, Inc. Maple Leaf Detail (Exterior)",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4136.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4136-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4137-thumb.jpg",
+      "caption": "© 2015, Intellectual Reserve, Inc. Sealing Room",
+      "credit": "2015 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4137.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4138.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4138-thumb.jpg",
+      "credit": "2015 | Intellectual Reserve, Inc.",
+      "caption": "© 2015, Intellectual Reserve, Inc. Gold Leaf Detail",
+      "subject": "official"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4139-thumb.jpg",
+      "credit": "2015 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4139.jpg",
+      "caption": "© 2015, Intellectual Reserve, Inc. Maple Leaf Detail (Interior)"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4140-thumb.jpg",
+      "credit": "2015 | Intellectual Reserve, Inc.",
+      "caption": "© 2015, Intellectual Reserve, Inc. Sealing Room",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4140.jpg"
+    },
+    {
+      "subject": "official",
+      "credit": "2015 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4141-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4141.jpg",
+      "caption": "© 2015, Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4142.jpg",
+      "credit": "2015 | Intellectual Reserve, Inc.",
+      "caption": "© 2015, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4142-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "credit": "2015 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4143.jpg",
+      "caption": "© 2015, Intellectual Reserve, Inc. Bride's Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4143-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "2015 | Intellectual Reserve, Inc.",
+      "caption": "© 2015, Intellectual Reserve, Inc. Celestial Room",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4144.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4144-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4145.jpg",
+      "caption": "© 2015, Intellectual Reserve, Inc. Stained-Glass Windows",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4145-thumb.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2015 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4146-thumb.jpg",
+      "type": "photograph",
+      "credit": "2015 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4146.jpg",
+      "subject": "official",
+      "caption": "© 2015, Intellectual Reserve, Inc. Instruction Room"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4147-thumb.jpg",
+      "type": "photograph",
+      "credit": "2015 | Intellectual Reserve, Inc.",
+      "caption": "© 2015, Intellectual Reserve, Inc. Instruction Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4147.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4148-thumb.jpg",
+      "credit": "2015 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2015, Intellectual Reserve, Inc. Door Handle Detail",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4148.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4149.jpg",
+      "caption": "© 2015, Intellectual Reserve, Inc. Entrance Doors",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2015 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4149-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-43091-thumb.jpg",
+      "caption": "© 28 October 2023, R. Taylor Abegg.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-43091.jpg",
+      "subject": "gallery",
+      "credit": "28 October 2023 | R. Taylor Abegg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-43092-thumb.jpg",
+      "subject": "gallery",
+      "credit": "28 October 2023 | R. Taylor Abegg",
+      "caption": "© 28 October 2023, R. Taylor Abegg.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-43092.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-43093-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 28 October 2023, R. Taylor Abegg.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-43093.jpg",
+      "credit": "28 October 2023 | R. Taylor Abegg",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 15 August 2016, Richard Gingras.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-10671.jpg",
+      "credit": "15 August 2016 | Richard Gingras",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-10671-thumb.jpg"
+    },
+    {
+      "caption": "© 15 August 2016, Richard Gingras.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-10672-thumb.jpg",
+      "credit": "15 August 2016 | Richard Gingras",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-10672.jpg",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 31 July 2016, Brian Olson.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4150.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4150-thumb.jpg",
+      "subject": "gallery",
+      "credit": "31 July 2016 | Brian Olson"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 31 July 2016, Brian Olson.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4151-thumb.jpg",
+      "subject": "gallery",
+      "credit": "31 July 2016 | Brian Olson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4151.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4152-thumb.jpg",
+      "credit": "31 July 2016 | Brian Olson",
+      "caption": "© 31 July 2016, Brian Olson.",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4152.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4153.jpg",
+      "caption": "© 31 July 2016, Brian Olson.",
+      "type": "photograph",
+      "credit": "31 July 2016 | Brian Olson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4153-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4154.jpg",
+      "caption": "© 31 July 2016, Brian Olson.",
+      "credit": "31 July 2016 | Brian Olson",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4154-thumb.jpg"
+    },
+    {
+      "caption": "© 31 July 2016, Brian Olson.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4155-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "31 July 2016 | Brian Olson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4155.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4156-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 31 July 2016, Brian Olson.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4156.jpg",
+      "credit": "31 July 2016 | Brian Olson"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4157.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4157-thumb.jpg",
+      "credit": "31 July 2016 | Brian Olson",
+      "caption": "© 31 July 2016, Brian Olson."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4158-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4158.jpg",
+      "subject": "gallery",
+      "caption": "© 31 July 2016, Brian Olson.",
+      "credit": "31 July 2016 | Brian Olson"
+    },
+    {
+      "credit": "31 July 2016 | Brian Olson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4159-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 31 July 2016, Brian Olson.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4159.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4160.jpg",
+      "caption": "© 31 July 2016, Brian Olson.",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4160-thumb.jpg",
+      "credit": "31 July 2016 | Brian Olson"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4161-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4161.jpg",
+      "caption": "© 31 July 2016, Brian Olson.",
+      "credit": "31 July 2016 | Brian Olson"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4162-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 31 July 2016, Brian Olson.",
+      "credit": "31 July 2016 | Brian Olson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4162.jpg"
+    },
+    {
+      "credit": "31 July 2016 | Brian Olson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4163-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4163.jpg",
+      "type": "photograph",
+      "caption": "© 31 July 2016, Brian Olson."
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4164-thumb.jpg",
+      "caption": "© 31 July 2016, Brian Olson.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-4164.jpg",
+      "credit": "31 July 2016 | Brian Olson",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 20 March 2016, David Caudill.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-8233.jpg",
+      "subject": "gallery",
+      "credit": "20 March 2016 | David Caudill",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-8233-thumb.jpg"
+    },
+    {
+      "credit": "20 March 2016 | David Caudill",
+      "caption": "© 20 March 2016, David Caudill.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-8234-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-8234.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 20 March 2016, David Caudill.",
+      "credit": "20 March 2016 | David Caudill",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-8235.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-8235-thumb.jpg"
+    },
+    {
+      "caption": "© 20 March 2016, David Caudill.",
+      "credit": "20 March 2016 | David Caudill",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-8236.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-8236-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-8237.jpg",
+      "caption": "© 20 March 2016, David Caudill.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-8237-thumb.jpg",
+      "credit": "20 March 2016 | David Caudill",
+      "subject": "gallery"
+    },
+    {
+      "credit": "2 May 2014 | Flavio Feth",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-13352.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-13352-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 2 May 2014, Flavio Feth."
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-13353-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-13353.jpg",
+      "caption": "© 2 May 2014, Flavio Feth.",
+      "type": "photograph",
+      "credit": "2 May 2014 | Flavio Feth"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 21 July 2013, Flavio Feth.",
+      "credit": "21 July 2013 | Flavio Feth",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-13360-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-13360.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "credit": "28 February 2013 | Louis DeSerres",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-13354.jpg",
+      "caption": "© 28 February 2013, Louis DeSerres.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-13354-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-13356-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-13356.jpg",
+      "subject": "gallery",
+      "caption": "© 13 April 2012, Louis DeSerres.",
+      "type": "photograph",
+      "credit": "13 April 2012 | Louis DeSerres"
+    },
+    {
+      "type": "photograph",
+      "credit": "11 June 2011 | Brian Olson",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-19717-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-19717.jpg",
+      "caption": "© 11 June 2011, Brian Olson."
+    },
+    {
+      "credit": "11 June 2011 | Brian Olson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-19718.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-19718-thumb.jpg",
+      "caption": "© 11 June 2011, Brian Olson."
+    },
+    {
+      "caption": "© 11 June 2011, Brian Olson.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-19719-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-19719.jpg",
+      "type": "photograph",
+      "credit": "11 June 2011 | Brian Olson"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-19720.jpg",
+      "subject": "gallery",
+      "credit": "11 June 2011 | Brian Olson",
+      "caption": "© 11 June 2011, Brian Olson.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-19720-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-19721-thumb.jpg",
+      "credit": "11 June 2011 | Brian Olson",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 11 June 2011, Brian Olson.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-19721.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-13355.jpg",
+      "subject": "gallery",
+      "credit": "6 November 2010 | Louis DeSerres",
+      "caption": "© 6 November 2010, Louis DeSerres.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-13355-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "22 November 2015 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "caption": "22 November 2015 Courtesy of Intellectual Reserve, Inc. Rededication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-57439.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-57439-thumb.jpg"
+    },
+    {
+      "caption": "22 November 2015 Courtesy of Intellectual Reserve, Inc. Rededication day",
+      "type": "photograph",
+      "credit": "22 November 2015 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-57441.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-57441-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-57442.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-57442-thumb.jpg",
+      "caption": "22 November 2015 Courtesy of Intellectual Reserve, Inc. Rededication day",
+      "type": "photograph",
+      "credit": "22 November 2015 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-57443-thumb.jpg",
+      "credit": "22 November 2015 | Intellectual Reserve, Inc.",
+      "caption": "22 November 2015 Courtesy of Intellectual Reserve, Inc. Rededication day",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-57443.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-57444-thumb.jpg",
+      "caption": "22 November 2015 Courtesy of Intellectual Reserve, Inc. Rededication day",
+      "type": "photograph",
+      "credit": "22 November 2015 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-57444.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-57445.jpg",
+      "credit": "22 November 2015 | Intellectual Reserve, Inc.",
+      "caption": "22 November 2015 Courtesy of Intellectual Reserve, Inc. Rededication day",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-57445-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-57436-thumb.jpg",
+      "credit": "21 November 2015 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-57436.jpg",
+      "type": "photograph",
+      "caption": "21 November 2015 Courtesy of Intellectual Reserve, Inc. Youth cultural celebration",
+      "subject": "construction"
+    },
+    {
+      "caption": "21 November 2015 Courtesy of Intellectual Reserve, Inc. Youth cultural celebration",
+      "type": "photograph",
+      "credit": "21 November 2015 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-57437.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-57437-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "21 November 2015 | Intellectual Reserve, Inc.",
+      "caption": "21 November 2015 Courtesy of Intellectual Reserve, Inc. Youth cultural celebration",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-57438-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-57438.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "21 November 2015 Courtesy of Intellectual Reserve, Inc. Youth cultural celebration",
+      "subject": "construction",
+      "credit": "21 November 2015 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-57440-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-57440.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": null,
+      "subject": "unofficial",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montreal-quebec-temple/montreal-quebec-temple-10671-main.jpg",
+      "credit": "© Richard Gingras. All rights reserved.",
+      "caption": null
+    },
+    {
+      "type": "video",
+      "subject": "3d model",
+      "youtubeID": "XM2aWMzMYB4",
+      "caption": "3D Model created by Brian Olson"
+    },
+    {
+      "caption": "Virtual Tour created by Daniel Smith",
+      "youtubeID": "Dz8NpyZKBPk",
+      "type": "video",
+      "subject": "virtual tour"
+    }
+  ]
+}

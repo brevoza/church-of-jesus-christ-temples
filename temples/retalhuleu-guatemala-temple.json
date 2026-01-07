@@ -1,0 +1,90 @@
+{
+  "id": "retalhuleu-guatemala-temple",
+  "name": "Retalhuleu Guatemala Temple",
+  "description": "The Retalhuleu Guatemala Temple is in the planning phase, with no groundbreaking date set yet. The official exterior rendering was made public on March 31, 2025, along with the announcement of its location on a 5.51-acre site at Km. 182.5 RN-9, Caserío Puca I, Municipio de San Sebastian, Retalhuleu, Guatemala. President Russell M. Nelson revealed plans for the temple during the April 2023 General Conference. This temple will be the sixth in Guatemala, following the Guatemala City Guatemala Temple, which was dedicated in December 1984, and the Quetzaltenango Guatemala Temple, dedicated in December 2011. Guatemala currently has 287,000 Latter-day Saints across nearly 440 congregations.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:29.553909Z",
+  "__createTime": "2025-10-17T01:24:29.553909Z",
+  "info": {
+    "site": "5.51 acres",
+    "rooms": {
+      "instruction": 1,
+      "sealing": 2,
+      "baptistry": 1
+    },
+    "elevation": "978 feet"
+  },
+  "location": {
+    "latitude": 14.55392838,
+    "phone": null,
+    "address": "Km. 182.5 RN-9 Caserío Puca I",
+    "city": "San Sebastián",
+    "longitude": -91.6551607,
+    "officialLocation": "Guatemala",
+    "state": "Retalhuleu",
+    "country": "Guatemala",
+    "postalCode": null
+  },
+  "links": {
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/retalhuleu-guatemala-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/retalhuleu-guatemala-temple?lang=eng",
+    "appointment": null
+  },
+  "closures": {},
+  "dedicatoryPrayer": {},
+  "more": {
+    "flag": "🇬🇹",
+    "nativeName": "Templo de Retalhuleu (Spanish)",
+    "FHECode": "RETAL"
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 2, 2023"
+    }
+  ],
+  "services": {
+    "cafeteria": false,
+    "templeHousing": false,
+    "arrivalCenter": false,
+    "templeClothing": false,
+    "distributionCenter": false
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/retalhuleu-guatemala-temple/retalhuleu-guatemala-temple-58738.jpg",
+      "subject": "cover",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/retalhuleu-guatemala-temple/retalhuleu-guatemala-temple-58738.jpg",
+      "type": "photograph",
+      "caption": "Retalhuleu Guatemala Temple",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/retalhuleu-guatemala-temple/retalhuleu-guatemala-temple-58738.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/retalhuleu-guatemala-temple/retalhuleu-guatemala-temple-58738-thumb.jpg"
+    },
+    {
+      "caption": "October 2016 Courtesy of Google Temple site",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/retalhuleu-guatemala-temple/retalhuleu-guatemala-temple-58740.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/retalhuleu-guatemala-temple/retalhuleu-guatemala-temple-58740-thumb.jpg",
+      "type": "photograph",
+      "credit": "October 2016 | Google"
+    },
+    {
+      "type": "photograph",
+      "thumb": null,
+      "subject": "unofficial",
+      "caption": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/retalhuleu-guatemala-temple/retalhuleu-guatemala-temple-58738-main.jpg"
+    }
+  ]
+}

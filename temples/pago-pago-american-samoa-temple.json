@@ -1,0 +1,741 @@
+{
+  "id": "pago-pago-american-samoa-temple",
+  "name": "Pago Pago American Samoa Temple",
+  "description": "The Pago Pago American Samoa Temple, the second temple in the Samoan Islands, had its groundbreaking ceremony on October 30. Elder K. Brett Nattress from the Pacific Area presidency led the event, attended by Church officials and local leaders, which took place next to the stake center in the Ottoville neighborhood of Pago Pago. The temple will be built on Ottoville Road and will feature a single-story structure of nearly 17,000 square feet, along with a distribution center and housing for temple leaders. Announced on August 14, 2020, this temple will serve the Latter-day Saints in American Samoa, where the population includes a significant number of Church members. The temple is expected to be completed by late 2025 to early 2026.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:25.368012Z",
+  "__createTime": "2025-10-17T01:24:25.368012Z",
+  "info": {
+    "elevation": "61 feet",
+    "totalfloorarea": "17,000 square feet",
+    "rooms": {
+      "instruction": 2,
+      "baptistry": 1,
+      "sealing": 2
+    }
+  },
+  "location": {
+    "city": "Tafuna",
+    "phone": null,
+    "country": "American Samoa",
+    "latitude": -14.333959,
+    "longitude": -170.73199,
+    "address": "Ottoville Road",
+    "postalCode": "96799",
+    "officialLocation": "Tafuna, Western District, American Samoa",
+    "state": "Western District"
+  },
+  "dedicatoryPrayer": {},
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/pago-pago-american-samoa-temple/",
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/pago-pago-american-samoa-temple?lang=eng",
+    "appointment": null
+  },
+  "timeline": [
+    {
+      "date": "April 7, 2019",
+      "milestone": "Announced"
+    },
+    {
+      "milestone": "Groundbreaking",
+      "date": "October 30, 2021",
+      "by": "K. Brett Nattress"
+    }
+  ],
+  "more": {
+    "FHECode": "PAGO",
+    "flag": "🇦🇸",
+    "nativeName": "Pago Pago American Samoa Temple (English)"
+  },
+  "closures": {},
+  "services": {
+    "distributionCenter": false,
+    "cafeteria": false,
+    "templeClothing": false,
+    "arrivalCenter": false,
+    "templeHousing": false
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/590f680c74a1b5a7fd8c3001874011953ebb42bf/full/800%2C/0/default",
+      "subject": "cover",
+      "full": "https://www.churchofjesuschrist.org/imgs/590f680c74a1b5a7fd8c3001874011953ebb42bf/full/1600%2C/0/default",
+      "caption": "Pago Pago American Samoa Temple"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-11241-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-11241.jpg",
+      "subject": "official",
+      "credit": "2020 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2020, Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 1978, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-4458.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-4458-thumb.jpg",
+      "credit": "1978 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "construction",
+      "credit": "22 September 2025 | Taliilagivaioaopo AhVan Magalei Pula",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-64559.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-64559-thumb.jpg",
+      "caption": "22 September 2025 Courtesy of Taliilagivaioaopo AhVan Magalei Pula"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-64560.jpg",
+      "caption": "22 September 2025 Courtesy of Taliilagivaioaopo AhVan Magalei Pula",
+      "credit": "22 September 2025 | Taliilagivaioaopo AhVan Magalei Pula",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-64560-thumb.jpg"
+    },
+    {
+      "credit": "10 September 2025 | KA N OE",
+      "caption": "10 September 2025 Courtesy of KA N OE",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-64286-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-64286.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "27 August 2025 Courtesy of JP Bernard-Fuimaono",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-63671-thumb.jpg",
+      "subject": "construction",
+      "credit": "27 August 2025 | JP Bernard-Fuimaono",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-63671.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "23 August 2025 | JP Bernard-Fuimaono",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-63555.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-63555-thumb.jpg",
+      "caption": "23 August 2025 Courtesy of JP Bernard-Fuimaono"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-63360-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-63360.jpg",
+      "subject": "construction",
+      "credit": "16 August 2025 | Beverly Peni-Fauatea Faalelea",
+      "caption": "16 August 2025 Courtesy of Beverly Peni-Fauatea Faalelea"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-63361-thumb.jpg",
+      "credit": "16 August 2025 | Beverly Peni-Fauatea Faalelea",
+      "caption": "16 August 2025 Courtesy of Beverly Peni-Fauatea Faalelea",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-63361.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-63362.jpg",
+      "caption": "16 August 2025 Courtesy of Beverly Peni-Fauatea Faalelea",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-63362-thumb.jpg",
+      "credit": "16 August 2025 | Beverly Peni-Fauatea Faalelea",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "11 August 2025 | Tino F Faimalie",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-63174.jpg",
+      "subject": "construction",
+      "caption": "11 August 2025 Courtesy of Tino F Faimalie",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-63174-thumb.jpg"
+    },
+    {
+      "caption": "25 June 2025 Courtesy of TeineSamoa Eseta",
+      "type": "photograph",
+      "credit": "25 June 2025 | TeineSamoa Eseta",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-61941.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-61941-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-61942.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-61942-thumb.jpg",
+      "credit": "13 June 2025 | Lesmarie Purcell Ioane",
+      "subject": "construction",
+      "caption": "13 June 2025 Courtesy of Lesmarie Purcell Ioane"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-61943-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-61943.jpg",
+      "type": "photograph",
+      "credit": "13 June 2025 | Lesmarie Purcell Ioane",
+      "subject": "construction",
+      "caption": "13 June 2025 Courtesy of Lesmarie Purcell Ioane"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-60876-thumb.jpg",
+      "credit": "17 May 2025 | Phine Gaopo'a",
+      "caption": "17 May 2025 Courtesy of Phine Gaopo'a",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-60876.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-60263.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-60263-thumb.jpg",
+      "type": "photograph",
+      "caption": "13 May 2025 Courtesy of Shy Naidu",
+      "credit": "13 May 2025 | Shy Naidu",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "13 May 2025 | Shy Naidu",
+      "subject": "construction",
+      "caption": "13 May 2025 Courtesy of Shy Naidu",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-60264.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-60264-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-60265.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-60265-thumb.jpg",
+      "credit": "13 May 2025 | Shy Naidu",
+      "caption": "13 May 2025 Courtesy of Shy Naidu"
+    },
+    {
+      "caption": "13 May 2025 Courtesy of Shy Naidu",
+      "credit": "13 May 2025 | Shy Naidu",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-60266-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-60266.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-60267-thumb.jpg",
+      "subject": "construction",
+      "credit": "13 May 2025 | Shy Naidu",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-60267.jpg",
+      "caption": "13 May 2025 Courtesy of Shy Naidu"
+    },
+    {
+      "caption": "13 April 2025 Courtesy of Tapumanaia Galu Satele",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-60172-thumb.jpg",
+      "type": "photograph",
+      "credit": "13 April 2025 | Tapumanaia Galu Satele",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-60172.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-60173-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-60173.jpg",
+      "caption": "13 April 2025 Courtesy of Tapumanaia Galu Satele",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "13 April 2025 | Tapumanaia Galu Satele"
+    },
+    {
+      "type": "photograph",
+      "caption": "13 April 2025 Courtesy of Tapumanaia Galu Satele",
+      "subject": "construction",
+      "credit": "13 April 2025 | Tapumanaia Galu Satele",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-60174.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-60174-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-59153.jpg",
+      "caption": "8 April 2025",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-59153-thumb.jpg",
+      "subject": "construction",
+      "credit": "8 April 2025"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-60261-thumb.jpg",
+      "credit": "5 April 2025 | Daryl Crichton",
+      "caption": "5 April 2025 Courtesy of Daryl Crichton",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-60261.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "5 April 2025 Courtesy of Daryl Crichton",
+      "credit": "5 April 2025 | Daryl Crichton",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-60262.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-60262-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-58069-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-58069.jpg",
+      "credit": "14 February 2025 | Oscar Lawrence",
+      "caption": "14 February 2025 Courtesy of Oscar Lawrence",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "credit": "28 January 2025 | Temukisa Kupu",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-57185.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-57185-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "28 January 2025 Courtesy of Temukisa Kupu"
+    },
+    {
+      "subject": "construction",
+      "caption": "28 January 2025 Courtesy of Temukisa Kupu",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-57186.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-57186-thumb.jpg",
+      "credit": "28 January 2025 | Temukisa Kupu"
+    },
+    {
+      "credit": "20 January 2025 | Tapumanaia Galu Satele",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-58068.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-58068-thumb.jpg",
+      "caption": "20 January 2025 Courtesy of Tapumanaia Galu Satele",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "17 January 2025 | Shy Naidu",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-58067.jpg",
+      "caption": "17 January 2025 Courtesy of Shy Naidu",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-58067-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-56471.jpg",
+      "type": "photograph",
+      "credit": "2 January 2025 | Steve Taele",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-56471-thumb.jpg",
+      "caption": "2 January 2025 Courtesy of Steve Taele"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-56281.jpg",
+      "credit": "25 December 2024 | Dee Pelini",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-56281-thumb.jpg",
+      "caption": "25 December 2024 Courtesy of Dee Pelini"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-56282-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-56282.jpg",
+      "type": "photograph",
+      "credit": "25 December 2024 | Dee Pelini",
+      "caption": "25 December 2024 Courtesy of Dee Pelini"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-55686-thumb.jpg",
+      "type": "photograph",
+      "credit": "24 September 2024 | Pauline White",
+      "caption": "24 September 2024 Courtesy of Pauline White",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-55686.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "22 September 2024 | Nitah Kalolo",
+      "type": "photograph",
+      "caption": "22 September 2024 Courtesy of Nitah Kalolo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-53812.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-53812-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "20 September 2024 Courtesy of Mili Atuaia Galeai",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-53121-thumb.jpg",
+      "subject": "construction",
+      "credit": "20 September 2024 | Mili Atuaia Galeai",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-53121.jpg"
+    },
+    {
+      "caption": "18 August 2024 Courtesy of Taenatuioti Puipuifatu",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-55186.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-55186-thumb.jpg",
+      "credit": "18 August 2024 | Taenatuioti Puipuifatu",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-51512.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-51512-thumb.jpg",
+      "credit": "6 August 2024",
+      "type": "photograph",
+      "caption": "6 August 2024",
+      "subject": "construction"
+    },
+    {
+      "credit": "6 August 2024",
+      "caption": "6 August 2024",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-51513-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-51513.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "caption": "6 August 2024",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-51514-thumb.jpg",
+      "credit": "6 August 2024",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-51514.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-51807.jpg",
+      "credit": "5 August 2024 | Gladys Nautu-Apelu",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-51807-thumb.jpg",
+      "caption": "5 August 2024 Courtesy of Gladys Nautu-Apelu",
+      "type": "photograph"
+    },
+    {
+      "caption": "6 July 2024 Courtesy of Dorothy T Manao",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-50895.jpg",
+      "type": "photograph",
+      "credit": "6 July 2024 | Dorothy T Manao",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-50895-thumb.jpg"
+    },
+    {
+      "credit": "6 July 2024 | Dorothy T Manao",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-50896.jpg",
+      "caption": "6 July 2024 Courtesy of Dorothy T Manao",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-50896-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-49303-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-49303.jpg",
+      "caption": "30 May 2024 Courtesy of Brent Hintze",
+      "credit": "30 May 2024 | Brent Hintze",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "caption": "7 April 2024 Courtesy of Deloy Merrill",
+      "credit": "7 April 2024 | Deloy Merrill",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-47270.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-47270-thumb.jpg"
+    },
+    {
+      "credit": "18 March 2024 | Brooks Haderlie",
+      "subject": "construction",
+      "caption": "18 March 2024 Courtesy of Brooks Haderlie",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-46417.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-46417-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "18 March 2024 | Brooks Haderlie",
+      "caption": "18 March 2024 Courtesy of Brooks Haderlie",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-46418.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-46418-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "18 March 2024 Courtesy of Brooks Haderlie",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-46419.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-46419-thumb.jpg",
+      "credit": "18 March 2024 | Brooks Haderlie"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-46420-thumb.jpg",
+      "credit": "18 March 2024 | Brooks Haderlie",
+      "subject": "construction",
+      "caption": "18 March 2024 Courtesy of Brooks Haderlie",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-46420.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-46142.jpg",
+      "credit": "11 March 2024 | Mitch Vuki",
+      "subject": "construction",
+      "caption": "11 March 2024 Courtesy of Mitch Vuki",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-46142-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "23 January 2024 | Lasela N Mauga Pitoitua-Sooalo",
+      "caption": "23 January 2024 Courtesy of Lasela N Mauga Pitoitua-Sooalo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-44699.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-44699-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "23 January 2024 Courtesy of Lasela N Mauga Pitoitua-Sooalo",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-44700-thumb.jpg",
+      "credit": "23 January 2024 | Lasela N Mauga Pitoitua-Sooalo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-44700.jpg"
+    },
+    {
+      "credit": "17 November 2023 | Tino Mao",
+      "subject": "construction",
+      "caption": "17 November 2023 Courtesy of Tino Mao",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-43473-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-43473.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "15 November 2023 | Tapumanaia Galu Satele",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-44055.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-44055-thumb.jpg",
+      "type": "photograph",
+      "caption": "15 November 2023 Courtesy of Tapumanaia Galu Satele",
+      "subject": "construction"
+    },
+    {
+      "caption": "9 November 2023 Courtesy of Fiatagata Johnson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-63175-thumb.jpg",
+      "credit": "9 November 2023 | Fiatagata Johnson",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-63175.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "9 November 2023 Courtesy of Fiatagata Johnson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-48370.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-48370-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "9 November 2023 | Fiatagata Johnson"
+    },
+    {
+      "caption": "31 October 2023 Courtesy of Silauleaga Magalei-Pula",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-44056.jpg",
+      "subject": "construction",
+      "credit": "31 October 2023 | Silauleaga Magalei-Pula",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-44056-thumb.jpg"
+    },
+    {
+      "credit": "31 October 2023 | Silauleaga Magalei-Pula",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-44057.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-44057-thumb.jpg",
+      "caption": "31 October 2023 Courtesy of Silauleaga Magalei-Pula",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-44058.jpg",
+      "credit": "31 October 2023 | Silauleaga Magalei-Pula",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-44058-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "31 October 2023 Courtesy of Silauleaga Magalei-Pula"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-42260-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-42260.jpg",
+      "subject": "construction",
+      "credit": "28 October 2023 | K H",
+      "caption": "28 October 2023 Courtesy of K H The top of the steeple is installed"
+    },
+    {
+      "caption": "21 October 2023 Courtesy of K H",
+      "subject": "construction",
+      "credit": "21 October 2023 | K H",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-42015-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-42015.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-42016-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-42016.jpg",
+      "subject": "construction",
+      "credit": "21 October 2023 | K H",
+      "caption": "21 October 2023 Courtesy of K H"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-42017.jpg",
+      "credit": "21 October 2023 | K H",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-42017-thumb.jpg",
+      "caption": "21 October 2023 Courtesy of K H",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-42018-thumb.jpg",
+      "type": "photograph",
+      "caption": "21 October 2023 Courtesy of K H",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-42018.jpg",
+      "credit": "21 October 2023 | K H",
+      "subject": "construction"
+    },
+    {
+      "caption": "21 October 2023 Courtesy of K H",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-42019-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "21 October 2023 | K H",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-42019.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "21 October 2023 | K H",
+      "caption": "21 October 2023 Courtesy of K H",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-42020.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-42020-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-42021-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-42021.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "21 October 2023 Courtesy of K H",
+      "credit": "21 October 2023 | K H"
+    },
+    {
+      "credit": "21 October 2023 | K H",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-42022-thumb.jpg",
+      "caption": "21 October 2023 Courtesy of K H",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-42022.jpg"
+    },
+    {
+      "credit": "21 October 2023 | K H",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-42023.jpg",
+      "caption": "21 October 2023 Courtesy of K H",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-42023-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-42024-thumb.jpg",
+      "caption": "21 October 2023 Courtesy of K H",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-42024.jpg",
+      "subject": "construction",
+      "credit": "21 October 2023 | K H",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-42025.jpg",
+      "credit": "21 October 2023 | K H",
+      "caption": "21 October 2023 Courtesy of K H",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-42025-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "21 October 2023 | K H",
+      "caption": "21 October 2023 Courtesy of K H",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-42026.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-42026-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-42027.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-42027-thumb.jpg",
+      "subject": "construction",
+      "caption": "21 October 2023 Courtesy of K H",
+      "type": "photograph",
+      "credit": "21 October 2023 | K H"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-42028.jpg",
+      "subject": "construction",
+      "credit": "21 October 2023 | K H",
+      "type": "photograph",
+      "caption": "21 October 2023 Courtesy of K H",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-42028-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-42029-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-42029.jpg",
+      "type": "photograph",
+      "credit": "21 October 2023 | K H",
+      "subject": "construction",
+      "caption": "21 October 2023 Courtesy of K H"
+    },
+    {
+      "credit": "5 October 2023 | K H",
+      "caption": "5 October 2023 Courtesy of K H Second level of concrete block going up; building steel support structure for steeple inside temple; roof trusses installed on ancillary building",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-41525-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-41525.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "5 October 2023 | K H",
+      "subject": "construction",
+      "caption": "5 October 2023 Courtesy of K H Second level of concrete block going up; building steel support structure for steeple inside temple; roof trusses installed on ancillary building",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-41526.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-41526-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-41527.jpg",
+      "credit": "5 October 2023 | K H",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-41527-thumb.jpg",
+      "caption": "5 October 2023 Courtesy of K H Second level of concrete block going up; building steel support structure for steeple inside temple; roof trusses installed on ancillary building",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "credit": "5 October 2023 | K H",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-41528.jpg",
+      "caption": "5 October 2023 Courtesy of K H Second level of concrete block going up; building steel support structure for steeple inside temple; roof trusses installed on ancillary building",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-41528-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-41529-thumb.jpg",
+      "caption": "5 October 2023 Courtesy of K H Second level of concrete block going up; building steel support structure for steeple inside temple; roof trusses installed on ancillary building",
+      "credit": "5 October 2023 | K H",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-41529.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-43395.jpg",
+      "caption": "27 September 2023 Courtesy of Troy Smoot",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-43395-thumb.jpg",
+      "type": "photograph",
+      "credit": "27 September 2023 | Troy Smoot",
+      "subject": "construction"
+    },
+    {
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "type": "photograph",
+      "thumb": null,
+      "subject": "unofficial",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pago-pago-american-samoa-temple/pago-pago-american-samoa-temple-11241-main.jpg",
+      "caption": null
+    },
+    {
+      "type": "video",
+      "caption": "3D Model created by Brian Olson",
+      "youtubeID": "TrYTuhX608Q",
+      "subject": "3d model"
+    }
+  ]
+}

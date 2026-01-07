@@ -1,0 +1,81 @@
+{
+  "id": "beira-mozambique-temple",
+  "name": "Beira Mozambique Temple",
+  "description": "The Beira Mozambique Temple is in the planning phase, with no groundbreaking date or site location officially announced. Renderings and site plans have not yet been made public. This temple will be the first of its kind in Mozambique and was announced by President Russell M. Nelson during the 191st Annual General Conference. Mozambique is home to over 15,000 Latter-day Saints, organized into 40 congregations. The city of Beira, where the temple will be located, has a population exceeding half a million and is situated along the Indian Ocean coast.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:00.170503Z",
+  "__createTime": "2025-10-17T01:24:00.170503Z",
+  "location": {
+    "city": "Beira",
+    "officialLocation": "Mozambique",
+    "postalCode": null,
+    "phone": null,
+    "address": null,
+    "state": null,
+    "longitude": 34.8551898,
+    "country": "Mozambique",
+    "latitude": -19.84590986
+  },
+  "closures": {},
+  "more": {
+    "nativeName": "Templo de Beira Moçambique (Portuguese)",
+    "FHECode": "BEIRA",
+    "flag": "🇲🇿"
+  },
+  "services": {
+    "templeClothing": false,
+    "cafeteria": false,
+    "distributionCenter": false,
+    "templeHousing": false,
+    "arrivalCenter": false
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/beira-mozambique-temple?lang=eng",
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/beira-mozambique-temple/",
+    "dedicatoryPrayer": null
+  },
+  "dedicatoryPrayer": {},
+  "timeline": [
+    {
+      "date": "April 4, 2021",
+      "milestone": "Announced"
+    }
+  ],
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/beira-mozambique-temple/beira-mozambique-temple-34189.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/beira-mozambique-temple/beira-mozambique-temple-34189.jpg",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "caption": "Beira Mozambique Temple",
+      "subject": "cover"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/beira-mozambique-temple/beira-mozambique-temple-34189.jpg",
+      "subject": "construction",
+      "credit": "23 February 2023 | Felipe Barroso",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/beira-mozambique-temple/beira-mozambique-temple-34189-thumb.jpg",
+      "caption": "23 February 2023 Courtesy of Felipe Barroso"
+    },
+    {
+      "caption": "8 August 2021 Courtesy of Google A beautiful meetinghouse in Beira",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/beira-mozambique-temple/beira-mozambique-temple-22269-thumb.jpg",
+      "type": "photograph",
+      "credit": "8 August 2021 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/beira-mozambique-temple/beira-mozambique-temple-22269.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "6 February 2021 Courtesy of Google",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/beira-mozambique-temple/beira-mozambique-temple-17995.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/beira-mozambique-temple/beira-mozambique-temple-17995-thumb.jpg",
+      "subject": "construction",
+      "credit": "6 February 2021 | Google"
+    }
+  ]
+}

@@ -1,0 +1,462 @@
+{
+  "id": "sapporo-japan-temple",
+  "name": "Sapporo Japan Temple",
+  "description": "The Sapporo Japan Temple serves as a central feature within a complex that includes an arrival center, patron housing, missionary housing, and future meetinghouse space. Its design reflects Japanese culture, showcasing unique trees, large stones, and a picturesque pond with a waterfall connected by a pedestrian bridge. This temple is the eighth in Asia and the third in Japan, following the Tokyo Japan Temple and the Fukuoka Japan Temple. The groundbreaking ceremony took place on October 22, 2011, with Elder Gary E. Stevenson presiding, and the temple was dedicated on August 21, 2016, by President Russell M. Nelson. The temple's location along the Atsubetsu River offers easy access and is near Hokusei Gakuen University.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:32.826262Z",
+  "__createTime": "2025-10-17T01:24:32.826262Z",
+  "info": {
+    "elevation": "64 feet",
+    "height": "127 feet",
+    "rooms": {
+      "instruction": 2,
+      "baptistry": 1,
+      "sealing": 3
+    },
+    "totalfloorarea": "48,480 square feet",
+    "site": "9.8 acres",
+    "numberDedicated": 151
+  },
+  "location": {
+    "postalCode": "004-0042",
+    "officialLocation": "Atsubetsu-ku Sapporo, Hokkaido, Japan",
+    "address": "1-6-1 Oyachi-Nishi Atsubetsu-ku",
+    "country": "Japan",
+    "phone": "(+81) 11-890-8120",
+    "state": "Hokkaido",
+    "city": "Sapporo",
+    "latitude": 43.0249,
+    "longitude": 141.4457
+  },
+  "services": {
+    "templeHousing": true,
+    "templeClothing": false,
+    "distributionCenter": true,
+    "arrivalCenter": true,
+    "visitorsCenter": false
+  },
+  "more": {
+    "flag": "🇯🇵",
+    "FHECode": "SAPPO",
+    "nativeName": "札幌神殿 (Japanese)"
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "October 3, 2009"
+    },
+    {
+      "date": "October 22, 2011",
+      "milestone": "Groundbreaking",
+      "by": "Gary E. Stevenson"
+    },
+    {
+      "by": "Russell M. Nelson",
+      "date": "August 21, 2016",
+      "milestone": "Dedicated"
+    },
+    {
+      "milestone": "Open House",
+      "date": "8–23 July 2016"
+    }
+  ],
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 21 August 2016 by Russell M. Nelson",
+    "text": "O God our Heavenly Father, we come unto Thee in prayer to dedicate the Sapporo Japan Temple. We thank Thee for Thy Beloved Son and His infinite Atonement. We thank Thee for Thy Prophet Joseph Smith and the restoration of the gospel. We are grateful, Father, for a living prophet today, President Thomas S. Monson. We love him and pray for him and his counselors.\nWe thank Thee for Thy faithful children throughout the world who pay their tithes and offerings. We thank Thee for Thy blessings to this nation of Japan and its people. Wilt Thou bless the leaders and citizens of this land, that harmony and courtesy may be preserved in their culture. Please bless Thy children here to keep Thy commandments and prosper in this land.\nWe pray for the youth of this nation. Our youth are the hope of Israel—children of this promised day.\nWe thank Thee for this beautiful temple. We are grateful for the artisans, craftsmen, and laborers who have built it. Here Thy children can serve their beloved ancestors who have waited long for their own temple blessings.\nNow as an apostle of the Lord, with the authority of the holy Melchizedek Priesthood, I hereby dedicate this Sapporo Japan Temple as Thy holy house. Here sacred ordinances of salvation and exaltation will be performed by proper authority.\nI dedicate the baptismal font, the initiatory, endowment, sealing, and celestial rooms for Thy eternal purposes. I dedicate this house for the blessing of individuals and families on both sides of the veil.\nI dedicate and consecrate this temple from its footings to the majestic figure of the angel Moroni that crowns its highest point. I dedicate all mechanical, electrical, and other equipment that will allow this temple to function well. I dedicate the beautiful grounds and plantings that lend beauty to this temple.\nFather we pray that Thou wilt protect this sacred edifice from earthquakes and other disasters. Bless the land on which it stands. Protect this temple from any evil intent to damage it. Protect it from any influence that might disrupt the sacred work of this temple.\nPlease bless each president and his counselors, each matron and her assistants. Bless all who will be called to serve in this temple. May they and their families be strengthened and enabled to perform the sacred work of this temple.\nHoly Father, we express our great love for Thee and Thy Son. As we dedicate this temple, we rededicate our lives to Thee and Thy holy cause. This temple stands as a symbol of our testimony that Thou art our God and that Jesus is the Christ whom Thou hast sent. We love Thee and so dedicate this Sapporo Japan Temple, in the sacred name of Jesus Christ, amen."
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 11, 2025",
+      "Wednesday, December 24, 2025",
+      "Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025"
+    ],
+    "2026": [
+      "Thursday, January 1, 2026 - Saturday, January 3, 2026"
+    ]
+  },
+  "links": {
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/sapporo-japan-temple/2016-08-21?lang=eng",
+    "official": "https://www.churchofjesuschrist.org/temples/details/sapporo-japan-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/sapporo-japan-temple/",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4007350"
+  },
+  "presidents": [
+    {
+      "years": "2025–2025",
+      "president": "Motoi Tsujimoto",
+      "matron": "Emiko Sugawara Tsujimoto"
+    },
+    {
+      "president": "Makoto Ono",
+      "matron": "Michiko Murata Ono",
+      "years": "2022–2025"
+    },
+    {
+      "years": "2019–2022",
+      "matron": "Noriko Matsuyama Onda",
+      "president": "Yutaka Onda"
+    },
+    {
+      "years": "2016–2019",
+      "matron": "Hiroko Kanesaki Kikuchi",
+      "president": "Bin Kikuchi"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Aomori Japan District",
+      "type": "district"
+    },
+    {
+      "type": "stake",
+      "name": "Hokkaido Japan North Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Hokkaido Japan South Stake"
+    },
+    {
+      "name": "Morioka Japan District",
+      "type": "district"
+    }
+  ],
+  "media": [
+    {
+      "full": "https://www.churchofjesuschrist.org/imgs/c917995588e9c8d3ce881ebd32405150f9109fa7/full/1600%2C/0/default",
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/c917995588e9c8d3ce881ebd32405150f9109fa7/full/800%2C/0/default",
+      "type": "photograph",
+      "caption": "Sapporo Japan Temple"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3363.jpg",
+      "caption": "© 2016, Intellectual Reserve, Inc. Celestial Room",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3363-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3364.jpg",
+      "type": "photograph",
+      "caption": "© 2016, Intellectual Reserve, Inc. Holiness to the Lord inscription stone",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3364-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3365-thumb.jpg",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2016, Intellectual Reserve, Inc. Lilac door design",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3365.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2016, Intellectual Reserve, Inc. Baptistry",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3366-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3366.jpg"
+    },
+    {
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3367.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3367-thumb.jpg",
+      "caption": "© 2016, Intellectual Reserve, Inc. Bride's Room",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3368.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3368-thumb.jpg",
+      "caption": "© 2016, Intellectual Reserve, Inc. Celestial Room chandelier",
+      "type": "photograph",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3369.jpg",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3369-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2016, Intellectual Reserve, Inc. Celestial Room",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "caption": "© 2016, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3370.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3370-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3371.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3371-thumb.jpg",
+      "caption": "© 2016, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "credit": "2016 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3372.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3372-thumb.jpg",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "caption": "© 2016, Intellectual Reserve, Inc. Door detail",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "caption": "© 2016, Intellectual Reserve, Inc. Instruction Room",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3373.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3373-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3374-thumb.jpg",
+      "subject": "official",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3374.jpg",
+      "type": "photograph",
+      "caption": "© 2016, Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3375.jpg",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "caption": "© 2016, Intellectual Reserve, Inc. Door detail",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3375-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3376.jpg",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3376-thumb.jpg",
+      "caption": "© 2016, Intellectual Reserve, Inc. Welcome Desk"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3377-thumb.jpg",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2016, Intellectual Reserve, Inc. Exterior sea motif",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3377.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3378.jpg",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3378-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2016, Intellectual Reserve, Inc. Sealing Room"
+    },
+    {
+      "caption": "© 2016, Intellectual Reserve, Inc. Zen garden",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3379.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3379-thumb.jpg",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3380-thumb.jpg",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2016, Intellectual Reserve, Inc. Waiting Area",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3380.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-11065-thumb.jpg",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-11065.jpg",
+      "caption": "© 2016, Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "caption": "© 2016, Intellectual Reserve, Inc.",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-11066.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-11066-thumb.jpg"
+    },
+    {
+      "caption": "© 2016, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-11067-thumb.jpg",
+      "type": "photograph",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-11067.jpg",
+      "subject": "official"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-36993-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2011, Intellectual Reserve, Inc. Concept site plan",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-36993.jpg",
+      "credit": "2011 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2011 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-37002.jpg",
+      "type": "photograph",
+      "caption": "© 2011, Intellectual Reserve, Inc. Exterior rendering",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-37002-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-52365-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-52365.jpg",
+      "credit": "6 September 2024 | Tomoyuki Miyauchi",
+      "caption": "© 6 September 2024, Tomoyuki Miyauchi.",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-33518-thumb.jpg",
+      "caption": "© 26 January 2023, Tomoyuki Miyauchi.",
+      "credit": "26 January 2023 | Tomoyuki Miyauchi",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-33518.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 2 September 2022, Tomoyuki Miyauchi.",
+      "credit": "2 September 2022 | Tomoyuki Miyauchi",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-30059-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-30059.jpg"
+    },
+    {
+      "credit": "27 October 2019 | Tomoyuki Miyauchi",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-7163.jpg",
+      "caption": "© 27 October 2019, Tomoyuki Miyauchi.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-7163-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-5275.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "15 August 2016 | Chris Low",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-5275-thumb.jpg",
+      "caption": "© 15 August 2016, Chris Low."
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-5276.jpg",
+      "caption": "© 15 August 2016, Chris Low.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-5276-thumb.jpg",
+      "credit": "15 August 2016 | Chris Low",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 15 August 2016, Chris Low.",
+      "credit": "15 August 2016 | Chris Low",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-5277.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-5277-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "15 August 2016 | Chris Low",
+      "caption": "© 15 August 2016, Chris Low.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-5278-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-5278.jpg"
+    },
+    {
+      "caption": "© 15 August 2016, Chris Low.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-5279.jpg",
+      "credit": "15 August 2016 | Chris Low",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-5279-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-5280-thumb.jpg",
+      "caption": "© 15 August 2016, Chris Low.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-5280.jpg",
+      "credit": "15 August 2016 | Chris Low"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-5281-thumb.jpg",
+      "caption": "© 15 August 2016, Chris Low.",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "15 August 2016 | Chris Low",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-5281.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-5282.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-5282-thumb.jpg",
+      "credit": "15 August 2016 | Chris Low",
+      "caption": "© 15 August 2016, Chris Low.",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "credit": "15 August 2016 | Chris Low",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-5283.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-5283-thumb.jpg",
+      "caption": "© 15 August 2016, Chris Low."
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-36995.jpg",
+      "credit": "15 May 2015 | Mitsnori Nakastuka",
+      "caption": "15 May 2015 Courtesy of Mitsnori Nakastuka Installing the angel Moroni statue",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-36995-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/sapporo-japan-temple/sapporo-japan-temple-3374-main.jpg",
+      "thumb": null,
+      "caption": null,
+      "subject": "unofficial"
+    },
+    {
+      "caption": "3D Model created by Brian Olson",
+      "subject": "3d model",
+      "youtubeID": "yEOIafdxDVA",
+      "type": "video"
+    },
+    {
+      "youtubeID": "kidCehtbIpE",
+      "subject": "virtual tour",
+      "caption": "Virtual Tour created by Daniel Smith",
+      "type": "video"
+    },
+    {
+      "subject": "virtual tour",
+      "type": "video",
+      "caption": "Virtual Tour created by Daniel Smith",
+      "youtubeID": "1cl31AGZDik"
+    },
+    {
+      "youtubeID": "3fTvHM7Sbqg",
+      "type": "video",
+      "caption": "Dedication video created by The Church of Jesus Christ of Latter-day Saints",
+      "subject": "other"
+    }
+  ]
+}

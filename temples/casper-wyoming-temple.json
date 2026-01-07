@@ -1,0 +1,1034 @@
+{
+  "id": "casper-wyoming-temple",
+  "name": "Casper Wyoming Temple",
+  "description": "The Casper Wyoming Temple will hold an open house for the public from Thursday, August 29, to Saturday, September 14, 2024, excluding Sundays. Prior to this, a media day is scheduled for Monday, August 26, followed by tours for invited guests. The dedication, presided over by Elder Quentin L. Cook of the Quorum of the Twelve Apostles, will take place on Sunday, November 24, at 10 a.m. This temple, the second in Wyoming, will be located on a 9.5-acre site at the intersection of Wyoming Boulevard Southwest and Eagle Drive. The temple's design includes a single-story structure of approximately 10,000 square feet, with landscaping that reflects the local prairie environment.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:05.485162Z",
+  "__createTime": "2025-10-17T01:24:05.485162Z",
+  "info": {
+    "height": "97 feet 6 inches",
+    "elevation": "5,347 feet",
+    "site": "9.52 acres",
+    "totalfloorarea": "9,950 square feet",
+    "rooms": {
+      "instruction": 1,
+      "baptistry": 1,
+      "sealing": 1
+    },
+    "numberDedicated": 201
+  },
+  "location": {
+    "phone": "(+1) 307-439-1530",
+    "country": "United States",
+    "postalCode": "82604",
+    "city": "Casper",
+    "latitude": 42.80908928,
+    "state": "Wyoming",
+    "officialLocation": "Casper, Wyoming, United States",
+    "longitude": -106.361814,
+    "address": "3011 Independence Court"
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/casper-wyoming-temple?lang=eng",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/casper-wyoming-temple/2024-11-24?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/casper-wyoming-temple/",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4138362"
+  },
+  "more": {
+    "nativeName": "Casper Wyoming Temple (English)",
+    "flag": "🇺🇸",
+    "FHECode": "CASPE"
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Monday, October 13, 2025 - Monday, October 27, 2025",
+      "Wednesday, November 26, 2025 - Thursday, November 27, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025"
+    ],
+    "2026": [
+      "Thursday, January 1, 2026",
+      "Monday, April 6, 2026 - Monday, April 20, 2026",
+      "Monday, October 5, 2026 - Monday, October 19, 2026"
+    ]
+  },
+  "services": {
+    "templeHousing": false,
+    "arrivalCenter": false,
+    "templeClothing": false,
+    "distributionCenter": true,
+    "visitorsCenter": false
+  },
+  "dedicatoryPrayer": {
+    "text": "God, our Beloved Eternal Heavenly Father, in the name of Jesus Christ, with heads bowed and hearts filled with gratitude we come unto Thee in solemn and sacred prayer. We are gathered to dedicate this beautiful Casper Wyoming Temple of The Church of Jesus Christ of Latter-day Saints unto Thee for Thy divine purposes.\nWe are grateful for the sacrifice and commitment of early pioneers who traversed this Platte River territory and acknowledge the terrible price that some paid, and the heroic rescue that others provided. Names like Martin’s Cove, Rock Creek Hollow, and Rocky Ridge are indelibly etched in our sacred memory of pioneers.\nWe also acknowledge and are grateful for the sacrifice of modern Latter-day Saints whose religious observance, devotion, and consecrated contributions have made possible the construction of this sacred edifice.\nWe are profoundly grateful for the Prophet Joseph Smith and the Restoration of the gospel of Jesus Christ and sacred priesthood keys that extend the opportunity for each of Thy children to attain salvation and exaltation.\nNow, Beloved Father, in the name of Thy Son, Jesus Christ, acting in the office of the holy apostleship and the authority of the holy Melchizedek Priesthood and under the direction of Thy servant, President Russell M. Nelson, I dedicate and consecrate this Casper Wyoming Temple of the Church of Jesus Christ of Latter-day Saints for its sacred purposes.\nWe dedicate this temple unto Thee and unto Thy Beloved Son as Thy holy house. We pray that it will be sanctified and a place of Thy holiness, and that Thy Spirit may dwell here.\nWe dedicate this hallowed ground and beautiful structure from its footings and foundation to the steeple. May this temple be preserved from the destructive forces of nature and the designs of those who attempt to thwart Thy work. We also dedicate all of the sacred rooms including the baptistry, initiatory, endowment, sealing, and celestial rooms of this hallowed edifice. May all recognize that this is a consecrated and holy structure dedicated for eternally significant ordinances.\nDear Father, please touch the hearts of the people, especially the youth, in this special part of Thy vineyard. That they may be inspired and motivated to attend this temple often and to search for their forebearers and do vicarious work on their behalf. May they experience the profound joy that emanates from unselfish service and emulates the great vicarious sacrifice of our Lord and Savior, Jesus Christ, in our behalf.\nWe pray that Thy watch care will be over those who preside and serve in the temple. Please bless them that their hearts shall be filled with joy. We pray for all who direct Thy work across the earth that they may be inspired and blessed as they bear testimony of Thee and Thy Son.\nOur supplication to Thee is that this sacred structure will be blessed and preserved, and that the temple will be sanctified as a place of Thy holiness to accomplish Thy eternal purposes.\nOn this historic day in Casper, Wyoming, we plead for these blessings as we dedicate this, Thy temple, and invoke Thy blessing on all who serve herein. We pray that Thou will accept this temple as the offering of our hearts and hands.\nIn the name of Jesus Christ, amen.",
+    "heading": "Dedicated 24 November 2024 by Quentin L. Cook"
+  },
+  "timeline": [
+    {
+      "date": "April 4, 2021",
+      "milestone": "Announced"
+    },
+    {
+      "by": "S. Gifford Nielsen",
+      "milestone": "Groundbreaking",
+      "date": "October 9, 2021"
+    },
+    {
+      "milestone": "Dedicated",
+      "date": "November 24, 2024",
+      "by": "Quentin L. Cook"
+    },
+    {
+      "date": "29 August–14 September 2024",
+      "milestone": "Open House"
+    }
+  ],
+  "presidents": [
+    {
+      "president": "Millard Lee Smathers",
+      "years": "2024–2024",
+      "matron": "Jo Rae Comin Smathers"
+    }
+  ],
+  "districts": [
+    {
+      "type": "stake",
+      "name": "Casper Wyoming East Stake"
+    },
+    {
+      "name": "Casper Wyoming Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Gillette Wyoming Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Riverton Wyoming Stake"
+    }
+  ],
+  "media": [
+    {
+      "type": "photograph",
+      "subject": "cover",
+      "full": "https://www.churchofjesuschrist.org/imgs/bb74748cc5e811eeaea1eeeeac1e060ff4c1e350/full/1600%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/bb74748cc5e811eeaea1eeeeac1e060ff4c1e350/full/800%2C/0/default",
+      "caption": "Casper Wyoming Temple"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51907-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Foyer",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51907.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51908.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc. Welcome Desk",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51908-thumb.jpg"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc. Instruction Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51909-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51909.jpg"
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc. Baptistry",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51910-thumb.jpg",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51910.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51911.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51911-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc. Baptismal Font Oxen Detail",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51912-thumb.jpg",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51912.jpg"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51913.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Celestial Room",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51913-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51914.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Celestial Room",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51914-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51915.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Sealing Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51915-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51916-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51916.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51917.jpg",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51917-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51918.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51918-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51919-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51919.jpg",
+      "subject": "official",
+      "caption": "© 26 August 2024, Intellectual Reserve, Inc. Entrance Doors",
+      "credit": "26 August 2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51920.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51920-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Hallway",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51921.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51921-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc. Instruction Room",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-46350-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-46350.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-45007-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-45007.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-21664-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-21664.jpg",
+      "subject": "official",
+      "caption": "© 2021, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "credit": "2021 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "credit": "21 June 2025 | Shanice Doyle",
+      "caption": "© 21 June 2025, Shanice Doyle.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-61600.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-61600-thumb.jpg"
+    },
+    {
+      "caption": "© 17 June 2025, Mike Petersen.",
+      "credit": "17 June 2025 | Mike Petersen",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-61321-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-61321.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-61322-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-61322.jpg",
+      "caption": "© 17 June 2025, Mike Petersen.",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "17 June 2025 | Mike Petersen"
+    },
+    {
+      "credit": "17 June 2025 | Mike Petersen",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-61323-thumb.jpg",
+      "caption": "© 17 June 2025, Mike Petersen.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-61323.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-61324-thumb.jpg",
+      "credit": "17 June 2025 | Mike Petersen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-61324.jpg",
+      "caption": "© 17 June 2025, Mike Petersen."
+    },
+    {
+      "caption": "© 13 May 2025, Mark Heward.",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "13 May 2025 | Mark Heward",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-60767-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-60767.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-58978.jpg",
+      "credit": "22 March 2025 | Robert Hickman",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-58978-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 22 March 2025, Robert Hickman. The Casper Wyoming Temple in the morning twilight"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "12 January 2025 | Abby Fowles",
+      "caption": "© 12 January 2025, Abby Fowles.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-56539-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-56539.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-48565-thumb.jpg",
+      "credit": "28 April 2024 | Scott C. Sorensen",
+      "caption": "© 28 April 2024, Scott C. Sorensen .",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-48565.jpg"
+    },
+    {
+      "caption": "© 28 April 2024, Scott C. Sorensen .",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-48566-thumb.jpg",
+      "credit": "28 April 2024 | Scott C. Sorensen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-48566.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-48567-thumb.jpg",
+      "caption": "© 28 April 2024, Scott C. Sorensen .",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-48567.jpg",
+      "credit": "28 April 2024 | Scott C. Sorensen",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-48568.jpg",
+      "caption": "© 28 April 2024, Scott C. Sorensen .",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-48568-thumb.jpg",
+      "credit": "28 April 2024 | Scott C. Sorensen",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-55337.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-55337-thumb.jpg",
+      "caption": "24 November 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction",
+      "credit": "24 November 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "caption": "24 November 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "credit": "24 November 2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-55338.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-55338-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-55339.jpg",
+      "credit": "24 November 2024 | Intellectual Reserve, Inc.",
+      "caption": "24 November 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-55339-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-55340.jpg",
+      "credit": "24 November 2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-55340-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "24 November 2024 Courtesy of Intellectual Reserve, Inc. Dedication day"
+    },
+    {
+      "credit": "24 November 2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-55341-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "24 November 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-55341.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-55342-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-55342.jpg",
+      "type": "photograph",
+      "credit": "24 November 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "caption": "24 November 2024 Courtesy of Intellectual Reserve, Inc. Dedication day"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-55343-thumb.jpg",
+      "caption": "24 November 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-55343.jpg",
+      "credit": "24 November 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-55344-thumb.jpg",
+      "credit": "24 November 2024 | Intellectual Reserve, Inc.",
+      "caption": "24 November 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-55344.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-55345-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-55345.jpg",
+      "subject": "construction",
+      "caption": "24 November 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph",
+      "credit": "24 November 2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "24 November 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-55346-thumb.jpg",
+      "credit": "24 November 2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-55346.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-55347-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-55347.jpg",
+      "credit": "24 November 2024 | Intellectual Reserve, Inc.",
+      "caption": "24 November 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph"
+    },
+    {
+      "credit": "24 November 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-55348.jpg",
+      "type": "photograph",
+      "caption": "24 November 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-55348-thumb.jpg"
+    },
+    {
+      "caption": "24 November 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph",
+      "credit": "24 November 2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-55349.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-55349-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-55350.jpg",
+      "subject": "construction",
+      "caption": "24 November 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-55350-thumb.jpg",
+      "credit": "24 November 2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "11 September 2024 | Jonathan E West",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-53584-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-53584.jpg",
+      "type": "photograph",
+      "caption": "11 September 2024 Courtesy of Jonathan E West"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-53585-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-53585.jpg",
+      "caption": "11 September 2024 Courtesy of Jonathan E West",
+      "type": "photograph",
+      "credit": "11 September 2024 | Jonathan E West"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-53586-thumb.jpg",
+      "caption": "11 September 2024 Courtesy of Jonathan E West",
+      "credit": "11 September 2024 | Jonathan E West",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-53586.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-52621-thumb.jpg",
+      "credit": "7 September 2024 | Clayton Ingram",
+      "caption": "7 September 2024 Courtesy of Clayton Ingram",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-52621.jpg"
+    },
+    {
+      "caption": "7 September 2024 Courtesy of Clayton Ingram",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-52622.jpg",
+      "credit": "7 September 2024 | Clayton Ingram",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-52622-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-52623.jpg",
+      "type": "photograph",
+      "caption": "7 September 2024 Courtesy of Clayton Ingram",
+      "credit": "7 September 2024 | Clayton Ingram",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-52623-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-52624-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-52624.jpg",
+      "credit": "7 September 2024 | Clayton Ingram",
+      "caption": "7 September 2024 Courtesy of Clayton Ingram",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": "7 September 2024 Courtesy of Clayton Ingram",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-52625.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-52625-thumb.jpg",
+      "credit": "7 September 2024 | Clayton Ingram",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "7 September 2024 | Clayton Ingram",
+      "type": "photograph",
+      "caption": "7 September 2024 Courtesy of Clayton Ingram",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-52626.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-52626-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "7 September 2024 Courtesy of Clayton Ingram",
+      "credit": "7 September 2024 | Clayton Ingram",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-52627-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-52627.jpg"
+    },
+    {
+      "caption": "7 September 2024 Courtesy of Clayton Ingram",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-52628-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "7 September 2024 | Clayton Ingram",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-52628.jpg"
+    },
+    {
+      "caption": "7 September 2024 Courtesy of Clayton Ingram",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-52629.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-52629-thumb.jpg",
+      "subject": "construction",
+      "credit": "7 September 2024 | Clayton Ingram"
+    },
+    {
+      "caption": "4 September 2024 Courtesy of Mark Heward",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-52583.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-52583-thumb.jpg",
+      "credit": "4 September 2024 | Mark Heward",
+      "type": "photograph"
+    },
+    {
+      "credit": "2 September 2024 | Mark Heward",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-52582-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-52582.jpg",
+      "caption": "2 September 2024 Courtesy of Mark Heward"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51226-thumb.jpg",
+      "subject": "construction",
+      "credit": "29 July 2024 | Scott C. Sorensen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51226.jpg",
+      "caption": "29 July 2024 Courtesy of Scott C. Sorensen"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51982.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51982-thumb.jpg",
+      "caption": "10 July 2024 Courtesy of Kristi Parry",
+      "credit": "10 July 2024 | Kristi Parry"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51983-thumb.jpg",
+      "caption": "10 July 2024 Courtesy of Kristi Parry",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51983.jpg",
+      "credit": "10 July 2024 | Kristi Parry"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "28 April 2024 | Scott C. Sorensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-48221-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-48221.jpg",
+      "caption": "28 April 2024 Courtesy of Scott C. Sorensen"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-48222-thumb.jpg",
+      "caption": "28 April 2024 Courtesy of Scott C. Sorensen",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-48222.jpg",
+      "subject": "construction",
+      "credit": "28 April 2024 | Scott C. Sorensen"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-48223-thumb.jpg",
+      "caption": "28 April 2024 Courtesy of Scott C. Sorensen",
+      "subject": "construction",
+      "credit": "28 April 2024 | Scott C. Sorensen",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-48223.jpg"
+    },
+    {
+      "caption": "27 April 2024 Courtesy of Scott C. Sorensen",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "27 April 2024 | Scott C. Sorensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-48561-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-48561.jpg"
+    },
+    {
+      "credit": "27 April 2024 | Scott C. Sorensen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-48562.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-48562-thumb.jpg",
+      "caption": "27 April 2024 Courtesy of Scott C. Sorensen"
+    },
+    {
+      "subject": "construction",
+      "caption": "27 April 2024 Courtesy of Scott C. Sorensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-48563-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-48563.jpg",
+      "credit": "27 April 2024 | Scott C. Sorensen",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-48564-thumb.jpg",
+      "caption": "27 April 2024 Courtesy of Scott C. Sorensen",
+      "subject": "construction",
+      "credit": "27 April 2024 | Scott C. Sorensen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-48564.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "credit": "13 April 2024 | Jake Bigelow",
+      "caption": "13 April 2024 Courtesy of Jake Bigelow",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-47133.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-47133-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-47134-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-47134.jpg",
+      "caption": "13 April 2024 Courtesy of Jake Bigelow",
+      "type": "photograph",
+      "credit": "13 April 2024 | Jake Bigelow"
+    },
+    {
+      "credit": "13 April 2024 | Jake Bigelow",
+      "caption": "13 April 2024 Courtesy of Jake Bigelow",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-47135-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-47135.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-47136-thumb.jpg",
+      "type": "photograph",
+      "credit": "13 April 2024 | Jake Bigelow",
+      "caption": "13 April 2024 Courtesy of Jake Bigelow",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-47136.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-47137.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-47137-thumb.jpg",
+      "credit": "13 April 2024 | Jake Bigelow",
+      "type": "photograph",
+      "caption": "13 April 2024 Courtesy of Jake Bigelow"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "13 April 2024 Courtesy of Jake Bigelow",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-47138.jpg",
+      "credit": "13 April 2024 | Jake Bigelow",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-47138-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-47139.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-47139-thumb.jpg",
+      "credit": "13 April 2024 | Jake Bigelow",
+      "subject": "construction",
+      "caption": "13 April 2024 Courtesy of Jake Bigelow",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-47140.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-47140-thumb.jpg",
+      "credit": "13 April 2024 | Jake Bigelow",
+      "caption": "13 April 2024 Courtesy of Jake Bigelow",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-46604-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "31 March 2024 | Kyle Christiansen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-46604.jpg",
+      "caption": "31 March 2024 Courtesy of Kyle Christiansen"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51904-thumb.jpg",
+      "caption": "31 March 2024 Courtesy of Kyle Christiansen",
+      "subject": "construction",
+      "credit": "31 March 2024 | Kyle Christiansen",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-51904.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-44333-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-44333.jpg",
+      "type": "photograph",
+      "credit": "31 December 2023 | Ruth Christopherson",
+      "caption": "31 December 2023 Courtesy of Ruth Christopherson"
+    },
+    {
+      "caption": "31 December 2023 Courtesy of Ruth Christopherson",
+      "subject": "construction",
+      "credit": "31 December 2023 | Ruth Christopherson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-44334.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-44334-thumb.jpg"
+    },
+    {
+      "caption": "6 December 2023 Courtesy of Mark Heward",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-43418.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-43418-thumb.jpg",
+      "subject": "construction",
+      "credit": "6 December 2023 | Mark Heward"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-42978.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-42978-thumb.jpg",
+      "credit": "14 November 2023 | Heather Benson Walker Sandstrom",
+      "caption": "14 November 2023 Courtesy of Heather Benson Walker Sandstrom",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-43873.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-43873-thumb.jpg",
+      "caption": "12 November 2023 Courtesy of Cs Katzl",
+      "type": "photograph",
+      "credit": "12 November 2023 | Cs Katzl"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-43874.jpg",
+      "type": "photograph",
+      "credit": "12 November 2023 | Cs Katzl",
+      "caption": "12 November 2023 Courtesy of Cs Katzl",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-43874-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-43875.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-43875-thumb.jpg",
+      "caption": "12 November 2023 Courtesy of Cs Katzl",
+      "type": "photograph",
+      "credit": "12 November 2023 | Cs Katzl"
+    },
+    {
+      "caption": "12 November 2023 Courtesy of Cs Katzl",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-43876-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-43876.jpg",
+      "credit": "12 November 2023 | Cs Katzl",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-43871-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-43871.jpg",
+      "credit": "10 November 2023 | Cs Katzl",
+      "type": "photograph",
+      "caption": "10 November 2023 Courtesy of Cs Katzl"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-43872.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-43872-thumb.jpg",
+      "credit": "10 November 2023 | Cs Katzl",
+      "caption": "10 November 2023 Courtesy of Cs Katzl",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-42426.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-42426-thumb.jpg",
+      "caption": "October 2023 Courtesy of Dan Cepeda | Oil City News",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "October 2023 | Dan Cepeda | Oil City News"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-42427.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-42427-thumb.jpg",
+      "caption": "October 2023 Courtesy of Dan Cepeda | Oil City News",
+      "type": "photograph",
+      "credit": "October 2023 | Dan Cepeda | Oil City News"
+    },
+    {
+      "caption": "October 2023 Courtesy of Dan Cepeda | Oil City News",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-42428.jpg",
+      "type": "photograph",
+      "credit": "October 2023 | Dan Cepeda | Oil City News",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-42428-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-41891.jpg",
+      "type": "photograph",
+      "credit": "15 October 2023 | Kaci Marie",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-41891-thumb.jpg",
+      "caption": "15 October 2023 Courtesy of Kaci Marie"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-41588.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-41588-thumb.jpg",
+      "credit": "8 October 2023 | Kevin Christopherson",
+      "caption": "8 October 2023 Courtesy of Kevin Christopherson",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "credit": "8 October 2023 | Kevin Christopherson",
+      "caption": "8 October 2023 Courtesy of Kevin Christopherson",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-41589.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-41589-thumb.jpg"
+    },
+    {
+      "caption": "8 October 2023 Courtesy of Kevin Christopherson",
+      "credit": "8 October 2023 | Kevin Christopherson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-41590.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-41590-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-41592-thumb.jpg",
+      "caption": "7 October 2023 Courtesy of Kirk Jensen",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-41592.jpg",
+      "credit": "7 October 2023 | Kirk Jensen"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-41593.jpg",
+      "credit": "7 October 2023 | Kirk Jensen",
+      "caption": "7 October 2023 Courtesy of Kirk Jensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-41593-thumb.jpg"
+    },
+    {
+      "caption": "7 October 2023 Courtesy of Kirk Jensen",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-41594-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-41594.jpg",
+      "credit": "7 October 2023 | Kirk Jensen"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-41325.jpg",
+      "type": "photograph",
+      "caption": "28 September 2023 Courtesy of Tiana HP",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-41325-thumb.jpg",
+      "credit": "28 September 2023 | Tiana HP"
+    },
+    {
+      "caption": "26 September 2023 Courtesy of Kevin Christopherson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-41049-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-41049.jpg",
+      "credit": "26 September 2023 | Kevin Christopherson",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-41050-thumb.jpg",
+      "subject": "construction",
+      "caption": "26 September 2023 Courtesy of Kevin Christopherson",
+      "credit": "26 September 2023 | Kevin Christopherson",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-41050.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-41591.jpg",
+      "subject": "construction",
+      "credit": "24 September 2023 | Linda Sellers Simonson",
+      "caption": "24 September 2023 Courtesy of Linda Sellers Simonson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-41591-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "19 September 2023 | Kevin Christopherson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-40823.jpg",
+      "subject": "construction",
+      "caption": "19 September 2023 Courtesy of Kevin Christopherson",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-40823-thumb.jpg"
+    },
+    {
+      "credit": "19 September 2023 | Kevin Christopherson",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-40824.jpg",
+      "caption": "19 September 2023 Courtesy of Kevin Christopherson",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-40824-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-40825.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "19 September 2023 | Kevin Christopherson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-40825-thumb.jpg",
+      "caption": "19 September 2023 Courtesy of Kevin Christopherson"
+    },
+    {
+      "type": "photograph",
+      "credit": "14 September 2023 | David Peters",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-42151.jpg",
+      "subject": "construction",
+      "caption": "14 September 2023 Courtesy of David Peters The temple and the Wyoming sky",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-42151-thumb.jpg"
+    },
+    {
+      "caption": "14 September 2023 Courtesy of David Peters The temple and the Wyoming sky",
+      "subject": "construction",
+      "credit": "14 September 2023 | David Peters",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-42152.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-42152-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-40687-thumb.jpg",
+      "credit": "12 September 2023 | Brandon Mitchell",
+      "caption": "12 September 2023 Courtesy of Brandon Mitchell",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-40687.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-40522-thumb.jpg",
+      "caption": "9 September 2023 Courtesy of Kyson L Channell",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "9 September 2023 | Kyson L Channell",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-40522.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "7 September 2023 Courtesy of TC Lyman",
+      "subject": "construction",
+      "credit": "7 September 2023 | TC Lyman",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-40688.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-40688-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": null,
+      "subject": "unofficial",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/casper-wyoming-temple/casper-wyoming-temple-45007-main.jpg",
+      "caption": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved."
+    },
+    {
+      "subject": "3d model",
+      "type": "video",
+      "caption": "3D Model created by Brian Olson",
+      "youtubeID": "vFmgDZYUEbE"
+    },
+    {
+      "caption": "Virtual Tour created by The Church of Jesus Christ of Latter-day Saints",
+      "youtubeID": "Q7PeHEi7uSM",
+      "type": "video",
+      "subject": "virtual tour"
+    },
+    {
+      "youtubeID": "wCggzu_MaHg",
+      "subject": "other",
+      "type": "video",
+      "caption": "Groundbreaking video created by The Church of Jesus Christ of Latter-day Saints"
+    },
+    {
+      "caption": "Groundbreaking highlights video created by The Church of Jesus Christ of Latter-day Saints",
+      "subject": "other",
+      "type": "video",
+      "youtubeID": "qoFt4GCWEBY"
+    }
+  ]
+}

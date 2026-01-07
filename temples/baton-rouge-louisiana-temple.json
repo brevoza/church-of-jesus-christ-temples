@@ -1,0 +1,1058 @@
+{
+  "id": "baton-rouge-louisiana-temple",
+  "name": "Baton Rouge Louisiana Temple",
+  "description": "The Baton Rouge Louisiana Temple is located behind the stake center for the Baton Rouge Louisiana Stake, set against a scenic 103-acre wetlands nature reserve in South Baton Rouge. Its French-inspired interior design reflects the local heritage, while the surrounding gardens feature a prominent magnolia tree. This temple was the first to be built in Louisiana, with the Church's presence in the state beginning in January 1841. The groundbreaking took place on May 8, 1999, led by Elder Monte J. Brough, and the temple was dedicated in four sessions by President Gordon B. Hinckley, attended by over 4,600 members. After closing for extensive renovations in January 2018, the temple was updated with new landscaping, art glass windows, and refinished interiors.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:00.011746Z",
+  "__createTime": "2025-10-17T01:24:00.011746Z",
+  "info": {
+    "totalfloorarea": "10,890 square feet",
+    "rooms": {
+      "sealing": 2,
+      "baptistry": 1,
+      "instruction": 2
+    },
+    "site": "6.3 acres",
+    "numberDedicated": 94,
+    "elevation": "18 feet",
+    "height": "83 feet 9 inches"
+  },
+  "location": {
+    "phone": "(+1) 225-769-1197",
+    "latitude": 30.362664,
+    "address": "10339 Highland Rd",
+    "state": "Louisiana",
+    "postalCode": "70810",
+    "city": "Baton Rouge",
+    "longitude": -91.108385,
+    "country": "United States",
+    "officialLocation": "Baton Rouge, Louisiana, United States"
+  },
+  "services": {
+    "arrivalCenter": false,
+    "visitorsCenter": false,
+    "templeHousing": false,
+    "distributionCenter": false,
+    "templeClothing": false
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 16 July 2000 by Gordon B. Hinckley",
+    "text": "Dedicatory Prayer\n17 November 2019\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tAlmighty God, Thou great Elohim, we bow before Thee in humble and reverent prayer on this solemn day of dedication.\nWe are met to consecrate unto Thee another temple of the Lord wherein Thy great and eternal purposes concerning Thy sons and daughters may be accomplished.\nWe have built this, and other temples, in obedience to Thy command, and unto Thee we present this sacred house as our offering, given in love.\nActing in the name of our Divine Redeemer, and in the authority of that priesthood which has come from Thee, we dedicate and consecrate unto Thee and to Thy Beloved Son this the Baton Rouge Louisiana Temple of The Church of Jesus Christ of Latter-day Saints.\nWe dedicate the ground on which it stands, that it may be holy and beautiful with the adornment of nature. We dedicate the building in its entirety, from the footings on which it rests to the figure of Moroni atop its steeple, with all of the parts and portions thereof, including the beautiful baptistry, the endowment rooms, the wonderful celestial room, the sealing rooms with their sacred altars, and all of the halls, offices, and other facilities.\nMay they provide a shelter of peace from the noise and clamor of the world, a refuge in time of distress, a sanctuary where Thy sons and daughters may come to commune with Thee in sacred and solemn prayer.\nSave this Thy House from the pollution of the world. May no unholy hand desecrate it or defile it in any way. May no unrighteous tongue speak out against it, but may it be looked upon by all who see it as a house that is holy unto Thee.\nProtect it from the ravages of the storms that will beat upon it. Keep it ever secure and inviolate.\nBless those who labor here that they may be crowned with \"glory, and honor, and priesthood, and gifts of the priesthood\" (D&amp;C 124:95).\nWilt Thou be pleased to honor it with Thy presence, and cause Thy Holy Spirit to dwell here and touch the hearts of all who labor in these sacred precincts.\nGrant unto Thy Saints a vision of the great and eternal work for which it has been constructed. May Thy people come here frequently and be refreshed by a knowledge of Thine eternal and everlasting purposes in behalf of Thy children of all generations. Wilt Thou smile upon them from Thy dwelling place on high and cause their thoughts to reach up to Thee and to Thy Beloved Son who, through the gift of His life, brought salvation unto all of Thy sons and daughters, and the opportunity of exaltation to all who walk in obedience to Thy commandments.\nWe pray that Thou wilt grant strength and vitality to the temple presidency, the matron and her assistants, and to all who serve here in Thy glorious work. May those who come as patrons be edified and be given the assurance of Thine acceptance of all that they do.\nWe remember before Thee Thy cause and kingdom in all the earth, wherever it may be established. Bless Thy servants who go from this house to teach the doctrines of salvation. Lead them to those who will accept the truth, that Thy kingdom may grow, that faith may increase in the earth, and that Thine everlasting covenant may be established.\nO Father, we remember before Thee Thy servants who are called to lead this work in all the earth. Give unto them wisdom and foresight, inspiration and revelation as they serve Thee in righteousness and truth.\nWe thank Thee for this nation in which this temple stands. It was established by men whom Thou didst raise up unto this very purpose. Thou hast spoken concerning the Constitution of its government. Surely it is a choice land and a favored nation. Prosper the cause of righteousness among its people, that it may remain a land choice above all other lands \"with liberty and justice for all.\"\nNow, Beloved Father, we bow before Thee on this day of dedication, and rededicate our lives and all that Thou hast blessed us with to the strengthening of Thy work and the building of Thy kingdom, that we may assist in bringing righteousness upon the land, with glory unto Thee, we humbly pray, in the name of our Redeemer, Thy Beloved Son, even the Lord Jesus Christ, amen."
+  },
+  "timeline": [
+    {
+      "date": "October 14, 1998",
+      "milestone": "Announced"
+    },
+    {
+      "by": "Monte J. Brough",
+      "milestone": "Groundbreaking",
+      "date": "May 8, 1999"
+    },
+    {
+      "by": "Gordon B. Hinckley",
+      "milestone": "Dedicated",
+      "date": "July 16, 2000"
+    },
+    {
+      "date": "November 17, 2019",
+      "by": "Quentin L. Cook",
+      "milestone": "Rededicated"
+    },
+    {
+      "milestone": "Open House",
+      "date": "26 October–2 November 2019"
+    }
+  ],
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Monday, November 3, 2025 - Monday, November 17, 2025",
+      "Wednesday, November 26, 2025 - Thursday, November 27, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025 - Thursday, January 1, 2026"
+    ],
+    "2026": [
+      "Saturday, April 4, 2026",
+      "Monday, May 4, 2026 - Monday, May 18, 2026",
+      "Saturday, July 4, 2026",
+      "Saturday, October 3, 2026",
+      "Monday, November 2, 2026 - Monday, November 16, 2026",
+      "Wednesday, November 25, 2026 - Thursday, November 26, 2026",
+      "Thursday, December 24, 2026 - Friday, December 25, 2026",
+      "Thursday, December 31, 2026 - Friday, January 1, 2027"
+    ]
+  },
+  "more": {
+    "FHECode": "BROUG",
+    "nativeName": "Baton Rouge Louisiana Temple (English)",
+    "flag": "🇺🇸"
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/baton-rouge-louisiana-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/baton-rouge-louisiana-temple/",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=36984",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/baton-rouge-louisiana-temple/2000-07-16?lang=eng"
+  },
+  "presidents": [
+    {
+      "president": "Kevin Blair Pack",
+      "matron": "Cindy Alice Abel Pack",
+      "years": "2024–2024"
+    },
+    {
+      "matron": "Patricia Ann Bubert Donahue",
+      "years": "2021–2024",
+      "president": "Terrence Michael Donahue"
+    },
+    {
+      "matron": "Terrie Lee Merrill Garrett",
+      "president": "Robert Paul Garrett",
+      "years": "2017–2021"
+    },
+    {
+      "president": "Blair Philip Pack",
+      "years": "2014–2017",
+      "matron": "Betty Jane Forsyth Pack"
+    },
+    {
+      "president": "Severia Baunchand",
+      "years": "2011–2014",
+      "matron": "Betty Jean Wright Baunchand"
+    },
+    {
+      "president": "John Ray Pollard",
+      "matron": "Rosa Louise Boston Pollard",
+      "years": "2008–2008"
+    },
+    {
+      "matron": "Rosanna Kennedy Brough",
+      "years": "2008–2011",
+      "president": "Max Paul Brough"
+    },
+    {
+      "years": "2005–2008",
+      "matron": "Betty Jean Grappe Dutile",
+      "president": "Vernon Kenneth Dutile"
+    },
+    {
+      "years": "2000–2005",
+      "matron": "Alicia Marie Whitney Brumfield",
+      "president": "Doye Gregory Brumfield"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Alexandria Louisiana Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Baton Rouge Louisiana Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Denham Springs Louisiana Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Monroe Louisiana Stake"
+    },
+    {
+      "type": "stake",
+      "name": "New Orleans Louisiana Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Slidell Louisiana Stake"
+    }
+  ],
+  "media": [
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschrist.org/imgs/a75beca22300a3263bd47fba03b5b0d1b5ca0753/full/1600%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "subject": "cover",
+      "caption": "Baton Rouge Louisiana Temple",
+      "thumb": "https://churchofjesuschrist.org/imgs/a75beca22300a3263bd47fba03b5b0d1b5ca0753/full/800%2C/0/default"
+    },
+    {
+      "caption": "© 2019, Intellectual Reserve, Inc. Celestial Room Furniture Grouping",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7126-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7126.jpg",
+      "type": "photograph",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7127-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7127.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "caption": "© 2019, Intellectual Reserve, Inc. Celestial Room"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7128.jpg",
+      "type": "photograph",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7128-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2019, Intellectual Reserve, Inc. Exterior Detail"
+    },
+    {
+      "caption": "© 2019, Intellectual Reserve, Inc. Celestial Room",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7129-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7129.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7130.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7130-thumb.jpg",
+      "subject": "official",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "caption": "© 2019, Intellectual Reserve, Inc. Waiting Area"
+    },
+    {
+      "caption": "© 2019, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7131-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7131.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "caption": "© 2019, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7132-thumb.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7132.jpg"
+    },
+    {
+      "subject": "official",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7133-thumb.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Sealing Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7133.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2019, Intellectual Reserve, Inc. Welcome Desk",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7134-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7134.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2019 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2019, Intellectual Reserve, Inc. Art Glass",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7135.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7135-thumb.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7136.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7136-thumb.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Bride's Room"
+    },
+    {
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7137-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7137.jpg",
+      "subject": "official",
+      "caption": "© 2019, Intellectual Reserve, Inc. Baptistry"
+    },
+    {
+      "credit": "24 October 2019 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7138.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 24 October 2019, Intellectual Reserve, Inc. Waiting Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7138-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7139-thumb.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7139.jpg"
+    },
+    {
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7140-thumb.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Gold Leaf Detail",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7140.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2019, Intellectual Reserve, Inc.",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7141.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7141-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7142.jpg",
+      "type": "photograph",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "caption": "© 2019, Intellectual Reserve, Inc. Foyer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7142-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "caption": "© 2019, Intellectual Reserve, Inc. Exterior Detail",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7143-thumb.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7143.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7144.jpg",
+      "type": "photograph",
+      "caption": "© 2019, Intellectual Reserve, Inc. Instruction Room",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7144-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7145.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Art Glass Windows",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7145-thumb.jpg"
+    },
+    {
+      "caption": "© 2019, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7146-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7146.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-11020.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Instruction Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-11020-thumb.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2019 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-3134-thumb.jpg",
+      "subject": "official",
+      "credit": "2017 | Intellectual Reserve, Inc.",
+      "caption": "© 2017, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-3134.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 11 October 2024, Martin Sanchez.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-55399-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-55399.jpg",
+      "credit": "11 October 2024 | Martin Sanchez"
+    },
+    {
+      "caption": "© 11 October 2024, Martin Sanchez.",
+      "credit": "11 October 2024 | Martin Sanchez",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-55400.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-55400-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-55401.jpg",
+      "caption": "© 11 October 2024, Martin Sanchez.",
+      "credit": "11 October 2024 | Martin Sanchez",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-55401-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 5 August 2024, Noy Ugay.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-51508-thumb.jpg",
+      "type": "photograph",
+      "credit": "5 August 2024 | Noy Ugay",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-51508.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "credit": "5 August 2024 | Noy Ugay",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-51574-thumb.jpg",
+      "caption": "© 5 August 2024, Noy Ugay.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-51574.jpg"
+    },
+    {
+      "credit": "5 August 2024 | Noy Ugay",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-51575.jpg",
+      "subject": "gallery",
+      "caption": "© 5 August 2024, Noy Ugay.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-51575-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-44737-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-44737.jpg",
+      "type": "photograph",
+      "credit": "1 September 2023 | Víctor Manuel Sierra García",
+      "caption": "© 1 September 2023, Víctor Manuel Sierra García."
+    },
+    {
+      "credit": "1 September 2023 | Víctor Manuel Sierra García",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-44738-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 1 September 2023, Víctor Manuel Sierra García.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-44738.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "28 December 2022 | Don Savage",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-35513.jpg",
+      "caption": "© 28 December 2022, Don Savage.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-35513-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-35514-thumb.jpg",
+      "caption": "© 28 December 2022, Don Savage.",
+      "credit": "28 December 2022 | Don Savage",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-35514.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "credit": "28 December 2022 | Don Savage",
+      "caption": "© 28 December 2022, Don Savage.",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-35515.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-35515-thumb.jpg"
+    },
+    {
+      "caption": "© 25 March 2022, Luke Davenport.",
+      "subject": "gallery",
+      "credit": "25 March 2022 | Luke Davenport",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-25906.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-25906-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 21 October 2017, Aaron Nuffer.",
+      "credit": "21 October 2017 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14677.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14677-thumb.jpg"
+    },
+    {
+      "caption": "© 21 October 2017, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14678.jpg",
+      "subject": "gallery",
+      "credit": "21 October 2017 | Aaron Nuffer",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14678-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14679-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 21 October 2017, Aaron Nuffer.",
+      "type": "photograph",
+      "credit": "21 October 2017 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14679.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 21 October 2017, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14680-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14680.jpg",
+      "credit": "21 October 2017 | Aaron Nuffer"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14681.jpg",
+      "subject": "gallery",
+      "caption": "© 21 October 2017, Aaron Nuffer.",
+      "credit": "21 October 2017 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14681-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14682.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14682-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 21 October 2017, Aaron Nuffer.",
+      "type": "photograph",
+      "credit": "21 October 2017 | Aaron Nuffer"
+    },
+    {
+      "caption": "© 21 October 2017, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14683.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14683-thumb.jpg",
+      "credit": "21 October 2017 | Aaron Nuffer",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "credit": "21 October 2017 | Aaron Nuffer",
+      "caption": "© 21 October 2017, Aaron Nuffer.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14684.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14684-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14685-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14685.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 21 October 2017, Aaron Nuffer.",
+      "credit": "21 October 2017 | Aaron Nuffer"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14686-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14686.jpg",
+      "caption": "© 21 October 2017, Aaron Nuffer.",
+      "credit": "21 October 2017 | Aaron Nuffer",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14687.jpg",
+      "caption": "© 21 October 2017, Aaron Nuffer.",
+      "type": "photograph",
+      "credit": "21 October 2017 | Aaron Nuffer",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14687-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14688.jpg",
+      "caption": "© 21 October 2017, Aaron Nuffer.",
+      "type": "photograph",
+      "credit": "21 October 2017 | Aaron Nuffer",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14688-thumb.jpg"
+    },
+    {
+      "credit": "21 October 2017 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14689-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14689.jpg",
+      "type": "photograph",
+      "caption": "© 21 October 2017, Aaron Nuffer.",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 21 October 2017, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14690.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "21 October 2017 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14690-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14691.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14691-thumb.jpg",
+      "type": "photograph",
+      "credit": "21 October 2017 | Aaron Nuffer",
+      "subject": "gallery",
+      "caption": "© 21 October 2017, Aaron Nuffer."
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14692-thumb.jpg",
+      "caption": "© 21 October 2017, Aaron Nuffer.",
+      "credit": "21 October 2017 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14692.jpg",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-36131-thumb.jpg",
+      "caption": "© 24 February 2016, Neal Hendricks.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-36131.jpg",
+      "subject": "gallery",
+      "credit": "24 February 2016 | Neal Hendricks",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14693-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-14693.jpg",
+      "credit": "26 August 2012 | Michael Provard",
+      "caption": "© 26 August 2012, Michael Provard."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7048-thumb.jpg",
+      "type": "photograph",
+      "caption": "15 October 2019 Courtesy of Lena Ann Rodriguez",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7048.jpg",
+      "credit": "15 October 2019 | Lena Ann Rodriguez"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-6914-thumb.jpg",
+      "subject": "construction",
+      "credit": "30 September 2019 | Todd D. Glover",
+      "type": "photograph",
+      "caption": "30 September 2019 Courtesy of Todd D. Glover",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-6914.jpg"
+    },
+    {
+      "credit": "30 September 2019 | Todd D. Glover",
+      "caption": "30 September 2019 Courtesy of Todd D. Glover",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-6915.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-6915-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "21 September 2019 Courtesy of J. Napoleon Ortiz",
+      "credit": "21 September 2019 | J. Napoleon Ortiz",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-6753.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-6753-thumb.jpg"
+    },
+    {
+      "credit": "21 September 2019 | J. Napoleon Ortiz",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-6754-thumb.jpg",
+      "caption": "21 September 2019 Courtesy of J. Napoleon Ortiz",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-6754.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-6755.jpg",
+      "caption": "21 September 2019 Courtesy of J. Napoleon Ortiz",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-6755-thumb.jpg",
+      "credit": "21 September 2019 | J. Napoleon Ortiz",
+      "type": "photograph"
+    },
+    {
+      "caption": "21 September 2019 Courtesy of J. Napoleon Ortiz",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-6756-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-6756.jpg",
+      "credit": "21 September 2019 | J. Napoleon Ortiz"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-6757.jpg",
+      "subject": "construction",
+      "credit": "21 September 2019 | J. Napoleon Ortiz",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-6757-thumb.jpg",
+      "caption": "21 September 2019 Courtesy of J. Napoleon Ortiz",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-6758-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "21 September 2019 Courtesy of J. Napoleon Ortiz",
+      "credit": "21 September 2019 | J. Napoleon Ortiz",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-6758.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-6644.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-6644-thumb.jpg",
+      "credit": "7 September 2019 | Baton Rouge Temple Facebook page",
+      "caption": "7 September 2019 Courtesy of Baton Rouge Temple Facebook page",
+      "type": "photograph"
+    },
+    {
+      "credit": "26 August 2019 | Charlotte Richard",
+      "caption": "26 August 2019 Courtesy of Charlotte Richard",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-6468.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-6468-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "26 August 2019 | Charlotte Richard",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-6469-thumb.jpg",
+      "subject": "construction",
+      "caption": "26 August 2019 Courtesy of Charlotte Richard",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-6469.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-6476-thumb.jpg",
+      "type": "photograph",
+      "credit": "26 August 2019 | Baton Rouge Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-6476.jpg",
+      "caption": "26 August 2019 Courtesy of Baton Rouge Temple Facebook page"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "29 July 2019 | Baton Rouge Temple Facebook page",
+      "caption": "29 July 2019 Courtesy of Baton Rouge Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-6154.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-6154-thumb.jpg"
+    },
+    {
+      "credit": "5 July 2019 | David Herrera",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-5929.jpg",
+      "type": "photograph",
+      "caption": "5 July 2019 Courtesy of David Herrera",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-5929-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "12 June 2019 | Kathleen Stancliffe",
+      "caption": "12 June 2019 Courtesy of Kathleen Stancliffe",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-5857-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-5857.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-6379-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-6379.jpg",
+      "caption": "12 June 2019 Courtesy of Daydreaming Desirae",
+      "credit": "12 June 2019 | Daydreaming Desirae",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-5707.jpg",
+      "caption": "8 June 2019 Courtesy of Gailen and Janet Call",
+      "type": "photograph",
+      "credit": "8 June 2019 | Gailen and Janet Call",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-5707-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "8 June 2019 | Gailen and Janet Call",
+      "caption": "8 June 2019 Courtesy of Gailen and Janet Call",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-5708.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-5708-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-5709.jpg",
+      "credit": "8 June 2019 | Gailen and Janet Call",
+      "caption": "8 June 2019 Courtesy of Gailen and Janet Call",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-5709-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-5714.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-5714-thumb.jpg",
+      "credit": "8 June 2019 | Gailen and Janet Call",
+      "subject": "construction",
+      "caption": "8 June 2019 Courtesy of Gailen and Janet Call",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-5716.jpg",
+      "caption": "8 June 2019 Courtesy of Gailen and Janet Call",
+      "credit": "8 June 2019 | Gailen and Janet Call",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-5716-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "caption": "8 June 2019 Courtesy of Gailen and Janet Call",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-5717-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-5717.jpg",
+      "credit": "8 June 2019 | Gailen and Janet Call",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-5274.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-5274-thumb.jpg",
+      "credit": "15 May 2019 | Charles L. Eads",
+      "subject": "construction",
+      "caption": "15 May 2019 Courtesy of Charles L. Eads"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-5253-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-5253.jpg",
+      "caption": "8 May 2019 Courtesy of Chris Miller",
+      "subject": "construction",
+      "credit": "8 May 2019 | Chris Miller"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-5254-thumb.jpg",
+      "caption": "8 May 2019 Courtesy of Chris Miller",
+      "type": "photograph",
+      "credit": "8 May 2019 | Chris Miller",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-5254.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-4768.jpg",
+      "credit": "27 April 2019 | Judy Vincent",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-4768-thumb.jpg",
+      "caption": "27 April 2019 Courtesy of Judy Vincent",
+      "subject": "construction"
+    },
+    {
+      "credit": "24 April 2019",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-4765-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-4765.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "24 April 2019"
+    },
+    {
+      "credit": "24 April 2019",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-4766.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-4766-thumb.jpg",
+      "type": "photograph",
+      "caption": "24 April 2019",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-4642.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "20 April 2019 Courtesy of Kristen Piere Cochran",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-4642-thumb.jpg",
+      "credit": "20 April 2019 | Kristen Piere Cochran"
+    },
+    {
+      "credit": "20 April 2019 | Kristen Piere Cochran",
+      "caption": "20 April 2019 Courtesy of Kristen Piere Cochran",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-4643.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-4643-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-4644.jpg",
+      "credit": "20 April 2019 | Kristen Piere Cochran",
+      "caption": "20 April 2019 Courtesy of Kristen Piere Cochran",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-4644-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-4427.jpg",
+      "credit": "7 April 2019 | Trevor Smith",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-4427-thumb.jpg",
+      "caption": "7 April 2019 Courtesy of Trevor Smith"
+    },
+    {
+      "caption": "3 April 2019",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-4767-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-4767.jpg",
+      "credit": "3 April 2019"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-4555.jpg",
+      "credit": "3 April 2019 | In-Site Design Group",
+      "caption": "3 April 2019 Courtesy of In-Site Design Group",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-4555-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "3 April 2019 | In-Site Design Group",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-4556.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-4556-thumb.jpg",
+      "caption": "3 April 2019 Courtesy of In-Site Design Group Monument Sign",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-4557.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-4557-thumb.jpg",
+      "type": "photograph",
+      "credit": "3 April 2019 | In-Site Design Group",
+      "caption": "3 April 2019 Courtesy of In-Site Design Group Dr. Merrill Magnolia Tree"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-3163-thumb.jpg",
+      "caption": "13 February 2019 Courtesy of Kathleen Stancliffe Angel Moroni installed atop tower",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-3163.jpg",
+      "type": "photograph",
+      "credit": "13 February 2019 | Kathleen Stancliffe"
+    },
+    {
+      "credit": "13 February 2019",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-3230.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-3230-thumb.jpg",
+      "caption": "13 February 2019",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "credit": "9 February 2019 | Kristen Cochran",
+      "caption": "9 February 2019 Courtesy of Kristen Cochran",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-2980-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-2980.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-2981.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-2981-thumb.jpg",
+      "type": "photograph",
+      "caption": "9 February 2019 Courtesy of Kristen Cochran",
+      "subject": "construction",
+      "credit": "9 February 2019 | Kristen Cochran"
+    },
+    {
+      "credit": "6 January 2019 | Marie Viator",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-2561-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-2561.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "6 January 2019 Courtesy of Marie Viator"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-2482-thumb.jpg",
+      "credit": "14 December 2018 | Susan Oncale Van Matre",
+      "caption": "14 December 2018 Courtesy of Susan Oncale Van Matre",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-2482.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-2157-thumb.jpg",
+      "credit": "13 November 2018 | Kathleen Stancliffe",
+      "subject": "construction",
+      "caption": "13 November 2018 Courtesy of Kathleen Stancliffe",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-2157.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-1981-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-1981.jpg",
+      "credit": "3 November 2018",
+      "type": "photograph",
+      "caption": "3 November 2018"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-108-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-108.jpg",
+      "credit": "16 September 2018 | Matt DeFord",
+      "caption": "16 September 2018 Courtesy of Matt DeFord Vapor barrier attached to exterior",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-1976.jpg",
+      "caption": "23 July 2018",
+      "credit": "23 July 2018",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-1976-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "20 July 2018 | Stacy Ezell",
+      "type": "photograph",
+      "caption": "20 July 2018 Courtesy of Stacy Ezell",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-2438.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-2438-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "10 July 2018",
+      "credit": "10 July 2018",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-2439-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-2439.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "credit": "10 July 2018",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-2440.jpg",
+      "caption": "10 July 2018",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-2440-thumb.jpg"
+    },
+    {
+      "caption": "11 June 2018 Courtesy of Jon Martinez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-1977-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-1977.jpg",
+      "credit": "11 June 2018 | Jon Martinez",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "20 May 2018 Courtesy of Marg Sharp",
+      "credit": "20 May 2018 | Marg Sharp",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-2437-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-2437.jpg"
+    },
+    {
+      "credit": "16 May 2018 | Robert Cohen",
+      "caption": "16 May 2018 Courtesy of Robert Cohen",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-1978-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-1978.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-1980.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-1980-thumb.jpg",
+      "caption": "16 May 2018 Courtesy of Wendy Cohen",
+      "credit": "16 May 2018 | Wendy Cohen",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "26 February 2018 | Jan Smith",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-1979.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-1979-thumb.jpg",
+      "caption": "26 February 2018 Courtesy of Jan Smith"
+    },
+    {
+      "subject": "unofficial",
+      "thumb": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/baton-rouge-louisiana-temple/baton-rouge-louisiana-temple-7146-main.jpg",
+      "caption": null
+    },
+    {
+      "subject": "3d model",
+      "caption": "3D Model created by Brian Olson",
+      "youtubeID": "7Tjbim0jdUQ",
+      "type": "video"
+    }
+  ]
+}

@@ -1,0 +1,783 @@
+{
+  "id": "cody-wyoming-temple",
+  "name": "Cody Wyoming Temple",
+  "description": "The Cody Wyoming Temple is set to be built following a groundbreaking ceremony on September 27, 2024, led by Elder Steven R. Bangerter, First Counselor in the North America Central Area Presidency. Elder Kevin R. Duncan, Executive Director of the Temple Department, also attended the event. The temple, announced by President Russell M. Nelson on October 3, 2021, will be approximately 9,950 square feet and feature a multi-tiered steeple topped with a gold pyramidal spire. The site is located northwest of Skyline Drive and Cody Canal in Cody, Wyoming, which is home to a significant population of members of The Church of Jesus Christ of Latter-day Saints. This temple will be the third in Wyoming, following the Star Valley Wyoming Temple and the Casper Wyoming Temple, which is currently under construction.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:07.312043Z",
+  "__createTime": "2025-10-17T01:24:07.312043Z",
+  "info": {
+    "site": "4.69 acres",
+    "rooms": {
+      "sealing": 1,
+      "baptistry": 1,
+      "instruction": 1
+    },
+    "height": "101 feet",
+    "totalfloorarea": "9,950 square feet",
+    "elevation": "5,134 feet"
+  },
+  "location": {
+    "postalCode": null,
+    "address": "Skyline Drive",
+    "state": "Wyoming",
+    "phone": null,
+    "longitude": -109.081796,
+    "latitude": 44.51148354,
+    "officialLocation": "Wyoming, United States",
+    "city": "Cody",
+    "country": "United States"
+  },
+  "closures": {},
+  "timeline": [
+    {
+      "date": "October 3, 2021",
+      "milestone": "Announced"
+    },
+    {
+      "milestone": "Groundbreaking",
+      "date": "September 27, 2024",
+      "by": "Steven R. Bangerter"
+    }
+  ],
+  "services": {
+    "cafeteria": false,
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "distributionCenter": false,
+    "templeClothing": false
+  },
+  "dedicatoryPrayer": {},
+  "more": {
+    "nativeName": "Cody Wyoming Temple (English)",
+    "flag": "🇺🇸",
+    "FHECode": "CODY"
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/cody-wyoming-temple?lang=eng",
+    "appointment": null,
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/cody-wyoming-temple/"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "caption": "Cody Wyoming Temple",
+      "type": "photograph",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/t1jni7h7svzfv3r03596r47fqux5ll19x2e9sor8/full/800%2C/0/default",
+      "subject": "cover",
+      "full": "https://www.churchofjesuschrist.org/imgs/t1jni7h7svzfv3r03596r47fqux5ll19x2e9sor8/full/1600%2C/0/default",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-37632.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2023, Intellectual Reserve, Inc. Exterior rendering presented at neighborhood open house",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-37632-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-37633.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-37633-thumb.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "caption": "© 2023, Intellectual Reserve, Inc. Exterior rendering presented at neighborhood open house",
+      "type": "photograph"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-37634-thumb.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-37634.jpg",
+      "type": "photograph",
+      "caption": "© 2023, Intellectual Reserve, Inc. Exterior rendering presented at neighborhood open house"
+    },
+    {
+      "caption": "© 2023, Intellectual Reserve, Inc. Exterior rendering presented at neighborhood open house",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-37630-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-37630.jpg"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2023, Intellectual Reserve, Inc. Exterior rendering presented at neighborhood open house",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-37631.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-37631-thumb.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-35009.jpg",
+      "subject": "official",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-35009-thumb.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "2023 Concept site plan",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-36679.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-36679-thumb.jpg",
+      "type": "photograph",
+      "credit": "2023"
+    },
+    {
+      "type": "photograph",
+      "caption": "16 September 2025 Courtesy of Tom Cook",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-64404.jpg",
+      "credit": "16 September 2025 | Tom Cook",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-64404-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-64388-thumb.jpg",
+      "caption": "16 September 2025 Courtesy of Tom Cook",
+      "type": "photograph",
+      "credit": "16 September 2025 | Tom Cook",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-64388.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "16 September 2025 | Lynette Hawkins Kelley",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-64382.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-64382-thumb.jpg",
+      "caption": "16 September 2025 Courtesy of Lynette Hawkins Kelley Installation of cupola atop the temple tower",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "16 September 2025 Courtesy of Lynette Hawkins Kelley Installation of cupola atop the temple tower",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-64386.jpg",
+      "credit": "16 September 2025 | Lynette Hawkins Kelley",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-64386-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-64385.jpg",
+      "credit": "16 September 2025 | Lynette Hawkins Kelley",
+      "caption": "16 September 2025 Courtesy of Lynette Hawkins Kelley Installation of cupola atop the temple tower",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-64385-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "16 September 2025 Courtesy of Lynette Hawkins Kelley Installation of cupola atop the temple tower",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-64384.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-64384-thumb.jpg",
+      "credit": "16 September 2025 | Lynette Hawkins Kelley"
+    },
+    {
+      "credit": "16 September 2025 | Lynette Hawkins Kelley",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-64383.jpg",
+      "subject": "construction",
+      "caption": "16 September 2025 Courtesy of Lynette Hawkins Kelley Installation of cupola atop the temple tower",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-64383-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-64373-thumb.jpg",
+      "caption": "15 September 2025 Courtesy of Lynette Hawkins Kelley Interior lights on inside the temple",
+      "type": "photograph",
+      "credit": "15 September 2025 | Lynette Hawkins Kelley",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-64373.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "13 September 2025 | Tom Cook",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-64273.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-64273-thumb.jpg",
+      "type": "photograph",
+      "caption": "13 September 2025 Courtesy of Tom Cook"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-64150-thumb.jpg",
+      "caption": "11 September 2025 Courtesy of Tom Cook",
+      "credit": "11 September 2025 | Tom Cook",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-64150.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "caption": "9 September 2025 Courtesy of Tom Cook",
+      "subject": "construction",
+      "credit": "9 September 2025 | Tom Cook",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-64149-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-64149.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-63992-thumb.jpg",
+      "caption": "5 September 2025 Courtesy of Tom Cook",
+      "credit": "5 September 2025 | Tom Cook",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-63992.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "3 September 2025 Courtesy of Tom Cook",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-63916.jpg",
+      "credit": "3 September 2025 | Tom Cook",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-63916-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-63779-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "30 August 2025 | Tom Cook",
+      "caption": "30 August 2025 Courtesy of Tom Cook Inscription panel added above the entryway",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-63779.jpg"
+    },
+    {
+      "caption": "27 August 2025 Courtesy of Tom Cook",
+      "subject": "construction",
+      "credit": "27 August 2025 | Tom Cook",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-63629.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-63629-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-63630-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "27 August 2025 Courtesy of Tom Cook",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-63630.jpg",
+      "credit": "27 August 2025 | Tom Cook"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-63631-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-63631.jpg",
+      "credit": "27 August 2025 | Tom Cook",
+      "subject": "construction",
+      "caption": "27 August 2025 Courtesy of Tom Cook"
+    },
+    {
+      "caption": "21 August 2025 Courtesy of Lori Foulger",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-63385-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-63385.jpg",
+      "credit": "21 August 2025 | Lori Foulger"
+    },
+    {
+      "type": "photograph",
+      "credit": "20 August 2025 | Tom Cook",
+      "caption": "20 August 2025 Courtesy of Tom Cook",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-63518.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-63518-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-63519.jpg",
+      "caption": "20 August 2025 Courtesy of Tom Cook",
+      "credit": "20 August 2025 | Tom Cook",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-63519-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-63520-thumb.jpg",
+      "credit": "20 August 2025 | Tom Cook",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-63520.jpg",
+      "caption": "20 August 2025 Courtesy of Tom Cook",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-62947.jpg",
+      "credit": "6 August 2025 | Tom Cook",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-62947-thumb.jpg",
+      "caption": "6 August 2025 Courtesy of Tom Cook",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-62948-thumb.jpg",
+      "caption": "6 August 2025 Courtesy of Tom Cook",
+      "credit": "6 August 2025 | Tom Cook",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-62948.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "23 July 2025 Courtesy of Tom Cook",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-62591.jpg",
+      "credit": "23 July 2025 | Tom Cook",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-62591-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "23 July 2025 Courtesy of Londa Andrews",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-62627.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-62627-thumb.jpg",
+      "credit": "23 July 2025 | Londa Andrews"
+    },
+    {
+      "subject": "construction",
+      "credit": "23 July 2025 | Londa Andrews",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-62628.jpg",
+      "type": "photograph",
+      "caption": "23 July 2025 Courtesy of Londa Andrews",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-62628-thumb.jpg"
+    },
+    {
+      "credit": "28 June 2025 | Tom Cook",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-61756.jpg",
+      "subject": "construction",
+      "caption": "28 June 2025 Courtesy of Tom Cook",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-61756-thumb.jpg"
+    },
+    {
+      "credit": "28 June 2025 | Tom Cook",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-61757.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-61757-thumb.jpg",
+      "caption": "28 June 2025 Courtesy of Tom Cook"
+    },
+    {
+      "credit": "28 June 2025 | Tom Cook",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-61758-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "28 June 2025 Courtesy of Tom Cook",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-61758.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-61778-thumb.jpg",
+      "credit": "27 June 2025 | Guy Laing",
+      "type": "photograph",
+      "caption": "27 June 2025 Courtesy of Guy Laing",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-61778.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-61487.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-61487-thumb.jpg",
+      "credit": "18 June 2025 | Brian Olson",
+      "caption": "18 June 2025 Courtesy of Brian Olson",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-61488-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-61488.jpg",
+      "caption": "18 June 2025 Courtesy of Brian Olson",
+      "credit": "18 June 2025 | Brian Olson",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-61489.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-61489-thumb.jpg",
+      "credit": "18 June 2025 | Brian Olson",
+      "subject": "construction",
+      "caption": "18 June 2025 Courtesy of Brian Olson",
+      "type": "photograph"
+    },
+    {
+      "caption": "18 June 2025 Courtesy of Brian Olson",
+      "type": "photograph",
+      "credit": "18 June 2025 | Brian Olson",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-61490-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-61490.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-61491.jpg",
+      "caption": "18 June 2025 Courtesy of Brian Olson",
+      "credit": "18 June 2025 | Brian Olson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-61491-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-61492.jpg",
+      "type": "photograph",
+      "credit": "18 June 2025 | Brian Olson",
+      "subject": "construction",
+      "caption": "18 June 2025 Courtesy of Brian Olson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-61492-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "8 June 2025 Courtesy of John A. Williams",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-61027.jpg",
+      "credit": "8 June 2025 | John A. Williams",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-61027-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-61028.jpg",
+      "subject": "construction",
+      "caption": "8 June 2025 Courtesy of John A. Williams",
+      "credit": "8 June 2025 | John A. Williams",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-61028-thumb.jpg"
+    },
+    {
+      "caption": "7 June 2025 Courtesy of Larry Deuel",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-62322.jpg",
+      "credit": "7 June 2025 | Larry Deuel",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-62322-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-60791.jpg",
+      "caption": "28 May 2025 Courtesy of Tom Cook",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-60791-thumb.jpg",
+      "credit": "28 May 2025 | Tom Cook"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-60792-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-60792.jpg",
+      "credit": "28 May 2025 | Tom Cook",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "28 May 2025 Courtesy of Tom Cook"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-60741.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-60741-thumb.jpg",
+      "credit": "26 May 2025 | Lori Foulger",
+      "caption": "26 May 2025 Courtesy of Lori Foulger"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-60742-thumb.jpg",
+      "caption": "26 May 2025 Courtesy of Lori Foulger",
+      "subject": "construction",
+      "credit": "26 May 2025 | Lori Foulger",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-60742.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "17 May 2025 | Gwen Allphin",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-61252.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-61252-thumb.jpg",
+      "caption": "17 May 2025 Courtesy of Gwen Allphin",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-60054.jpg",
+      "caption": "7 May 2025 Courtesy of Tom Cook Hanging precast exterior panel",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-60054-thumb.jpg",
+      "subject": "construction",
+      "credit": "7 May 2025 | Tom Cook"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-60056-thumb.jpg",
+      "credit": "7 May 2025 | Tom Cook",
+      "caption": "7 May 2025 Courtesy of Tom Cook Hanging precast exterior panel",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-60056.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-60057-thumb.jpg",
+      "caption": "7 May 2025 Courtesy of Tom Cook Hanging precast exterior panel",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-60057.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "7 May 2025 | Tom Cook"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-60055-thumb.jpg",
+      "subject": "construction",
+      "caption": "7 May 2025 Courtesy of Tom Cook Distribution center building",
+      "credit": "7 May 2025 | Tom Cook",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-60055.jpg"
+    },
+    {
+      "credit": "30 April 2025 | Julia Crosby",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-60425-thumb.jpg",
+      "caption": "30 April 2025 Courtesy of Julia Crosby Cowley 1st Ward youth at the Cody Wyoming Temple at sunset",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-60425.jpg"
+    },
+    {
+      "credit": "29 April 2025 | Ned Kelley",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-59870-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "29 April 2025 Courtesy of Ned Kelley Recent snow on Carter Mountain behind the Cody Wyoming Temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-59870.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-59274.jpg",
+      "caption": "16 April 2025 Courtesy of Tom Cook Distribution center building progress",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-59274-thumb.jpg",
+      "credit": "16 April 2025 | Tom Cook",
+      "subject": "construction"
+    },
+    {
+      "caption": "8 April 2025 Courtesy of Linda Skeen",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-59034.jpg",
+      "credit": "8 April 2025 | Linda Skeen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-59034-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "8 April 2025 Courtesy of Linda Skeen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-59037.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-59037-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "8 April 2025 | Linda Skeen"
+    },
+    {
+      "type": "photograph",
+      "credit": "8 April 2025 | Linda Skeen",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-59042.jpg",
+      "caption": "8 April 2025 Courtesy of Linda Skeen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-59042-thumb.jpg"
+    },
+    {
+      "caption": "7 April 2025 Courtesy of Tom Cook Sheathing the exterior",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-59016.jpg",
+      "credit": "7 April 2025 | Tom Cook",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-59016-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "25 March 2025 Courtesy of Tom Cook",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-58596-thumb.jpg",
+      "credit": "25 March 2025 | Tom Cook",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-58596.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-58587.jpg",
+      "caption": "24 March 2025 Courtesy of Lynette Hawkins Kelley",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-58587-thumb.jpg",
+      "type": "photograph",
+      "credit": "24 March 2025 | Lynette Hawkins Kelley"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-58240.jpg",
+      "credit": "12 March 2025 | Tom Cook",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-58240-thumb.jpg",
+      "caption": "12 March 2025 Courtesy of Tom Cook",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "caption": "12 March 2025 Courtesy of Tom Cook",
+      "credit": "12 March 2025 | Tom Cook",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-58241-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-58241.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "12 March 2025 Courtesy of Tom Cook",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-58242-thumb.jpg",
+      "credit": "12 March 2025 | Tom Cook",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-58242.jpg"
+    },
+    {
+      "caption": "12 March 2025 Courtesy of Tom Cook",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-58243-thumb.jpg",
+      "credit": "12 March 2025 | Tom Cook",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-58243.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-58137-thumb.jpg",
+      "credit": "8 March 2025 | Tom Cook",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-58137.jpg",
+      "type": "photograph",
+      "caption": "8 March 2025 Courtesy of Tom Cook"
+    },
+    {
+      "credit": "5 March 2025 | Lynette Kelley",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "5 March 2025 Courtesy of Lynette Kelley",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-58024.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-58024-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-58022-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-58022.jpg",
+      "credit": "5 March 2025 | Tom Cook",
+      "caption": "5 March 2025 Courtesy of Tom Cook Framing the steeple"
+    },
+    {
+      "subject": "construction",
+      "caption": "19 February 2025 Courtesy of Tom Cook",
+      "credit": "19 February 2025 | Tom Cook",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-57628-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-57628.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-57273-thumb.jpg",
+      "caption": "5 February 2025 Courtesy of Tom Cook Construction continues in -5° F (-20° C) weather",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-57273.jpg",
+      "subject": "construction",
+      "credit": "5 February 2025 | Tom Cook",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-57082.jpg",
+      "type": "photograph",
+      "caption": "24 January 2025 Courtesy of Cody Wyoming Temple Facebook page",
+      "credit": "24 January 2025 | Cody Wyoming Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-57082-thumb.jpg"
+    },
+    {
+      "caption": "15 January 2025 Courtesy of Tom Cook",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-56621.jpg",
+      "type": "photograph",
+      "credit": "15 January 2025 | Tom Cook",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-56621-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "14 January 2025 | Tom Cook",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-56595.jpg",
+      "type": "photograph",
+      "caption": "14 January 2025 Courtesy of Tom Cook",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-56595-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-57184.jpg",
+      "caption": "14 January 2025 Courtesy of Sheryl J Morris",
+      "credit": "14 January 2025 | Sheryl J Morris",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-57184-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "13 January 2025 | Lynette Hawkins Kelley",
+      "caption": "13 January 2025 Courtesy of Lynette Hawkins Kelley",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-56535.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-56535-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-56536.jpg",
+      "caption": "13 January 2025 Courtesy of Lynette Hawkins Kelley",
+      "credit": "13 January 2025 | Lynette Hawkins Kelley",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-56536-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-56594.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-56594-thumb.jpg",
+      "credit": "13 January 2025 | Cody Wyoming Temple Facebook page",
+      "caption": "13 January 2025 Courtesy of Cody Wyoming Temple Facebook page"
+    },
+    {
+      "type": "photograph",
+      "caption": "13 January 2025 Courtesy of Cody Wyoming Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-57083.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-57083-thumb.jpg",
+      "credit": "13 January 2025 | Cody Wyoming Temple Facebook page"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-57084.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-57084-thumb.jpg",
+      "credit": "13 January 2025 | Cody Wyoming Temple Facebook page",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "13 January 2025 Courtesy of Cody Wyoming Temple Facebook page"
+    },
+    {
+      "subject": "construction",
+      "caption": "8 January 2025 Courtesy of Lynette Hawkins Kelley",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-56446.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-56446-thumb.jpg",
+      "credit": "8 January 2025 | Lynette Hawkins Kelley",
+      "type": "photograph"
+    },
+    {
+      "caption": "8 January 2025 Courtesy of Lynette Hawkins Kelley",
+      "subject": "construction",
+      "credit": "8 January 2025 | Lynette Hawkins Kelley",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-56447-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-56447.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "7 January 2025 | Tom Cook",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-56435-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "7 January 2025 Courtesy of Tom Cook Setting the first module of the temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-56435.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-56436.jpg",
+      "caption": "7 January 2025 Courtesy of Tom Cook Setting the first module of the temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-56436-thumb.jpg",
+      "credit": "7 January 2025 | Tom Cook",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "caption": "7 January 2025 Courtesy of Tom Cook Setting the first module of the temple",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-56437-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-56437.jpg",
+      "credit": "7 January 2025 | Tom Cook"
+    },
+    {
+      "type": "photograph",
+      "caption": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cody-wyoming-temple/cody-wyoming-temple-35009-main.jpg",
+      "thumb": null,
+      "subject": "unofficial"
+    },
+    {
+      "type": "video",
+      "subject": "3d model",
+      "youtubeID": "9unK1kaKvY0",
+      "caption": "3D Model created by Brian Olson"
+    }
+  ]
+}

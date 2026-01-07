@@ -1,0 +1,101 @@
+{
+  "id": "kananga-democratic-republic-of-the-congo-temple",
+  "name": "Kananga Democratic Republic of the Congo Temple",
+  "description": "The Kananga Democratic Republic of the Congo Temple is in the planning phase, with no groundbreaking date yet set. The official site for the temple, announced on April 15, 2024, is a 1.6-acre plot at Avenue Ilunga and N1 in Kananga. The design includes a one-story temple of about 11,000 square feet, along with facilities for patrons and arrivals. President Russell M. Nelson revealed plans for this temple during the October 2021 General Conference, marking it as the third temple in the country, alongside the Kinshasa and Lubumbashi temples. The Democratic Republic of the Congo has over 68,000 Latter-day Saints across more than 200 congregations.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:16.206450Z",
+  "__createTime": "2025-10-17T01:24:16.206450Z",
+  "info": {
+    "site": "1.6 acres",
+    "elevation": "2,092 feet",
+    "totalfloorarea": "11,000 square feet"
+  },
+  "location": {
+    "officialLocation": "Democratic Republic of the Congo",
+    "postalCode": null,
+    "country": "Democratic Republic of the Congo",
+    "address": "Avenue Ilunga and N1",
+    "latitude": -5.8951076,
+    "longitude": 22.42968712,
+    "city": "Kananga",
+    "state": "Kasaï-Central",
+    "phone": null
+  },
+  "timeline": [
+    {
+      "date": "October 3, 2021",
+      "milestone": "Announced"
+    }
+  ],
+  "more": {
+    "nativeName": "Templo de Kananga (French)",
+    "flag": null
+  },
+  "links": {
+    "dedicatoryPrayer": null,
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/kananga-democratic-republic-of-the-congo-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/kananga-democratic-republic-of-the-congo-temple/"
+  },
+  "services": {
+    "distributionCenter": false,
+    "cafeteria": false,
+    "templeClothing": false,
+    "arrivalCenter": false,
+    "templeHousing": false
+  },
+  "closures": {},
+  "dedicatoryPrayer": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kananga-democratic-republic-of-the-congo-temple/kananga-democratic-republic-of-the-congo-temple-49522.jpg",
+      "subject": "cover",
+      "caption": "Kananga Democratic Republic of the Congo Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kananga-democratic-republic-of-the-congo-temple/kananga-democratic-republic-of-the-congo-temple-49522.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "6 June 2024 Courtesy of Chris Miasnik Site inspections and preparations underway",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kananga-democratic-republic-of-the-congo-temple/kananga-democratic-republic-of-the-congo-temple-49522-thumb.jpg",
+      "credit": "6 June 2024 | Chris Miasnik",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kananga-democratic-republic-of-the-congo-temple/kananga-democratic-republic-of-the-congo-temple-49522.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kananga-democratic-republic-of-the-congo-temple/kananga-democratic-republic-of-the-congo-temple-49523.jpg",
+      "credit": "6 June 2024 | Chris Miasnik",
+      "caption": "6 June 2024 Courtesy of Chris Miasnik Site inspections and preparations underway",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kananga-democratic-republic-of-the-congo-temple/kananga-democratic-republic-of-the-congo-temple-49523-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kananga-democratic-republic-of-the-congo-temple/kananga-democratic-republic-of-the-congo-temple-49524-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kananga-democratic-republic-of-the-congo-temple/kananga-democratic-republic-of-the-congo-temple-49524.jpg",
+      "credit": "6 June 2024 | Chris Miasnik",
+      "type": "photograph",
+      "caption": "6 June 2024 Courtesy of Chris Miasnik Site inspections and preparations underway"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kananga-democratic-republic-of-the-congo-temple/kananga-democratic-republic-of-the-congo-temple-49525.jpg",
+      "credit": "6 June 2024 | Chris Miasnik",
+      "caption": "6 June 2024 Courtesy of Chris Miasnik Site inspections and preparations underway",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kananga-democratic-republic-of-the-congo-temple/kananga-democratic-republic-of-the-congo-temple-49525-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kananga-democratic-republic-of-the-congo-temple/kananga-democratic-republic-of-the-congo-temple-47178.jpg",
+      "type": "photograph",
+      "credit": "4 July 2023 | Google",
+      "caption": "4 July 2023 Courtesy of Google Temple site",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kananga-democratic-republic-of-the-congo-temple/kananga-democratic-republic-of-the-congo-temple-47178-thumb.jpg"
+    }
+  ]
+}

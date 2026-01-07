@@ -1,0 +1,734 @@
+{
+  "id": "belo-horizonte-brazil-temple",
+  "name": "Belo Horizonte Brazil Temple",
+  "description": "The Belo Horizonte Brazil Temple's groundbreaking ceremony took place on June 17, 2023, led by Elder Juan A. Uceda from the Brazil Area presidency, alongside his wife, Maria Isabel, and Elder Luciano Sankar, an Area Seventy. Around 500 attendees, including government officials, were present. Elder Uceda offered a dedicatory prayer for the temple site, seeking divine protection and guidance for the construction. Announced by President Russell M. Nelson on April 4, 2021, the temple will be located on an 11.8-acre site on Rua Professor Jose Vieira de Mendonça and will feature a single-story design of approximately 27,000 square feet. This temple will be the twelfth in Brazil and the first in the state of Minas Gerais.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:00.464149Z",
+  "__createTime": "2025-10-17T01:24:00.464149Z",
+  "info": {
+    "elevation": "2,740 feet",
+    "totalfloorarea": "27,000 square feet",
+    "site": "11.8 acres",
+    "rooms": {
+      "sealing": 2,
+      "instruction": 2,
+      "baptistry": 1
+    }
+  },
+  "location": {
+    "phone": null,
+    "city": "Belo Horizonte",
+    "address": "Rua Professor Jose Vieira de Mendonça 1485 Engenho Nogueira",
+    "officialLocation": "Brazil",
+    "country": "Brazil",
+    "longitude": -43.978641,
+    "state": "Minas Gerais",
+    "postalCode": null,
+    "latitude": -19.87920488
+  },
+  "services": {
+    "templeHousing": false,
+    "templeClothing": false,
+    "arrivalCenter": false,
+    "distributionCenter": false,
+    "cafeteria": false
+  },
+  "more": {
+    "nativeName": "Templo de Belo Horizonte Brasil (Portuguese)",
+    "flag": "🇧🇷",
+    "FHECode": "BELO"
+  },
+  "closures": {},
+  "links": {
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/belo-horizonte-brazil-temple/",
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/belo-horizonte-brazil-temple?lang=eng"
+  },
+  "dedicatoryPrayer": {},
+  "timeline": [
+    {
+      "date": "April 4, 2021",
+      "milestone": "Announced"
+    },
+    {
+      "by": "Juan A. Uceda",
+      "milestone": "Groundbreaking",
+      "date": "June 17, 2023"
+    }
+  ],
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "subject": "cover",
+      "caption": "Belo Horizonte Brazil Temple",
+      "full": "https://churchofjesuschrist.org/imgs/d30c5ec6205e11ecaf29eeeeac1e44447b6f0fa1/full/1600%2C/0/default",
+      "thumb": "https://churchofjesuschrist.org/imgs/d30c5ec6205e11ecaf29eeeeac1e44447b6f0fa1/full/800%2C/0/default",
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-22100.jpg",
+      "caption": "© 2021, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "credit": "2021 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-22100-thumb.jpg"
+    },
+    {
+      "caption": "25 September 2025 Courtesy of Luciano Carvalho",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-64611-thumb.jpg",
+      "credit": "25 September 2025 | Luciano Carvalho",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-64611.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-64612-thumb.jpg",
+      "type": "photograph",
+      "credit": "25 September 2025 | Luciano Carvalho",
+      "subject": "construction",
+      "caption": "25 September 2025 Courtesy of Luciano Carvalho",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-64612.jpg"
+    },
+    {
+      "credit": "25 September 2025 | Luciano Carvalho",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-64613-thumb.jpg",
+      "caption": "25 September 2025 Courtesy of Luciano Carvalho",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-64613.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-64614.jpg",
+      "type": "photograph",
+      "credit": "25 September 2025 | Luciano Carvalho",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-64614-thumb.jpg",
+      "caption": "25 September 2025 Courtesy of Luciano Carvalho"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-64615.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-64615-thumb.jpg",
+      "credit": "25 September 2025 | Luciano Carvalho",
+      "caption": "25 September 2025 Courtesy of Luciano Carvalho"
+    },
+    {
+      "credit": "25 September 2025 | Luciano Carvalho",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-64619-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-64619.jpg",
+      "caption": "25 September 2025 Courtesy of Luciano Carvalho"
+    },
+    {
+      "subject": "construction",
+      "credit": "25 September 2025 | Luciano Carvalho",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-64620.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-64620-thumb.jpg",
+      "type": "photograph",
+      "caption": "25 September 2025 Courtesy of Luciano Carvalho"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-64621-thumb.jpg",
+      "subject": "construction",
+      "caption": "25 September 2025 Courtesy of Luciano Carvalho",
+      "credit": "25 September 2025 | Luciano Carvalho",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-64621.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "18 September 2025 | Marcos Maia",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-64411-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-64411.jpg",
+      "type": "photograph",
+      "caption": "18 September 2025 Courtesy of Marcos Maia"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-64412-thumb.jpg",
+      "caption": "18 September 2025 Courtesy of Marcos Maia",
+      "subject": "construction",
+      "credit": "18 September 2025 | Marcos Maia",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-64412.jpg"
+    },
+    {
+      "credit": "18 September 2025 | Marcos Maia",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-64413-thumb.jpg",
+      "caption": "18 September 2025 Courtesy of Marcos Maia",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-64413.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-64133-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-64133.jpg",
+      "credit": "10 September 2025 | Luciano Carvalho",
+      "type": "photograph",
+      "caption": "10 September 2025 Courtesy of Luciano Carvalho"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-63532.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-63532-thumb.jpg",
+      "credit": "23 August 2025 | Templo de Belo Horizonte Brasil Facebook page",
+      "caption": "23 August 2025 Courtesy of Templo de Belo Horizonte Brasil Facebook page"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-63503-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-63503.jpg",
+      "subject": "construction",
+      "credit": "23 August 2025 | Joimar Sena",
+      "caption": "23 August 2025 Courtesy of Joimar Sena Visitors to the temple construction site"
+    },
+    {
+      "caption": "23 August 2025 Courtesy of Joimar Sena Visitors to the construction site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-63506.jpg",
+      "subject": "construction",
+      "credit": "23 August 2025 | Joimar Sena",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-63506-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-63505-thumb.jpg",
+      "credit": "23 August 2025 | Joimar Sena",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-63505.jpg",
+      "type": "photograph",
+      "caption": "23 August 2025 Courtesy of Joimar Sena A crested caracara—a bird of prey—visited the temple site after flying over the property for some time; upon landing, it seemed quite at home"
+    },
+    {
+      "subject": "construction",
+      "credit": "17 August 2025 | Joimar Sena",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-63500.jpg",
+      "type": "photograph",
+      "caption": "17 August 2025 Courtesy of Joimar Sena Visitors to the construction site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-63500-thumb.jpg"
+    },
+    {
+      "credit": "17 August 2025 | Joimar Sena",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-63501-thumb.jpg",
+      "caption": "17 August 2025 Courtesy of Joimar Sena Visitors to the construction site",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-63501.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-62770-thumb.jpg",
+      "credit": "22 July 2025 | Joimar Sena",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-62770.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "22 July 2025 Courtesy of Joimar Sena"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-62489-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-62489.jpg",
+      "credit": "19 July 2025 | Elisete Dias Dos Santos Oliveira",
+      "caption": "19 July 2025 Courtesy of Elisete Dias Dos Santos Oliveira",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "14 July 2025 | Luciano Carvalho",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-62490-thumb.jpg",
+      "caption": "14 July 2025 Courtesy of Luciano Carvalho",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-62490.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "14 July 2025 Courtesy of Luciano Carvalho",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "14 July 2025 | Luciano Carvalho",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-62491-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-62491.jpg"
+    },
+    {
+      "caption": "14 July 2025 Courtesy of Luciano Carvalho",
+      "credit": "14 July 2025 | Luciano Carvalho",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-62492-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-62492.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-62493-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-62493.jpg",
+      "credit": "14 July 2025 | Luciano Carvalho",
+      "caption": "14 July 2025 Courtesy of Luciano Carvalho"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "14 July 2025 Courtesy of Luciano Carvalho",
+      "credit": "14 July 2025 | Luciano Carvalho",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-62494-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-62494.jpg"
+    },
+    {
+      "caption": "14 July 2025 Courtesy of Luciano Carvalho",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-62495-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-62495.jpg",
+      "subject": "construction",
+      "credit": "14 July 2025 | Luciano Carvalho"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-62496.jpg",
+      "credit": "14 July 2025 | Luciano Carvalho",
+      "caption": "14 July 2025 Courtesy of Luciano Carvalho",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-62496-thumb.jpg"
+    },
+    {
+      "credit": "14 July 2025 | Luciano Carvalho",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-62497.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-62497-thumb.jpg",
+      "type": "photograph",
+      "caption": "14 July 2025 Courtesy of Luciano Carvalho"
+    },
+    {
+      "subject": "construction",
+      "credit": "14 July 2025 | Edson Oliveira",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-62296-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-62296.jpg",
+      "type": "photograph",
+      "caption": "14 July 2025 Courtesy of Edson Oliveira"
+    },
+    {
+      "credit": "14 July 2025 | Edson Oliveira",
+      "type": "photograph",
+      "caption": "14 July 2025 Courtesy of Edson Oliveira",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-62297-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-62297.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "14 July 2025 Courtesy of Edson Oliveira",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-62298-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-62298.jpg",
+      "type": "photograph",
+      "credit": "14 July 2025 | Edson Oliveira",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-62299.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-62299-thumb.jpg",
+      "caption": "14 July 2025 Courtesy of Edson Oliveira",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "14 July 2025 | Edson Oliveira"
+    },
+    {
+      "subject": "construction",
+      "caption": "28 June 2025 Courtesy of Joimar Sena",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-61785.jpg",
+      "credit": "28 June 2025 | Joimar Sena",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-61785-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-61786.jpg",
+      "type": "photograph",
+      "caption": "28 June 2025 Courtesy of Joimar Sena",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-61786-thumb.jpg",
+      "subject": "construction",
+      "credit": "28 June 2025 | Joimar Sena"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-61787-thumb.jpg",
+      "subject": "construction",
+      "caption": "28 June 2025 Courtesy of Joimar Sena",
+      "type": "photograph",
+      "credit": "28 June 2025 | Joimar Sena",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-61787.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-61789-thumb.jpg",
+      "type": "photograph",
+      "credit": "28 June 2025 | Joimar Sena",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-61789.jpg",
+      "caption": "28 June 2025 Courtesy of Joimar Sena",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "26 May 2025 | Templo de Belo Horizonte Brasil Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-60762-thumb.jpg",
+      "caption": "26 May 2025 Courtesy of Templo de Belo Horizonte Brasil Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-60762.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-60763-thumb.jpg",
+      "type": "photograph",
+      "caption": "26 May 2025 Courtesy of Templo de Belo Horizonte Brasil Facebook page",
+      "subject": "construction",
+      "credit": "26 May 2025 | Templo de Belo Horizonte Brasil Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-60763.jpg"
+    },
+    {
+      "caption": "26 May 2025 Courtesy of Templo de Belo Horizonte Brasil Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-60764-thumb.jpg",
+      "credit": "26 May 2025 | Templo de Belo Horizonte Brasil Facebook page",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-60764.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "26 May 2025 Courtesy of Templo de Belo Horizonte Brasil Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-60765-thumb.jpg",
+      "credit": "26 May 2025 | Templo de Belo Horizonte Brasil Facebook page",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-60765.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "20 May 2025 Courtesy of Joimar Sena",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-60564-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-60564.jpg",
+      "subject": "construction",
+      "credit": "20 May 2025 | Joimar Sena",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-60565-thumb.jpg",
+      "credit": "20 May 2025 | Joimar Sena",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-60565.jpg",
+      "caption": "20 May 2025 Courtesy of Joimar Sena"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-60566-thumb.jpg",
+      "credit": "20 May 2025 | Joimar Sena",
+      "caption": "20 May 2025 Courtesy of Joimar Sena",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-60566.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-60594-thumb.jpg",
+      "caption": "19 May 2025 Courtesy of Joimar Sena",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-60594.jpg",
+      "credit": "19 May 2025 | Joimar Sena"
+    },
+    {
+      "caption": "16 May 2025 Courtesy of Templo de Belo Horizonte Brasil Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-60587-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-60587.jpg",
+      "type": "photograph",
+      "credit": "16 May 2025 | Templo de Belo Horizonte Brasil Facebook page"
+    },
+    {
+      "credit": "16 May 2025 | Templo de Belo Horizonte Brasil Facebook page",
+      "caption": "16 May 2025 Courtesy of Templo de Belo Horizonte Brasil Facebook page",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-60588.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-60588-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "16 May 2025 Courtesy of Templo de Belo Horizonte Brasil Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-60589.jpg",
+      "credit": "16 May 2025 | Templo de Belo Horizonte Brasil Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-60589-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-60590.jpg",
+      "type": "photograph",
+      "caption": "16 May 2025 Courtesy of Templo de Belo Horizonte Brasil Facebook page",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-60590-thumb.jpg",
+      "credit": "16 May 2025 | Templo de Belo Horizonte Brasil Facebook page"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-60591.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-60591-thumb.jpg",
+      "subject": "construction",
+      "caption": "16 May 2025 Courtesy of Templo de Belo Horizonte Brasil Facebook page",
+      "type": "photograph",
+      "credit": "16 May 2025 | Templo de Belo Horizonte Brasil Facebook page"
+    },
+    {
+      "credit": "16 May 2025 | Templo de Belo Horizonte Brasil Facebook page",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-60592.jpg",
+      "caption": "16 May 2025 Courtesy of Templo de Belo Horizonte Brasil Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-60592-thumb.jpg"
+    },
+    {
+      "caption": "16 May 2025 Courtesy of Templo de Belo Horizonte Brasil Facebook page",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-60593.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-60593-thumb.jpg",
+      "type": "photograph",
+      "credit": "16 May 2025 | Templo de Belo Horizonte Brasil Facebook page"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-59906-thumb.jpg",
+      "caption": "1 May 2025 Courtesy of Edson Oliveira",
+      "credit": "1 May 2025 | Edson Oliveira",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-59906.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-59817-thumb.jpg",
+      "subject": "construction",
+      "caption": "28 April 2025 Courtesy of Joimar Sena",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-59817.jpg",
+      "credit": "28 April 2025 | Joimar Sena"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-59819-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-59819.jpg",
+      "caption": "28 April 2025 Courtesy of Joimar Sena",
+      "credit": "28 April 2025 | Joimar Sena"
+    },
+    {
+      "type": "photograph",
+      "credit": "28 April 2025 | Joimar Sena",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-59820-thumb.jpg",
+      "caption": "28 April 2025 Courtesy of Joimar Sena",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-59820.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-59822-thumb.jpg",
+      "type": "photograph",
+      "caption": "28 April 2025 Courtesy of Joimar Sena",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-59822.jpg",
+      "credit": "28 April 2025 | Joimar Sena",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-59823-thumb.jpg",
+      "subject": "construction",
+      "caption": "28 April 2025 Courtesy of Joimar Sena",
+      "credit": "28 April 2025 | Joimar Sena",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-59823.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "28 April 2025 Courtesy of Joimar Sena",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-59824-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "28 April 2025 | Joimar Sena",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-59824.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-59825-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-59825.jpg",
+      "credit": "28 April 2025 | Joimar Sena",
+      "caption": "28 April 2025 Courtesy of Joimar Sena"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "7 April 2025 Courtesy of Templo de Belo Horizonte Brasil Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-59163-thumb.jpg",
+      "credit": "7 April 2025 | Templo de Belo Horizonte Brasil Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-59163.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-59164.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-59164-thumb.jpg",
+      "subject": "construction",
+      "caption": "7 April 2025 Courtesy of Templo de Belo Horizonte Brasil Facebook page Finial installed on the tower",
+      "credit": "7 April 2025 | Templo de Belo Horizonte Brasil Facebook page"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-58741-thumb.jpg",
+      "credit": "29 March 2025 | Luciano Carvalho",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-58741.jpg",
+      "subject": "construction",
+      "caption": "29 March 2025 Courtesy of Luciano Carvalho",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-58742-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-58742.jpg",
+      "caption": "29 March 2025 Courtesy of Luciano Carvalho",
+      "type": "photograph",
+      "credit": "29 March 2025 | Luciano Carvalho",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-58743.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-58743-thumb.jpg",
+      "credit": "29 March 2025 | Luciano Carvalho",
+      "caption": "29 March 2025 Courtesy of Luciano Carvalho",
+      "type": "photograph"
+    },
+    {
+      "credit": "29 March 2025 | Luciano Carvalho",
+      "caption": "29 March 2025 Courtesy of Luciano Carvalho",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-58744.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-58744-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-58745-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "29 March 2025 Courtesy of Luciano Carvalho",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-58745.jpg",
+      "credit": "29 March 2025 | Luciano Carvalho"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-58759-thumb.jpg",
+      "subject": "construction",
+      "caption": "28 March 2025 Courtesy of Mauricio Ferreira Leite",
+      "credit": "28 March 2025 | Mauricio Ferreira Leite",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-58759.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-58760.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-58760-thumb.jpg",
+      "caption": "28 March 2025 Courtesy of Mauricio Ferreira Leite",
+      "credit": "28 March 2025 | Mauricio Ferreira Leite",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "caption": "28 March 2025 Courtesy of Mauricio Ferreira Leite",
+      "credit": "28 March 2025 | Mauricio Ferreira Leite",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-58761.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-58761-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-58762.jpg",
+      "caption": "28 March 2025 Courtesy of Mauricio Ferreira Leite",
+      "credit": "28 March 2025 | Mauricio Ferreira Leite",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-58762-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-58763.jpg",
+      "subject": "construction",
+      "credit": "28 March 2025 | Mauricio Ferreira Leite",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-58763-thumb.jpg",
+      "type": "photograph",
+      "caption": "28 March 2025 Courtesy of Mauricio Ferreira Leite"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-59265-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-59265.jpg",
+      "credit": "12 March 2025 | Google",
+      "type": "photograph",
+      "caption": "12 March 2025 Courtesy of Google"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-57348-thumb.jpg",
+      "credit": "31 January 2025 | Templo de Belo Horizonte Brasil Facebook page",
+      "caption": "31 January 2025 Courtesy of Templo de Belo Horizonte Brasil Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-57348.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "caption": "31 January 2025 Courtesy of Templo de Belo Horizonte Brasil Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-57349.jpg",
+      "type": "photograph",
+      "credit": "31 January 2025 | Templo de Belo Horizonte Brasil Facebook page",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-57349-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-57347.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-57347-thumb.jpg",
+      "type": "photograph",
+      "credit": "29 January 2025 | Joimar Sena",
+      "caption": "29 January 2025 Courtesy of Joimar Sena",
+      "subject": "construction"
+    },
+    {
+      "caption": "24 January 2025 Courtesy of Joimar Leal de Sena The full-time missionaries serving in the Caiçara Ward, where the temple is located, came to visit the temple construction site",
+      "credit": "24 January 2025 | Joimar Leal de Sena",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-57032-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-57032.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "19 January 2025 | Luciano Carvalho",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-57046-thumb.jpg",
+      "caption": "19 January 2025 Courtesy of Luciano Carvalho",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-57046.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-57047.jpg",
+      "credit": "19 January 2025 | Luciano Carvalho",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-57047-thumb.jpg",
+      "subject": "construction",
+      "caption": "19 January 2025 Courtesy of Luciano Carvalho",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "19 January 2025 | Luciano Carvalho",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-57048.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-57048-thumb.jpg",
+      "subject": "construction",
+      "caption": "19 January 2025 Courtesy of Luciano Carvalho"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-57049.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-57049-thumb.jpg",
+      "caption": "19 January 2025 Courtesy of Luciano Carvalho",
+      "subject": "construction",
+      "credit": "19 January 2025 | Luciano Carvalho"
+    },
+    {
+      "type": "photograph",
+      "caption": null,
+      "subject": "unofficial",
+      "thumb": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/belo-horizonte-brazil-temple/belo-horizonte-brazil-temple-22100-main.jpg",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved."
+    },
+    {
+      "type": "video",
+      "caption": "3D Model created by Brian Olson",
+      "youtubeID": "0iC0K4dbzMs",
+      "subject": "3d model"
+    }
+  ]
+}

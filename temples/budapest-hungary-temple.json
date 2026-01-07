@@ -1,0 +1,366 @@
+{
+  "id": "budapest-hungary-temple",
+  "name": "Budapest Hungary Temple",
+  "description": "The Budapest Hungary Temple is a significant project for The Church of Jesus Christ of Latter-day Saints, with groundbreaking taking place on June 21, 2025. The temple will be located on a 5.92-acre site at the intersection of Kocsis Sándor út and Borsikafū utca in the Harsánylejtő neighborhood. It will feature a one-story structure of approximately 18,000 square feet, along with an arrival center and patron housing. The official exterior rendering was unveiled on March 4, 2024, and construction is expected to last three years. This temple will be the first in Hungary and the sixteenth in Europe, serving the local Latter-day Saint community, which currently travels to the Freiberg Germany Temple for worship.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:03.267140Z",
+  "__createTime": "2025-10-17T01:24:03.267140Z",
+  "info": {
+    "totalfloorarea": "18,000 square feet",
+    "rooms": {
+      "baptistry": 1,
+      "instruction": 1,
+      "sealing": 2
+    },
+    "site": "5.92 acres",
+    "elevation": "474 feet"
+  },
+  "location": {
+    "longitude": 19.00634892,
+    "city": "Budapest",
+    "address": "Kocsis Sándor út and Borsikaf? utca Harsánylejt?",
+    "officialLocation": "Hungary",
+    "phone": null,
+    "postalCode": null,
+    "state": null,
+    "country": "Hungary",
+    "latitude": 47.57024544
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 7, 2019"
+    },
+    {
+      "date": "June 21, 2025",
+      "by": "Rubén V. Alliaud",
+      "milestone": "Groundbreaking"
+    }
+  ],
+  "services": {
+    "distributionCenter": false,
+    "arrivalCenter": false,
+    "cafeteria": false,
+    "templeClothing": false,
+    "templeHousing": false
+  },
+  "dedicatoryPrayer": {},
+  "links": {
+    "dedicatoryPrayer": null,
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/budapest-hungary-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/budapest-hungary-temple/"
+  },
+  "closures": {},
+  "more": {
+    "flag": "🇭🇺",
+    "nativeName": "Templo de Budapeste, Hungria (Hungarian)",
+    "FHECode": "BUDAP"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "full": "https://www.churchofjesuschrist.org/imgs/cc6143c813a611ef8e83eeeeac1e3c8d3cef647e/full/1600%2C/0/default",
+      "subject": "cover",
+      "caption": "Budapest Hungary Temple",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/cc6143c813a611ef8e83eeeeac1e3c8d3cef647e/full/800%2C/0/default",
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-58578.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-58578-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "caption": "25 July 2025 Courtesy of Stan Larson Construction fence erected",
+      "credit": "25 July 2025 | Stan Larson",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-62681-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-62681.jpg"
+    },
+    {
+      "credit": "25 July 2025 | Stan Larson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-62682-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "25 July 2025 Courtesy of Stan Larson Construction fence erected",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-62682.jpg"
+    },
+    {
+      "credit": "25 July 2025 | Stan Larson",
+      "caption": "25 July 2025 Courtesy of Stan Larson Leveling and grading the ground; drilling for the foundation",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-62683.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-62683-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "25 July 2025 Courtesy of Stan Larson Leveling and grading the ground; drilling for the foundation",
+      "type": "photograph",
+      "credit": "25 July 2025 | Stan Larson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-62684.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-62684-thumb.jpg"
+    },
+    {
+      "caption": "25 July 2025 Courtesy of Stan Larson Construction office in place",
+      "subject": "construction",
+      "credit": "25 July 2025 | Stan Larson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-62685-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-62685.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-61525.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-61525-thumb.jpg",
+      "subject": "construction",
+      "credit": "21 June 2025 | Intellectual Reserve, Inc.",
+      "caption": "21 June 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "subject": "construction",
+      "caption": "21 June 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-61526.jpg",
+      "credit": "21 June 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-61526-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-61527-thumb.jpg",
+      "type": "photograph",
+      "caption": "21 June 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-61527.jpg",
+      "credit": "21 June 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "21 June 2025 | Intellectual Reserve, Inc.",
+      "caption": "21 June 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-61528-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-61528.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "21 June 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-61529-thumb.jpg",
+      "credit": "21 June 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-61529.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "21 June 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "21 June 2025 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-61530-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-61530.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "21 June 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-61531.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-61531-thumb.jpg",
+      "caption": "21 June 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-61532.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-61532-thumb.jpg",
+      "caption": "21 June 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "21 June 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-61533.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-61533-thumb.jpg",
+      "caption": "21 June 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph",
+      "credit": "21 June 2025 | Intellectual Reserve, Inc.",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-51006.jpg",
+      "caption": "July 2024 Courtesy of A. T. Hun",
+      "credit": "July 2024 | A. T. Hun",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-51006-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "July 2024 Courtesy of A. T. Hun",
+      "credit": "July 2024 | A. T. Hun",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-51007.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-51007-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-50671-thumb.jpg",
+      "subject": "construction",
+      "credit": "17 July 2024 | A. Hun",
+      "caption": "17 July 2024 Courtesy of A. Hun Pre-construction site clearing and archaeological site surveying in progress",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-50671.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-50672.jpg",
+      "caption": "17 July 2024 Courtesy of A. Hun Pre-construction site clearing and archaeological site surveying in progress",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-50672-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "17 July 2024 | A. Hun"
+    },
+    {
+      "subject": "construction",
+      "credit": "17 July 2024 | A. Hun",
+      "caption": "17 July 2024 Courtesy of A. Hun Pre-construction site clearing and archaeological site surveying in progress",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-50673-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-50673.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "17 July 2024 | A. Hun",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-50674.jpg",
+      "caption": "17 July 2024 Courtesy of A. Hun Pre-construction site clearing and archaeological site surveying in progress",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-50674-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-43332-thumb.jpg",
+      "caption": "November 2023 Courtesy of Balazs Kotroczo",
+      "subject": "construction",
+      "credit": "November 2023 | Balazs Kotroczo",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-43332.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-43333-thumb.jpg",
+      "type": "photograph",
+      "caption": "November 2023 Courtesy of Balazs Kotroczo",
+      "credit": "November 2023 | Balazs Kotroczo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-43333.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-43334.jpg",
+      "caption": "November 2023 Courtesy of Balazs Kotroczo",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-43334-thumb.jpg",
+      "credit": "November 2023 | Balazs Kotroczo",
+      "type": "photograph"
+    },
+    {
+      "caption": "November 2023 Courtesy of Balazs Kotroczo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-43335.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-43335-thumb.jpg",
+      "subject": "construction",
+      "credit": "November 2023 | Balazs Kotroczo",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-43336.jpg",
+      "credit": "November 2023 | Balazs Kotroczo",
+      "caption": "November 2023 Courtesy of Balazs Kotroczo",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-43336-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-42058.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "October 2023 Courtesy of Balazs Kotroczo",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-42058-thumb.jpg",
+      "credit": "October 2023 | Balazs Kotroczo"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-42059.jpg",
+      "caption": "October 2023 Courtesy of Balazs Kotroczo",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-42059-thumb.jpg",
+      "credit": "October 2023 | Balazs Kotroczo",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-42060.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "October 2023 | Balazs Kotroczo",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-42060-thumb.jpg",
+      "caption": "October 2023 Courtesy of Balazs Kotroczo"
+    },
+    {
+      "credit": "October 2023 | Balazs Kotroczo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-42061.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-42061-thumb.jpg",
+      "caption": "October 2023 Courtesy of Balazs Kotroczo",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "October 2023 | Balazs Kotroczo",
+      "caption": "October 2023 Courtesy of Balazs Kotroczo",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-42062-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-42062.jpg"
+    },
+    {
+      "caption": "October 2023 Courtesy of Balazs Kotroczo",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-42063-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-42063.jpg",
+      "type": "photograph",
+      "credit": "October 2023 | Balazs Kotroczo"
+    },
+    {
+      "subject": "construction",
+      "caption": "October 2023 Courtesy of Balazs Kotroczo",
+      "type": "photograph",
+      "credit": "October 2023 | Balazs Kotroczo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-42064.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-42064-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-42065.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-42065-thumb.jpg",
+      "caption": "October 2023 Courtesy of Balazs Kotroczo",
+      "credit": "October 2023 | Balazs Kotroczo"
+    },
+    {
+      "credit": "July 2021 | Google",
+      "type": "photograph",
+      "caption": "July 2021 Courtesy of Google Temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-41635-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-41635.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "subject": "unofficial",
+      "caption": null,
+      "thumb": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/budapest-hungary-temple/budapest-hungary-temple-58578-main.jpg"
+    },
+    {
+      "subject": "other",
+      "type": "video",
+      "caption": "Groundbreaking highlights video created by The Church of Jesus Christ of Latter-day Saints - Europe",
+      "youtubeID": "54LuDUlBTXM"
+    }
+  ]
+}

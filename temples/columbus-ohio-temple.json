@@ -1,0 +1,1623 @@
+{
+  "id": "columbus-ohio-temple",
+  "name": "Columbus Ohio Temple",
+  "description": "The Columbus Ohio Temple is situated 150 miles south of Kirtland, Ohio, where the first temple of the restored Church of Jesus Christ was dedicated in 1836. Nestled in a wooded area of western Columbus, it is adjacent to a meetinghouse in the Columbus Ohio Stake. The temple's exterior is adorned with white marble from Spain, and the magnolia blossom is a prominent design element both inside and out. It was the second temple established in Ohio, following the Kirtland Temple, which ceased operations in the late 1830s. The Columbus Ohio Temple underwent extensive renovations starting August 15, 2020, and reopened with significant updates, including improved climate control and enhanced natural lighting, culminating in the reinstallation of the angel Moroni statue on December 9, 2021.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:08.130454Z",
+  "__createTime": "2025-10-17T01:24:08.130454Z",
+  "info": {
+    "rooms": {
+      "instruction": 2,
+      "sealing": 2,
+      "baptistry": 1
+    },
+    "numberDedicated": 60,
+    "site": "5 acres",
+    "height": "77 feet",
+    "totalfloorarea": "11,745 square feet",
+    "elevation": "858 feet"
+  },
+  "location": {
+    "latitude": 39.994089,
+    "address": "3870 Gateway Blvd",
+    "longitude": -83.113214,
+    "city": "Columbus",
+    "country": "United States",
+    "state": "Ohio",
+    "postalCode": "43228-9747",
+    "officialLocation": "Columbus, Ohio, United States",
+    "phone": "(+1) 614-351-5001"
+  },
+  "dedicatoryPrayer": {
+    "text": "Dedicatory Prayer\n4 June 2023\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tO God our Eternal Father, Thou great Elohim, in the name of Thy Beloved Son, our divine Redeemer, we approach Thee in solemn prayer.\nWe are assembled to dedicate this Thy house. It is now 163 years since a temple was dedicated in the State of Ohio. We are reminded today of the dedication of the Kirtland Temple and of the prayer given on that occasion which Thy prophet declared was revealed unto him.\nWe, too, as Saints of this day, seek Thine inspiration in the words which we direct in prayer to Thee, our Father and our God.\nThou hast bestowed upon us Thy Holy Priesthood, and in this authority and in the name of Jesus Christ, we dedicate and consecrate to Thee and to Thy Son this, the Columbus Ohio Temple of The Church of Jesus Christ of Latter-day Saints.\nIt is our offering, freely given. Wilt Thou accept of it and cause Thy Holy Spirit to dwell here and influence all who enter as they seek to carry forward Thy glorious work.\nWe consecrate this sacred structure from the footings to the figure of Moroni. We dedicate the grounds which are adorned with the beauties of nature. We dedicate all of the internal facilities—the offices, the baptistry, the fittings for the initiatory ordinances, the endowment rooms, the beautiful Celestial Room, the sealing rooms with their sacred altars, together with all other parts of this Holy House.\nMay it be looked upon as the House of the Lord, with holiness to the Lord from all who shall see it and all who shall enter its portals. May it shed forth a beneficent influence upon this community and state.\nMay all who come within be worthy to enter Thy house as Thine invited guests. May they leave behind the cares of the world and here feast upon the things of eternity. May the living be sanctified in their service, and may the dead rejoice as a great vicarious work is carried forward in their behalf.\nTo quote from the Kirtland Temple Dedication Prayer:\n\"Put upon thy servants the testimony of the covenant, that when they go out [from this house] and proclaim thy word they may seal up the law, and prepare the hearts of thy Saints for all those judgments thou art about to send, in thy wrath, upon the inhabitants of the earth, because of their transgressions, that thy people may not faint in the day of trouble.\n\"Therefore, O Lord, deliver thy people from the calamity of the wicked; enable thy servants to seal up the law, and bind up the testimony, that they may be prepared against the day of burning....\n\"Remember all thy church, O Lord,...\n\"That thy church may come forth out of the wilderness of darkness, and shine forth fair as the moon, clear as the sun, and terrible as an army with banners;\n\"And be adorned as a bride for that day when thou shalt unveil the heavens, and cause the mountains to flow down at thy presence, and the valleys to be exalted, the rough places made smooth; that thy glory may fill the earth\" (D&amp;C 109:38, 46, 72-74).\nWilt Thou watch over this Thy House, that no unhallowed hand may injure it in any way. Stay the hand of any of evil intent who would deface it or vandalize it. May all who look upon it do so with respect.\nWe pray for those who will preside here and those who will serve here - the presidency of the temple, the matron and her assistants, and all those called to carry forward the work of this Thy house. May they not weary, but grow in faith and testimony concerning it and the ordinances herein administered.\nWe pray for Thy cause in all the earth. Bless the faithful tithe payers throughout the Church whose consecrated offerings have made this structure possible. Shower blessings upon them and increase their faith as they give of their means to the building of Thy kingdom. Dear Father, we thank Thee for every blessing Thou hast showered upon us.\nTo quote again from the Kirtland Temple prayer:\n\"O Lord God Almighty, hear us in these our petitions, and answer us from heaven, thy holy habitation, where thou sittest enthroned, with glory, honor, power, majesty, might, dominion, truth, justice, judgment, mercy, and an infinity of fulness, from everlasting to everlasting\" (D&amp;C 109:77).\nWe thus lift our voices in supplication and prayer unto Thee in the name of Thy Beloved Son, the Lord Jesus Christ, amen.",
+    "heading": "Dedicated 4–5 September 1999 by Gordon B. Hinckley"
+  },
+  "timeline": [
+    {
+      "date": "April 25, 1998",
+      "milestone": "Announced"
+    },
+    {
+      "by": "John K. Carmack",
+      "date": "September 12, 1998",
+      "milestone": "Groundbreaking"
+    },
+    {
+      "date": "September 4, 1999",
+      "by": "Gordon B. Hinckley",
+      "milestone": "Dedicated"
+    },
+    {
+      "by": "M. Russell Ballard",
+      "date": "June 4, 2023",
+      "milestone": "Rededicated"
+    },
+    {
+      "date": "29 April–13 May 2023",
+      "milestone": "Open House"
+    }
+  ],
+  "more": {
+    "nativeName": "Columbus Ohio Temple (English)",
+    "FHECode": "COLUM",
+    "flag": "🇺🇸"
+  },
+  "services": {
+    "templeClothing": false,
+    "distributionCenter": false,
+    "visitorsCenter": false,
+    "arrivalCenter": false,
+    "templeHousing": false
+  },
+  "links": {
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=36557",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/columbus-ohio-temple/1999-09-04?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/columbus-ohio-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/columbus-ohio-temple?lang=eng"
+  },
+  "closures": {
+    "2025": [
+      "Monday, September 22, 2025 - Monday, October 6, 2025",
+      "Wednesday, November 26, 2025 - Thursday, November 27, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025 - Thursday, January 1, 2026"
+    ]
+  },
+  "presidents": [
+    {
+      "matron": "Kathleen Child Smith",
+      "president": "Keith Lloyd Smith",
+      "years": "2019–2019"
+    },
+    {
+      "president": "Walter Carol Selden",
+      "matron": "Susan Holt Selden",
+      "years": "2016–2019"
+    },
+    {
+      "matron": "Ruth Ann Bumgarner Chrisman",
+      "president": "James Joseph Chrisman",
+      "years": "2013–2016"
+    },
+    {
+      "matron": "Carol Bartschi Brandt",
+      "years": "2010–2013",
+      "president": "Edward Jeffs Brandt"
+    },
+    {
+      "matron": "Pamela Little Christensen",
+      "president": "Richard Neils Christensen",
+      "years": "2007–2010"
+    },
+    {
+      "matron": "Helen Darlene Thueson Tobler",
+      "years": "2004–2007",
+      "president": "Don Lee Tobler"
+    },
+    {
+      "matron": "Norma Jane Gentry Martin",
+      "years": "1999–2004",
+      "president": "Jerry N. Martin"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Cincinnati Ohio East Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Cincinnati Ohio North Stake"
+    },
+    {
+      "name": "Columbus Ohio East Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Columbus Ohio North Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Columbus Ohio South Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Columbus Ohio Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Dayton Ohio East Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Dayton Ohio North Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Dayton Ohio Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Toledo Ohio Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Zanesville Ohio Stake"
+    }
+  ],
+  "media": [
+    {
+      "full": "https://www.churchofjesuschrist.org/imgs/46fda163a1ab11edac63eeeeac1ed71e54c1cdcd/full/1600%2C/0/default",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/46fda163a1ab11edac63eeeeac1ed71e54c1cdcd/full/800%2C/0/default",
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org",
+      "caption": "Columbus Ohio Temple",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36101.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "caption": "© 2023, Intellectual Reserve, Inc. Baptistry",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36101-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2023, Intellectual Reserve, Inc. Sealing Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36102.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36102-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36103-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36103.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Bride's Room",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36104-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36104.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Celestial Room",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2023, Intellectual Reserve, Inc. Celestial Room",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36105-thumb.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36105.jpg"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36106-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36106.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2023, Intellectual Reserve, Inc. Instruction Room"
+    },
+    {
+      "subject": "official",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36107.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Instruction Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36107-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36108.jpg",
+      "subject": "official",
+      "caption": "© 2023, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36108-thumb.jpg"
+    },
+    {
+      "caption": "© 2023, Intellectual Reserve, Inc.",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36109-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36109.jpg",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36110.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36110-thumb.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "credit": "2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2023, Intellectual Reserve, Inc.",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36111.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36111-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2023, Intellectual Reserve, Inc. Waiting Area",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36112.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36112-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36113-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36113.jpg",
+      "subject": "official",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "caption": "© 2023, Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36114-thumb.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Baptismal Font Oxen",
+      "subject": "official",
+      "type": "photograph",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36114.jpg"
+    },
+    {
+      "caption": "© 2023, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36115.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36115-thumb.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2023, Intellectual Reserve, Inc. Furniture Grouping",
+      "subject": "official",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36116.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36116-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-34814-thumb.jpg",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-34814.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "caption": "© 2023, Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-12129.jpg",
+      "subject": "official",
+      "credit": "2020 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-12129-thumb.jpg",
+      "caption": "© 2020, Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "credit": "27 June 2025 | Ricardo Ramirez Gallo",
+      "subject": "gallery",
+      "caption": "© 27 June 2025, Ricardo Ramirez Gallo.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-61696-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-61696.jpg"
+    },
+    {
+      "credit": "27 June 2025 | Ricardo Ramirez Gallo",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-61697-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 27 June 2025, Ricardo Ramirez Gallo.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-61697.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-61698-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-61698.jpg",
+      "credit": "27 June 2025 | Ricardo Ramirez Gallo",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 27 June 2025, Ricardo Ramirez Gallo."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-61699.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-61699-thumb.jpg",
+      "credit": "27 June 2025 | Ricardo Ramirez Gallo",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 27 June 2025, Ricardo Ramirez Gallo."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-61700.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-61700-thumb.jpg",
+      "credit": "27 June 2025 | Ricardo Ramirez Gallo",
+      "caption": "© 27 June 2025, Ricardo Ramirez Gallo.",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-61701-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "27 June 2025 | Ricardo Ramirez Gallo",
+      "caption": "© 27 June 2025, Ricardo Ramirez Gallo.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-61701.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-61702-thumb.jpg",
+      "credit": "27 June 2025 | Ricardo Ramirez Gallo",
+      "type": "photograph",
+      "caption": "© 27 June 2025, Ricardo Ramirez Gallo.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-61702.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-61703.jpg",
+      "type": "photograph",
+      "caption": "© 27 June 2025, Ricardo Ramirez Gallo.",
+      "credit": "27 June 2025 | Ricardo Ramirez Gallo",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-61703-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-61704-thumb.jpg",
+      "credit": "27 June 2025 | Ricardo Ramirez Gallo",
+      "caption": "© 27 June 2025, Ricardo Ramirez Gallo.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-61704.jpg"
+    },
+    {
+      "credit": "27 June 2025 | Ricardo Ramirez Gallo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-61706.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 27 June 2025, Ricardo Ramirez Gallo.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-61706-thumb.jpg"
+    },
+    {
+      "credit": "27 June 2025 | Ricardo Ramirez Gallo",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-61695.jpg",
+      "caption": "© 27 June 2025, Ricardo Ramirez Gallo.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-61695-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-59481-thumb.jpg",
+      "caption": "© 9 April 2025, R. Taylor Abegg.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-59481.jpg",
+      "credit": "9 April 2025 | R. Taylor Abegg",
+      "type": "photograph"
+    },
+    {
+      "credit": "9 October 2024 | Kirk B Johnson",
+      "type": "photograph",
+      "caption": "© 9 October 2024, Kirk B Johnson.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-54033.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-54033-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-54034.jpg",
+      "subject": "gallery",
+      "credit": "9 October 2024 | Kirk B Johnson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-54034-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 9 October 2024, Kirk B Johnson."
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-54035.jpg",
+      "caption": "© 9 October 2024, Kirk B Johnson.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-54035-thumb.jpg",
+      "credit": "9 October 2024 | Kirk B Johnson",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-54036-thumb.jpg",
+      "credit": "9 October 2024 | Kirk B Johnson",
+      "type": "photograph",
+      "caption": "© 9 October 2024, Kirk B Johnson.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-54036.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-54037-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-54037.jpg",
+      "caption": "© 9 October 2024, Kirk B Johnson.",
+      "subject": "gallery",
+      "credit": "9 October 2024 | Kirk B Johnson",
+      "type": "photograph"
+    },
+    {
+      "credit": "19 July 2024 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57344.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57344-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 19 July 2024, Aaron Nuffer."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57345.jpg",
+      "subject": "gallery",
+      "credit": "19 July 2024 | Aaron Nuffer",
+      "type": "photograph",
+      "caption": "© 19 July 2024, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57345-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57346-thumb.jpg",
+      "credit": "19 July 2024 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57346.jpg",
+      "caption": "© 19 July 2024, Aaron Nuffer.",
+      "subject": "gallery"
+    },
+    {
+      "credit": "19 July 2024 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57316.jpg",
+      "caption": "© 19 July 2024, Aaron Nuffer.",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57316-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57317-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57317.jpg",
+      "type": "photograph",
+      "caption": "© 19 July 2024, Aaron Nuffer.",
+      "credit": "19 July 2024 | Aaron Nuffer"
+    },
+    {
+      "credit": "19 July 2024 | Aaron Nuffer",
+      "subject": "gallery",
+      "caption": "© 19 July 2024, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57318-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57318.jpg"
+    },
+    {
+      "caption": "© 19 July 2024, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57319.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "19 July 2024 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57319-thumb.jpg"
+    },
+    {
+      "caption": "© 19 July 2024, Aaron Nuffer.",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57320.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57320-thumb.jpg",
+      "credit": "19 July 2024 | Aaron Nuffer"
+    },
+    {
+      "caption": "© 19 July 2024, Aaron Nuffer.",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57321-thumb.jpg",
+      "credit": "19 July 2024 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57321.jpg"
+    },
+    {
+      "credit": "19 July 2024 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57322.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57322-thumb.jpg",
+      "caption": "© 19 July 2024, Aaron Nuffer.",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "credit": "19 July 2024 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57323-thumb.jpg",
+      "caption": "© 19 July 2024, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57323.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "credit": "19 July 2024 | Aaron Nuffer",
+      "caption": "© 19 July 2024, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57324-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57324.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "19 July 2024 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57325-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57325.jpg",
+      "caption": "© 19 July 2024, Aaron Nuffer."
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "19 July 2024 | Aaron Nuffer",
+      "caption": "© 19 July 2024, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57326-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57326.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57327-thumb.jpg",
+      "caption": "© 19 July 2024, Aaron Nuffer.",
+      "credit": "19 July 2024 | Aaron Nuffer",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57327.jpg"
+    },
+    {
+      "caption": "© 19 July 2024, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57328.jpg",
+      "credit": "19 July 2024 | Aaron Nuffer",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57328-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 19 July 2024, Aaron Nuffer.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57329-thumb.jpg",
+      "credit": "19 July 2024 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57329.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57330-thumb.jpg",
+      "caption": "© 19 July 2024, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57330.jpg",
+      "credit": "19 July 2024 | Aaron Nuffer"
+    },
+    {
+      "caption": "© 19 July 2024, Aaron Nuffer.",
+      "type": "photograph",
+      "credit": "19 July 2024 | Aaron Nuffer",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57331.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57331-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57332.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57332-thumb.jpg",
+      "caption": "© 19 July 2024, Aaron Nuffer.",
+      "credit": "19 July 2024 | Aaron Nuffer"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57333-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57333.jpg",
+      "caption": "© 19 July 2024, Aaron Nuffer.",
+      "subject": "gallery",
+      "credit": "19 July 2024 | Aaron Nuffer"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57334-thumb.jpg",
+      "type": "photograph",
+      "credit": "19 July 2024 | Aaron Nuffer",
+      "caption": "© 19 July 2024, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57334.jpg"
+    },
+    {
+      "caption": "© 19 July 2024, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57335-thumb.jpg",
+      "type": "photograph",
+      "credit": "19 July 2024 | Aaron Nuffer",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57335.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57336-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 19 July 2024, Aaron Nuffer.",
+      "credit": "19 July 2024 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57336.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57337-thumb.jpg",
+      "subject": "gallery",
+      "credit": "19 July 2024 | Aaron Nuffer",
+      "caption": "© 19 July 2024, Aaron Nuffer.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57337.jpg"
+    },
+    {
+      "caption": "© 19 July 2024, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57338-thumb.jpg",
+      "credit": "19 July 2024 | Aaron Nuffer",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57338.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57339-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57339.jpg",
+      "subject": "gallery",
+      "caption": "© 19 July 2024, Aaron Nuffer.",
+      "type": "photograph",
+      "credit": "19 July 2024 | Aaron Nuffer"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57340.jpg",
+      "caption": "© 19 July 2024, Aaron Nuffer.",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57340-thumb.jpg",
+      "credit": "19 July 2024 | Aaron Nuffer"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57341-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57341.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 19 July 2024, Aaron Nuffer.",
+      "credit": "19 July 2024 | Aaron Nuffer"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57342.jpg",
+      "credit": "19 July 2024 | Aaron Nuffer",
+      "caption": "© 19 July 2024, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57342-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57343.jpg",
+      "credit": "19 July 2024 | Aaron Nuffer",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57343-thumb.jpg",
+      "caption": "© 19 July 2024, Aaron Nuffer."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-35998.jpg",
+      "credit": "21 April 2023 | MGRauckis",
+      "caption": "© 21 April 2023, MGRauckis. Northwest entry plaza",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-35998-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 21 April 2023, MGRauckis. Southwest entry plaza",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-35999.jpg",
+      "credit": "21 April 2023 | MGRauckis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-35999-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 21 April 2023, MGRauckis. Entry lockset detail",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36001.jpg",
+      "credit": "21 April 2023 | MGRauckis",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36001-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "credit": "21 April 2023 | MGRauckis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36002-thumb.jpg",
+      "caption": "© 21 April 2023, MGRauckis. Decorative entry molding detail; the pattern is repeated around the baptistry and celestial room windows",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36002.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36003-thumb.jpg",
+      "credit": "21 April 2023 | MGRauckis",
+      "caption": "© 21 April 2023, MGRauckis. Beautiful marble columns of the southwest gate",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36003.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36004-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36004.jpg",
+      "caption": "© 21 April 2023, MGRauckis. Fresh flowers decorate the photograph nook on the baptistry side of the temple",
+      "subject": "gallery",
+      "credit": "21 April 2023 | MGRauckis"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36005.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36005-thumb.jpg",
+      "caption": "© 21 April 2023, MGRauckis. Baptistry window decorative molding; the pattern is repeated around the entry and celestial room windows",
+      "credit": "21 April 2023 | MGRauckis",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 21 April 2023, MGRauckis. Looking west from the seating area on the baptistry side of the temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36006-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36006.jpg",
+      "credit": "21 April 2023 | MGRauckis",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36009.jpg",
+      "credit": "21 April 2023 | MGRauckis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36009-thumb.jpg",
+      "caption": "© 21 April 2023, MGRauckis. Southeast marble gate columns, looking north along the east face"
+    },
+    {
+      "credit": "21 April 2023 | MGRauckis",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36011.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36011-thumb.jpg",
+      "caption": "© 21 April 2023, MGRauckis. East seating and photograph area"
+    },
+    {
+      "caption": "© 21 April 2023, MGRauckis. Northeast gardens, leading to the plaza on the celestial room side of the temple",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36012.jpg",
+      "credit": "21 April 2023 | MGRauckis",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36012-thumb.jpg"
+    },
+    {
+      "caption": "© 21 April 2023, MGRauckis. Even the trees outside the fence are expertly trimmed and mulched",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36013-thumb.jpg",
+      "subject": "gallery",
+      "credit": "21 April 2023 | MGRauckis",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36013.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 21 April 2023, MGRauckis. Northeast plaza garden area",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36014.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36014-thumb.jpg",
+      "credit": "21 April 2023 | MGRauckis"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36017-thumb.jpg",
+      "credit": "21 April 2023 | MGRauckis",
+      "caption": "© 21 April 2023, MGRauckis. Circular planter in front of the celestial room windows",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36017.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 21 April 2023, MGRauckis. Celestial room window detail with decorative surrounds and smooth marble in between; the pattern is repeated around the entry and baptistry windows",
+      "credit": "21 April 2023 | MGRauckis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36026.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36026-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-8864.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-8864-thumb.jpg",
+      "credit": "10 March 2020 | Timothy Lofthouse",
+      "type": "photograph",
+      "caption": "© 10 March 2020, Timothy Lofthouse."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-47781.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-47781-thumb.jpg",
+      "type": "photograph",
+      "credit": "8 June 2019 | Melissa Moon",
+      "subject": "gallery",
+      "caption": "© 8 June 2019, Melissa Moon."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-47782.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-47782-thumb.jpg",
+      "caption": "© 8 June 2019, Melissa Moon.",
+      "subject": "gallery",
+      "credit": "8 June 2019 | Melissa Moon"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-47783-thumb.jpg",
+      "caption": "© 8 June 2019, Melissa Moon.",
+      "credit": "8 June 2019 | Melissa Moon",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-47783.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-47784-thumb.jpg",
+      "credit": "8 June 2019 | Melissa Moon",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-47784.jpg",
+      "type": "photograph",
+      "caption": "© 8 June 2019, Melissa Moon."
+    },
+    {
+      "type": "photograph",
+      "credit": "2019 | Michael Provard",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-5826.jpg",
+      "caption": "© 2019, Michael Provard.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-5826-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-5827-thumb.jpg",
+      "credit": "2019 | Michael Provard",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-5827.jpg",
+      "caption": "© 2019, Michael Provard."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-5828.jpg",
+      "credit": "2019 | Michael Provard",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-5828-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 2019, Michael Provard."
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-8733.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-8733-thumb.jpg",
+      "caption": "© 17 October 2017, Tracy Crump.",
+      "subject": "gallery",
+      "credit": "17 October 2017 | Tracy Crump"
+    },
+    {
+      "credit": "17 October 2017 | Tracy Crump",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-8734.jpg",
+      "caption": "© 17 October 2017, Tracy Crump.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-8734-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-8735.jpg",
+      "credit": "17 October 2017 | Tracy Crump",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-8735-thumb.jpg",
+      "caption": "© 17 October 2017, Tracy Crump."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-8736-thumb.jpg",
+      "subject": "gallery",
+      "credit": "17 October 2017 | Tracy Crump",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-8736.jpg",
+      "caption": "© 17 October 2017, Tracy Crump."
+    },
+    {
+      "type": "photograph",
+      "caption": "© 11 November 2015, Aaron Nuffer.",
+      "credit": "11 November 2015 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-8708.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-8708-thumb.jpg"
+    },
+    {
+      "caption": "© 11 November 2015, Aaron Nuffer.",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-8709-thumb.jpg",
+      "credit": "11 November 2015 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-8709.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "11 November 2015 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-8710.jpg",
+      "caption": "© 11 November 2015, Aaron Nuffer.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-8710-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-8711.jpg",
+      "credit": "11 November 2015 | Aaron Nuffer",
+      "caption": "© 11 November 2015, Aaron Nuffer.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-8711-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 11 November 2015, Aaron Nuffer.",
+      "credit": "11 November 2015 | Aaron Nuffer",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-8712-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-8712.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-37520.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-37520-thumb.jpg",
+      "credit": "4 June 2023 | Intellectual Reserve, Inc.",
+      "caption": "4 June 2023 Courtesy of Intellectual Reserve, Inc. Rededication day",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-37521.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-37521-thumb.jpg",
+      "caption": "4 June 2023 Courtesy of Intellectual Reserve, Inc. Rededication day",
+      "credit": "4 June 2023 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-37522.jpg",
+      "credit": "4 June 2023 | Intellectual Reserve, Inc.",
+      "caption": "4 June 2023 Courtesy of Intellectual Reserve, Inc. Rededication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-37522-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-37523.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-37523-thumb.jpg",
+      "credit": "4 June 2023 | Intellectual Reserve, Inc.",
+      "caption": "4 June 2023 Courtesy of Intellectual Reserve, Inc. Rededication day",
+      "type": "photograph"
+    },
+    {
+      "caption": "4 June 2023 Courtesy of Intellectual Reserve, Inc. Rededication day",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-37524-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-37524.jpg",
+      "credit": "4 June 2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-37525-thumb.jpg",
+      "caption": "4 June 2023 Courtesy of Intellectual Reserve, Inc. Rededication day",
+      "subject": "construction",
+      "credit": "4 June 2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-37525.jpg"
+    },
+    {
+      "caption": "4 June 2023 Courtesy of Intellectual Reserve, Inc. Rededication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-37526-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-37526.jpg",
+      "credit": "4 June 2023 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "credit": "4 June 2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-37527.jpg",
+      "caption": "4 June 2023 Courtesy of Intellectual Reserve, Inc. Rededication day",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-37527-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-37528-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "4 June 2023 Courtesy of Intellectual Reserve, Inc. Rededication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-37528.jpg",
+      "credit": "4 June 2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-37529-thumb.jpg",
+      "credit": "4 June 2023 | Intellectual Reserve, Inc.",
+      "caption": "4 June 2023 Courtesy of Intellectual Reserve, Inc. Rededication day",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-37529.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "2 May 2023 Courtesy of Julian Halliday",
+      "type": "photograph",
+      "credit": "2 May 2023 | Julian Halliday",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36325.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36325-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-35995.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-35995-thumb.jpg",
+      "credit": "21 April 2023 | MGRauckis",
+      "caption": "21 April 2023 Courtesy of MGRauckis Meetinghouse entrance canopy where open house tours begin",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-35996-thumb.jpg",
+      "subject": "construction",
+      "caption": "21 April 2023 Courtesy of MGRauckis Canopies leading from the meetinghouse to the temple entrance",
+      "credit": "21 April 2023 | MGRauckis",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-35996.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-35997.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-35997-thumb.jpg",
+      "caption": "21 April 2023 Courtesy of MGRauckis Moroni overlooks the open house canopies leading to the temple entrance",
+      "credit": "21 April 2023 | MGRauckis",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36000-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36000.jpg",
+      "caption": "21 April 2023 Courtesy of MGRauckis Inscription stone visible behind the canopy roof",
+      "subject": "construction",
+      "credit": "21 April 2023 | MGRauckis",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36007.jpg",
+      "caption": "21 April 2023 Courtesy of MGRauckis Street view of the temple with the monument sign and open house canopies",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36007-thumb.jpg",
+      "subject": "construction",
+      "credit": "21 April 2023 | MGRauckis"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36008.jpg",
+      "subject": "construction",
+      "caption": "21 April 2023 Courtesy of MGRauckis Colorful planting area around the monument sign",
+      "credit": "21 April 2023 | MGRauckis",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36008-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36010-thumb.jpg",
+      "caption": "21 April 2023 Courtesy of MGRauckis Emergency exit door; the paint perfectly matches the marble cladding",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36010.jpg",
+      "credit": "21 April 2023 | MGRauckis",
+      "subject": "construction"
+    },
+    {
+      "credit": "21 April 2023 | MGRauckis",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36022-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36022.jpg",
+      "caption": "21 April 2023 Courtesy of MGRauckis Northwest plaza area, looking toward the canopies and the meetinghouse"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "21 April 2023 | MGRauckis",
+      "caption": "21 April 2023 Courtesy of MGRauckis West face of temple, looking south from the plaza under the celestial room windows",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36028-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36028.jpg"
+    },
+    {
+      "credit": "21 April 2023 | MGRauckis",
+      "subject": "construction",
+      "caption": "21 April 2023 Courtesy of MGRauckis The absolutely beautiful temple is ready to accept guests",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36029-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-36029.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-35231-thumb.jpg",
+      "subject": "construction",
+      "caption": "31 March 2023 Courtesy of Latter-day Saints in Central Ohio Facebook page",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-35231.jpg",
+      "credit": "31 March 2023 | Latter-day Saints in Central Ohio Facebook page"
+    },
+    {
+      "type": "photograph",
+      "credit": "31 March 2023 | Latter-day Saints in Central Ohio Facebook page",
+      "caption": "31 March 2023 Courtesy of Latter-day Saints in Central Ohio Facebook page",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-35232-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-35232.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "31 March 2023 | Latter-day Saints in Central Ohio Facebook page",
+      "caption": "31 March 2023 Courtesy of Latter-day Saints in Central Ohio Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-35233-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-35233.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-35234-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-35234.jpg",
+      "caption": "31 March 2023 Courtesy of Latter-day Saints in Central Ohio Facebook page",
+      "credit": "31 March 2023 | Latter-day Saints in Central Ohio Facebook page",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "22 January 2023 | Friends of Columbus Ohio Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-33938-thumb.jpg",
+      "caption": "22 January 2023 Courtesy of Friends of Columbus Ohio Stake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-33938.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "caption": "10 January 2023 Courtesy of MGRauckis Detail of west-facing window group including stained-glass trio, gold-tone flower medallions, and decorative stonework above with beautiful moldings",
+      "credit": "10 January 2023 | MGRauckis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-33213-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-33213.jpg"
+    },
+    {
+      "credit": "2023-01-10 | MGRauckis",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "2023-01-10 Courtesy of MGRauckis Despite frequent freezing temperatures, the grass around the southeast catch basin drain is slowly growing",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-33214.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-33214-thumb.jpg"
+    },
+    {
+      "caption": "26 November 2022 Courtesy of MGRauckis Wide view of the temple showing the storage/utility building and recently paved parking lot",
+      "credit": "26 November 2022 | MGRauckis",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-32346.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-32346-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "26 November 2022 Courtesy of MGRauckis A gleaming Moroni with his distinctive scroll as seen from the northwest corner",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-32347-thumb.jpg",
+      "subject": "construction",
+      "credit": "26 November 2022 | MGRauckis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-32347.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "26 November 2022 | MGRauckis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-32348.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-32348-thumb.jpg",
+      "caption": "26 November 2022 Courtesy of MGRauckis A decorative pilaster at the southeast corner casts a shadow, revealing several levels of coping; the pilaster on the right is functional, hiding pipes that drain the roof to a brass downspout"
+    },
+    {
+      "caption": "26 November 2022 Courtesy of MGRauckis The grass planted around the southeast retention drain is forming a good base to re-seed in the spring",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-32349.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-32349-thumb.jpg",
+      "subject": "construction",
+      "credit": "26 November 2022 | MGRauckis"
+    },
+    {
+      "credit": "9 November 2022 | MGRauckis",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-31924-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-31924.jpg",
+      "type": "photograph",
+      "caption": "9 November 2022 Courtesy of MGRauckis West entry area and south lawn at dusk; exterior lighting is on; backlighting for the spire windows is on"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-31925-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-31925.jpg",
+      "type": "photograph",
+      "caption": "9 November 2022 Courtesy of MGRauckis Spire viewed from the southwest at dusk; stained-glass windows are backlit",
+      "credit": "9 November 2022 | MGRauckis"
+    },
+    {
+      "credit": "9 November 2022 | MGRauckis",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-31926-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-31926.jpg",
+      "caption": "9 November 2022 Courtesy of MGRauckis Plaza northwest of entry at dusk with fall/winter plantings"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-31927.jpg",
+      "type": "photograph",
+      "caption": "9 November 2022 Courtesy of MGRauckis Well-lit monument sign, baptistry area, and spire with backlit windows at dusk",
+      "subject": "construction",
+      "credit": "9 November 2022 | MGRauckis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-31927-thumb.jpg"
+    },
+    {
+      "credit": "9 November 2022 | MGRauckis",
+      "caption": "9 November 2022 Courtesy of MGRauckis West face looking south toward the entry after dark",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-31928.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-31928-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "9 November 2022 | MGRauckis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-31929.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "9 November 2022 Courtesy of MGRauckis West face entry and south lawn after dark",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-31929-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-32037-thumb.jpg",
+      "type": "photograph",
+      "caption": "6 November 2022 Courtesy of Latter-day Saints in Central Ohio",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-32037.jpg",
+      "credit": "6 November 2022 | Latter-day Saints in Central Ohio",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "6 November 2022 | Latter-day Saints in Central Ohio",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-32038.jpg",
+      "caption": "6 November 2022 Courtesy of Latter-day Saints in Central Ohio",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-32038-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-32039-thumb.jpg",
+      "type": "photograph",
+      "credit": "6 November 2022 | Latter-day Saints in Central Ohio",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-32039.jpg",
+      "caption": "6 November 2022 Courtesy of Latter-day Saints in Central Ohio",
+      "subject": "construction"
+    },
+    {
+      "credit": "27 October 2022 | MGRauckis",
+      "type": "photograph",
+      "caption": "27 October 2022 Courtesy of MGRauckis Southwest view (similar to official rendering)",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-31597.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-31597-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "27 October 2022 | MGRauckis",
+      "caption": "27 October 2022 Courtesy of MGRauckis Southwest entry plaza with recent colorful fall/winter plants",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-31598.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-31598-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "caption": "27 October 2022 Courtesy of MGRauckis Recent colorful fall/winter plants around the monument sign at the baptistry (south) end of the temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-31599-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-31599.jpg",
+      "type": "photograph",
+      "credit": "27 October 2022 | MGRauckis"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-31600-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "27 October 2022 | MGRauckis",
+      "caption": "27 October 2022 Courtesy of MGRauckis Seed and straw are filling in around the southeast catch basin",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-31600.jpg"
+    },
+    {
+      "caption": "23 October 2022 Courtesy of Latter-day Saints in Central Ohio",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-32040.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-32040-thumb.jpg",
+      "credit": "23 October 2022 | Latter-day Saints in Central Ohio"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-31214.jpg",
+      "type": "photograph",
+      "credit": "12 October 2022 | MGRauckis",
+      "caption": "12 October 2022 Courtesy of MGRauckis Fall colors bookend the temple; most of the summer plantings have been removed",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-31214-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-31210-thumb.jpg",
+      "caption": "5 October 2022 Courtesy of MGRauckis Address number posted",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-31210.jpg",
+      "subject": "construction",
+      "credit": "5 October 2022 | MGRauckis"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-31212-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-31212.jpg",
+      "caption": "5 October 2022 Courtesy of MGRauckis The southeast catch basin is in place; the surrounding ground is graded and covered with grass seed and straw",
+      "credit": "5 October 2022 | MGRauckis"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-31213-thumb.jpg",
+      "credit": "2022-10-05 | MGRauckis",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "2022-10-05 Courtesy of MGRauckis East seating/wedding photography area; fall-colored leaves are reflected in the windows",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-31213.jpg"
+    },
+    {
+      "caption": "4 October 2022 Courtesy of MGRauckis The front entry gates are locked, but most of the area outside the fence is open; seating has been added near the fence columns",
+      "credit": "4 October 2022 | MGRauckis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30953.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30953-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "4 October 2022 Courtesy of MGRauckis Southwest corner landscaping is complete; sod has been added along the street side of the south walkway outside of the fence",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30954-thumb.jpg",
+      "credit": "4 October 2022 | MGRauckis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30954.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "22 September 2022 | MGRauckis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30630-thumb.jpg",
+      "type": "photograph",
+      "caption": "22 September 2022 Courtesy of MGRauckis Resurfacing the drive between the temple and the adjoining chapel (looking south)",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30630.jpg"
+    },
+    {
+      "credit": "22 September 2022 | MGRauckis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30631.jpg",
+      "type": "photograph",
+      "caption": "22 September 2022 Courtesy of MGRauckis Temple entry with completed inscription stone; sconces have been installed on ether side of the entrance doors",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30631-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30632-thumb.jpg",
+      "credit": "22 September 2022 | MGRauckis",
+      "caption": "22 September 2022 Courtesy of MGRauckis Completed monument sign in front of baptistry windows",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30632.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30633.jpg",
+      "type": "photograph",
+      "caption": "22 September 2022 Courtesy of MGRauckis North plaza (looking west)",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30633-thumb.jpg",
+      "subject": "construction",
+      "credit": "22 September 2022 | MGRauckis"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30634.jpg",
+      "type": "photograph",
+      "caption": "22 September 2022 Courtesy of MGRauckis North plaza with Celestial Room windows",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30634-thumb.jpg",
+      "subject": "construction",
+      "credit": "22 September 2022 | MGRauckis"
+    },
+    {
+      "subject": "construction",
+      "caption": "22 September 2022 Courtesy of MGRauckis North plaza (looking east)",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30635.jpg",
+      "credit": "22 September 2022 | MGRauckis",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30635-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30355.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30355-thumb.jpg",
+      "caption": "15 September 2022 Courtesy of MGRauckis Four decorative security bollards have been placed at the entrance; the construction fence is being removed, starting at the north and moving counterclockwise",
+      "credit": "15 September 2022 | MGRauckis"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30356.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30356-thumb.jpg",
+      "caption": "15 September 2022 Courtesy of MGRauckis The driveway apron off Gateway Boulevard has cured; sod is being laid southwest of the entry and outside of the perimeter fence; the entire south construction fence has been removed with only short lengths of yellow safety tape in place",
+      "credit": "15 September 2022 | MGRauckis",
+      "type": "photograph"
+    },
+    {
+      "caption": "15 September 2022 Courtesy of MGRauckis Lettering the monument sign",
+      "credit": "15 September 2022 | MGRauckis",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30357.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30357-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "15 September 2022 Courtesy of MGRauckis Cornerstone is in place and grouted; it reads \"Erected 1999 – Rededicated 2023\"",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30358.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30358-thumb.jpg",
+      "subject": "construction",
+      "credit": "15 September 2022 | MGRauckis"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30359-thumb.jpg",
+      "caption": "15 September 2022 Courtesy of MGRauckis Traditional east-facing gate is in place, despite there being no walkway",
+      "credit": "15 September 2022 | MGRauckis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30359.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30197.jpg",
+      "caption": "6 September 2022 Courtesy of MGRauckis West fence is complete with an arched gate in front of the entry",
+      "type": "photograph",
+      "credit": "6 September 2022 | MGRauckis",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30197-thumb.jpg"
+    },
+    {
+      "caption": "6 September 2022 Courtesy of MGRauckis The driveway apron off Gateway Boulevard has been demolished; a blue chemical has been sprayed to aid in curing the concrete where the south and west walkways connect",
+      "type": "photograph",
+      "credit": "6 September 2022 | MGRauckis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30198.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30198-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30199.jpg",
+      "subject": "construction",
+      "credit": "6 September 2022 | MGRauckis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30199-thumb.jpg",
+      "caption": "6 September 2022 Courtesy of MGRauckis Setting forms to connect the east and south walkways",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30023.jpg",
+      "caption": "31 August 2022 Courtesy of MGRauckis Fence columns at the northwest corner have been clad and capped; the area outside the Celestial Room continues to be heavily planted",
+      "credit": "31 August 2022 | MGRauckis",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30023-thumb.jpg"
+    },
+    {
+      "caption": "31 August 2022 Courtesy of MGRauckis Entry fence columns have been clad and capped; walkway lighting fixtures visible",
+      "type": "photograph",
+      "credit": "31 August 2022 | MGRauckis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30024.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30024-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30025.jpg",
+      "subject": "construction",
+      "credit": "31 August 2022 | MGRauckis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30025-thumb.jpg",
+      "type": "photograph",
+      "caption": "31 August 2022 Courtesy of MGRauckis New curbing (left of the car) and sidewalk along the west face of the temple is complete"
+    },
+    {
+      "caption": "31 August 2022 Courtesy of MGRauckis Light testing as seen through the southwest gate; red diamonds mark floodlights aimed at the entry",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30026-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30026.jpg",
+      "credit": "31 August 2022 | MGRauckis",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30027-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "31 August 2022 Courtesy of MGRauckis Light testing along the east sidewalk",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30027.jpg",
+      "credit": "31 August 2022 | MGRauckis"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30028.jpg",
+      "caption": "31 August 2022 Courtesy of MGRauckis Floodlight testing at the southeast corner; red diamond marks a set of three lights with another set further north, obscured slightly by the fencing",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30028-thumb.jpg",
+      "credit": "31 August 2022 | MGRauckis",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "30 August 2022 | Jennifer Wilson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30071.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-30071-thumb.jpg",
+      "caption": "30 August 2022 Courtesy of Jennifer Wilson",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "17 August 2022 | MGRauckis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-29639-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-29639.jpg",
+      "caption": "17 August 2022 Courtesy of MGRauckis Landscape progress in the north plaza area, outside of the Celestial Room, includes forms for new walkways and planters"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-29640.jpg",
+      "caption": "17 August 2022 Courtesy of MGRauckis Northwest entry planters are almost completely capped with granite blocks",
+      "type": "photograph",
+      "credit": "17 August 2022 | MGRauckis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-29640-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "17 August 2022 Courtesy of MGRauckis The southwest area inside the fence has been fine graded and leveled; work on new curbing and roadway is proceeding quickly",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-29641.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-29641-thumb.jpg",
+      "credit": "17 August 2022 | MGRauckis"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-29642.jpg",
+      "credit": "17 August 2022 | MGRauckis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-29642-thumb.jpg",
+      "caption": "17 August 2022 Courtesy of MGRauckis Storm clouds passing to the north could not diminish Moroni's gleam; a security camera has been mounted to the southwest lamp post",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "caption": "14 August 2022 Courtesy of MGRauckis Master stone workers fit granite capstones to the planter just north of the entry; sprinkler heads are visible on either side of the walkway",
+      "credit": "14 August 2022 | MGRauckis",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-29492-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-29492.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-29491-thumb.jpg",
+      "credit": "13 August 2022 | MGRauckis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-29491.jpg",
+      "caption": "13 August 2022 Courtesy of MGRauckis A circular planter sits at the center of a curved plaza below the Celestial Room windows"
+    },
+    {
+      "type": "photograph",
+      "credit": "13 August 2022 | MGRauckis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-29493-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-29493.jpg",
+      "subject": "construction",
+      "caption": "13 August 2022 Courtesy of MGRauckis South side plantings; yellow and orange flags mark underground irrigation lines"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/columbus-ohio-temple/columbus-ohio-temple-57341-main.jpg",
+      "caption": null,
+      "credit": "© Aaron Nuffer. All rights reserved.",
+      "subject": "unofficial",
+      "thumb": null,
+      "type": "photograph"
+    },
+    {
+      "youtubeID": "HHUf-gKCRMI",
+      "type": "video",
+      "subject": "3d model",
+      "caption": "3D Model created by Brian Olson"
+    },
+    {
+      "type": "video",
+      "caption": "Virtual Tour created by The Church of Jesus Christ of Latter-day Saints",
+      "subject": "virtual tour",
+      "youtubeID": "ID5h-4H1XAo"
+    }
+  ]
+}

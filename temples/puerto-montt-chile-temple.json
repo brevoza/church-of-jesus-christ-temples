@@ -1,0 +1,65 @@
+{
+  "id": "puerto-montt-chile-temple",
+  "name": "Puerto Montt Chile Temple",
+  "description": "The Puerto Montt Chile Temple is in the planning phase, with no groundbreaking date or official site location announced. President Russell M. Nelson revealed plans for the temple during the 194th Semiannual General Conference on October 6, 2024. This temple will be the sixth in Chile, where over 600,000 Latter-day Saints are part of more than 570 congregations. The first temple in Spanish-speaking South America was dedicated in Santiago in 1983. Other temples in Chile include the Antofagasta Chile Temple, Concepción Chile Temple, Santiago West Chile Temple, and Viña del Mar Chile Temple.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:28.357307Z",
+  "__createTime": "2025-10-17T01:24:28.357307Z",
+  "location": {
+    "postalCode": null,
+    "address": null,
+    "country": "Chile",
+    "state": null,
+    "longitude": null,
+    "phone": null,
+    "officialLocation": "Chile",
+    "latitude": null,
+    "city": "Puerto Montt"
+  },
+  "links": {
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/puerto-montt-chile-temple?lang=eng",
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/puerto-montt-chile-temple/"
+  },
+  "services": {
+    "arrivalCenter": false,
+    "cafeteria": false,
+    "templeHousing": false,
+    "templeClothing": false,
+    "distributionCenter": false
+  },
+  "closures": {},
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "October 6, 2024"
+    }
+  ],
+  "dedicatoryPrayer": {},
+  "more": {
+    "flag": "🇨🇱",
+    "nativeName": "Templo de Puerto Montt (Spanish)",
+    "FHECode": "PMONT"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/puerto-montt-chile-temple/puerto-montt-chile-temple-53831.jpg",
+      "subject": "cover",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/puerto-montt-chile-temple/puerto-montt-chile-temple-53831.jpg",
+      "caption": "Puerto Montt Chile Temple",
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "type": "photograph",
+      "credit": "11 February 2024 | Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/puerto-montt-chile-temple/puerto-montt-chile-temple-53831-thumb.jpg",
+      "caption": "11 February 2024 Courtesy of Google",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/puerto-montt-chile-temple/puerto-montt-chile-temple-53831.jpg"
+    }
+  ]
+}

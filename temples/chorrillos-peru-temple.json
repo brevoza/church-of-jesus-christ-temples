@@ -1,0 +1,65 @@
+{
+  "id": "chorrillos-peru-temple",
+  "name": "Chorrillos Peru Temple",
+  "description": "The Chorrillos Peru Temple is in the planning phase, with no groundbreaking date or official site location announced. President Russell M. Nelson revealed plans for the temple during the 195th Annual General Conference on April 6, 2025. This temple will be the tenth dedicated to the Lord in Peru. Chorrillos, situated along the Pacific Ocean, is known for its popular beaches. In Peru, there are nearly 650,000 Latter-day Saints organized into about 800 congregations.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:06.294234Z",
+  "__createTime": "2025-10-17T01:24:06.294234Z",
+  "location": {
+    "officialLocation": "Peru",
+    "city": "Chorrillos",
+    "postalCode": null,
+    "longitude": null,
+    "address": null,
+    "phone": null,
+    "state": null,
+    "latitude": null,
+    "country": "Peru"
+  },
+  "more": {
+    "flag": "🇵🇪",
+    "FHECode": "CHORR",
+    "nativeName": "Templo de Chorrillos (Spanish)"
+  },
+  "services": {
+    "distributionCenter": false,
+    "templeHousing": false,
+    "cafeteria": false,
+    "arrivalCenter": false,
+    "templeClothing": false
+  },
+  "dedicatoryPrayer": {},
+  "closures": {},
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/chorrillos-peru-temple?lang=eng",
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/chorrillos-peru-temple/",
+    "dedicatoryPrayer": null
+  },
+  "timeline": [
+    {
+      "date": "April 6, 2025",
+      "milestone": "Announced"
+    }
+  ],
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/chorrillos-peru-temple/chorrillos-peru-temple-59001.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/chorrillos-peru-temple/chorrillos-peru-temple-59001.jpg",
+      "type": "photograph",
+      "caption": "Chorrillos Peru Temple",
+      "subject": "cover"
+    },
+    {
+      "caption": "16 February 2024 Courtesy of Google",
+      "credit": "16 February 2024 | Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/chorrillos-peru-temple/chorrillos-peru-temple-59001-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/chorrillos-peru-temple/chorrillos-peru-temple-59001.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    }
+  ]
+}

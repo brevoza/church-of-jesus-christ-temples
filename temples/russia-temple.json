@@ -1,0 +1,57 @@
+{
+  "id": "russia-temple",
+  "name": "Russia Temple",
+  "description": "The Russia Temple is currently in the planning phase, with no date set for groundbreaking. Renderings and site plans have not been made public, and the specific city for the temple's location has not been disclosed. There are three cities in Russia with organized stakes: Moscow, Saint Petersburg, and Saratov. President Russell M. Nelson announced the establishment of Russia's first temple during the 188th Annual General Conference, but did not specify a city. The Russia Temple will be the first temple in Russia and the fifteenth in Europe.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:30.552650Z",
+  "__createTime": "2025-10-17T01:24:30.552650Z",
+  "location": {
+    "city": null,
+    "phone": null,
+    "state": null,
+    "officialLocation": "Russia",
+    "postalCode": null,
+    "longitude": null,
+    "address": null,
+    "country": "Russia",
+    "latitude": null
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/russia-temple?lang=eng",
+    "appointment": null,
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/russia-temple/"
+  },
+  "services": {
+    "cafeteria": false,
+    "distributionCenter": false,
+    "templeClothing": false,
+    "templeHousing": false,
+    "arrivalCenter": false
+  },
+  "timeline": [
+    {
+      "date": "April 1, 2018",
+      "milestone": "Announced"
+    }
+  ],
+  "closures": {},
+  "more": {
+    "FHECode": "RUSSI",
+    "nativeName": "Храм России (Russian)",
+    "flag": null
+  },
+  "dedicatoryPrayer": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "type": "photograph",
+      "credit": "2018 | Google",
+      "subject": "construction",
+      "caption": "2018 Courtesy of Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/russia-temple/russia-temple-78-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/russia-temple/russia-temple-78.jpg"
+    }
+  ]
+}

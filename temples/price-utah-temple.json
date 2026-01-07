@@ -1,0 +1,105 @@
+{
+  "id": "price-utah-temple",
+  "name": "Price Utah Temple",
+  "description": "The Price Utah Temple is in the planning phase, with no groundbreaking date or official site location announced yet. President Russell M. Nelson revealed the intention to build the temple during the 194th Semiannual General Conference on October 6, 2024. This temple will be the first in Carbon County, situated in eastern Utah. It will be the 31st temple in Utah, which has nearly 2.2 million Latter-day Saints, making up about two-thirds of the state's population.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:27.764293Z",
+  "__createTime": "2025-10-17T01:24:27.764293Z",
+  "location": {
+    "phone": null,
+    "latitude": null,
+    "address": null,
+    "longitude": null,
+    "city": "Price",
+    "state": "Utah",
+    "country": "United States",
+    "officialLocation": "Utah, United States",
+    "postalCode": null
+  },
+  "dedicatoryPrayer": {},
+  "timeline": [
+    {
+      "date": "October 6, 2024",
+      "milestone": "Announced"
+    }
+  ],
+  "links": {
+    "appointment": null,
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/price-utah-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/price-utah-temple?lang=eng"
+  },
+  "more": {
+    "FHECode": "PRICE",
+    "flag": "🇺🇸",
+    "nativeName": "Price Utah Temple (English)"
+  },
+  "services": {
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "distributionCenter": false,
+    "cafeteria": false,
+    "templeClothing": false
+  },
+  "closures": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/price-utah-temple/price-utah-temple-63512.jpg",
+      "credit": "churchofjesuschrist.org",
+      "caption": "Price Utah Temple",
+      "subject": "cover",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/price-utah-temple/price-utah-temple-63512.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "24 July 2025 Courtesy of Brayden Barney View of Price Valley from atop a butte in the city",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/price-utah-temple/price-utah-temple-63512.jpg",
+      "credit": "24 July 2025 | Brayden Barney",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/price-utah-temple/price-utah-temple-63512-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "24 July 2025 | Brayden Barney",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/price-utah-temple/price-utah-temple-63513.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/price-utah-temple/price-utah-temple-63513-thumb.jpg",
+      "caption": "24 July 2025 Courtesy of Brayden Barney View of Price Valley from atop a butte in the city"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/price-utah-temple/price-utah-temple-63514-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/price-utah-temple/price-utah-temple-63514.jpg",
+      "credit": "24 July 2025 | Brayden Barney",
+      "caption": "24 July 2025 Courtesy of Brayden Barney View of Price Valley from atop a butte in the city"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/price-utah-temple/price-utah-temple-63515.jpg",
+      "credit": "24 July 2025 | Brayden Barney",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/price-utah-temple/price-utah-temple-63515-thumb.jpg",
+      "subject": "construction",
+      "caption": "24 July 2025 Courtesy of Brayden Barney View of Price Valley from atop a butte in the city"
+    },
+    {
+      "caption": "October 2024 Courtesy of Google Scenic view of the Price River Valley",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/price-utah-temple/price-utah-temple-63298-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "October 2024 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/price-utah-temple/price-utah-temple-63298.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/price-utah-temple/price-utah-temple-53843-thumb.jpg",
+      "caption": "8 May 2023 Courtesy of Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/price-utah-temple/price-utah-temple-53843.jpg",
+      "subject": "construction",
+      "credit": "8 May 2023 | Google"
+    }
+  ]
+}

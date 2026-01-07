@@ -1,0 +1,1379 @@
+{
+  "id": "pittsburgh-pennsylvania-temple",
+  "name": "Pittsburgh Pennsylvania Temple",
+  "description": "The Pittsburgh Pennsylvania Temple is situated in Cranberry Township, north of Pittsburgh, adjacent to the Pittsburgh Pennsylvania North Stake center. A footbridge connects the temple grounds to the stake center, symbolizing Pittsburgh's identity as the \"City of Bridges.\" This temple, the second in Pennsylvania after the Philadelphia Pennsylvania Temple, was announced by President Russell M. Nelson on April 5, 2020. It serves members from Western Pennsylvania, Northeast Ohio, and Northern West Virginia, who previously traveled to the Columbus Ohio Temple and Washington D.C. Temple for worship. The temple features a single-story design of approximately 32,000 square feet, with a center spire and distinctive gold accents, and was dedicated on September 15, 2024, by Elder Dieter F. Uchtdorf.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:26.527770Z",
+  "__createTime": "2025-10-17T01:24:26.527770Z",
+  "info": {
+    "height": "125 feet",
+    "numberDedicated": 196,
+    "site": "5.8 acres",
+    "totalfloorarea": "32,240 square feet",
+    "elevation": "1,076 feet",
+    "rooms": {
+      "baptistry": 1,
+      "instruction": 2,
+      "sealing": 2
+    }
+  },
+  "location": {
+    "city": "Cranberry Township",
+    "longitude": -80.140918,
+    "postalCode": "16066",
+    "phone": "(+1) 878-208-1325",
+    "state": "Pennsylvania",
+    "address": "2093 Powell Road",
+    "officialLocation": "Cranberry Township, Pennsylvania, United States",
+    "latitude": 40.69404827,
+    "country": "United States"
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Wednesday, November 26, 2025 - Thursday, November 27, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025 - Thursday, January 1, 2026"
+    ],
+    "2026": [
+      "Monday, March 2, 2026 - Monday, March 16, 2026",
+      "Saturday, April 4, 2026",
+      "Saturday, July 4, 2026",
+      "Monday, September 7, 2026 - Monday, September 21, 2026",
+      "Saturday, October 3, 2026",
+      "Wednesday, November 25, 2026 - Thursday, November 26, 2026",
+      "Thursday, December 24, 2026 - Friday, December 25, 2026"
+    ]
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 15 September 2024 by Dieter F. Uchtdorf",
+    "text": "O God, our Eternal Father, our humble hearts are filled with gratitude and love for Thee on this sacred and blessed day of dedicating the Pittsburgh Pennsylvania Temple of The Church of Jesus Christ of Latter-day Saints. We rejoice in this season of celebration, and our hearts are filled with praise to Thee.\nWe are grateful for Thy Beloved Son Jesus Christ and the restored gospel. We thank Thee for the Prophet Joseph Smith, through whom Thou hast revealed eternal gospel principles and practices, including the ordinances of Thy holy house. We thank Thee for our dear Prophet, President Russell M. Nelson, under whose direction and with the authority of the Melchizedek Priesthood we act today.\nWe acknowledge and give thanks to the generations of faithful Saints who have gone before in this sacred work and made this day possible. We are deeply grateful for their sacrifices, courage and faith. We are equally grateful for all who are building Thy work and kingdom today. We acknowledge and are grateful for the many not of our faith who have helped so kindly to make this joyful day possible. We invoke a blessing upon them and upon their families.\nWe ask Thee to touch the lives of the people who live within the reach of this holy edifice, that their hearts will be drawn unto Thee. Bless them with a desire to seek out the message of the restored gospel and Church of Jesus Christ.\nO God, Thou hast sent Thy prophet Elijah, to turn the hearts of the fathers to the children and the hearts of the children to their fathers. This sacred space opens the gates to eternity that these purposes may be fulfilled.\nWe ask Thee to strengthen families, individuals and especially our youth in their unique circumstances. Make them equal to the challenges of this generation. Bless them with courage, humility and charity. Bless them with the desire to make their homes and places of congregation havens of peace, spirituality, truth, love and unity.\nDearest Father, forgive us our many shortcomings. Strengthen our faith and fortify us against weakness. Give us power to resist the deceits of the adversary. May love for Thee and Thy Son grow in our hearts, and may it be expressed in our dedication to Thee, our love for one another and our striving to always keep Thy commandments.\nWe dedicate and consecrate this beautiful edifice unto Thee for Thy sacred purposes, as a house of holy ordinances where Thine eternal work may be carried forward.\nProtect this temple from any devastating influence, destruction or defacement.\nWilt Thou accept this holy house as the gift of our hearts and hands. May Thy Holy Spirit dwell here always and be felt by all who come within its portals. May a mantle of holiness come upon this sacred edifice. May it stand as a beacon of everlasting truth and light and as an invitation to come unto Thee.\nMay all who enter do so worthily. Bless them with the desire to be Thy covenant people and a willingness to give their Christlike service unto Thee and Thy children.\nBless the youth of Thy Church that they will receive an understanding that Jesus Christ is their strength. Bless them with courage, wisdom and a desire to follow Jesus Christ and come to Thy house often.\nWe pray for those who will administer and watch over Thy house and all who will serve here in any way. Bless them with joy in their hearts as they assist in Thy sacred work.\nWe thank Thee for faithful tithe payers whose offerings make Thy sacred work possible. Open the windows of heaven and shower blessings upon them.\nMay the people living in Thy vineyard feel Thy love and Thine encircling arms of mercy. Shield them, we pray, from selfishness and sin, and provide the power to rise above all that is below the dignity of Thy children.\nOur Father in Heaven, we love Thee and Thy Beloved Son. We thank Thee for His atoning sacrifice. How glorious and complete is Thy plan for the salvation and exaltation of Thy children.\nOur hearts are filled with love and gratitude as we now present this precious and sacred place unto Thee, in the name of our Redeemer, the Savior of the world, even Jesus Christ, amen."
+  },
+  "more": {
+    "nativeName": "Pittsburgh Pennsylvania Temple (English)",
+    "FHECode": "PITTS",
+    "flag": "🇺🇸"
+  },
+  "services": {
+    "visitorsCenter": false,
+    "arrivalCenter": false,
+    "templeClothing": false,
+    "templeHousing": false,
+    "distributionCenter": false
+  },
+  "timeline": [
+    {
+      "date": "April 5, 2020",
+      "milestone": "Announced"
+    },
+    {
+      "date": "August 21, 2021",
+      "milestone": "Groundbreaking",
+      "by": "Randall K. Bennett"
+    },
+    {
+      "by": "Dieter F. Uchtdorf",
+      "date": "September 15, 2024",
+      "milestone": "Dedicated"
+    },
+    {
+      "milestone": "Open House",
+      "date": "16–31 August 2024"
+    }
+  ],
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/pittsburgh-pennsylvania-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/pittsburgh-pennsylvania-temple?lang=eng",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4130713",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/pittsburgh-pennsylvania-temple/2024-09-15?lang=eng"
+  },
+  "presidents": [
+    {
+      "matron": "Elizabeth Louise Twigg Jindra",
+      "years": "2024–2024",
+      "president": "James Martin Jindra"
+    }
+  ],
+  "districts": [
+    {
+      "type": "stake",
+      "name": "Akron Ohio Stake"
+    },
+    {
+      "name": "Cleveland Ohio Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Hiram Ohio Stake"
+    },
+    {
+      "name": "Kirtland Ohio Stake",
+      "type": "stake"
+    }
+  ],
+  "media": [
+    {
+      "thumb": "https://www.churchofjesuschrist.org/imgs/3acad454f1e511ee8547eeeeac1e08ec1996e39a/full/800%2C/0/default",
+      "full": "https://www.churchofjesuschrist.org/imgs/3acad454f1e511ee8547eeeeac1e08ec1996e39a/full/1600%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "caption": "Pittsburgh Pennsylvania Temple",
+      "subject": "cover",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51395-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51395.jpg"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51396.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51396-thumb.jpg"
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51397-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51397.jpg",
+      "subject": "official"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51398.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51398-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51399.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51399-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc. Baptistry",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51400.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51400-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51401-thumb.jpg",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51401.jpg",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc. Baptismal Font Oxen"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51403-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Bride's Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51403.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51404-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Celestial Room",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51404.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51405.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51405-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc. Art Glass"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51406-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51406.jpg",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc. Chandelier",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51407.jpg",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc. Furniture Grouping",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51407-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51408.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51408-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Door Handles",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51409.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51409-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc. Celestial Room",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51410.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51410-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51411-thumb.jpg",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51411.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc. Instruction Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51412.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51412-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51413.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc. Foyer",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51413-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51414-thumb.jpg",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc. Sealing Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51414.jpg"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51415-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Altar Detail",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51415.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51416.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51416-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Waiting Area"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51433-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51433.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51434-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51434.jpg",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51435.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51435-thumb.jpg"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51436.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51436-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-47177-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-47177.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-16454-thumb.jpg",
+      "caption": "© 2021, Intellectual Reserve, Inc.",
+      "credit": "2021 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-16454.jpg",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-54829-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 2 October 2024, Richard Beck.",
+      "credit": "2 October 2024 | Richard Beck",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-54829.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-53458-thumb.jpg",
+      "caption": "© 26 September 2024, Wayne Madsen.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-53458.jpg",
+      "credit": "26 September 2024 | Wayne Madsen"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-53459-thumb.jpg",
+      "caption": "© 26 September 2024, Wayne Madsen.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-53459.jpg",
+      "credit": "26 September 2024 | Wayne Madsen"
+    },
+    {
+      "caption": "© 26 September 2024, Wayne Madsen.",
+      "credit": "26 September 2024 | Wayne Madsen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-53460-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-53460.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 26 September 2024, Wayne Madsen.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-53461.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-53461-thumb.jpg",
+      "credit": "26 September 2024 | Wayne Madsen",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 22 September 2024, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60426-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60426.jpg",
+      "subject": "gallery",
+      "credit": "22 September 2024 | Aaron Nuffer",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60427.jpg",
+      "credit": "22 September 2024 | Aaron Nuffer",
+      "subject": "gallery",
+      "caption": "© 22 September 2024, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60427-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60428-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60428.jpg",
+      "caption": "© 22 September 2024, Aaron Nuffer.",
+      "credit": "22 September 2024 | Aaron Nuffer",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60429-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60429.jpg",
+      "type": "photograph",
+      "caption": "© 22 September 2024, Aaron Nuffer.",
+      "credit": "22 September 2024 | Aaron Nuffer",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60430-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60430.jpg",
+      "subject": "gallery",
+      "caption": "© 22 September 2024, Aaron Nuffer.",
+      "credit": "22 September 2024 | Aaron Nuffer"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60431-thumb.jpg",
+      "type": "photograph",
+      "credit": "22 September 2024 | Aaron Nuffer",
+      "subject": "gallery",
+      "caption": "© 22 September 2024, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60431.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60432-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60432.jpg",
+      "caption": "© 22 September 2024, Aaron Nuffer.",
+      "type": "photograph",
+      "credit": "22 September 2024 | Aaron Nuffer"
+    },
+    {
+      "caption": "© 22 September 2024, Aaron Nuffer.",
+      "credit": "22 September 2024 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60433-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60433.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "credit": "22 September 2024 | Aaron Nuffer",
+      "caption": "© 22 September 2024, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60434.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60434-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "22 September 2024 | Aaron Nuffer",
+      "subject": "gallery",
+      "caption": "© 22 September 2024, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60435-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60435.jpg"
+    },
+    {
+      "caption": "© 22 September 2024, Aaron Nuffer.",
+      "credit": "22 September 2024 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60436-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60436.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60437-thumb.jpg",
+      "credit": "22 September 2024 | Aaron Nuffer",
+      "caption": "© 22 September 2024, Aaron Nuffer.",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60437.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "22 September 2024 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60438-thumb.jpg",
+      "caption": "© 22 September 2024, Aaron Nuffer.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60438.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "22 September 2024 | Aaron Nuffer",
+      "caption": "© 22 September 2024, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60439.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60439-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 22 September 2024, Aaron Nuffer.",
+      "credit": "22 September 2024 | Aaron Nuffer",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60440-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60440.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60441.jpg",
+      "type": "photograph",
+      "credit": "22 September 2024 | Aaron Nuffer",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60441-thumb.jpg",
+      "caption": "© 22 September 2024, Aaron Nuffer."
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60442.jpg",
+      "caption": "© 22 September 2024, Aaron Nuffer.",
+      "credit": "22 September 2024 | Aaron Nuffer",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60442-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60443.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60443-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 22 September 2024, Aaron Nuffer.",
+      "credit": "22 September 2024 | Aaron Nuffer"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60444-thumb.jpg",
+      "credit": "22 September 2024 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60444.jpg",
+      "caption": "© 22 September 2024, Aaron Nuffer.",
+      "subject": "gallery"
+    },
+    {
+      "credit": "22 September 2024 | Aaron Nuffer",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60445-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60445.jpg",
+      "caption": "© 22 September 2024, Aaron Nuffer."
+    },
+    {
+      "caption": "© 22 September 2024, Aaron Nuffer.",
+      "credit": "22 September 2024 | Aaron Nuffer",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60446-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60446.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "credit": "22 September 2024 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60447.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60447-thumb.jpg",
+      "caption": "© 22 September 2024, Aaron Nuffer.",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60448.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60448-thumb.jpg",
+      "type": "photograph",
+      "credit": "22 September 2024 | Aaron Nuffer",
+      "subject": "gallery",
+      "caption": "© 22 September 2024, Aaron Nuffer."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60449.jpg",
+      "credit": "22 September 2024 | Aaron Nuffer",
+      "subject": "gallery",
+      "caption": "© 22 September 2024, Aaron Nuffer.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60449-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "22 September 2024 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60450-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60450.jpg",
+      "caption": "© 22 September 2024, Aaron Nuffer."
+    },
+    {
+      "caption": "© 22 September 2024, Aaron Nuffer.",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60451-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60451.jpg",
+      "credit": "22 September 2024 | Aaron Nuffer"
+    },
+    {
+      "subject": "gallery",
+      "credit": "22 September 2024 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60452-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 22 September 2024, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60452.jpg"
+    },
+    {
+      "credit": "22 September 2024 | Aaron Nuffer",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60453-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60453.jpg",
+      "caption": "© 22 September 2024, Aaron Nuffer.",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60454.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60454-thumb.jpg",
+      "credit": "22 September 2024 | Aaron Nuffer",
+      "type": "photograph",
+      "caption": "© 22 September 2024, Aaron Nuffer."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60455-thumb.jpg",
+      "credit": "22 September 2024 | Aaron Nuffer",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60455.jpg",
+      "caption": "© 22 September 2024, Aaron Nuffer.",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60456-thumb.jpg",
+      "caption": "© 22 September 2024, Aaron Nuffer.",
+      "type": "photograph",
+      "credit": "22 September 2024 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60456.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 22 September 2024, Aaron Nuffer.",
+      "type": "photograph",
+      "credit": "22 September 2024 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60457.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60457-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 22 September 2024, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60458.jpg",
+      "credit": "22 September 2024 | Aaron Nuffer",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60458-thumb.jpg"
+    },
+    {
+      "caption": "© 19 September 2024, Richard Beck.",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-54828.jpg",
+      "credit": "19 September 2024 | Richard Beck",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-54828-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "17 September 2024 | Jocelyn Hatch Christensen",
+      "caption": "© 17 September 2024, Jocelyn Hatch Christensen.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52920.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52920-thumb.jpg"
+    },
+    {
+      "credit": "17 September 2024 | Jocelyn Hatch Christensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52921-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52921.jpg",
+      "caption": "© 17 September 2024, Jocelyn Hatch Christensen.",
+      "subject": "gallery"
+    },
+    {
+      "credit": "17 September 2024 | Jocelyn Hatch Christensen",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52922.jpg",
+      "caption": "© 17 September 2024, Jocelyn Hatch Christensen.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52922-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52923-thumb.jpg",
+      "caption": "© 17 September 2024, Jocelyn Hatch Christensen.",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52923.jpg",
+      "credit": "17 September 2024 | Jocelyn Hatch Christensen"
+    },
+    {
+      "caption": "© 17 September 2024, Jocelyn Hatch Christensen.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52924.jpg",
+      "credit": "17 September 2024 | Jocelyn Hatch Christensen",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52924-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52925.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52925-thumb.jpg",
+      "caption": "© 17 September 2024, Jocelyn Hatch Christensen.",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "17 September 2024 | Jocelyn Hatch Christensen"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52810.jpg",
+      "caption": "15 September 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "credit": "15 September 2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52810-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52811.jpg",
+      "credit": "15 September 2024 | Intellectual Reserve, Inc.",
+      "caption": "15 September 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52811-thumb.jpg"
+    },
+    {
+      "credit": "15 September 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52812-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52812.jpg",
+      "caption": "15 September 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "15 September 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction",
+      "credit": "15 September 2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52813.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52813-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52814-thumb.jpg",
+      "caption": "15 September 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52814.jpg",
+      "subject": "construction",
+      "credit": "15 September 2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52815.jpg",
+      "credit": "15 September 2024 | Intellectual Reserve, Inc.",
+      "caption": "15 September 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52815-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52816.jpg",
+      "credit": "15 September 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52816-thumb.jpg",
+      "caption": "15 September 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52817-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52817.jpg",
+      "credit": "15 September 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "15 September 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction"
+    },
+    {
+      "caption": "14 September 2024 Courtesy of Intellectual Reserve, Inc. Evening before the dedication",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52805-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52805.jpg",
+      "credit": "14 September 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52806-thumb.jpg",
+      "subject": "construction",
+      "caption": "14 September 2024 Courtesy of Intellectual Reserve, Inc. Evening before the dedication",
+      "credit": "14 September 2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52806.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52807.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52807-thumb.jpg",
+      "caption": "14 September 2024 Courtesy of Intellectual Reserve, Inc. Evening before the dedication",
+      "credit": "14 September 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52808.jpg",
+      "caption": "14 September 2024 Courtesy of Intellectual Reserve, Inc. Evening before the dedication",
+      "credit": "14 September 2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52808-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52809.jpg",
+      "subject": "construction",
+      "caption": "14 September 2024 Courtesy of Intellectual Reserve, Inc. Evening before the dedication",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52809-thumb.jpg",
+      "credit": "14 September 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52493-thumb.jpg",
+      "credit": "8 September 2024 | Marta Uber",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52493.jpg",
+      "caption": "8 September 2024 Courtesy of Marta Uber",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "caption": "August 2024 Courtesy of Tiah Popa",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52239-thumb.jpg",
+      "subject": "construction",
+      "credit": "August 2024 | Tiah Popa",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52239.jpg"
+    },
+    {
+      "credit": "August 2024 | Tiah Popa",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52240.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52240-thumb.jpg",
+      "caption": "August 2024 Courtesy of Tiah Popa"
+    },
+    {
+      "credit": "August 2024 | Tiah Popa",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52241.jpg",
+      "caption": "August 2024 Courtesy of Tiah Popa",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52241-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52242-thumb.jpg",
+      "credit": "August 2024 | Tiah Popa",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52242.jpg",
+      "subject": "construction",
+      "caption": "August 2024 Courtesy of Tiah Popa",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52761.jpg",
+      "type": "photograph",
+      "caption": "23 August 2024 Courtesy of Robson Xavier do Rozario Open house",
+      "credit": "23 August 2024 | Robson Xavier do Rozario",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52761-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52762.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52762-thumb.jpg",
+      "credit": "23 August 2024 | Robson Xavier do Rozario",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "23 August 2024 Courtesy of Robson Xavier do Rozario Open house"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52763-thumb.jpg",
+      "caption": "23 August 2024 Courtesy of Robson Xavier do Rozario Open house",
+      "credit": "23 August 2024 | Robson Xavier do Rozario",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-52763.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51610-thumb.jpg",
+      "credit": "17 August 2024 | Christopher Nazelrod",
+      "caption": "17 August 2024 Courtesy of Christopher Nazelrod",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51610.jpg"
+    },
+    {
+      "credit": "17 August 2024 | Christopher Nazelrod",
+      "caption": "17 August 2024 Courtesy of Christopher Nazelrod",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51611-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51611.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51458.jpg",
+      "subject": "construction",
+      "credit": "13 August 2024 | Tim Robbibaro / Pittsburgh Post-Gazette",
+      "type": "photograph",
+      "caption": "13 August 2024 Courtesy of Tim Robbibaro / Pittsburgh Post-Gazette",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51458-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51459.jpg",
+      "caption": "13 August 2024 Courtesy of Tim Robbibaro / Pittsburgh Post-Gazette",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51459-thumb.jpg",
+      "credit": "13 August 2024 | Tim Robbibaro / Pittsburgh Post-Gazette"
+    },
+    {
+      "credit": "13 August 2024 | Tim Robbibaro / Pittsburgh Post-Gazette",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51460.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51460-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "13 August 2024 Courtesy of Tim Robbibaro / Pittsburgh Post-Gazette"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51461-thumb.jpg",
+      "caption": "13 August 2024 Courtesy of Tim Robbibaro / Pittsburgh Post-Gazette",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51461.jpg",
+      "credit": "13 August 2024 | Tim Robbibaro / Pittsburgh Post-Gazette"
+    },
+    {
+      "type": "photograph",
+      "caption": "13 August 2024 Courtesy of Tim Robbibaro / Pittsburgh Post-Gazette",
+      "credit": "13 August 2024 | Tim Robbibaro / Pittsburgh Post-Gazette",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51462-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51462.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "13 August 2024 Courtesy of Tim Robbibaro / Pittsburgh Post-Gazette",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51463-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51463.jpg",
+      "credit": "13 August 2024 | Tim Robbibaro / Pittsburgh Post-Gazette",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51258.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51258-thumb.jpg",
+      "credit": "7 August 2024 | Michelle Brumm Oliver",
+      "caption": "7 August 2024 Courtesy of Michelle Brumm Oliver",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": "1 August 2024 Courtesy of Jocelyn Hatch Christensen",
+      "subject": "construction",
+      "credit": "1 August 2024 | Jocelyn Hatch Christensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51150-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51150.jpg"
+    },
+    {
+      "credit": "1 August 2024 | Jocelyn Hatch Christensen",
+      "caption": "1 August 2024 Courtesy of Jocelyn Hatch Christensen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51151.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51151-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51365-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "25 July 2024 Courtesy of Annette McCloskey",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51365.jpg",
+      "credit": "25 July 2024 | Annette McCloskey"
+    },
+    {
+      "caption": "25 July 2024 Courtesy of Annette McCloskey",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51366-thumb.jpg",
+      "credit": "25 July 2024 | Annette McCloskey",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-51366.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-50116.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-50116-thumb.jpg",
+      "caption": "29 June 2024 Courtesy of Paul Rossignoli",
+      "type": "photograph",
+      "credit": "29 June 2024 | Paul Rossignoli",
+      "subject": "construction"
+    },
+    {
+      "caption": "29 June 2024 Courtesy of Paul Rossignoli",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-50117.jpg",
+      "type": "photograph",
+      "credit": "29 June 2024 | Paul Rossignoli",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-50117-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "16 June 2024 | Jocelyn Hatch Christensen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-49770.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-49770-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "16 June 2024 Courtesy of Jocelyn Hatch Christensen"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "16 June 2024 | Jocelyn Hatch Christensen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-49771.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-49771-thumb.jpg",
+      "caption": "16 June 2024 Courtesy of Jocelyn Hatch Christensen"
+    },
+    {
+      "credit": "16 June 2024 | Jocelyn Hatch Christensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-49772-thumb.jpg",
+      "subject": "construction",
+      "caption": "16 June 2024 Courtesy of Jocelyn Hatch Christensen",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-49772.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-49773.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-49773-thumb.jpg",
+      "caption": "16 June 2024 Courtesy of Jocelyn Hatch Christensen",
+      "credit": "16 June 2024 | Jocelyn Hatch Christensen"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-49774.jpg",
+      "credit": "16 June 2024 | Jocelyn Hatch Christensen",
+      "caption": "16 June 2024 Courtesy of Jocelyn Hatch Christensen",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-49774-thumb.jpg"
+    },
+    {
+      "credit": "16 June 2024 | Jocelyn Hatch Christensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-49775-thumb.jpg",
+      "subject": "construction",
+      "caption": "16 June 2024 Courtesy of Jocelyn Hatch Christensen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-49775.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "credit": "19 May 2024 | Ryan Henrie",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-49132.jpg",
+      "caption": "19 May 2024 Courtesy of Ryan Henrie \"[L]ay the foundation of this church, and to bring it forth out of obscurity and out of darkness\" (D&C 1:30).",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-49132-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "13 May 2024 | Philip Walton",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-48924-thumb.jpg",
+      "caption": "13 May 2024 Courtesy of Philip Walton",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-48924.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "credit": "13 May 2024 | Philip Walton",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-48925-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "13 May 2024 Courtesy of Philip Walton",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-48925.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "13 May 2024 Courtesy of Philip Walton",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-48926.jpg",
+      "credit": "13 May 2024 | Philip Walton",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-48926-thumb.jpg"
+    },
+    {
+      "credit": "21 April 2024 | Mary T Smith",
+      "caption": "21 April 2024 Courtesy of Mary T Smith Flowers are blooming on the temple grounds",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-47692-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-47692.jpg"
+    },
+    {
+      "credit": "21 April 2024 | Mary T Smith",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-47693.jpg",
+      "type": "photograph",
+      "caption": "21 April 2024 Courtesy of Mary T Smith Flowers are blooming on the temple grounds",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-47693-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-47694-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-47694.jpg",
+      "credit": "21 April 2024 | Mary T Smith",
+      "type": "photograph",
+      "caption": "21 April 2024 Courtesy of Mary T Smith Flowers are blooming on the temple grounds"
+    },
+    {
+      "type": "photograph",
+      "caption": "12 April 2024 Courtesy of Pittsburgh PA Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-47080.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-47080-thumb.jpg",
+      "credit": "12 April 2024 | Pittsburgh PA Temple Facebook page"
+    },
+    {
+      "credit": "4 April 2024 | Sister Uber",
+      "caption": "4 April 2024 Courtesy of Sister Uber",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-46750-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-46750.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "credit": "4 April 2024 | Sister Uber",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-46751.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-46751-thumb.jpg",
+      "caption": "4 April 2024 Courtesy of Sister Uber",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-46752-thumb.jpg",
+      "type": "photograph",
+      "caption": "4 April 2024 Courtesy of Sister Uber",
+      "credit": "4 April 2024 | Sister Uber",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-46752.jpg"
+    },
+    {
+      "credit": "16 March 2024 | Linda Johnson",
+      "caption": "16 March 2024 Courtesy of Linda Johnson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45993.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45993-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45994-thumb.jpg",
+      "caption": "16 March 2024 Courtesy of Linda Johnson",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45994.jpg",
+      "type": "photograph",
+      "credit": "16 March 2024 | Linda Johnson"
+    },
+    {
+      "type": "photograph",
+      "credit": "16 March 2024 | Linda Johnson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45995.jpg",
+      "subject": "construction",
+      "caption": "16 March 2024 Courtesy of Linda Johnson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45995-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "16 March 2024 | Linda Johnson",
+      "type": "photograph",
+      "caption": "16 March 2024 Courtesy of Linda Johnson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45996.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45996-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45997-thumb.jpg",
+      "subject": "construction",
+      "caption": "16 March 2024 Courtesy of Linda Johnson",
+      "credit": "16 March 2024 | Linda Johnson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45997.jpg"
+    },
+    {
+      "caption": "10 March 2024 Courtesy of R Scott Hoffman",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45846-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45846.jpg",
+      "credit": "10 March 2024 | R Scott Hoffman"
+    },
+    {
+      "caption": "9 March 2024 Courtesy of Philip Walton",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45773.jpg",
+      "type": "photograph",
+      "credit": "9 March 2024 | Philip Walton",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45773-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "29 February 2024 | Mary T. Smith",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45498-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45498.jpg",
+      "caption": "29 February 2024 Courtesy of Mary T. Smith Beautiful skies at the temple with a brisk wind"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45499-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45499.jpg",
+      "credit": "29 February 2024 | Jocelyn Hatch Christensen",
+      "caption": "29 February 2024 Courtesy of Jocelyn Hatch Christensen"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45500.jpg",
+      "caption": "29 February 2024 Courtesy of Jocelyn Hatch Christensen",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45500-thumb.jpg",
+      "credit": "29 February 2024 | Jocelyn Hatch Christensen"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45501-thumb.jpg",
+      "caption": "29 February 2024 Courtesy of Jocelyn Hatch Christensen",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45501.jpg",
+      "credit": "29 February 2024 | Jocelyn Hatch Christensen"
+    },
+    {
+      "credit": "22 February 2024 | Sister Uber",
+      "caption": "22 February 2024 Courtesy of Sister Uber",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45453-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45453.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "caption": "15 February 2024 Courtesy of Mary T Smith Construction fence removed; visitors can walk on the bridge",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45150-thumb.jpg",
+      "credit": "15 February 2024 | Mary T Smith",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45150.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "15 February 2024 Courtesy of Mary T Smith Construction fence removed; visitors can walk on the bridge",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45151-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45151.jpg",
+      "subject": "construction",
+      "credit": "15 February 2024 | Mary T Smith"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45152-thumb.jpg",
+      "credit": "15 February 2024 | Mary T Smith",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "15 February 2024 Courtesy of Mary T Smith Construction fence removed; visitors can walk on the bridge",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45152.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45020-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45020.jpg",
+      "credit": "12 February 2024 | Linda Johnson",
+      "caption": "12 February 2024 Courtesy of Linda Johnson"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45021.jpg",
+      "credit": "12 February 2024 | Linda Johnson",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45021-thumb.jpg",
+      "caption": "12 February 2024 Courtesy of Linda Johnson",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45022.jpg",
+      "credit": "12 February 2024 | Linda Johnson",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45022-thumb.jpg",
+      "caption": "12 February 2024 Courtesy of Linda Johnson",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45023-thumb.jpg",
+      "credit": "12 February 2024 | Linda Johnson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45023.jpg",
+      "caption": "12 February 2024 Courtesy of Linda Johnson",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45024.jpg",
+      "subject": "construction",
+      "caption": "12 February 2024 Courtesy of Linda Johnson",
+      "credit": "12 February 2024 | Linda Johnson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45024-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45025-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45025.jpg",
+      "subject": "construction",
+      "caption": "12 February 2024 Courtesy of Linda Johnson",
+      "credit": "12 February 2024 | Linda Johnson"
+    },
+    {
+      "type": "photograph",
+      "caption": "12 February 2024 Courtesy of Linda Johnson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45026-thumb.jpg",
+      "credit": "12 February 2024 | Linda Johnson",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45026.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45027-thumb.jpg",
+      "subject": "construction",
+      "caption": "12 February 2024 Courtesy of Linda Johnson",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45027.jpg",
+      "credit": "12 February 2024 | Linda Johnson"
+    },
+    {
+      "type": "photograph",
+      "credit": "12 February 2024 | Linda Johnson",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45028-thumb.jpg",
+      "caption": "12 February 2024 Courtesy of Linda Johnson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45028.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45029-thumb.jpg",
+      "subject": "construction",
+      "caption": "12 February 2024 Courtesy of Linda Johnson",
+      "type": "photograph",
+      "credit": "12 February 2024 | Linda Johnson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45029.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45030.jpg",
+      "credit": "12 February 2024 | Linda Johnson",
+      "caption": "12 February 2024 Courtesy of Linda Johnson",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45030-thumb.jpg"
+    },
+    {
+      "credit": "12 February 2024 | Linda Johnson",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45031.jpg",
+      "caption": "12 February 2024 Courtesy of Linda Johnson",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-45031-thumb.jpg"
+    },
+    {
+      "thumb": null,
+      "caption": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pittsburgh-pennsylvania-temple/pittsburgh-pennsylvania-temple-60448-main.jpg",
+      "credit": "© Aaron Nuffer. All rights reserved.",
+      "type": "photograph",
+      "subject": "unofficial"
+    },
+    {
+      "youtubeID": "BKM2ERxntNs",
+      "caption": "3D Model created by Brian Olson",
+      "type": "video",
+      "subject": "3d model"
+    },
+    {
+      "type": "video",
+      "caption": "Virtual Tour created by The Church of Jesus Christ of Latter-day Saints",
+      "subject": "virtual tour",
+      "youtubeID": "XIXZLxrGGqs"
+    },
+    {
+      "type": "video",
+      "youtubeID": "R8-4KF0c0Qo",
+      "caption": "Media day video created by The Church of Jesus Christ of Latter-day Saints",
+      "subject": "other"
+    },
+    {
+      "subject": "other",
+      "type": "video",
+      "youtubeID": "2QirPFPUUZ0",
+      "caption": "Groundbreaking highlights video created by The Church of Jesus Christ of Latter-day Saints"
+    },
+    {
+      "subject": "other",
+      "youtubeID": "R-zUBHbaYAo",
+      "type": "video",
+      "caption": "Groundbreaking video created by The Church of Jesus Christ of Latter-day Saints"
+    }
+  ]
+}

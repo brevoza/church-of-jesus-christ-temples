@@ -1,0 +1,250 @@
+{
+  "id": "nauvoo-temple",
+  "name": "Nauvoo Temple",
+  "description": "The Nauvoo Illinois Temple, originally constructed in the 1840s, is situated on a bluff overlooking the Mississippi River. It was built on a city block bordered by Woodruff, Mulholland, Knight, and Wells streets. The temple was destroyed by an arson fire in 1848, just two years after its dedication, and was further damaged by a tornado in 1850, leading to its eventual demolition. The Nauvoo Temple was notable for being the first temple in Illinois and the first to feature an angel on its tower. It was also the site where significant practices, such as baptisms for the dead and the organization of the Relief Society, were restored through Joseph Smith.",
+  "status": null,
+  "__updateTime": "2025-10-17T01:24:23.439426Z",
+  "__createTime": "2025-10-17T01:24:23.439426Z",
+  "info": {
+    "totalfloorarea": "50,000 square feet",
+    "site": "4 acres",
+    "height": "165 feet"
+  },
+  "location": {
+    "latitude": null,
+    "phone": null,
+    "postalCode": null,
+    "longitude": null,
+    "state": null,
+    "address": "Nauvoo,",
+    "city": "Illinois",
+    "officialLocation": null,
+    "country": "United States"
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 1–3 May 1846 by Orson Hyde",
+    "text": "Holy and Everlasting Father, before Thee this morning we present ourselves and acknowledge Thy mercy that has been extended to us since we have been on Thy footstool, and for this opportunity of dedicating this house. We thank Thee that Thou hast given us strength to accomplish the charges delivered by Thee. Forgive us our sins and the sins of thy people. Thou hast seen our labors and exertions to accomplish this purpose.\nBy the authority of the Holy Priesthood now we offer this building as a sanctuary to Thy Worthy Name. We ask Thee to take the guardianship into Thy hands and grant that Thy Spirit shall dwell here and may all feel a sacred influence on their hearts that His Hand has helped this work. Accept of our offering this morning, and that soul that blesses this temple let blessings rest on his posterity to the latest generation, and that soul that shall practice evil against this temple and Thy House, set Thy face against him and let evil take the portion of his inheritance. Administer to Thy people and let Thy honor and glory fall on our heads, not in the eyes of men but in the day when the world shall become Thy dominion.\nMay we have the honor to tune the lyre that Thou hast redeemed us from every nation and made us holy and pure and that we have washed our robes and made them white in the blood of the Lamb. It must needs be that offenses come, we offer it as the fruit of our labors and may the oppression under which they groaned be to our good. We ask that the angel of mercy may be round about this temple and that light may descend upon us and let us pass to the courts of the heavenly. Let Thy Spirit rest upon those who have contributed to the building of this temple, the laborers on it that they may come forth to receive kingdoms and dominions and glory and immortal power.\nAccept of us we pray Thee, inspire every bosom to do Thy will, cause that truth may lead them for the glorious coming of the Son of God when you come in the name of the King, the Lord of Hosts shall be the King. Gather us in Thy Kingdom through Jesus Christ, our Lord, Amen."
+  },
+  "services": {
+    "arrivalCenter": false,
+    "templeClothing": false,
+    "distributionCenter": false,
+    "templeHousing": false,
+    "cafeteria": false
+  },
+  "closures": {},
+  "timeline": [
+    {
+      "date": "18 February 1841",
+      "milestone": "Construction Commencement"
+    },
+    {
+      "milestone": "Cornerstone Ceremony",
+      "date": "6 April 1841"
+    },
+    {
+      "by": "Joseph Young",
+      "milestone": "Private Dedication",
+      "date": "30 April 1846"
+    },
+    {
+      "milestone": "Dedicated",
+      "date": "1–3 May 1846",
+      "by": "Orson Hyde"
+    }
+  ],
+  "links": {
+    "dedicatoryPrayer": null,
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/nauvoo-temple/",
+    "official": null
+  },
+  "more": {
+    "nativeName": "Templo de Nauvoo (English)",
+    "FHECode": "NAUVO",
+    "flag": "🇺🇸"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-3065-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-3065.jpg",
+      "caption": "Remaining West Facade following the Fire and Tornado",
+      "credit": null
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-3058-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-3058.jpg",
+      "caption": null,
+      "credit": null,
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-3059.jpg",
+      "subject": "gallery",
+      "credit": null,
+      "caption": null,
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-3059-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-3060-thumb.jpg",
+      "type": "photograph",
+      "credit": null,
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-3060.jpg",
+      "caption": null
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": null,
+      "caption": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-3061.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-3061-thumb.jpg"
+    },
+    {
+      "credit": null,
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-3062-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-3062.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-3063-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-3063.jpg",
+      "caption": null,
+      "subject": "gallery",
+      "credit": null,
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-3064.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-3064-thumb.jpg",
+      "credit": null,
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": null
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-4277.jpg",
+      "credit": "| Brian Olson",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© Brian Olson. Approximate Rendering of the Nauvoo Temple from the Mississippi River",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-4277-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-4278.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-4278-thumb.jpg",
+      "credit": "| Brian Olson",
+      "caption": "© Brian Olson. Approximate Rendering of the Nauvoo Townsite",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "credit": "| Brian Olson",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-4279-thumb.jpg",
+      "caption": "© Brian Olson. Approximate Rendering of the Nauvoo Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-4279.jpg"
+    },
+    {
+      "caption": "© Brian Olson. Approximate Rendering of the Nauvoo Landscape from the Temple Tower",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-4284.jpg",
+      "subject": "gallery",
+      "credit": "| Brian Olson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-4284-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "| Brian Olson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-4275-thumb.jpg",
+      "caption": "© Brian Olson. Approximate Rendering of the Baptistry",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-4275.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "| Brian Olson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-4276.jpg",
+      "caption": "© Brian Olson. Approximate Rendering of the Baptismal Font",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-4276-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-4280.jpg",
+      "type": "photograph",
+      "caption": "© Brian Olson. Approximate Rendering of the Lower Assembly Hall",
+      "subject": "gallery",
+      "credit": "| Brian Olson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-4280-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-4281.jpg",
+      "type": "photograph",
+      "credit": "| Brian Olson",
+      "caption": "© Brian Olson. Approximate Rendering of the Lower Assembly Hall",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-4281-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-4285.jpg",
+      "credit": "| Brian Olson",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© Brian Olson. Approximate Rendering of the Upper Assembly Hall",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-4285-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "| Brian Olson",
+      "caption": "© Brian Olson. Approximate Rendering of the Upper Assembly Hall",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-4286.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-4286-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-4282.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "| Brian Olson",
+      "caption": "© Brian Olson. Approximate Rendering of the Attic",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-4282-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-4283-thumb.jpg",
+      "caption": "© Brian Olson. Approximate Rendering of the Attic",
+      "subject": "gallery",
+      "credit": "| Brian Olson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-4283.jpg"
+    },
+    {
+      "thumb": null,
+      "type": "photograph",
+      "caption": null,
+      "subject": "unofficial",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/nauvoo-temple/nauvoo-temple-3060-main.jpg"
+    },
+    {
+      "type": "video",
+      "subject": "virtual tour",
+      "caption": "Virtual Tour created by Brian Olson",
+      "youtubeID": "RHY22v4NZk4"
+    },
+    {
+      "caption": "Video presentation created by The Church of Jesus Christ of Latter-day Saints",
+      "youtubeID": "Z7amsPLgpG0",
+      "type": "video",
+      "subject": "other"
+    }
+  ]
+}

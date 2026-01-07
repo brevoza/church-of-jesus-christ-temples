@@ -1,0 +1,65 @@
+{
+  "id": "busan-korea-temple",
+  "name": "Busan Korea Temple",
+  "description": "The Busan Korea Temple is currently in the planning phase, with no groundbreaking date or official site location announced. An official rendering of the temple has not yet been made public. President Russell M. Nelson revealed the plans for the Busan Korea Temple during the October 2022 General Conference, marking it as the second temple in South Korea, following the completion of the first in Seoul in 1985. The country is home to nearly 90,000 Latter-day Saints across 100 congregations. Busan, known as Korea's busiest port, has a significant history with the Church, dating back to the introduction of its teachings by Latter-day Saint service members in the 1940s.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:03.794767Z",
+  "__createTime": "2025-10-17T01:24:03.794767Z",
+  "location": {
+    "state": null,
+    "city": "Busan",
+    "longitude": null,
+    "country": "South Korea",
+    "latitude": null,
+    "address": null,
+    "phone": null,
+    "postalCode": null,
+    "officialLocation": "South Korea"
+  },
+  "more": {
+    "flag": null,
+    "nativeName": "부산 성전 (Korean)",
+    "FHECode": "BUSAN"
+  },
+  "dedicatoryPrayer": {},
+  "services": {
+    "arrivalCenter": false,
+    "distributionCenter": false,
+    "templeClothing": false,
+    "templeHousing": false,
+    "cafeteria": false
+  },
+  "timeline": [
+    {
+      "date": "October 2, 2022",
+      "milestone": "Announced"
+    }
+  ],
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/busan-korea-temple/",
+    "appointment": null,
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/busan-korea-temple?lang=eng"
+  },
+  "closures": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/busan-korea-temple/busan-korea-temple-30919.jpg",
+      "type": "photograph",
+      "subject": "cover",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/busan-korea-temple/busan-korea-temple-30919.jpg",
+      "credit": "churchofjesuschrist.org",
+      "caption": "Busan Korea Temple"
+    },
+    {
+      "caption": "December 2020 Courtesy of Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/busan-korea-temple/busan-korea-temple-30919.jpg",
+      "credit": "December 2020 | Google",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/busan-korea-temple/busan-korea-temple-30919-thumb.jpg"
+    }
+  ]
+}

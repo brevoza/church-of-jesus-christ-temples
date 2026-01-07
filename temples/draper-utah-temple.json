@@ -1,0 +1,984 @@
+{
+  "id": "draper-utah-temple",
+  "name": "Draper Utah Temple",
+  "description": "The Draper Utah Temple is situated on a ridgeline near Draper's Corner Canyon, offering stunning views of the Salt Lake Valley across its 1,021 acres of open space. This granite temple shares its site with a meetinghouse and a parking lot, both built concurrently. Visitors can explore the beautifully landscaped grounds and appreciate the temple's spiritual ambiance. As the twelfth temple in Utah and the third in the Salt Lake Valley, it features unique art-glass windows created by Tom Holdman, which survived a fire that damaged the artist's studio. Groundbreaking for the temple occurred on August 5, 2006, and it includes the largest sealing room in Utah, accommodating up to 80 guests.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:09.920271Z",
+  "__createTime": "2025-10-17T01:24:09.920271Z",
+  "info": {
+    "elevation": "5,136 feet",
+    "numberDedicated": 129,
+    "rooms": {
+      "baptistry": 1,
+      "sealing": 5,
+      "instruction": 4
+    },
+    "height": "166 feet",
+    "site": "12 acres",
+    "totalfloorarea": "58,300 square feet"
+  },
+  "location": {
+    "city": "Draper",
+    "officialLocation": "Draper, Utah, United States",
+    "latitude": 40.495893,
+    "phone": "(+1) 801-576-4240",
+    "longitude": -111.840748,
+    "state": "Utah",
+    "address": "14065 Canyon Vista Ln",
+    "country": "United States",
+    "postalCode": "84020-5626"
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Wednesday, November 26, 2025 - Thursday, November 27, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025 - Thursday, January 1, 2026"
+    ],
+    "2026": [
+      "Monday, March 2, 2026 - Monday, March 16, 2026",
+      "Monday, August 24, 2026 - Monday, October 5, 2026"
+    ]
+  },
+  "timeline": [
+    {
+      "date": "October 2, 2004",
+      "milestone": "Announced"
+    },
+    {
+      "by": "Gordon B. Hinckley",
+      "date": "August 5, 2006",
+      "milestone": "Groundbreaking"
+    },
+    {
+      "milestone": "Dedicated",
+      "date": "March 20, 2009",
+      "by": "Thomas S. Monson"
+    },
+    {
+      "milestone": "Open House",
+      "date": "15 January–14 March 2009"
+    }
+  ],
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 20–22 March 2009 by Thomas S. Monson",
+    "text": "O God, our Eternal Father, Creator of the heavens, the earth and all things thereon, we come before Thee this sacred and blessed day with bowed heads, full hearts and grateful spirits.\nWe pray to Thee, our Father, in the name of Thy Beloved Son, even our Redeemer and our Savior, Jesus Christ, the Lord. We know that through obedience to Thy divine commandments, we may return to Thee and be blessed with life eternal in Thy exalted presence.\nWe are grateful for the completion of this, Thy Holy House. We pray that Thou wilt bless those faithful members here and throughout the world who have contributed their tithes which have made possible this magnificent edifice for Thy name''s honor and glory and for the blessing of all who enter herein. Let peace prevail as we lift our voices in songs of praise and words of prayer unto Thee, our God.\nWe are thankful that Thou sent to this earth Thine Only Begotten Son, who gave His life as our Savior and our Redeemer. The Atonement wrought by Thy Son gives purpose to our being and turns our thoughts heavenward.\nWe thank Thee for the Prophet Joseph Smith and for the Restoration, and that Thou did appear to him in person to open the heavens and to restore to the world the knowledge of Thee and Thy Son and Thy holy purposes.\nWe thank Thee that Thou did reveal unto Thy priesthood even the sacred sealing power, by the hand of Elijah the prophet, so that in this temple and all Thy other holy houses Thy faithful Saints may be endowed with power from on high and may enter into those everlasting covenants which open the door to the receipt of all of the blessings of Abraham, Isaac and Jacob and all the holy prophets.\nThe Plan of Salvation taught in the temple with simplicity, yet with power, will be as a never-failing beacon of divine light to guide our footsteps and keep them constantly on the pathway of eternal life.\nAs we do the work in this temple for those who have gone beyond, we are reminded of the inspired counsel of President Joseph F. Smith who declared: \"Through our efforts in their behalf, their chains of bondage will fall from them, and the darkness surrounding them will clear away, that light may shine upon them; and they shall hear in the spirit world of the work that has been done for them by their children here, and will rejoice.\"\nWe seek to be like Thee; we seek to pattern our lives after the life of Thy Son; we desire righteousness for ourselves and our children and our children''s children. We plead with Thee to make us worthy to inherit the fulness of those blessings found only in Thy holy temples — even those blessings which grow out of a continuation of the family unit forever.\nBless Thy messengers of glory — even the missionaries of Thy Church — that they may proclaim with persuasion and power Thy truths. Protect them, watch over them, and lead them to those whom Thou hast prepared to hear, to believe, and to embrace the Gospel of Thy Beloved Son.\nFather in Heaven bless, we pray Thee, those called to lead Thy Church here upon the earth, that they may have Thy guiding influence and inspiration.\nBless the temple president and his counselors, together with their wives, and all who will assist in the operation of this temple.\nBless Thy children throughout the world who know hunger, who have no shelter and who face daily suffering. May we reach out in a spirit of love and true charity to those who yearn for our help.\nIn a time of departure from safe moorings, may youth of the noble birthright carry on in the traditions of their parents and grandparents. They are subjected to the sophistries of Satan. Help such youth to stand firm for truth and righteousness. Open wide to their view the gates of learning, of understanding, of service in Thy kingdom. Bless them with a lengthened view of their eternal possibilities.\nToday when the family unit is under attack and things long held sacred are often ridiculed by the world, we seek Thy help to make us equal to our tasks, that our homes may be havens of peace and happiness. In our families, may we pause to pray and think to thank.\nWe express our gratitude for all who have participated in the preparations for this day of dedication, as well as for those who made possible the highly successful open house event. We ask Thy blessings to attend that vast throng who walked within these sacred walls and felt stirring thoughts course through their minds and hearts. May the spirit of the temple continue with them.\nAnd now, our Beloved Father, acting in the authority of the Holy Priesthood and in the sacred name of Jesus Christ, we dedicate unto Thee and unto Thy Son this, the Draper Utah Temple of The Church of Jesus Christ of Latter-day Saints. We dedicate it as a house of baptism, a house of endowment, a house of sealing and a house of righteousness, both for the living and for the dead.\nWe humbly pray that Thou wilt accept this edifice and let Thy blessings be upon it. Let Thy spirit attend and guide all who officiate herein, that holiness will prevail in every room. May all who enter have clean hands and pure hearts. May they be built up in their faith and depart with a feeling of peace, praising Thy holy name.\nWe dedicate the ground on which the temple stands. We dedicate the beautiful structure, from the unseen footings to the majestic figure of Moroni crowning its highest point. We dedicate the baptistry, all of the facilities for administering the sacred ordinances, the endowment rooms, the sealing rooms with their sacred altars, and the lovely celestial room, together with all ancillary facilities and the beautiful grounds with their lawns, flowers, trees and shrubs. Protect all from any devastating influence, destruction or defacement.\nMay this House provide a spirit of peace to all who observe its majesty, and especially to those who enter for their own sacred ordinances and to perform the work for those beyond the veil. Let them feel of Thy divine love and mercy. May they be privileged to say, as did the Psalmist of old, \"We took sweet counsel together, and walked unto the house of God in company.\"\nAs we dedicate this sacred edifice, we rededicate our very lives to Thee and to Thy work.\nO, Holy Father, bless us with the peace promised by Thy Son — even the peace which passeth understanding. Shield us, we pray, from selfishness or sin and provide the power that we might rise above all that is sordid or below the dignity of Thy children.\nAnd now we dedicate this temple as an abode for Thee and Thy Son. Let Thy glorious light ever shine upon it. Wilt Thou place Thy ratifying seal of approval upon this dedicatory service and upon all we have done and shall do in this, Thy Holy House, which we now present to Thee.\nMay we, Thy children, merit Thy bounteous blessings and Thy watchful care, we pray, in the name of Thy Beloved Son, even the name of Jesus Christ the Lord, Amen."
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/draper-utah-temple?lang=eng",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/draper-utah-temple/2009-03-20?lang=eng",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=75530",
+    "unofficial": "https://churchofjesuschristtemples.org/draper-utah-temple/"
+  },
+  "more": {
+    "flag": "🇺🇸",
+    "FHECode": "DRAPE",
+    "nativeName": "Draper Utah Temple (English)"
+  },
+  "services": {
+    "templeHousing": false,
+    "arrivalCenter": false,
+    "templeClothing": true,
+    "visitorsCenter": false,
+    "distributionCenter": false
+  },
+  "presidents": [
+    {
+      "president": "Dirk Alan Cotterell",
+      "years": "2024–2024",
+      "matron": "Lilly Ann Spendlove Cotterell"
+    },
+    {
+      "years": "2021–2024",
+      "president": "Stephen Nielson Peterson",
+      "matron": "Cathy Cutler Peterson"
+    },
+    {
+      "years": "2018–2021",
+      "matron": "Sharon Elder Hansen",
+      "president": "Todd Bailey Hansen"
+    },
+    {
+      "matron": "Kathryn Lenhart Somers",
+      "years": "2015–2018",
+      "president": "Karl Brent Somers"
+    },
+    {
+      "matron": "Penny Dalton Brown",
+      "years": "2012–2015",
+      "president": "Harold Call Brown"
+    },
+    {
+      "years": "2010–2012",
+      "president": "Russell Elmer Tueller",
+      "matron": "Christine Clayton Tueller"
+    },
+    {
+      "president": "Donald Lafayette Staheli",
+      "years": "2009–2010",
+      "matron": "Afton Stratton Staheli"
+    }
+  ],
+  "districts": [
+    {
+      "type": "stake",
+      "name": "Draper Utah Corner Canyon Stake"
+    },
+    {
+      "name": "Draper Utah Eastridge Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Draper Utah Meadows Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Draper Utah Mountain Point Stake"
+    },
+    {
+      "name": "Draper Utah South Mountain Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Draper Utah Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Draper Utah Suncrest Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Draper Utah YSA Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Sandy Utah Alta View Stake"
+    },
+    {
+      "name": "Sandy Utah Canyon View Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Sandy Utah Cottonwood Creek Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Sandy Utah Crescent Ridge Stake"
+    },
+    {
+      "name": "Sandy Utah Crescent Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Sandy Utah East Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Sandy Utah Granite South Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Sandy Utah Granite Stake"
+    },
+    {
+      "name": "Sandy Utah Granite View Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Sandy Utah Hidden Valley Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Sandy Utah Lone Peak Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Sandy Utah Willow Creek Stake"
+    }
+  ],
+  "media": [
+    {
+      "full": "https://www.churchofjesuschrist.org/imgs/dca32cd633382f896137f45e1af4088adf7fb310/full/1600%2C/0/default",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/dca32cd633382f896137f45e1af4088adf7fb310/full/800%2C/0/default",
+      "type": "photograph",
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org",
+      "caption": "Draper Utah Temple"
+    },
+    {
+      "caption": "© 2008, Intellectual Reserve, Inc. Instruction Room",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-4491-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-4491.jpg",
+      "credit": "2008 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2008, Intellectual Reserve, Inc. Instruction Room",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-4492.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-4492-thumb.jpg",
+      "credit": "2008 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2008, Intellectual Reserve, Inc. Celestial Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-4493-thumb.jpg",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-4493.jpg",
+      "type": "photograph",
+      "credit": "2008 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2008 | Intellectual Reserve, Inc.",
+      "caption": "© 2008, Intellectual Reserve, Inc. Waiting Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-4494.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-4494-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-4495.jpg",
+      "caption": "© 2008, Intellectual Reserve, Inc. Sealing Room",
+      "credit": "2008 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-4495-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-4496.jpg",
+      "credit": "2008 | Intellectual Reserve, Inc.",
+      "caption": "© 2008, Intellectual Reserve, Inc. Sealing Room",
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-4496-thumb.jpg"
+    },
+    {
+      "credit": "2008 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-4497.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-4497-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2008, Intellectual Reserve, Inc. Baptistry"
+    },
+    {
+      "caption": "© 2008, Intellectual Reserve, Inc. Bride's Room",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-4498.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-4498-thumb.jpg",
+      "type": "photograph",
+      "credit": "2008 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2008 | Intellectual Reserve, Inc.",
+      "caption": "© 2008, Intellectual Reserve, Inc. Furniture Grouping",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-4499-thumb.jpg",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-4499.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-4500.jpg",
+      "caption": "© 2008, Intellectual Reserve, Inc. Art Glass Detail",
+      "credit": "2008 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-4500-thumb.jpg",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-4501.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-4501-thumb.jpg",
+      "credit": "2008 | Intellectual Reserve, Inc.",
+      "caption": "© 2008, Intellectual Reserve, Inc. Celestial Room Dome"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-4502-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-4502.jpg",
+      "type": "photograph",
+      "credit": "2008 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2008, Intellectual Reserve, Inc. Stained-Glass Window"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14077-thumb.jpg",
+      "caption": "© 5 August 2006, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14077.jpg",
+      "credit": "5 August 2006 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "7 August 2025 | Brayden Barney",
+      "caption": "© 7 August 2025, Brayden Barney.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-62994-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-62994.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-62995-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-62995.jpg",
+      "subject": "gallery",
+      "caption": "© 7 August 2025, Brayden Barney.",
+      "credit": "7 August 2025 | Brayden Barney",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-62996.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-62996-thumb.jpg",
+      "caption": "© 7 August 2025, Brayden Barney.",
+      "type": "photograph",
+      "credit": "7 August 2025 | Brayden Barney"
+    },
+    {
+      "subject": "gallery",
+      "credit": "13 April 2025 | Abby Christiansen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-59191-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-59191.jpg",
+      "caption": "© 13 April 2025, Abby Christiansen. Spring Blossoms at the Draper Utah Temple",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 13 April 2025, Abby Christiansen. Spring Blossoms at the Draper Utah Temple",
+      "credit": "13 April 2025 | Abby Christiansen",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-59192.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-59192-thumb.jpg"
+    },
+    {
+      "credit": "5 April 2025 | Frank Lewis",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-60340.jpg",
+      "subject": "gallery",
+      "caption": "© 5 April 2025, Frank Lewis. High on the mountain top, a view of the Draper Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-60340-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-60341-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-60341.jpg",
+      "credit": "5 April 2025 | Frank Lewis",
+      "subject": "gallery",
+      "caption": "© 5 April 2025, Frank Lewis. High on the mountain top, a view of the Draper Utah Temple",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-60342-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-60342.jpg",
+      "type": "photograph",
+      "credit": "5 April 2025 | Frank Lewis",
+      "caption": "© 5 April 2025, Frank Lewis. High on the mountain top, a view of the Draper Utah Temple"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-55279-thumb.jpg",
+      "caption": "© 3 November 2024, Frank Lewis. Vibrant autumn colors at the Draper Utah Temple",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-55279.jpg",
+      "credit": "3 November 2024 | Frank Lewis"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-55280.jpg",
+      "type": "photograph",
+      "credit": "3 November 2024 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-55280-thumb.jpg",
+      "caption": "© 3 November 2024, Frank Lewis. Vibrant autumn colors at the Draper Utah Temple"
+    },
+    {
+      "type": "photograph",
+      "credit": "3 November 2024 | Frank Lewis",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-55281.jpg",
+      "caption": "© 3 November 2024, Frank Lewis. Vibrant autumn colors at the Draper Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-55281-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-55282-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-55282.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "3 November 2024 | Frank Lewis",
+      "caption": "© 3 November 2024, Frank Lewis. Vibrant autumn colors at the Draper Utah Temple"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-55283.jpg",
+      "credit": "3 November 2024 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-55283-thumb.jpg",
+      "caption": "© 3 November 2024, Frank Lewis. Vibrant autumn colors at the Draper Utah Temple",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-55284.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-55284-thumb.jpg",
+      "credit": "3 November 2024 | Frank Lewis",
+      "type": "photograph",
+      "caption": "© 3 November 2024, Frank Lewis. Vibrant autumn colors at the Draper Utah Temple",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 3 November 2024, Frank Lewis. Vibrant autumn colors at the Draper Utah Temple",
+      "credit": "3 November 2024 | Frank Lewis",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-55285.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-55285-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "3 November 2024 | Frank Lewis",
+      "caption": "© 3 November 2024, Frank Lewis. Vibrant autumn colors at the Draper Utah Temple",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-55286-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-55286.jpg"
+    },
+    {
+      "caption": "© 3 November 2024, Frank Lewis. Vibrant autumn colors at the Draper Utah Temple",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-55287-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-55287.jpg",
+      "credit": "3 November 2024 | Frank Lewis"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 24 August 2024, Frank Lewis. Early-morning welcome with open gates at the Draper Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-52037-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-52037.jpg",
+      "credit": "24 August 2024 | Frank Lewis"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-52038.jpg",
+      "credit": "24 August 2024 | Frank Lewis",
+      "type": "photograph",
+      "caption": "© 24 August 2024, Frank Lewis. Early-morning welcome with open gates at the Draper Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-52038-thumb.jpg"
+    },
+    {
+      "credit": "24 August 2024 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-52039-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-52039.jpg",
+      "caption": "© 24 August 2024, Frank Lewis. Early-morning welcome with open gates at the Draper Utah Temple"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 19 August 2024, Frank Lewis. Morning sunlight at the Draper Utah Temple",
+      "credit": "19 August 2024 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-51986.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-51986-thumb.jpg"
+    },
+    {
+      "credit": "19 August 2024 | Frank Lewis",
+      "type": "photograph",
+      "caption": "© 19 August 2024, Frank Lewis. Morning sunlight at the Draper Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-51987.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-51987-thumb.jpg"
+    },
+    {
+      "caption": "© 19 August 2024, Frank Lewis. Morning sunlight at the Draper Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-51988-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-51988.jpg",
+      "subject": "gallery",
+      "credit": "19 August 2024 | Frank Lewis"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-51984-thumb.jpg",
+      "caption": "© 18 August 2024, Frank Lewis. A dramatic stormy sky at the Draper Utah Temple",
+      "credit": "18 August 2024 | Frank Lewis",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-51984.jpg"
+    },
+    {
+      "credit": "18 August 2024 | Frank Lewis",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-51985.jpg",
+      "subject": "gallery",
+      "caption": "© 18 August 2024, Frank Lewis. A dramatic stormy sky at the Draper Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-51985-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "18 August 2024 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-51704.jpg",
+      "caption": "© 18 August 2024, Frank Lewis. Reflecting water from the rain at the Draper Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-51704-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "17 August 2024 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-51612.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-51612-thumb.jpg",
+      "caption": "© 17 August 2024, Frank Lewis. Sunlight bursts through lingering clouds over the Draper Utah Temple",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-51613.jpg",
+      "credit": "17 August 2024 | Frank Lewis",
+      "caption": "© 17 August 2024, Frank Lewis. Sunlight bursts through lingering clouds over the Draper Utah Temple",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-51613-thumb.jpg"
+    },
+    {
+      "caption": "© 6 August 2024, Mahjolee Kershaw.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-57026.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-57026-thumb.jpg",
+      "credit": "6 August 2024 | Mahjolee Kershaw"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "6 August 2024 | Mahjolee Kershaw",
+      "caption": "© 6 August 2024, Mahjolee Kershaw.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-57027.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-57027-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-60255.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-60255-thumb.jpg",
+      "caption": "© 14 April 2024, Rachel Richardson.",
+      "credit": "14 April 2024 | Rachel Richardson",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-57025-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-57025.jpg",
+      "subject": "gallery",
+      "credit": "12 April 2024 | Mahjolee Kershaw",
+      "type": "photograph",
+      "caption": "© 12 April 2024, Mahjolee Kershaw."
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-46251.jpg",
+      "caption": "© 23 March 2024, Frank Lewis. Daffodils during an evening rainstorm at the Draper Utah Temple",
+      "credit": "23 March 2024 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-46251-thumb.jpg"
+    },
+    {
+      "caption": "© 10 February 2024, Louis Hillier.",
+      "credit": "10 February 2024 | Louis Hillier",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-45332-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-45332.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-45333-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-45333.jpg",
+      "credit": "10 February 2024 | Louis Hillier",
+      "caption": "© 10 February 2024, Louis Hillier.",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 21 January 2024, Frank Lewis. Rain on a winter weekend",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-44411.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-44411-thumb.jpg",
+      "credit": "21 January 2024 | Frank Lewis",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 16 January 2024, Frank Lewis. A cold winter evening at the temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-44260.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-44260-thumb.jpg",
+      "credit": "16 January 2024 | Frank Lewis"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-44261.jpg",
+      "type": "photograph",
+      "credit": "16 January 2024 | Frank Lewis",
+      "caption": "© 16 January 2024, Frank Lewis. A cold winter evening at the temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-44261-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "credit": "16 January 2024 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-44262.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-44262-thumb.jpg",
+      "caption": "© 16 January 2024, Frank Lewis. A cold winter evening at the temple",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 16 January 2024, Frank Lewis. A cold winter evening at the temple",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-44263-thumb.jpg",
+      "credit": "16 January 2024 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-44263.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-55765.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-55765-thumb.jpg",
+      "credit": "5 September 2023 | Stephen W. Carter",
+      "type": "photograph",
+      "caption": "© 5 September 2023, Stephen W. Carter."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-50362.jpg",
+      "credit": "26 November 2022 | Dr. Stephen W. Carter",
+      "caption": "© 26 November 2022, Dr. Stephen W. Carter. Evening mist",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-50362-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 26 November 2022, Stephen W. Carter.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-55764.jpg",
+      "credit": "26 November 2022 | Stephen W. Carter",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-55764-thumb.jpg"
+    },
+    {
+      "caption": "© 22 June 2022, Greg Farley.",
+      "credit": "22 June 2022 | Greg Farley",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-38937.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-38937-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-27143.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-27143-thumb.jpg",
+      "credit": "14 May 2022 | Carson Davis",
+      "caption": "© 14 May 2022, Carson Davis.",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-21975-thumb.jpg",
+      "credit": "10 September 2021 | Samuel Polendo Villegas",
+      "subject": "gallery",
+      "caption": "© 10 September 2021, Samuel Polendo Villegas.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-21975.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-19016.jpg",
+      "subject": "gallery",
+      "credit": "15 May 2021 | Jeremy Hunt",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-19016-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 15 May 2021, Jeremy Hunt."
+    },
+    {
+      "credit": "21 April 2020 | Nate Jolley",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-9207.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 21 April 2020, Nate Jolley.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-9207-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-9208-thumb.jpg",
+      "credit": "21 April 2020 | Nate Jolley",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-9208.jpg",
+      "caption": "© 21 April 2020, Nate Jolley."
+    },
+    {
+      "subject": "gallery",
+      "credit": "16 April 2019 | Andrew Nieto",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-5359-thumb.jpg",
+      "caption": "© 16 April 2019, Andrew Nieto. Wide-angle view of temple from Potato Hill",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-5359.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "2019 | Henok Montoya",
+      "caption": "© 2019, Henok Montoya.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-9311.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-9311-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-9313.jpg",
+      "caption": "© 2019, Henok Montoya.",
+      "subject": "gallery",
+      "credit": "2019 | Henok Montoya",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-9313-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-50361-thumb.jpg",
+      "credit": "23 October 2018 | Dr. Stephen W. Carter",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-50361.jpg",
+      "subject": "gallery",
+      "caption": "© 23 October 2018, Dr. Stephen W. Carter. October evening at the temple"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14081.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14081-thumb.jpg",
+      "credit": "2 July 2017 | David Peters",
+      "caption": "© 2 July 2017, David Peters.",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14082.jpg",
+      "credit": "2 July 2017 | David Peters",
+      "subject": "gallery",
+      "caption": "© 2 July 2017, David Peters.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14082-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "2 July 2017 | David Peters",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14084.jpg",
+      "type": "photograph",
+      "caption": "© 2 July 2017, David Peters.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14084-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14085.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14085-thumb.jpg",
+      "caption": "© 2 July 2017, David Peters.",
+      "type": "photograph",
+      "credit": "2 July 2017 | David Peters"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14078-thumb.jpg",
+      "credit": "21 October 2016 | Wade Bricknell",
+      "caption": "© 21 October 2016, Wade Bricknell.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14078.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-2585-thumb.jpg",
+      "caption": "© 24 September 2015, Jed Kent.",
+      "type": "photograph",
+      "credit": "24 September 2015 | Jed Kent",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-2585.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-2550.jpg",
+      "caption": "© 14 May 2015, Tad Davis. Storm gathers around the temple",
+      "credit": "14 May 2015 | Tad Davis",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-2550-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14075.jpg",
+      "subject": "gallery",
+      "caption": "© 16 April 2012, Pam Burt.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14075-thumb.jpg",
+      "type": "photograph",
+      "credit": "16 April 2012 | Pam Burt"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 16 April 2012, Pam Burt.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14076.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14076-thumb.jpg",
+      "credit": "16 April 2012 | Pam Burt"
+    },
+    {
+      "subject": "gallery",
+      "credit": "13 March 2011 | Robert Versluis",
+      "caption": "© 13 March 2011, Robert Versluis.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14080.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14080-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14079-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14079.jpg",
+      "caption": "© 13 March 2011, Robert Versluis.",
+      "credit": "13 March 2011 | Robert Versluis"
+    },
+    {
+      "caption": "© 2010, Michael Provard.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-1533.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-1533-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "2010 | Michael Provard"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14093-thumb.jpg",
+      "caption": "© 27 September 2009, Conner Allred.",
+      "type": "photograph",
+      "credit": "27 September 2009 | Conner Allred",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14093.jpg"
+    },
+    {
+      "caption": "© 22 September 2009, Kathie Marsh.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-10507.jpg",
+      "type": "photograph",
+      "credit": "22 September 2009 | Kathie Marsh",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-10507-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 22 September 2009, Kathie Marsh.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-10508.jpg",
+      "credit": "22 September 2009 | Kathie Marsh",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-10508-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14043-thumb.jpg",
+      "caption": "© 27 August 2009, Pam Burt.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14043.jpg",
+      "subject": "gallery",
+      "credit": "27 August 2009 | Pam Burt"
+    },
+    {
+      "credit": "27 August 2009 | Pam Burt",
+      "caption": "© 27 August 2009, Pam Burt.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14044.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14044-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14045.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 27 August 2009, Pam Burt.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14045-thumb.jpg",
+      "credit": "27 August 2009 | Pam Burt"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14046.jpg",
+      "credit": "27 August 2009 | Pam Burt",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14046-thumb.jpg",
+      "caption": "© 27 August 2009, Pam Burt."
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 27 August 2009, Pam Burt.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14047-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14047.jpg",
+      "credit": "27 August 2009 | Pam Burt",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14048-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14048.jpg",
+      "subject": "gallery",
+      "credit": "27 August 2009 | Pam Burt",
+      "caption": "© 27 August 2009, Pam Burt."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14049-thumb.jpg",
+      "subject": "gallery",
+      "credit": "27 August 2009 | Pam Burt",
+      "caption": "© 27 August 2009, Pam Burt.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14049.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14050-thumb.jpg",
+      "caption": "© 27 August 2009, Pam Burt.",
+      "credit": "27 August 2009 | Pam Burt",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14050.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14051.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14051-thumb.jpg",
+      "credit": "27 August 2009 | Pam Burt",
+      "subject": "gallery",
+      "caption": "© 27 August 2009, Pam Burt."
+    },
+    {
+      "credit": "27 August 2009 | Pam Burt",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14052-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14052.jpg",
+      "caption": "© 27 August 2009, Pam Burt.",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14066.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14066-thumb.jpg",
+      "credit": "25 July 2009 | Michael McCorristin",
+      "caption": "© 25 July 2009, Michael McCorristin."
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 5 July 2009, Andrew Nieto.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14086.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-14086-thumb.jpg",
+      "credit": "5 July 2009 | Andrew Nieto",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "unofficial",
+      "credit": "© Greg Farley. All rights reserved.",
+      "caption": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/draper-utah-temple/draper-utah-temple-38937-main.jpg",
+      "thumb": null
+    },
+    {
+      "youtubeID": "cfI3-R_-Smg",
+      "caption": "3D Model created by Brian Olson",
+      "type": "video",
+      "subject": "3d model"
+    },
+    {
+      "type": "video",
+      "caption": "Video Presentation created by Temple Aerials",
+      "youtubeID": "Ob1V_nuPKSU",
+      "subject": "other"
+    },
+    {
+      "type": "video",
+      "subject": "other",
+      "youtubeID": "EbNRQ3INQcs",
+      "caption": "Video Presentation created by Branden Bingham"
+    }
+  ]
+}

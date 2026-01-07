@@ -1,0 +1,722 @@
+{
+  "id": "santiago-west-chile-temple",
+  "name": "Santiago West Chile Temple",
+  "description": "The Santiago West Chile Temple is set to be built following a groundbreaking ceremony led by Elder Alan R. Walker on August 17, 2024. The event was attended by around 200 Church members, community leaders, and invited guests. The temple's location was announced on December 19, 2022, at Primo de Rivera 1551 in the Comuna de Maipu neighborhood of Santiago. This temple will be approximately 12,500 square feet and is the fourth temple in Chile, following the Santiago Chile Temple, Concepción Chile Temple, and the Antofagasta Chile Temple. The announcement of the Santiago West Chile Temple coincided with the 38th anniversary of the Santiago Chile Temple.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:32.417850Z",
+  "__createTime": "2025-10-17T01:24:32.417850Z",
+  "info": {
+    "elevation": "1,582 feet",
+    "totalfloorarea": "12,500 square feet"
+  },
+  "location": {
+    "country": "Chile",
+    "latitude": -33.49280249,
+    "phone": null,
+    "city": "Santiago",
+    "officialLocation": "Chile",
+    "postalCode": null,
+    "longitude": -70.73773,
+    "state": null,
+    "address": "Primo de Rivera 1551 Comuna de Maipu"
+  },
+  "links": {
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/santiago-west-chile-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/santiago-west-chile-temple?lang=eng",
+    "dedicatoryPrayer": null
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "October 3, 2021"
+    },
+    {
+      "date": "August 17, 2024",
+      "by": "Alan R. Walker",
+      "milestone": "Groundbreaking"
+    }
+  ],
+  "services": {
+    "templeClothing": false,
+    "templeHousing": false,
+    "distributionCenter": false,
+    "cafeteria": false,
+    "arrivalCenter": false
+  },
+  "closures": {},
+  "more": {
+    "nativeName": "Templo de Santiago Oeste, Chile (Spanish)",
+    "flag": "🇨🇱",
+    "FHECode": "SWEST"
+  },
+  "dedicatoryPrayer": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "caption": "Santiago West Chile Temple",
+      "subject": "cover",
+      "type": "photograph",
+      "full": "https://www.churchofjesuschrist.org/imgs/c183f0a233c811efaf8aeeeeac1e4199d8939111/full/1600%2C/0/default",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/c183f0a233c811efaf8aeeeeac1e4199d8939111/full/800%2C/0/default"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-49998.jpg",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-49998-thumb.jpg"
+    },
+    {
+      "credit": "14 September 2025 | Manuel Castro Vergara",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-64552.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-64552-thumb.jpg",
+      "subject": "construction",
+      "caption": "14 September 2025 Courtesy of Manuel Castro Vergara",
+      "type": "photograph"
+    },
+    {
+      "caption": "14 September 2025 Courtesy of Manuel Castro Vergara",
+      "credit": "14 September 2025 | Manuel Castro Vergara",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-64553-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-64553.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-64554-thumb.jpg",
+      "type": "photograph",
+      "credit": "14 September 2025 | Manuel Castro Vergara",
+      "subject": "construction",
+      "caption": "14 September 2025 Courtesy of Manuel Castro Vergara",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-64554.jpg"
+    },
+    {
+      "caption": "14 September 2025 Courtesy of Manuel Castro Vergara",
+      "credit": "14 September 2025 | Manuel Castro Vergara",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-64555.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-64555-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-64556-thumb.jpg",
+      "caption": "14 September 2025 Courtesy of Manuel Castro Vergara",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-64556.jpg",
+      "credit": "14 September 2025 | Manuel Castro Vergara",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-63160.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-63160-thumb.jpg",
+      "type": "photograph",
+      "credit": "28 July 2025 | Templo de Santiago Oeste Chile Facebook page",
+      "subject": "construction",
+      "caption": "28 July 2025 Courtesy of Templo de Santiago Oeste Chile Facebook page"
+    },
+    {
+      "caption": "28 July 2025 Courtesy of Templo de Santiago Oeste Chile Facebook page",
+      "type": "photograph",
+      "credit": "28 July 2025 | Templo de Santiago Oeste Chile Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-63161-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-63161.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-63162.jpg",
+      "credit": "28 July 2025 | Templo de Santiago Oeste Chile Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-63162-thumb.jpg",
+      "caption": "28 July 2025 Courtesy of Templo de Santiago Oeste Chile Facebook page"
+    },
+    {
+      "credit": "28 July 2025 | Templo de Santiago Oeste Chile Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-63163-thumb.jpg",
+      "caption": "28 July 2025 Courtesy of Templo de Santiago Oeste Chile Facebook page",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-63163.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-63164-thumb.jpg",
+      "credit": "28 July 2025 | Templo de Santiago Oeste Chile Facebook page",
+      "caption": "28 July 2025 Courtesy of Templo de Santiago Oeste Chile Facebook page",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-63164.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-63165.jpg",
+      "subject": "construction",
+      "caption": "28 July 2025 Courtesy of Templo de Santiago Oeste Chile Facebook page",
+      "type": "photograph",
+      "credit": "28 July 2025 | Templo de Santiago Oeste Chile Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-63165-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "28 July 2025 | Templo de Santiago Oeste Chile Facebook page",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-63166.jpg",
+      "caption": "28 July 2025 Courtesy of Templo de Santiago Oeste Chile Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-63166-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-62637.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-62637-thumb.jpg",
+      "caption": "13 July 2025 Courtesy of Departamental Ward",
+      "subject": "construction",
+      "credit": "13 July 2025 | Departamental Ward"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "13 July 2025 Courtesy of Departamental Ward",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-62638-thumb.jpg",
+      "credit": "13 July 2025 | Departamental Ward",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-62638.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "17 May 2025 Courtesy of Templo de Santiago Oeste Chile Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-60464.jpg",
+      "subject": "construction",
+      "credit": "17 May 2025 | Templo de Santiago Oeste Chile Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-60464-thumb.jpg"
+    },
+    {
+      "credit": "17 May 2025 | Templo de Santiago Oeste Chile Facebook page",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-60465-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-60465.jpg",
+      "caption": "17 May 2025 Courtesy of Templo de Santiago Oeste Chile Facebook page"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-60466.jpg",
+      "credit": "17 May 2025 | Templo de Santiago Oeste Chile Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-60466-thumb.jpg",
+      "caption": "17 May 2025 Courtesy of Templo de Santiago Oeste Chile Facebook page",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "caption": "17 May 2025 Courtesy of Templo de Santiago Oeste Chile Facebook page",
+      "credit": "17 May 2025 | Templo de Santiago Oeste Chile Facebook page",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-60467.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-60467-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-60468.jpg",
+      "type": "photograph",
+      "credit": "17 May 2025 | Templo de Santiago Oeste Chile Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-60468-thumb.jpg",
+      "subject": "construction",
+      "caption": "17 May 2025 Courtesy of Templo de Santiago Oeste Chile Facebook page"
+    },
+    {
+      "credit": "17 May 2025 | Templo de Santiago Oeste Chile Facebook page",
+      "caption": "17 May 2025 Courtesy of Templo de Santiago Oeste Chile Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-60469.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-60469-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "14 March 2025 | Templo de Santiago Oeste Chile Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-58312-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-58312.jpg",
+      "caption": "14 March 2025 Courtesy of Templo de Santiago Oeste Chile Facebook page"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-58313.jpg",
+      "type": "photograph",
+      "caption": "14 March 2025 Courtesy of Templo de Santiago Oeste Chile Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-58313-thumb.jpg",
+      "credit": "14 March 2025 | Templo de Santiago Oeste Chile Facebook page"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-58314-thumb.jpg",
+      "credit": "14 March 2025 | Templo de Santiago Oeste Chile Facebook page",
+      "caption": "14 March 2025 Courtesy of Templo de Santiago Oeste Chile Facebook page",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-58314.jpg"
+    },
+    {
+      "caption": "14 March 2025 Courtesy of Templo de Santiago Oeste Chile Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-58315-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-58315.jpg",
+      "credit": "14 March 2025 | Templo de Santiago Oeste Chile Facebook page"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-57569-thumb.jpg",
+      "caption": "15 February 2025 Courtesy of Isabel Margarita Durán",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-57569.jpg",
+      "type": "photograph",
+      "credit": "15 February 2025 | Isabel Margarita Durán"
+    },
+    {
+      "credit": "15 February 2025 | Isabel Margarita Durán",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-57570.jpg",
+      "caption": "15 February 2025 Courtesy of Isabel Margarita Durán",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-57570-thumb.jpg"
+    },
+    {
+      "caption": "15 February 2025 Courtesy of Isabel Margarita Durán",
+      "credit": "15 February 2025 | Isabel Margarita Durán",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-57571.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-57571-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-57062-thumb.jpg",
+      "subject": "construction",
+      "credit": "25 January 2025 | Templo de Santiago Oeste Chile Facebook page",
+      "caption": "25 January 2025 Courtesy of Templo de Santiago Oeste Chile Facebook page",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-57062.jpg"
+    },
+    {
+      "caption": "25 January 2025 Courtesy of Templo de Santiago Oeste Chile Facebook page",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-57063.jpg",
+      "type": "photograph",
+      "credit": "25 January 2025 | Templo de Santiago Oeste Chile Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-57063-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-57064.jpg",
+      "credit": "25 January 2025 | Templo de Santiago Oeste Chile Facebook page",
+      "caption": "25 January 2025 Courtesy of Templo de Santiago Oeste Chile Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-57064-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51698-thumb.jpg",
+      "caption": "17 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51698.jpg",
+      "credit": "17 August 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51699-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "17 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "17 August 2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51699.jpg"
+    },
+    {
+      "caption": "17 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51701.jpg",
+      "type": "photograph",
+      "credit": "17 August 2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51701-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "17 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51694.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51694-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "17 August 2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51695.jpg",
+      "subject": "construction",
+      "caption": "17 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51695-thumb.jpg",
+      "credit": "17 August 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "17 August 2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51696.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51696-thumb.jpg",
+      "subject": "construction",
+      "caption": "17 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51697-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51697.jpg",
+      "caption": "17 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "17 August 2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "construction",
+      "credit": "17 August 2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51693.jpg",
+      "type": "photograph",
+      "caption": "17 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51693-thumb.jpg"
+    },
+    {
+      "caption": "17 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51700.jpg",
+      "credit": "17 August 2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51700-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "17 August 2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51692-thumb.jpg",
+      "caption": "17 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51692.jpg"
+    },
+    {
+      "credit": "17 August 2024 | Hector Antonio Gallardo Arellano",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51597.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51597-thumb.jpg",
+      "caption": "17 August 2024 Courtesy of Hector Antonio Gallardo Arellano Groundbreaking day",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51598-thumb.jpg",
+      "credit": "17 August 2024 | Hector Antonio Gallardo Arellano",
+      "caption": "17 August 2024 Courtesy of Hector Antonio Gallardo Arellano Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51598.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "caption": "17 August 2024 Courtesy of Hector Antonio Gallardo Arellano Groundbreaking day",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51599.jpg",
+      "credit": "17 August 2024 | Hector Antonio Gallardo Arellano",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51599-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "17 August 2024 | Hector Antonio Gallardo Arellano",
+      "caption": "17 August 2024 Courtesy of Hector Antonio Gallardo Arellano Groundbreaking day",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51600.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51600-thumb.jpg"
+    },
+    {
+      "credit": "17 August 2024 | Hector Antonio Gallardo Arellano",
+      "subject": "construction",
+      "caption": "17 August 2024 Courtesy of Hector Antonio Gallardo Arellano Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51602.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51602-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51603.jpg",
+      "credit": "17 August 2024 | Hector Antonio Gallardo Arellano",
+      "caption": "17 August 2024 Courtesy of Hector Antonio Gallardo Arellano Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51603-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51604.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51604-thumb.jpg",
+      "subject": "construction",
+      "caption": "17 August 2024 Courtesy of Hector Antonio Gallardo Arellano Groundbreaking day",
+      "type": "photograph",
+      "credit": "17 August 2024 | Hector Antonio Gallardo Arellano"
+    },
+    {
+      "credit": "17 August 2024 | Hector Antonio Gallardo Arellano",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51605-thumb.jpg",
+      "type": "photograph",
+      "caption": "17 August 2024 Courtesy of Hector Antonio Gallardo Arellano Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51605.jpg"
+    },
+    {
+      "caption": "17 August 2024 Courtesy of Hector Antonio Gallardo Arellano Groundbreaking day",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51606.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51606-thumb.jpg",
+      "credit": "17 August 2024 | Hector Antonio Gallardo Arellano"
+    },
+    {
+      "caption": "10 August 2024 Courtesy of Hector Antonio Gallardo Arellano Church members carry out a service activity at the wetlands across from the temple site",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51419-thumb.jpg",
+      "credit": "10 August 2024 | Hector Antonio Gallardo Arellano",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51419.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "credit": "10 August 2024 | Hector Antonio Gallardo Arellano",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51420.jpg",
+      "type": "photograph",
+      "caption": "10 August 2024 Courtesy of Hector Antonio Gallardo Arellano Church members carry out a service activity at the wetlands across from the temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51420-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51421-thumb.jpg",
+      "caption": "10 August 2024 Courtesy of Hector Antonio Gallardo Arellano Church members carry out a service activity at the wetlands across from the temple site",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51421.jpg",
+      "type": "photograph",
+      "credit": "10 August 2024 | Hector Antonio Gallardo Arellano"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51422.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51422-thumb.jpg",
+      "caption": "10 August 2024 Courtesy of Hector Antonio Gallardo Arellano Church members carry out a service activity at the wetlands across from the temple site",
+      "credit": "10 August 2024 | Hector Antonio Gallardo Arellano",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51423.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51423-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "10 August 2024 | Hector Antonio Gallardo Arellano",
+      "caption": "10 August 2024 Courtesy of Hector Antonio Gallardo Arellano Church members carry out a service activity at the wetlands across from the temple site"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "10 August 2024 | Hector Antonio Gallardo Arellano",
+      "caption": "10 August 2024 Courtesy of Hector Antonio Gallardo Arellano Church members carry out a service activity at the wetlands across from the temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51424-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51424.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51425-thumb.jpg",
+      "caption": "10 August 2024 Courtesy of Hector Antonio Gallardo Arellano Church members carry out a service activity at the wetlands across from the temple site",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51425.jpg",
+      "credit": "10 August 2024 | Hector Antonio Gallardo Arellano"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51426-thumb.jpg",
+      "type": "photograph",
+      "credit": "10 August 2024 | Hector Antonio Gallardo Arellano",
+      "caption": "10 August 2024 Courtesy of Hector Antonio Gallardo Arellano Church members carry out a service activity at the wetlands across from the temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51426.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "10 August 2024 | Hector Antonio Gallardo Arellano",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51428.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51428-thumb.jpg",
+      "caption": "10 August 2024 Courtesy of Hector Antonio Gallardo Arellano Church members carry out a service activity at the wetlands across from the temple site"
+    },
+    {
+      "caption": "10 August 2024 Courtesy of Hector Antonio Gallardo Arellano Church members carry out a service activity at the wetlands across from the temple site",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51429.jpg",
+      "credit": "10 August 2024 | Hector Antonio Gallardo Arellano",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51429-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51430.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51430-thumb.jpg",
+      "credit": "10 August 2024 | Hector Antonio Gallardo Arellano",
+      "type": "photograph",
+      "caption": "10 August 2024 Courtesy of Hector Antonio Gallardo Arellano Church members carry out a service activity at the wetlands across from the temple site"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51431-thumb.jpg",
+      "caption": "10 August 2024 Courtesy of Hector Antonio Gallardo Arellano Church members carry out a service activity at the wetlands across from the temple site",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51431.jpg",
+      "type": "photograph",
+      "credit": "10 August 2024 | Hector Antonio Gallardo Arellano"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51432.jpg",
+      "credit": "10 August 2024 | Hector Antonio Gallardo Arellano",
+      "caption": "10 August 2024 Courtesy of Hector Antonio Gallardo Arellano Church members carry out a service activity at the wetlands across from the temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51432-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "credit": "27 July 2024 | Templo de Santiago Oeste Chile Facebook page",
+      "caption": "27 July 2024 Courtesy of Templo de Santiago Oeste Chile Facebook page Temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51549-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-51549.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "22 July 2024 | Isabel Margarita",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-50791.jpg",
+      "caption": "22 July 2024 Courtesy of Isabel Margarita",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-50791-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "22 July 2024 Courtesy of Isabel Margarita",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-50792.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-50792-thumb.jpg",
+      "credit": "22 July 2024 | Isabel Margarita"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-56267-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-56267.jpg",
+      "subject": "construction",
+      "credit": "20 July 2024 | Pedro Aguillón",
+      "type": "photograph",
+      "caption": "20 July 2024 Courtesy of Pedro Aguillón"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-56268-thumb.jpg",
+      "subject": "construction",
+      "credit": "20 July 2024 | Pedro Aguillón",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-56268.jpg",
+      "caption": "20 July 2024 Courtesy of Pedro Aguillón"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-56269-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "20 July 2024 | Pedro Aguillón",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-56269.jpg",
+      "caption": "20 July 2024 Courtesy of Pedro Aguillón"
+    },
+    {
+      "caption": "19 July 2024 Courtesy of Héctor Gallardo or Camila Núñez",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-52938.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-52938-thumb.jpg",
+      "credit": "19 July 2024 | Héctor Gallardo or Camila Núñez"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-52939-thumb.jpg",
+      "type": "photograph",
+      "credit": "19 July 2024 | Héctor Gallardo or Camila Núñez",
+      "subject": "construction",
+      "caption": "19 July 2024 Courtesy of Héctor Gallardo or Camila Núñez",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-52939.jpg"
+    },
+    {
+      "caption": "19 July 2024 Courtesy of Héctor Gallardo or Camila Núñez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-52940-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-52940.jpg",
+      "credit": "19 July 2024 | Héctor Gallardo or Camila Núñez"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-52941.jpg",
+      "subject": "construction",
+      "credit": "19 July 2024 | Héctor Gallardo or Camila Núñez",
+      "caption": "19 July 2024 Courtesy of Héctor Gallardo or Camila Núñez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-52941-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-52942.jpg",
+      "subject": "construction",
+      "credit": "19 July 2024 | Héctor Gallardo or Camila Núñez",
+      "caption": "19 July 2024 Courtesy of Héctor Gallardo or Camila Núñez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-52942-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "caption": "19 July 2024 Courtesy of Héctor Gallardo or Camila Núñez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-52943-thumb.jpg",
+      "type": "photograph",
+      "credit": "19 July 2024 | Héctor Gallardo or Camila Núñez",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-52943.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-52944.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-52944-thumb.jpg",
+      "credit": "25 June 2024 | Layana Rodriguez Juan",
+      "caption": "25 June 2024 Courtesy of Layana Rodriguez Juan",
+      "subject": "construction"
+    },
+    {
+      "caption": "25 June 2024 Courtesy of Layana Rodriguez Juan",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-52945.jpg",
+      "credit": "25 June 2024 | Layana Rodriguez Juan",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-52945-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "25 June 2024 | Layana Rodriguez Juan",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-52946.jpg",
+      "type": "photograph",
+      "caption": "25 June 2024 Courtesy of Layana Rodriguez Juan",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-52946-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "25 June 2024 Courtesy of Layana Rodriguez Juan",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-52947-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-52947.jpg",
+      "credit": "25 June 2024 | Layana Rodriguez Juan"
+    },
+    {
+      "caption": "25 June 2024 Courtesy of Layana Rodriguez Juan",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-52948.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-52948-thumb.jpg",
+      "credit": "25 June 2024 | Layana Rodriguez Juan"
+    },
+    {
+      "caption": "March 2014 Courtesy of Google",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-32831.jpg",
+      "credit": "March 2014 | Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-32831-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-west-chile-temple/santiago-west-chile-temple-49998-main.jpg",
+      "type": "photograph",
+      "subject": "unofficial",
+      "thumb": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "caption": null
+    }
+  ]
+}

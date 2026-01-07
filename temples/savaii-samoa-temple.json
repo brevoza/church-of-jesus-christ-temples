@@ -1,0 +1,86 @@
+{
+  "id": "savaii-samoa-temple",
+  "name": "Savai'i Samoa Temple",
+  "description": "The Savai'i Samoa Temple is currently in the planning phase, with no groundbreaking date set. The temple will be situated on a 5.5-acre site adjacent to Don Bosco College and Vocational Technical Center in Fataloa, Salelologa village, on Savai'i's southeast coast. Announced on October 1, 2023, by President Russell M. Nelson during the General Conference, this temple will be approximately 29,630 square feet and is the second in Samoa, following the Apia Samoa Temple, which was dedicated in 1983 and rededicated in 2005 after a fire. At the time of the announcement, Samoa was home to over 85,000 Latter-day Saints. The Pago Pago American Samoa Temple is also under construction in the nearby American Samoa.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:33.043056Z",
+  "__createTime": "2025-10-17T01:24:33.043056Z",
+  "info": {
+    "totalfloorarea": "29,630 square feet",
+    "elevation": "88 feet",
+    "site": "5.5 acres"
+  },
+  "location": {
+    "country": "Samoa",
+    "address": "Lot 1098 to Lot 1105 Fataloa",
+    "city": "Salelologa",
+    "phone": null,
+    "postalCode": null,
+    "longitude": -172.2318,
+    "latitude": -13.75189602,
+    "officialLocation": "Samoa",
+    "state": "Savai'i"
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "October 1, 2023"
+    }
+  ],
+  "links": {
+    "dedicatoryPrayer": null,
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/savai'i-samoa-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/savai'i-samoa-temple?lang=eng"
+  },
+  "closures": {},
+  "dedicatoryPrayer": {},
+  "services": {
+    "templeClothing": false,
+    "distributionCenter": false,
+    "cafeteria": false,
+    "arrivalCenter": false,
+    "templeHousing": false
+  },
+  "more": {
+    "flag": "🇼🇸",
+    "nativeName": "Savai'i Samoa Temple (English)",
+    "FHECode": "SAVAI"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/savai'i-samoa-temple/savai'i-samoa-temple-54449.jpg",
+      "caption": "Savai'i Samoa Temple",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "subject": "cover",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/savai'i-samoa-temple/savai'i-samoa-temple-54449.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/savai'i-samoa-temple/savai'i-samoa-temple-54449.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/savai'i-samoa-temple/savai'i-samoa-temple-54449-thumb.jpg",
+      "credit": "October 2024 | Titi Tutuvanu-Schwalger",
+      "caption": "October 2024 Courtesy of Titi Tutuvanu-Schwalger Visit by Church leaders and representatives to the temple site",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "credit": "October 2024 | Titi Tutuvanu-Schwalger",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/savai'i-samoa-temple/savai'i-samoa-temple-54450-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/savai'i-samoa-temple/savai'i-samoa-temple-54450.jpg",
+      "type": "photograph",
+      "caption": "October 2024 Courtesy of Titi Tutuvanu-Schwalger Visit by Church leaders and representatives to the temple site"
+    },
+    {
+      "credit": "12 September 2023 | Google",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/savai'i-samoa-temple/savai'i-samoa-temple-45845-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/savai'i-samoa-temple/savai'i-samoa-temple-45845.jpg",
+      "caption": "12 September 2023 Courtesy of Google Temple site"
+    }
+  ]
+}

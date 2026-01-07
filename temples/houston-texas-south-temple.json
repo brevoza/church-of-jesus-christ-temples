@@ -1,0 +1,65 @@
+{
+  "id": "houston-texas-south-temple",
+  "name": "Houston Texas South Temple",
+  "description": "The Houston Texas South Temple is in the planning phase, with no groundbreaking date or site location announced yet. President Russell M. Nelson revealed the construction plans during the 194th Annual General Conference on April 7, 2024. This temple will be the second in the Houston area and the ninth in Texas. The existing Houston Texas Temple was dedicated in August 2000 and rededicated in April 2018 after Hurricane Harvey. With the addition of the Houston Texas South Temple, Houston will become the twelfth city globally to have more than one temple.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:14.775343Z",
+  "__createTime": "2025-10-17T01:24:14.775343Z",
+  "location": {
+    "latitude": null,
+    "postalCode": null,
+    "phone": null,
+    "country": "United States",
+    "state": "Texas",
+    "longitude": null,
+    "city": "Houston",
+    "officialLocation": "Texas, United States",
+    "address": null
+  },
+  "services": {
+    "cafeteria": false,
+    "templeHousing": false,
+    "arrivalCenter": false,
+    "distributionCenter": false,
+    "templeClothing": false
+  },
+  "more": {
+    "flag": "🇺🇸",
+    "nativeName": "Houston Texas South Temple (English)",
+    "FHECode": "SHOUS"
+  },
+  "timeline": [
+    {
+      "date": "April 7, 2024",
+      "milestone": "Announced"
+    }
+  ],
+  "links": {
+    "appointment": null,
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/houston-texas-south-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/houston-texas-south-temple?lang=eng"
+  },
+  "dedicatoryPrayer": {},
+  "closures": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "subject": "cover",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/houston-texas-south-temple/houston-texas-south-temple-46865.jpg",
+      "caption": "Houston Texas South Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/houston-texas-south-temple/houston-texas-south-temple-46865.jpg",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/houston-texas-south-temple/houston-texas-south-temple-46865-thumb.jpg",
+      "credit": "25 January 2023 | Google",
+      "caption": "25 January 2023 Courtesy of Google",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/houston-texas-south-temple/houston-texas-south-temple-46865.jpg"
+    }
+  ]
+}

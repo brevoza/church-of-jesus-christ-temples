@@ -1,0 +1,765 @@
+{
+  "id": "rexburg-idaho-temple",
+  "name": "Rexburg Idaho Temple",
+  "description": "The Rexburg Idaho Temple, located next to the Brigham Young University–Idaho campus, is a prominent five-story structure that serves as a notable landmark along the Highway 20 corridor. It is the third temple established in Idaho, following the Idaho Falls Idaho Temple and the Boise Idaho Temple. The temple features a public garden area and is adorned with murals by local artist Leon Parson, as well as a wheat motif symbolizing the region's agricultural heritage. The groundbreaking ceremony in 2005 attracted over 8,000 attendees, and the temple's open house in 2008 drew more than 200,000 visitors. The dedication was postponed due to the passing of President Gordon B. Hinckley, and President Thomas S. Monson dedicated the temple a week later.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:29.657928Z",
+  "__createTime": "2025-10-17T01:24:29.657928Z",
+  "info": {
+    "numberDedicated": 125,
+    "height": "168 feet 9 inches",
+    "totalfloorarea": "57,504 square feet",
+    "site": "10 acres",
+    "rooms": {
+      "instruction": 4,
+      "baptistry": 1,
+      "sealing": 5
+    },
+    "elevation": "5,087 feet"
+  },
+  "location": {
+    "address": "750 S 2nd E",
+    "officialLocation": "Rexburg, Idaho, United States",
+    "phone": "(+1) 208-656-0880",
+    "country": "United States",
+    "longitude": -111.778979,
+    "latitude": 43.810922,
+    "postalCode": "83440-5404",
+    "city": "Rexburg",
+    "state": "Idaho"
+  },
+  "more": {
+    "FHECode": "REXBU",
+    "nativeName": "Rexburg Idaho Temple (English)",
+    "flag": "🇺🇸"
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 10 February 2008 by Thomas S. Monson",
+    "text": "O God, our Beloved Father in Heaven, we come to Thee in gratitude and in faith on this day of dedication. We come humbly before Thee in the name of Thy Beloved Son in this Thy house to dedicate it unto Thee.\nThou art the great Elohim, Creator and Ruler of the universe. We are Thy sons and Thy daughters. We love Thee and we honor Thy Son, the Lord Jesus Christ, the Anchor of our faith, our Redeemer, and the Author of our salvation.\nWe are grateful for the restoration of Thy Holy Priesthood through Thy prophet, Joseph Smith, which will be exercised in this, Thy house. We thank Thee that the prophet Elijah was sent to restore the keys of salvation and exaltation for both the living and the dead. We are grateful that there was a restitution of all the authority pertaining to Thy work in this, the dispensation of the fullness of times.\nWe thank Thee that since the restoration Thou hast never left Thy Church alone. From the days of the Prophet Joseph Smith, Thou hast chosen and appointed a prophet to this people who has held and exercised all the keys of the everlasting priesthood for Thy children in the earth. We are grateful to Thee that the magnificent promise made in the dedication of the Kirtland Temple has been fulfilled in our time that Thy Church has come out of obscurity and shines before the world, \"fair as the moon, and clear as the sun.\"\nMany not of our faith have previously visited this building. May they reflect on their experience with reverence and appreciation. May they be led, as Thou hast promised, to acknowledge that this is indeed Thy house. Touch the hearts of the leaders of nations that Thy work may move forth over the earth. Bless the missionaries who carry the good news of the restored gospel of Thy Son Jesus Christ to Thy children across the world. Bless and protect them and pour blessings out upon their heads and their families.\nAnd now in the name of Thy Beloved Son, and in the authority of the priesthood Thou hast bestowed upon us, we dedicate unto Thee and to Him, this, the Rexburg Idaho Temple of The Church of Jesus Christ of Latter-day Saints. We dedicate the ground on which it stands, the landscaping, the buildings, all the parts thereof, and all the furnishings and facilities appertaining thereto. Preserve it against the storms of nature and from any destructive hand of man. May a spirit of love be manifested by all who serve in this Thy holy house. May all who enter within these walls be worthy in every way. Save it from pollution of any kind. Wilt Thou hallow it.\nWe are grateful for Thy worthy saints throughout the world, who have faithfully committed their tithes and offerings so that this and similar edifices might be constructed. Bless those who come here that they may grow in faith and testimony concerning Thy Beloved Son. May they grow in understanding of Thy eternal purposes in bringing to pass the immortality and eternal life of Thy sons and daughters.\nMay Thy faithful saints of this and future generations look to this temple as a sanctuary and a place of service to Thee and to Thy children.\nWe remember before Thee all who are engaged in the great work of salvation for the dead. Open the way before those who are searching out the records of their forebears. Bless them that many of their ancestors may have the opportunity to receive the blessings of eternal life.\nAlmighty God we reverence Thy name and the name of Thy Beloved Son. We love Thee, we sing Thy praises and seek to do Thy will. On this day of dedication we renew our dedication to Thee and Thy purposes. And we do it all and give thanks in the name of Thy Son, our Redeemer, Jesus Christ, amen."
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Friday, October 31, 2025 (Limited Operations)",
+      "Thursday, November 27, 2025 - Friday, November 28, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025"
+    ]
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/rexburg-idaho-temple?lang=eng",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/rexburg-idaho-temple/2008-02-10?lang=eng",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=72126",
+    "unofficial": "https://churchofjesuschristtemples.org/rexburg-idaho-temple/"
+  },
+  "timeline": [
+    {
+      "date": "December 12, 2003",
+      "milestone": "Announced"
+    },
+    {
+      "date": "July 30, 2005",
+      "by": "John H. Groberg",
+      "milestone": "Groundbreaking"
+    },
+    {
+      "milestone": "Dedicated",
+      "date": "February 10, 2008",
+      "by": "Thomas S. Monson"
+    },
+    {
+      "milestone": "Open House",
+      "date": "7–26 January 2008"
+    }
+  ],
+  "services": {
+    "visitorsCenter": false,
+    "distributionCenter": false,
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "templeClothing": true
+  },
+  "presidents": [
+    {
+      "matron": "Robin Sue Christensen Chambers",
+      "president": "Robert Edward Chambers",
+      "years": "2025–2025"
+    },
+    {
+      "years": "2022–2025",
+      "president": "Ryan Merle Kunz",
+      "matron": "Ranae Hathaway Kunz"
+    },
+    {
+      "president": "Max Lynn Checketts",
+      "matron": "Donna Lynn Hillis Checketts",
+      "years": "2019–2022"
+    },
+    {
+      "years": "2016–2019",
+      "matron": "Carol Ann Jackson Broadhead",
+      "president": "Fenton Lynn Broadhead"
+    },
+    {
+      "years": "2013–2016",
+      "matron": "Patsy LoAnn Wright Wightman",
+      "president": "Philip Coy Wightman"
+    },
+    {
+      "years": "2010–2013",
+      "president": "Clair Ogden Thueson",
+      "matron": "Myrtle Anne Byram Thueson"
+    },
+    {
+      "matron": "Ruth Ann Wood Christensen",
+      "president": "Val Rigby Christensen",
+      "years": "2008–2010"
+    }
+  ],
+  "districts": [
+    {
+      "type": "stake",
+      "name": "Ashton Idaho Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Driggs Idaho Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Rexburg Idaho Center Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Rexburg Idaho East Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Rexburg Idaho Henry's Fork Stake"
+    },
+    {
+      "name": "Rexburg Idaho Married Student 1st Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Rexburg Idaho Married Student 2nd Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Rexburg Idaho Married Student 3rd Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Rexburg Idaho Married Student 4th Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Rexburg Idaho North Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Rexburg Idaho South Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Rexburg Idaho Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Rexburg Idaho West Stake"
+    },
+    {
+      "name": "Rexburg Idaho YSA  1st Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Rexburg Idaho YSA  2nd Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Rexburg Idaho YSA  3rd Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Rexburg Idaho YSA  4th Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Rexburg Idaho YSA  5th Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Rexburg Idaho YSA  6th Stake"
+    },
+    {
+      "name": "Rexburg Idaho YSA  7th Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Rexburg Idaho YSA  8th Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Rexburg Idaho YSA  9th Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Rexburg Idaho YSA 10th Stake"
+    },
+    {
+      "name": "Rexburg Idaho YSA 11th Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Ririe Idaho Stake"
+    },
+    {
+      "name": "St Anthony Idaho Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Sugar City Idaho Stake"
+    }
+  ],
+  "media": [
+    {
+      "caption": "Rexburg Idaho Temple",
+      "full": "https://www.churchofjesuschrist.org/imgs/af036291e98a7caa26e051bd65e2a37176cbbf89/full/1600%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/af036291e98a7caa26e051bd65e2a37176cbbf89/full/800%2C/0/default",
+      "subject": "cover"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-11120.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-11120-thumb.jpg",
+      "subject": "official",
+      "credit": "2007 | Intellectual Reserve, Inc.",
+      "caption": "© 2007, Intellectual Reserve, Inc. Instruction Room"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-5054.jpg",
+      "caption": "© 2007, Intellectual Reserve, Inc. Baptistry",
+      "credit": "2007 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-5054-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2007, Intellectual Reserve, Inc. Bride's Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-5055-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-5055.jpg",
+      "subject": "official",
+      "credit": "2007 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2007, Intellectual Reserve, Inc. Celestial Room",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-5056.jpg",
+      "credit": "2007 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-5056-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-5057-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-5057.jpg",
+      "type": "photograph",
+      "caption": "© 2007, Intellectual Reserve, Inc. Furniture Grouping",
+      "credit": "2007 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-5058-thumb.jpg",
+      "caption": "© 2007, Intellectual Reserve, Inc. Console Table",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-5058.jpg",
+      "credit": "2007 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-5059.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-5059-thumb.jpg",
+      "caption": "© 2007, Intellectual Reserve, Inc. Door Detail",
+      "credit": "2007 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-5060.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-5060-thumb.jpg",
+      "type": "photograph",
+      "credit": "2007 | Intellectual Reserve, Inc.",
+      "caption": "© 2007, Intellectual Reserve, Inc. Hallway",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2007, Intellectual Reserve, Inc. Instruction Room",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-5061.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-5061-thumb.jpg",
+      "credit": "2007 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2007 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-5063.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-5063-thumb.jpg",
+      "caption": "© 2007, Intellectual Reserve, Inc. Instruction Room",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-5064-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-5064.jpg",
+      "caption": "© 2007, Intellectual Reserve, Inc. Sealing Room",
+      "subject": "official",
+      "credit": "2007 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-5065.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-5065-thumb.jpg",
+      "credit": "2007 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2007, Intellectual Reserve, Inc. Window Detail"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-5066-thumb.jpg",
+      "credit": "2007 | Intellectual Reserve, Inc.",
+      "caption": "© 2007, Intellectual Reserve, Inc. Console Table",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-5066.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-5067-thumb.jpg",
+      "caption": "© 2007, Intellectual Reserve, Inc. Bannister Detail",
+      "subject": "official",
+      "credit": "2007 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-5067.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-5068.jpg",
+      "caption": "© 2007, Intellectual Reserve, Inc. Lobby",
+      "credit": "2007 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-5068-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2007, Intellectual Reserve, Inc.",
+      "credit": "2007 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-33444.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-33444-thumb.jpg"
+    },
+    {
+      "caption": "© 2 August 2025, Aaron Arnold. Rexburg Idaho Temple with wheat field in foreground",
+      "credit": "2 August 2025 | Aaron Arnold",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-62825.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-62825-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-62826.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-62826-thumb.jpg",
+      "credit": "2 August 2025 | Aaron Arnold",
+      "caption": "© 2 August 2025, Aaron Arnold. Rexburg Idaho Temple with wheat field in foreground",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-55150.jpg",
+      "credit": "5 November 2024 | Jessica Turner",
+      "caption": "© 5 November 2024, Jessica Turner.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-55150-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 15 October 2024, Aaron Nuffer.",
+      "subject": "gallery",
+      "credit": "15 October 2024 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-62874.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-62874-thumb.jpg"
+    },
+    {
+      "caption": "© 15 October 2024, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-62875.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-62875-thumb.jpg",
+      "credit": "15 October 2024 | Aaron Nuffer"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "15 October 2024 | Aaron Nuffer",
+      "caption": "© 15 October 2024, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-62876.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-62876-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-62877-thumb.jpg",
+      "credit": "15 October 2024 | Aaron Nuffer",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 15 October 2024, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-62877.jpg"
+    },
+    {
+      "caption": "© 15 October 2024, Aaron Nuffer.",
+      "credit": "15 October 2024 | Aaron Nuffer",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-62878-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-62878.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-62879.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-62879-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 15 October 2024, Aaron Nuffer.",
+      "type": "photograph",
+      "credit": "15 October 2024 | Aaron Nuffer"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-62882.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-62882-thumb.jpg",
+      "credit": "15 October 2024 | Aaron Nuffer",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 15 October 2024, Aaron Nuffer."
+    },
+    {
+      "caption": "© 15 October 2024, Aaron Nuffer.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-62883.jpg",
+      "credit": "15 October 2024 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-62883-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-62899.jpg",
+      "type": "photograph",
+      "credit": "15 October 2024 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-62899-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 15 October 2024, Aaron Nuffer."
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 13 September 2024, Jonas Scoubes.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-52803.jpg",
+      "credit": "13 September 2024 | Jonas Scoubes",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-52803-thumb.jpg"
+    },
+    {
+      "caption": "© 13 September 2024, Jonas Scoubes.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-52804-thumb.jpg",
+      "subject": "gallery",
+      "credit": "13 September 2024 | Jonas Scoubes",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-52804.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-46712-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-46712.jpg",
+      "type": "photograph",
+      "caption": "© March 2024, Elijah Dodge.",
+      "credit": "March 2024 | Elijah Dodge",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-53708.jpg",
+      "caption": "© 4 January 2024, Benjamin Hintze.",
+      "type": "photograph",
+      "credit": "4 January 2024 | Benjamin Hintze",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-53708-thumb.jpg"
+    },
+    {
+      "caption": "© 13 July 2023, Jonathan E West.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-42801-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "13 July 2023 | Jonathan E West",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-42801.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-42802.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-42802-thumb.jpg",
+      "subject": "gallery",
+      "credit": "13 July 2023 | Jonathan E West",
+      "caption": "© 13 July 2023, Jonathan E West."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-42803.jpg",
+      "credit": "13 July 2023 | Jonathan E West",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-42803-thumb.jpg",
+      "caption": "© 13 July 2023, Jonathan E West.",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 5 July 2023, Corbijn .",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-38599.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-38599-thumb.jpg",
+      "credit": "5 July 2023 | Corbijn"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 8 October 2022, Dan Bienz.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-31078.jpg",
+      "credit": "8 October 2022 | Dan Bienz",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-31078-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-31079-thumb.jpg",
+      "credit": "8 October 2022 | Dan Bienz",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-31079.jpg",
+      "caption": "© 8 October 2022, Dan Bienz."
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-31080.jpg",
+      "caption": "© 8 October 2022, Dan Bienz.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-31080-thumb.jpg",
+      "credit": "8 October 2022 | Dan Bienz"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-31081-thumb.jpg",
+      "credit": "8 October 2022 | Dan Bienz",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-31081.jpg",
+      "caption": "© 8 October 2022, Dan Bienz."
+    },
+    {
+      "credit": "14 August 2021 | Katrina Nebeker",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-21257-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 14 August 2021, Katrina Nebeker.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-21257.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-19623-thumb.jpg",
+      "caption": "© 11 June 2021, Nate Jolley.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-19623.jpg",
+      "type": "photograph",
+      "credit": "11 June 2021 | Nate Jolley"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 21 September 2019, Melissa Moon.",
+      "credit": "21 September 2019 | Melissa Moon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-47812.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-47812-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-47813.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-47813-thumb.jpg",
+      "caption": "© 21 September 2019, Melissa Moon.",
+      "credit": "21 September 2019 | Melissa Moon"
+    },
+    {
+      "caption": "© 6 September 2019, Doug Havens.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-6631-thumb.jpg",
+      "credit": "6 September 2019 | Doug Havens",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-6631.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-6632-thumb.jpg",
+      "caption": "© 6 September 2019, Doug Havens.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-6632.jpg",
+      "type": "photograph",
+      "credit": "6 September 2019 | Doug Havens"
+    },
+    {
+      "credit": "6 September 2019 | Doug Havens",
+      "caption": "© 6 September 2019, Doug Havens.",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-6633.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-6633-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-6634-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-6634.jpg",
+      "caption": "© 6 September 2019, Doug Havens.",
+      "credit": "6 September 2019 | Doug Havens"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-6635.jpg",
+      "credit": "6 September 2019 | Doug Havens",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-6635-thumb.jpg",
+      "caption": "© 6 September 2019, Doug Havens.",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 14 June 2019, Rich Baxter.",
+      "credit": "14 June 2019 | Rich Baxter",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-5724.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-5724-thumb.jpg"
+    },
+    {
+      "caption": "© 13 April 2019, Pam Burt.",
+      "credit": "13 April 2019 | Pam Burt",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-4715.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-4715-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-4716-thumb.jpg",
+      "credit": "13 April 2019 | Pam Burt",
+      "caption": "© 13 April 2019, Pam Burt.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-4716.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-3610-thumb.jpg",
+      "caption": "© 24 January 2019, Sharon L. Bell.",
+      "credit": "24 January 2019 | Sharon L. Bell",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-3610.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-6630-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-6630.jpg",
+      "subject": "gallery",
+      "credit": "28 December 2018 | Doug Havens",
+      "caption": "© 28 December 2018, Doug Havens."
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-3608.jpg",
+      "caption": "© 10 February 2018, Sharon L. Bell. Tenth anniversary",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-3608-thumb.jpg",
+      "credit": "10 February 2018 | Sharon L. Bell",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-1526.jpg",
+      "caption": "© 2017, Dale A Parkes.",
+      "credit": "2017 | Dale A Parkes",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-1526-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "credit": "2017 | Dale A Parkes",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-1527.jpg",
+      "type": "photograph",
+      "caption": "© 2017, Dale A Parkes.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-1527-thumb.jpg"
+    },
+    {
+      "credit": "22 May 2014 | Neal Hendricks",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-34382.jpg",
+      "caption": "© 22 May 2014, Neal Hendricks.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-34382-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 22 May 2014, Neal Hendricks.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-34383.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-34383-thumb.jpg",
+      "type": "photograph",
+      "credit": "22 May 2014 | Neal Hendricks"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-1647-thumb.jpg",
+      "credit": "29 November 2009 | Tad Davis",
+      "type": "photograph",
+      "caption": "© 29 November 2009, Tad Davis. Evening with a light covering of snow",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-1647.jpg"
+    },
+    {
+      "caption": "© 29 November 2009, Tad Davis. Sunset with a light covering of snow",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-1648.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-1648-thumb.jpg",
+      "credit": "29 November 2009 | Tad Davis",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-324-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-324.jpg",
+      "credit": "15 November 2008 | Alysia Ricks",
+      "caption": "© 15 November 2008, Alysia Ricks.",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "2008 | Michael Provard",
+      "subject": "gallery",
+      "caption": "© 2008, Michael Provard.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-1057-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-1057.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "2008 | Michael Provard",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-1058.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-1058-thumb.jpg",
+      "caption": "© 2008, Michael Provard."
+    },
+    {
+      "type": "photograph",
+      "caption": null,
+      "thumb": null,
+      "subject": "unofficial",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rexburg-idaho-temple/rexburg-idaho-temple-62899-main.jpg",
+      "credit": "© Aaron Nuffer. All rights reserved."
+    },
+    {
+      "type": "video",
+      "subject": "3d model",
+      "caption": "3D Model created by Brian Olson",
+      "youtubeID": "eqstFuQ7dAc"
+    }
+  ]
+}

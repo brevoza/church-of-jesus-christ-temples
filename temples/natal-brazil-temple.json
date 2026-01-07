@@ -1,0 +1,278 @@
+{
+  "id": "natal-brazil-temple",
+  "name": "Natal Brazil Temple",
+  "description": "The Natal Brazil Temple will have its groundbreaking ceremony presided over by Elder Mark D. Eddy, Second Counselor in the Brazil Area Presidency, on Saturday, May 17, 2025. This temple will be built on a 5.53-acre site on Avenida Senador Salgado Filho (BR-101) in the Nova Parnamirim neighborhood of Parnamirim. It is designed as a single-level structure, covering approximately 19,800 square feet. The official exterior rendering was made public on February 12, 2024, following the announcement of the temple's location on August 28, 2023. President Russell M. Nelson revealed plans for the Natal Brazil Temple during the April 2023 General Conference, marking it as the 20th temple announced for Brazil.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:23.202864Z",
+  "__createTime": "2025-10-17T01:24:23.202864Z",
+  "info": {
+    "site": "5.53 acres",
+    "totalfloorarea": "19,800 square feet",
+    "rooms": {
+      "instruction": 1,
+      "baptistry": 1,
+      "sealing": 2
+    },
+    "elevation": "129 feet"
+  },
+  "location": {
+    "latitude": -5.87785295,
+    "phone": null,
+    "address": "Av. Senador Salgado Filho (BR-101) Nova Parnamirim",
+    "longitude": -35.222713,
+    "officialLocation": "Brazil",
+    "city": "Parnamirim",
+    "postalCode": null,
+    "state": "Rio Grande do Norte",
+    "country": "Brazil"
+  },
+  "dedicatoryPrayer": {},
+  "services": {
+    "templeHousing": false,
+    "cafeteria": false,
+    "distributionCenter": false,
+    "arrivalCenter": false,
+    "templeClothing": false
+  },
+  "timeline": [
+    {
+      "date": "April 2, 2023",
+      "milestone": "Announced"
+    },
+    {
+      "date": "May 17, 2025",
+      "milestone": "Groundbreaking",
+      "by": "Mark D. Eddy"
+    }
+  ],
+  "more": {
+    "FHECode": "NATAL",
+    "nativeName": "Templo de Natal (Portuguese)",
+    "flag": "🇧🇷"
+  },
+  "links": {
+    "dedicatoryPrayer": null,
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/natal-brazil-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/natal-brazil-temple/"
+  },
+  "closures": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "subject": "cover",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/c7f07c2713a611ef8e83eeeeac1e3c8d3a937b6c/full/800%2C/0/default",
+      "caption": "Natal Brazil Temple",
+      "type": "photograph",
+      "full": "https://www.churchofjesuschrist.org/imgs/c7f07c2713a611ef8e83eeeeac1e3c8d3a937b6c/full/1600%2C/0/default"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc. Exterior rendering",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-45005.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-45005-thumb.jpg",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "14 September 2025 | Rafael J Pinheiro",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-64345-thumb.jpg",
+      "caption": "14 September 2025 Courtesy of Rafael J Pinheiro",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-64345.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "14 September 2025 Courtesy of Rafael J Pinheiro",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-64346.jpg",
+      "credit": "14 September 2025 | Rafael J Pinheiro",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-64346-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-64279-thumb.jpg",
+      "credit": "5 September 2025 | MendexExpress",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-64279.jpg",
+      "caption": "5 September 2025 Courtesy of MendexExpress"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-64283.jpg",
+      "subject": "construction",
+      "caption": "5 September 2025 Courtesy of MendexExpress",
+      "credit": "5 September 2025 | MendexExpress",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-64283-thumb.jpg"
+    },
+    {
+      "caption": "10 July 2025 Courtesy of Vitorio Furusho",
+      "subject": "construction",
+      "credit": "10 July 2025 | Vitorio Furusho",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-62734.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-62734-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60501.jpg",
+      "caption": "17 May 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "17 May 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60501-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "17 May 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60502-thumb.jpg",
+      "type": "photograph",
+      "credit": "17 May 2025 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60502.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "17 May 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60503.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60503-thumb.jpg",
+      "type": "photograph",
+      "caption": "17 May 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60504-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60504.jpg",
+      "credit": "17 May 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "17 May 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60505-thumb.jpg",
+      "caption": "17 May 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "credit": "17 May 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60505.jpg"
+    },
+    {
+      "credit": "17 May 2025 | Intellectual Reserve, Inc.",
+      "caption": "17 May 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60506.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60506-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "caption": "17 May 2025 Courtesy of Cleber T de Souza Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60512.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60512-thumb.jpg",
+      "type": "photograph",
+      "credit": "17 May 2025 | Cleber T de Souza"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60513.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60513-thumb.jpg",
+      "caption": "17 May 2025 Courtesy of Cleber T de Souza Groundbreaking day",
+      "credit": "17 May 2025 | Cleber T de Souza"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60514.jpg",
+      "credit": "17 May 2025 | Cleber T de Souza",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60514-thumb.jpg",
+      "subject": "construction",
+      "caption": "17 May 2025 Courtesy of Cleber T de Souza Groundbreaking day"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60515-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60515.jpg",
+      "caption": "17 May 2025 Courtesy of Cleber T de Souza Groundbreaking day",
+      "subject": "construction",
+      "credit": "17 May 2025 | Cleber T de Souza"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60322-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60322.jpg",
+      "credit": "17 May 2025 | Templo de Natal Facebook page",
+      "type": "photograph",
+      "caption": "17 May 2025 Courtesy of Templo de Natal Facebook page Groundbreaking day"
+    },
+    {
+      "caption": "17 May 2025 Courtesy of Templo de Natal Facebook page Groundbreaking day",
+      "type": "photograph",
+      "credit": "17 May 2025 | Templo de Natal Facebook page",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60323.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60323-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60324-thumb.jpg",
+      "caption": "17 May 2025 Courtesy of Templo de Natal Facebook page Groundbreaking day",
+      "credit": "17 May 2025 | Templo de Natal Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60324.jpg"
+    },
+    {
+      "caption": "17 May 2025 Courtesy of Templo de Natal Facebook page Groundbreaking day",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60325-thumb.jpg",
+      "credit": "17 May 2025 | Templo de Natal Facebook page",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60325.jpg"
+    },
+    {
+      "caption": "17 May 2025 Courtesy of Templo de Natal Facebook page Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60326.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60326-thumb.jpg",
+      "type": "photograph",
+      "credit": "17 May 2025 | Templo de Natal Facebook page"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60327.jpg",
+      "caption": "17 May 2025 Courtesy of Templo de Natal Facebook page Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60327-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "17 May 2025 | Templo de Natal Facebook page"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60328-thumb.jpg",
+      "caption": "17 May 2025 Courtesy of Templo de Natal Facebook page Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-60328.jpg",
+      "type": "photograph",
+      "credit": "17 May 2025 | Templo de Natal Facebook page",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-40081.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-40081-thumb.jpg",
+      "caption": "December 2022 Courtesy of Google",
+      "credit": "December 2022 | Google",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "caption": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/natal-brazil-temple/natal-brazil-temple-45005-main.jpg",
+      "type": "photograph",
+      "thumb": null,
+      "subject": "unofficial"
+    },
+    {
+      "subject": "other",
+      "youtubeID": "RFIvbJUKW-4",
+      "caption": "Groundbreaking ceremony video created by The Church of Jesus Christ of Latter-day Saints",
+      "type": "video"
+    }
+  ]
+}

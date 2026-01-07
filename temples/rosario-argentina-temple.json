@@ -1,0 +1,65 @@
+{
+  "id": "rosario-argentina-temple",
+  "name": "Rosario Argentina Temple",
+  "description": "The Rosario Argentina Temple is in the planning phase, with no groundbreaking date or official site location announced. President Russell M. Nelson revealed the intention to build the temple during the 194th Annual General Conference on April 7, 2024. This temple will be the seventh in Argentina, joining existing temples in Bahía Blanca, Buenos Aires, Buenos Aires City Center, Córdoba, Mendoza, and Salta. Rosario is situated in east-central Argentina, about 190 miles northwest of Buenos Aires. At the time of the announcement, there were over 480,000 Latter-day Saints in more than 725 congregations across the country.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:30.474565Z",
+  "__createTime": "2025-10-17T01:24:30.474565Z",
+  "location": {
+    "country": "Argentina",
+    "state": null,
+    "longitude": null,
+    "officialLocation": "Argentina",
+    "postalCode": null,
+    "address": null,
+    "city": "Rosario",
+    "latitude": null,
+    "phone": null
+  },
+  "timeline": [
+    {
+      "date": "April 7, 2024",
+      "milestone": "Announced"
+    }
+  ],
+  "more": {
+    "nativeName": "Templo de Rosario (Spanish)",
+    "flag": "🇦🇷",
+    "FHECode": "ROSAR"
+  },
+  "dedicatoryPrayer": {},
+  "services": {
+    "arrivalCenter": false,
+    "cafeteria": false,
+    "templeClothing": false,
+    "distributionCenter": false,
+    "templeHousing": false
+  },
+  "closures": {},
+  "links": {
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/rosario-argentina-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/rosario-argentina-temple?lang=eng",
+    "appointment": null
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rosario-argentina-temple/rosario-argentina-temple-46860.jpg",
+      "caption": "Rosario Argentina Temple",
+      "subject": "cover",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rosario-argentina-temple/rosario-argentina-temple-46860.jpg",
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rosario-argentina-temple/rosario-argentina-temple-46860-thumb.jpg",
+      "caption": "12 October 2023 Courtesy of Google",
+      "credit": "12 October 2023 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rosario-argentina-temple/rosario-argentina-temple-46860.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    }
+  ]
+}

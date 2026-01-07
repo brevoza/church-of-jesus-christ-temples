@@ -1,0 +1,400 @@
+{
+  "id": "winchester-virginia-temple",
+  "name": "Winchester Virginia Temple",
+  "description": "The Winchester Virginia Temple will be built on an 11.27-acre site at 200 Merrimans Lane, following its location announcement on October 30, 2023. Elder Robert M. Daines, Second Counselor in the North America Northeast Area Presidency, led the groundbreaking ceremony on August 9, 2025. This temple will be Virginia's second, after the Richmond Virginia Temple, and will feature a single-story design of approximately 30,000 square feet. Plans for additional temples in Roanoke and Norfolk have also been revealed. Winchester is located in far Northwest Virginia, about 75 miles west of Washington, D.C., and serves over 97,000 Latter-day Saints in the state.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:38.799828Z",
+  "__createTime": "2025-10-17T01:24:38.799828Z",
+  "info": {
+    "rooms": {
+      "instruction": 2,
+      "sealing": 2,
+      "baptistry": 1
+    },
+    "elevation": "820 feet",
+    "site": "11.27 acres",
+    "totalfloorarea": "30,000 square feet"
+  },
+  "location": {
+    "state": "Virginia",
+    "address": "200 Merrimans Lane",
+    "longitude": -78.1913495,
+    "country": "United States",
+    "phone": null,
+    "latitude": 39.18827326,
+    "officialLocation": "Virginia, United States",
+    "postalCode": "22601",
+    "city": "Winchester"
+  },
+  "more": {
+    "FHECode": "WINCH",
+    "nativeName": "Winchester Virginia Temple (English)",
+    "flag": "🇺🇸"
+  },
+  "closures": {},
+  "timeline": [
+    {
+      "date": "April 2, 2023",
+      "milestone": "Announced"
+    },
+    {
+      "by": "Robert M. Daines",
+      "date": "August 9, 2025",
+      "milestone": "Groundbreaking"
+    }
+  ],
+  "services": {
+    "arrivalCenter": false,
+    "distributionCenter": false,
+    "templeClothing": false,
+    "templeHousing": false,
+    "cafeteria": false
+  },
+  "links": {
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/winchester-virginia-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/winchester-virginia-temple?lang=eng",
+    "dedicatoryPrayer": null
+  },
+  "dedicatoryPrayer": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "subject": "cover",
+      "full": "https://www.churchofjesuschrist.org/imgs/bd0mpvh1bf5dzk3d7u39djjc1nswhs5ol3srhy9v/full/1600%2C/0/default",
+      "caption": "Winchester Virginia Temple",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/bd0mpvh1bf5dzk3d7u39djjc1nswhs5ol3srhy9v/full/800%2C/0/default",
+      "type": "photograph"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-59353.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-59353-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "caption": "© 2025, Intellectual Reserve, Inc. Concept site plan"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-56021-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-56021.jpg",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "9 August 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63099-thumb.jpg",
+      "caption": "9 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63099.jpg"
+    },
+    {
+      "credit": "9 August 2025 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "caption": "9 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63100-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63100.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "9 August 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63101.jpg",
+      "caption": "9 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63101-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "9 August 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63102-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63102.jpg",
+      "subject": "construction",
+      "caption": "9 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63103-thumb.jpg",
+      "subject": "construction",
+      "caption": "9 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph",
+      "credit": "9 August 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63103.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "9 August 2025 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "caption": "9 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63104.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63104-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63105.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63105-thumb.jpg",
+      "credit": "9 August 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "9 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "caption": "9 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63106-thumb.jpg",
+      "credit": "9 August 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63106.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "9 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63107.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63107-thumb.jpg",
+      "credit": "9 August 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63108-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63108.jpg",
+      "subject": "construction",
+      "credit": "9 August 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "9 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "caption": "9 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63109.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63109-thumb.jpg",
+      "credit": "9 August 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63110-thumb.jpg",
+      "type": "photograph",
+      "caption": "9 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "9 August 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63110.jpg"
+    },
+    {
+      "credit": "9 August 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "9 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63111-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63111.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "9 August 2025 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "9 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63112.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63112-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63113-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63113.jpg",
+      "type": "photograph",
+      "caption": "9 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "9 August 2025 | Intellectual Reserve, Inc.",
+      "subject": "construction"
+    },
+    {
+      "caption": "9 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63114-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "9 August 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63114.jpg"
+    },
+    {
+      "caption": "9 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63115.jpg",
+      "credit": "9 August 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-63115-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "19 July 2025 | Steele Harrison Knudson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-62464.jpg",
+      "caption": "19 July 2025 Courtesy of Steele Harrison Knudson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-62464-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "credit": "19 July 2025 | Steele Harrison Knudson",
+      "caption": "19 July 2025 Courtesy of Steele Harrison Knudson",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-62465-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-62465.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-61301.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "14 June 2025 | Michael McKay",
+      "caption": "14 June 2025 Courtesy of Michael McKay Preliminary site preparations underway",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-61301-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-44006-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-44006.jpg",
+      "subject": "construction",
+      "credit": "17 November 2023 | Winchester Virginia Temple Facebook page",
+      "type": "photograph",
+      "caption": "17 November 2023 Courtesy of Winchester Virginia Temple Facebook page"
+    },
+    {
+      "caption": "17 November 2023 Courtesy of Winchester Virginia Temple Facebook page",
+      "credit": "17 November 2023 | Winchester Virginia Temple Facebook page",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-44007.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-44007-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-44008.jpg",
+      "type": "photograph",
+      "credit": "17 November 2023 | Winchester Virginia Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-44008-thumb.jpg",
+      "subject": "construction",
+      "caption": "17 November 2023 Courtesy of Winchester Virginia Temple Facebook page"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-44009-thumb.jpg",
+      "caption": "17 November 2023 Courtesy of Winchester Virginia Temple Facebook page",
+      "credit": "17 November 2023 | Winchester Virginia Temple Facebook page",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-44009.jpg"
+    },
+    {
+      "credit": "9 November 2023 | Steele Knudson",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-42659-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-42659.jpg",
+      "caption": "9 November 2023 Courtesy of Steele Knudson View of the temple site (looking south)",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-42660.jpg",
+      "caption": "9 November 2023 Courtesy of Steele Knudson A view of the temple site (looking north)",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "9 November 2023 | Steele Knudson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-42660-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-42541-thumb.jpg",
+      "caption": "6 November 2023 Courtesy of Stan Barton A view of the temple site looking from the north; Merriman's Lane is on the right",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-42541.jpg",
+      "credit": "6 November 2023 | Stan Barton"
+    },
+    {
+      "subject": "construction",
+      "caption": "5 November 2023 Courtesy of Steele Harrison Knudson Temple site",
+      "credit": "5 November 2023 | Steele Harrison Knudson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-42496-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-42496.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-42492.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "5 November 2023 | Steele Harrison Knudson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-42492-thumb.jpg",
+      "caption": "5 November 2023 Courtesy of Steele Harrison Knudson Temple site"
+    },
+    {
+      "type": "photograph",
+      "caption": "5 November 2023 Courtesy of Steele Harrison Knudson Temple site",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-42493-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-42493.jpg",
+      "credit": "5 November 2023 | Steele Harrison Knudson"
+    },
+    {
+      "subject": "construction",
+      "credit": "5 November 2023 | Steele Harrison Knudson",
+      "caption": "5 November 2023 Courtesy of Steele Harrison Knudson Temple site",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-42494-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-42494.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "5 November 2023 Courtesy of Steele Harrison Knudson Temple site",
+      "subject": "construction",
+      "credit": "5 November 2023 | Steele Harrison Knudson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-42495-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-42495.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-42582-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-42582.jpg",
+      "credit": "31 October 2023 | Rachel Smith",
+      "type": "photograph",
+      "caption": "31 October 2023 Courtesy of Rachel Smith Temple site",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-42583.jpg",
+      "caption": "31 October 2023 Courtesy of Rachel Smith Temple site",
+      "credit": "31 October 2023 | Rachel Smith",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-42583-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-42584.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-42584-thumb.jpg",
+      "caption": "31 October 2023 Courtesy of Rachel Smith Temple site",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "31 October 2023 | Rachel Smith"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-42585-thumb.jpg",
+      "type": "photograph",
+      "credit": "31 October 2023 | Rachel Smith",
+      "caption": "31 October 2023 Courtesy of Rachel Smith Temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-42585.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "caption": "31 October 2023 Courtesy of Rachel Smith Temple site",
+      "credit": "31 October 2023 | Rachel Smith",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-42586.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-42586-thumb.jpg"
+    },
+    {
+      "credit": "September 2023 | Google",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-42358.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-42358-thumb.jpg",
+      "caption": "September 2023 Courtesy of Google Temple site"
+    },
+    {
+      "subject": "unofficial",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/winchester-virginia-temple/winchester-virginia-temple-56021-main.jpg",
+      "caption": null,
+      "thumb": null,
+      "type": "photograph"
+    }
+  ]
+}

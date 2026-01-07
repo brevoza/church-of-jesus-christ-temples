@@ -1,0 +1,1134 @@
+{
+  "id": "mendoza-argentina-temple",
+  "name": "Mendoza Argentina Temple",
+  "description": "The Mendoza Argentina Temple is the fourth temple established in Argentina, following the Buenos Aires Argentina Temple (1986), Córdoba Argentina Temple (2015), and Salta Argentina Temple (2024). President Russell M. Nelson announced its construction on October 7, 2018, during the October General Conference. The temple is located in the Champagnat neighborhood of Las Heras, north of Mendoza, and features a single-story design of approximately 21,000 square feet, with classical proportions and art glass windows depicting the native jarilla flower. Groundbreaking took place on December 17, 2020, led by Elder Allen D. Haynie. The temple opened for public tours from August 22 to September 7, 2024, and was dedicated by Elder Ronald A. Rasband on September 22, 2024.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:21.106105Z",
+  "__createTime": "2025-10-17T01:24:21.106105Z",
+  "info": {
+    "numberDedicated": 197,
+    "totalfloorarea": "21,999 square feet",
+    "rooms": {
+      "baptistry": 1,
+      "sealing": 2,
+      "instruction": 2
+    },
+    "elevation": "2,832 feet",
+    "site": "15 acres"
+  },
+  "location": {
+    "longitude": -68.881592,
+    "postalCode": "CP 5539",
+    "state": "Mendoza",
+    "phone": "(+54) 261-476-6850",
+    "address": "Dr. E. Coni 2201",
+    "country": "Argentina",
+    "latitude": -32.863757,
+    "officialLocation": "Mendoza, Argentina",
+    "city": "Ciudad de Mendoza"
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/mendoza-argentina-temple?lang=eng",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/mendoza-argentina-temple/2024-09-22?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/mendoza-argentina-temple/",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4114410"
+  },
+  "dedicatoryPrayer": {
+    "text": "O God, our Eternal Father, the great Elohim, we come before Thee this Sabbath Day with gratitude and reverence for Thee and Thy temple, what will be the fourth operating temple in Argentina. We are honored to be in Thy holy house; to be disciples of Thy Beloved Son, Jesus Christ; to be members of His restored Church; and to be blessed with knowledge and testimony of Thy eternal plan.\nWe thank Thee, Father, for our Savior and His ministry, His revelations, example and teachings and His love. We will be forever grateful for His infinite Atonement that opened the gates of salvation for all Thy children and for His glorious Resurrection. His words, “come, follow me,” give meaning and purpose to our lives.\nWe thank Thee for the Prophet Joseph Smith, for his courage and commitment, for the gospel and the ordinances of the temple restored through him. We thank Thee for the Book of Mormon, Another Testament of Jesus Christ, translated by the Prophet Joseph by the power of God, and for the keys of the priesthood restored to him by ancient prophets.\nBy divine design, President Russell M. Nelson, our living Prophet, holds and exercises those priesthood keys. We rejoice in this dedication of a long-awaited house of the Lord, the fourth in this nation and the 197th temple in operation in the world.\nNow, at the direction of President Nelson and by the power of the Melchizedek Priesthood, and my office in the holy apostleship, we dedicate to Thee and Thy Beloved Son the Mendoza Argentina Temple of The Church of Jesus Christ of Latter-day Saints.\nWe dedicate the land where this temple stands near the foothills of the Andes Mountains. We pray Thou wilt protect the structure and its grounds from harm by natural disasters or those with evil intent. We dedicate the interior, including the baptistry, initiatory and endowment rooms, celestial room, sacred sealing rooms and the holy altars. We also dedicate the stake center and ancillary buildings.\nWe dedicate ourselves to Thee. May all who enter, recommended to the Lord, worship in the temple with “holiness of heart” and “holiness to the Lord.” May this temple be a sanctuary from the world and its ways. May Thy peace and hope of life eternal lift those with heavy hearts, soften the hardships they carry, and may Thy youth who enter herein feel encircled in the arms of Thy love.\nWe pray the people in the Mendoza temple district will be drawn to the gospel as the Spirit of the Lord attends the temple and settles over this land. May we, as we make and keep sacred covenants, be found gathering Israel on both sides of the veil. With increased spiritual strength received in the temple may we be missionary-minded, sharing the gospel with neighbors and friends. We pray that those who attend the Mendoza Argentina house of the Lord will be lifted through their promises and covenants higher than the beautiful Andes Mountains.\nWe offer a special blessing upon the youth in the temple district, the rising generation, from Primary age to young adult, that they will be protected from the evil designs of the adversary, and be drawn to the light and truth of our Savior, Jesus Christ.\nWe pray to hold in remembrance the blessed Spirit we felt this day. We rejoice, Father, in the dedication of this temple, cradled in the arms of Thy prophets, and now dedicated to Thee.\nIn the name of Jesus Christ, amen.",
+    "heading": "Dedicated 22 September 2024 by Ronald A. Rasband"
+  },
+  "services": {
+    "distributionCenter": true,
+    "templeHousing": false,
+    "templeClothing": false,
+    "arrivalCenter": true,
+    "visitorsCenter": false
+  },
+  "closures": {
+    "2025": [
+      "Monday, September 22, 2025 - Monday, October 6, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025 - Thursday, January 1, 2026"
+    ],
+    "2026": [
+      "Monday, March 9, 2026 - Monday, March 23, 2026",
+      "Monday, September 14, 2026 - Monday, September 28, 2026"
+    ]
+  },
+  "more": {
+    "FHECode": "MENDO",
+    "flag": "🇦🇷",
+    "nativeName": "Templo de Mendoza, Argentina (Spanish)"
+  },
+  "timeline": [
+    {
+      "date": "October 7, 2018",
+      "milestone": "Announced"
+    },
+    {
+      "by": "Allen D. Haynie",
+      "date": "December 17, 2020",
+      "milestone": "Groundbreaking"
+    },
+    {
+      "by": "Ronald A. Rasband",
+      "milestone": "Dedicated",
+      "date": "September 22, 2024"
+    },
+    {
+      "date": "22 August–7 September 2024",
+      "milestone": "Open House"
+    }
+  ],
+  "presidents": [
+    {
+      "years": "2024–2024",
+      "matron": "Maria Matilde Calvo Tidei",
+      "president": "Rubén Sabatino Tidei"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Godoy Cruz Argentina Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Guaymallén Argentina Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Maipú de Cuyo Argentina Stake"
+    },
+    {
+      "name": "Mendoza Argentina Stake",
+      "type": "stake"
+    },
+    {
+      "name": "San Juan Argentina Chimbas Stake",
+      "type": "stake"
+    },
+    {
+      "name": "San Juan Argentina Nuevo Cuyo Stake",
+      "type": "stake"
+    },
+    {
+      "name": "San Luis Argentina Stake",
+      "type": "stake"
+    },
+    {
+      "name": "San Martin Argentina District",
+      "type": "district"
+    },
+    {
+      "type": "stake",
+      "name": "San Rafael Argentina Stake"
+    },
+    {
+      "name": "Valle de Uco Argentina District",
+      "type": "district"
+    }
+  ],
+  "media": [
+    {
+      "type": "photograph",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/af7pu96yy3qbqvv6nq1bz9p662c5coek29rsmtkp/full/800%2C/0/default",
+      "subject": "cover",
+      "full": "https://www.churchofjesuschrist.org/imgs/af7pu96yy3qbqvv6nq1bz9p662c5coek29rsmtkp/full/1600%2C/0/default",
+      "caption": "Mendoza Argentina Temple",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc. Baptistry",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51727.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51727-thumb.jpg",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51728.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51728-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc. Bride's Room"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51729.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc. Welcome Desk",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51729-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51730-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51730.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51731.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51731-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51732-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51732.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51733.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc. Waiting Area",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51733-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51734-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51734.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Bride's Room Vanity",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51735-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Celestial Room",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51735.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51736.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51736-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51737-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51737.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Instruction Room",
+      "subject": "official",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc. Sealing Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51738-thumb.jpg",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51738.jpg",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51739-thumb.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51739.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51740.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51740-thumb.jpg",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51741-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Celestial Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51741.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51764.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51764-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc. Bride's Room Chandelier",
+      "subject": "official"
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc. Oxen Detail",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51765.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51765-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51766-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51766.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. View from Front Portico",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51767-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51767.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc. Interior Stone Detail",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51768.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51768-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51769.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Celestial Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51769-thumb.jpg"
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51770.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51770-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51771-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51771.jpg",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc. Stained Glass",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51772.jpg",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51772-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51773.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51773-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51774-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc. Stained Glass Detail",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51774.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51775-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51775.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc. Chandelier"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-61420-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-61420.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2022, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-30135-thumb.jpg",
+      "type": "photograph",
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-30135.jpg",
+      "subject": "official"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-21433-thumb.jpg",
+      "caption": "© 2020, Intellectual Reserve, Inc.",
+      "credit": "2020 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-21433.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-21436-thumb.jpg",
+      "credit": "2020 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-21436.jpg",
+      "caption": "© 2020, Intellectual Reserve, Inc. Site plan",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-10403-thumb.jpg",
+      "credit": "2020 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-10403.jpg",
+      "type": "photograph",
+      "caption": "© 2020, Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-59349.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-59349-thumb.jpg",
+      "type": "photograph",
+      "credit": "13 April 2025 | Martín Sánchez",
+      "caption": "© 13 April 2025, Martín Sánchez.",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 13 April 2025, Martín Sánchez.",
+      "credit": "13 April 2025 | Martín Sánchez",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-59350.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-59350-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-59351.jpg",
+      "credit": "13 April 2025 | Martín Sánchez",
+      "caption": "© 13 April 2025, Martín Sánchez.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-59351-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-60418-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-60418.jpg",
+      "caption": "© 21 December 2024, Renan Apolônio de Sá Silva.",
+      "credit": "21 December 2024 | Renan Apolônio de Sá Silva"
+    },
+    {
+      "credit": "21 September 2024 | Brian Nicholson | Deseret News",
+      "caption": "© 21 September 2024, Brian Nicholson | Deseret News.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53412-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53412.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53413-thumb.jpg",
+      "credit": "21 September 2024 | Brian Nicholson | Deseret News",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53413.jpg",
+      "caption": "© 21 September 2024, Brian Nicholson | Deseret News."
+    },
+    {
+      "credit": "3 August 2024 | Seguidores de Jesucristo en la Región de Cuyo Facebook page",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 3 August 2024, Seguidores de Jesucristo en la Región de Cuyo Facebook page.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51112.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51112-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49883-thumb.jpg",
+      "type": "photograph",
+      "credit": "21 June 2024 | Puertas Abiertas Templo de Mendoza Facebook page",
+      "caption": "© 21 June 2024, Puertas Abiertas Templo de Mendoza Facebook page.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49883.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53290-thumb.jpg",
+      "type": "photograph",
+      "caption": "26 September 2024 Courtesy of Anto La Mejor Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53290.jpg",
+      "subject": "construction",
+      "credit": "26 September 2024 | Anto La Mejor Facebook page"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53146-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53146.jpg",
+      "credit": "22 September 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "22 September 2024 Courtesy of Intellectual Reserve, Inc. Dedication day"
+    },
+    {
+      "caption": "22 September 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53147-thumb.jpg",
+      "subject": "construction",
+      "credit": "22 September 2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53147.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53148-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53148.jpg",
+      "caption": "22 September 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction",
+      "credit": "22 September 2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "22 September 2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53149.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53149-thumb.jpg",
+      "caption": "22 September 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53150.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53150-thumb.jpg",
+      "type": "photograph",
+      "caption": "22 September 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "credit": "22 September 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53151.jpg",
+      "caption": "22 September 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53151-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "22 September 2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53152.jpg",
+      "caption": "22 September 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph",
+      "credit": "22 September 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53152-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53153.jpg",
+      "subject": "construction",
+      "caption": "22 September 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53153-thumb.jpg",
+      "credit": "22 September 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "credit": "22 September 2024 | Intellectual Reserve, Inc.",
+      "caption": "22 September 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53154.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53154-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "22 September 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53155-thumb.jpg",
+      "caption": "22 September 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53155.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53156.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53156-thumb.jpg",
+      "credit": "22 September 2024 | Intellectual Reserve, Inc.",
+      "caption": "22 September 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53157.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53157-thumb.jpg",
+      "credit": "22 September 2024 | Intellectual Reserve, Inc.",
+      "caption": "22 September 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53178.jpg",
+      "credit": "22 September 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "caption": "22 September 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53178-thumb.jpg"
+    },
+    {
+      "caption": "22 September 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53179.jpg",
+      "type": "photograph",
+      "credit": "22 September 2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53179-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "22 September 2024 | Intellectual Reserve, Inc.",
+      "caption": "22 September 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53180-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53180.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53181.jpg",
+      "type": "photograph",
+      "credit": "22 September 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "caption": "22 September 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53181-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53182.jpg",
+      "type": "photograph",
+      "credit": "22 September 2024 | Intellectual Reserve, Inc.",
+      "caption": "22 September 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-53182-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-52680-thumb.jpg",
+      "credit": "9 September 2024 | José Ontiveros",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "9 September 2024 Courtesy of José Ontiveros",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-52680.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "7 September 2024 | Tiempo de San Juan",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-52576-thumb.jpg",
+      "caption": "7 September 2024 Courtesy of Tiempo de San Juan",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-52576.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-52577.jpg",
+      "caption": "7 September 2024 Courtesy of Tiempo de San Juan",
+      "type": "photograph",
+      "credit": "7 September 2024 | Tiempo de San Juan",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-52577-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "7 September 2024 | Tiempo de San Juan",
+      "caption": "7 September 2024 Courtesy of Tiempo de San Juan",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-52578-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-52578.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-52382.jpg",
+      "credit": "4 September 2024 | Natacha Solá Fuentes",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-52382-thumb.jpg",
+      "caption": "4 September 2024 Courtesy of Natacha Solá Fuentes Open house"
+    },
+    {
+      "credit": "19 August 2024",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51776.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51776-thumb.jpg",
+      "caption": "19 August 2024"
+    },
+    {
+      "credit": "19 August 2024",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51777.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51777-thumb.jpg",
+      "caption": "19 August 2024"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51256.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51256-thumb.jpg",
+      "credit": "7 August 2024 | Seguidores de Jesucristo en la Región de Cuyo Facebook page",
+      "caption": "7 August 2024 Courtesy of Seguidores de Jesucristo en la Región de Cuyo Facebook page"
+    },
+    {
+      "credit": "3 August 2024 | Seguidores de Jesucristo en la Región de Cuyo Facebook page",
+      "caption": "3 August 2024 Courtesy of Seguidores de Jesucristo en la Región de Cuyo Facebook page",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51111-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51111.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "29 June 2024",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50176-thumb.jpg",
+      "caption": "29 June 2024",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50176.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "credit": "29 June 2024",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50177-thumb.jpg",
+      "type": "photograph",
+      "caption": "29 June 2024",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50177.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50178-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50178.jpg",
+      "credit": "29 June 2024",
+      "caption": "29 June 2024",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50179-thumb.jpg",
+      "caption": "29 June 2024",
+      "credit": "29 June 2024",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50179.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50180.jpg",
+      "caption": "29 June 2024",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50180-thumb.jpg",
+      "type": "photograph",
+      "credit": "29 June 2024"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50181-thumb.jpg",
+      "credit": "29 June 2024",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50181.jpg",
+      "caption": "29 June 2024"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "29 June 2024",
+      "credit": "29 June 2024",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50182-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50182.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50183.jpg",
+      "caption": "29 June 2024",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50183-thumb.jpg",
+      "credit": "29 June 2024",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50184-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50184.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "29 June 2024",
+      "caption": "29 June 2024"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50120-thumb.jpg",
+      "caption": "29 June 2024",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50120.jpg",
+      "credit": "29 June 2024"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50121-thumb.jpg",
+      "subject": "construction",
+      "caption": "29 June 2024",
+      "credit": "29 June 2024",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50121.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50167.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50167-thumb.jpg",
+      "caption": "29 June 2024",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "29 June 2024"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50168.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50168-thumb.jpg",
+      "caption": "29 June 2024",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "29 June 2024"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50169-thumb.jpg",
+      "credit": "29 June 2024",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50169.jpg",
+      "caption": "29 June 2024"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50170-thumb.jpg",
+      "subject": "construction",
+      "caption": "29 June 2024",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50170.jpg",
+      "credit": "29 June 2024",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50171-thumb.jpg",
+      "caption": "29 June 2024",
+      "credit": "29 June 2024",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50171.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50172-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50172.jpg",
+      "caption": "29 June 2024",
+      "credit": "29 June 2024",
+      "type": "photograph"
+    },
+    {
+      "credit": "29 June 2024",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50173-thumb.jpg",
+      "subject": "construction",
+      "caption": "29 June 2024",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50173.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50174-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50174.jpg",
+      "type": "photograph",
+      "credit": "29 June 2024",
+      "caption": "29 June 2024",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50175-thumb.jpg",
+      "credit": "29 June 2024",
+      "caption": "29 June 2024",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50175.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "27 June 2024 Courtesy of Puertas abiertas templo de Mendoza Facebook page",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50083-thumb.jpg",
+      "credit": "27 June 2024 | Puertas abiertas templo de Mendoza Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50083.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50074-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50074.jpg",
+      "subject": "construction",
+      "credit": "26 June 2024 | Alan Rast",
+      "caption": "26 June 2024 Courtesy of Alan Rast"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50075.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-50075-thumb.jpg",
+      "credit": "26 June 2024 | Alan Rast",
+      "caption": "26 June 2024 Courtesy of Alan Rast"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49949.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49949-thumb.jpg",
+      "subject": "construction",
+      "credit": "June 2024 | Philip Fox",
+      "caption": "June 2024 Courtesy of Philip Fox"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49950-thumb.jpg",
+      "credit": "June 2024 | Philip Fox",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49950.jpg",
+      "caption": "June 2024 Courtesy of Philip Fox",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49951.jpg",
+      "caption": "June 2024 Courtesy of Philip Fox",
+      "credit": "June 2024 | Philip Fox",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49951-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49952.jpg",
+      "caption": "June 2024 Courtesy of Philip Fox",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49952-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "June 2024 | Philip Fox"
+    },
+    {
+      "caption": "June 2024 Courtesy of Philip Fox",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49953-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49953.jpg",
+      "credit": "June 2024 | Philip Fox"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49954.jpg",
+      "type": "photograph",
+      "credit": "June 2024 | Philip Fox",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49954-thumb.jpg",
+      "caption": "June 2024 Courtesy of Philip Fox"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49473-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49473.jpg",
+      "subject": "construction",
+      "credit": "4 June 2024 | Charles Avila",
+      "type": "photograph",
+      "caption": "4 June 2024 Courtesy of Charles Avila"
+    },
+    {
+      "subject": "construction",
+      "caption": "4 June 2024 Courtesy of Charles Avila",
+      "type": "photograph",
+      "credit": "4 June 2024 | Charles Avila",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49474-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49474.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49351.jpg",
+      "subject": "construction",
+      "caption": "1 June 2024",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49351-thumb.jpg",
+      "credit": "1 June 2024"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "1 June 2024",
+      "caption": "1 June 2024",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49352-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49352.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "1 June 2024",
+      "credit": "1 June 2024",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49353.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49353-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49354-thumb.jpg",
+      "credit": "1 June 2024",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49354.jpg",
+      "caption": "1 June 2024",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "1 June 2024",
+      "caption": "1 June 2024",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49355-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49355.jpg"
+    },
+    {
+      "caption": "1 June 2024",
+      "credit": "1 June 2024",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49356-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49356.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "caption": "1 June 2024",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49357-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49357.jpg",
+      "type": "photograph",
+      "credit": "1 June 2024"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49358.jpg",
+      "caption": "1 June 2024",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49358-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "1 June 2024"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49359-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49359.jpg",
+      "credit": "1 June 2024",
+      "caption": "1 June 2024",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49310-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49310.jpg",
+      "subject": "construction",
+      "credit": "30 May 2024 | Puertas Abiertas Templo de Mendoza Facebook page",
+      "caption": "30 May 2024 Courtesy of Puertas Abiertas Templo de Mendoza Facebook page"
+    },
+    {
+      "caption": "30 May 2024 Courtesy of Puertas Abiertas Templo de Mendoza Facebook page",
+      "credit": "30 May 2024 | Puertas Abiertas Templo de Mendoza Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49311-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49311.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49312-thumb.jpg",
+      "credit": "30 May 2024 | Puertas Abiertas Templo de Mendoza Facebook page",
+      "caption": "30 May 2024 Courtesy of Puertas Abiertas Templo de Mendoza Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49312.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49313.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49313-thumb.jpg",
+      "credit": "30 May 2024 | Puertas Abiertas Templo de Mendoza Facebook page",
+      "type": "photograph",
+      "caption": "30 May 2024 Courtesy of Puertas Abiertas Templo de Mendoza Facebook page",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49314.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49314-thumb.jpg",
+      "credit": "30 May 2024 | Puertas Abiertas Templo de Mendoza Facebook page",
+      "caption": "30 May 2024 Courtesy of Puertas Abiertas Templo de Mendoza Facebook page"
+    },
+    {
+      "credit": "17 May 2024 | Ulpiano Suárez",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49015.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49015-thumb.jpg",
+      "caption": "17 May 2024 Courtesy of Ulpiano Suárez"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49016.jpg",
+      "type": "photograph",
+      "credit": "17 May 2024 | Ulpiano Suárez",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49016-thumb.jpg",
+      "caption": "17 May 2024 Courtesy of Ulpiano Suárez"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "17 May 2024 | Ulpiano Suárez",
+      "caption": "17 May 2024 Courtesy of Ulpiano Suárez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49017-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49017.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49018.jpg",
+      "credit": "17 May 2024 | Ulpiano Suárez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49018-thumb.jpg",
+      "caption": "17 May 2024 Courtesy of Ulpiano Suárez",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49019-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "17 May 2024 | Ulpiano Suárez",
+      "caption": "17 May 2024 Courtesy of Ulpiano Suárez",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49019.jpg"
+    },
+    {
+      "credit": "17 May 2024 | Ulpiano Suárez",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49020-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-49020.jpg",
+      "caption": "17 May 2024 Courtesy of Ulpiano Suárez"
+    },
+    {
+      "credit": "11 May 2024",
+      "caption": "11 May 2024",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-48739-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-48739.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "11 May 2024",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-48740.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-48740-thumb.jpg",
+      "subject": "construction",
+      "caption": "11 May 2024"
+    },
+    {
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mendoza-argentina-temple/mendoza-argentina-temple-51739-main.jpg",
+      "caption": null,
+      "thumb": null,
+      "subject": "unofficial"
+    },
+    {
+      "type": "video",
+      "youtubeID": "sfMCNGcM9CI",
+      "subject": "3d model",
+      "caption": "3D Model created by Brian Olson"
+    },
+    {
+      "subject": "virtual tour",
+      "caption": "Virtual Tour created by The Church of Jesus Christ of Latter-day Saints",
+      "type": "video",
+      "youtubeID": "hZrxQctRiDs"
+    },
+    {
+      "type": "video",
+      "caption": "Elder Rasband video created by The Church of Jesus Christ of Latter-day Saints",
+      "subject": "other",
+      "youtubeID": "Fa0xDKE3jfo"
+    },
+    {
+      "caption": "Groundbreaking video created by The Church of Jesus Christ of Latter-day Saints",
+      "youtubeID": "oFNS1FSnNKY",
+      "subject": "other",
+      "type": "video"
+    }
+  ]
+}

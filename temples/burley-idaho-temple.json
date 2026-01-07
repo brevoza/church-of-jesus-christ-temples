@@ -1,0 +1,793 @@
+{
+  "id": "burley-idaho-temple",
+  "name": "Burley Idaho Temple",
+  "description": "The Burley Idaho Temple's open house and dedication dates have been set. The public open house will occur from November 6 to November 22, 2025, excluding Sundays, following a media day on November 3 and tours for invited guests on November 4 and 5. The temple will be dedicated on January 11, 2026, with the dedicatory session broadcast to congregations in the temple district. Groundbreaking took place on June 4, 2022, led by Elder Brent H. Nielson, who has ties to Burley. This temple will be the seventh in Idaho, featuring a two-story structure of approximately 38,600 square feet on a 10.1-acre site.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:03.662438Z",
+  "__createTime": "2025-10-17T01:24:03.662438Z",
+  "info": {
+    "elevation": "4,188 feet",
+    "totalfloorarea": "38,600 square feet",
+    "site": "10.1 acres",
+    "rooms": {
+      "sealing": 3,
+      "baptistry": 1,
+      "instruction": 4
+    }
+  },
+  "location": {
+    "officialLocation": "United States",
+    "longitude": -113.764841,
+    "postalCode": null,
+    "state": "Idaho",
+    "city": "Burley",
+    "phone": null,
+    "country": "United States",
+    "address": "40 S 150 E",
+    "latitude": 42.52659109
+  },
+  "dedicatoryPrayer": {},
+  "more": {
+    "flag": "🇺🇸",
+    "nativeName": "Burley Idaho Temple (English)",
+    "FHECode": "BURLE"
+  },
+  "closures": {},
+  "services": {
+    "templeClothing": false,
+    "cafeteria": false,
+    "distributionCenter": false,
+    "templeHousing": false,
+    "arrivalCenter": false
+  },
+  "links": {
+    "appointment": null,
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/burley-idaho-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/burley-idaho-temple?lang=eng"
+  },
+  "timeline": [
+    {
+      "date": "April 4, 2021",
+      "milestone": "Announced"
+    },
+    {
+      "date": "June 4, 2022",
+      "by": "Brent H. Nielson",
+      "milestone": "Groundbreaking"
+    },
+    {
+      "milestone": "Dedicated",
+      "date": "January 11, 2026",
+      "info": "11 January 2026"
+    },
+    {
+      "milestone": "Open House",
+      "date": "6–22 November 2025"
+    }
+  ],
+  "presidents": [
+    {
+      "matron": "Nadine Lani Tsutae Saito Tateoka",
+      "president": "Paul Kenji Tateoka",
+      "years": "2026–2026"
+    }
+  ],
+  "districts": [],
+  "media": [
+    {
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://churchofjesuschrist.org/imgs/9c4531bb1adc11ecbd09eeeeac1ec23d4f6a8a8a/full/800%2C/0/default",
+      "caption": "Burley Idaho Temple",
+      "full": "https://churchofjesuschrist.org/imgs/9c4531bb1adc11ecbd09eeeeac1ec23d4f6a8a8a/full/1600%2C/0/default",
+      "subject": "cover"
+    },
+    {
+      "credit": "2021 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-21920.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-21920-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2021, Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "credit": "2021 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-29940.jpg",
+      "type": "photograph",
+      "caption": "© 2021, Intellectual Reserve, Inc. Concept site plan",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-29940-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-64505.jpg",
+      "credit": "21 September 2025 | Isaac Taylor",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-64505-thumb.jpg",
+      "caption": "© 21 September 2025, Isaac Taylor."
+    },
+    {
+      "caption": "© 16 August 2025, Greg Farley.",
+      "type": "photograph",
+      "credit": "16 August 2025 | Greg Farley",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63338-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63338.jpg"
+    },
+    {
+      "credit": "13 May 2025 | Brad Reynolds",
+      "caption": "© 13 May 2025, Brad Reynolds.",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-60270.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-60270-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-64172.jpg",
+      "credit": "10 September 2025 | Ethan Searle",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-64172-thumb.jpg",
+      "subject": "construction",
+      "caption": "10 September 2025 Courtesy of Ethan Searle"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-64173-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-64173.jpg",
+      "credit": "10 September 2025 | Ethan Searle",
+      "caption": "10 September 2025 Courtesy of Ethan Searle"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-64174-thumb.jpg",
+      "caption": "10 September 2025 Courtesy of Ethan Searle",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "10 September 2025 | Ethan Searle",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-64174.jpg"
+    },
+    {
+      "credit": "10 September 2025 | Ethan Searle",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-64176-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-64176.jpg",
+      "subject": "construction",
+      "caption": "10 September 2025 Courtesy of Ethan Searle"
+    },
+    {
+      "subject": "construction",
+      "caption": "10 September 2025 Courtesy of Ethan Searle",
+      "credit": "10 September 2025 | Ethan Searle",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-64178-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-64178.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-64181-thumb.jpg",
+      "caption": "10 September 2025 Courtesy of Ethan Searle",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-64181.jpg",
+      "credit": "10 September 2025 | Ethan Searle"
+    },
+    {
+      "type": "photograph",
+      "caption": "10 September 2025 Courtesy of Ethan Searle",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-64183.jpg",
+      "credit": "10 September 2025 | Ethan Searle",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-64183-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-64184-thumb.jpg",
+      "credit": "10 September 2025 | Ethan Searle",
+      "caption": "10 September 2025 Courtesy of Ethan Searle",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-64184.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63679-thumb.jpg",
+      "credit": "29 August 2025 | Ethan Searle",
+      "subject": "construction",
+      "caption": "29 August 2025 Courtesy of Ethan Searle",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63679.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "29 August 2025 | Ethan Searle",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63683.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63683-thumb.jpg",
+      "caption": "29 August 2025 Courtesy of Ethan Searle",
+      "subject": "construction"
+    },
+    {
+      "caption": "29 August 2025 Courtesy of Ethan Searle",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63687-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63687.jpg",
+      "credit": "29 August 2025 | Ethan Searle"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63688.jpg",
+      "credit": "29 August 2025 | Ethan Searle",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63688-thumb.jpg",
+      "caption": "29 August 2025 Courtesy of Ethan Searle",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63693-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63693.jpg",
+      "credit": "29 August 2025 | Ethan Searle",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "29 August 2025 Courtesy of Ethan Searle"
+    },
+    {
+      "credit": "29 August 2025 | Ethan Searle",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63695-thumb.jpg",
+      "caption": "29 August 2025 Courtesy of Ethan Searle",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63695.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "29 August 2025 | Ethan Searle",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63697.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63697-thumb.jpg",
+      "caption": "29 August 2025 Courtesy of Ethan Searle"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63698.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "29 August 2025 Courtesy of Ethan Searle",
+      "credit": "29 August 2025 | Ethan Searle",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63698-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63699-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63699.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "29 August 2025 Courtesy of Ethan Searle",
+      "credit": "29 August 2025 | Ethan Searle"
+    },
+    {
+      "type": "photograph",
+      "credit": "29 August 2025 | Ethan Searle",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63701-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63701.jpg",
+      "subject": "construction",
+      "caption": "29 August 2025 Courtesy of Ethan Searle"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63702.jpg",
+      "caption": "29 August 2025 Courtesy of Ethan Searle",
+      "credit": "29 August 2025 | Ethan Searle",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63702-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "29 August 2025 | Ethan Searle",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63703.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63703-thumb.jpg",
+      "caption": "29 August 2025 Courtesy of Ethan Searle",
+      "subject": "construction"
+    },
+    {
+      "credit": "29 August 2025 | Ethan Searle",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63704.jpg",
+      "caption": "29 August 2025 Courtesy of Ethan Searle",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63704-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63705-thumb.jpg",
+      "credit": "29 August 2025 | Ethan Searle",
+      "type": "photograph",
+      "caption": "29 August 2025 Courtesy of Ethan Searle",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63705.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "29 August 2025 | Ethan Searle",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63707-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63707.jpg",
+      "subject": "construction",
+      "caption": "29 August 2025 Courtesy of Ethan Searle"
+    },
+    {
+      "caption": "29 August 2025 Courtesy of Ethan Searle",
+      "credit": "29 August 2025 | Ethan Searle",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63708-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63708.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63709.jpg",
+      "caption": "29 August 2025 Courtesy of Ethan Searle",
+      "type": "photograph",
+      "credit": "29 August 2025 | Ethan Searle",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63709-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "28 August 2025 | Ayden Draper",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63634-thumb.jpg",
+      "caption": "28 August 2025 Courtesy of Ayden Draper",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63634.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "28 August 2025 | Ayden Draper",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63635-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63635.jpg",
+      "caption": "28 August 2025 Courtesy of Ayden Draper"
+    },
+    {
+      "credit": "28 August 2025 | Ayden Draper",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63636.jpg",
+      "caption": "28 August 2025 Courtesy of Ayden Draper",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63636-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63345-thumb.jpg",
+      "caption": "17 August 2025 Courtesy of Ethan Searle",
+      "subject": "construction",
+      "credit": "17 August 2025 | Ethan Searle",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63345.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "17 August 2025 Courtesy of Ethan Searle",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63347.jpg",
+      "credit": "17 August 2025 | Ethan Searle",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63347-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63348-thumb.jpg",
+      "caption": "17 August 2025 Courtesy of Ethan Searle",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63348.jpg",
+      "subject": "construction",
+      "credit": "17 August 2025 | Ethan Searle"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63349-thumb.jpg",
+      "type": "photograph",
+      "credit": "17 August 2025 | Ethan Searle",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63349.jpg",
+      "subject": "construction",
+      "caption": "17 August 2025 Courtesy of Ethan Searle"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "15 August 2025 Courtesy of Ayden Draper",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63276.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63276-thumb.jpg",
+      "credit": "15 August 2025 | Ayden Draper"
+    },
+    {
+      "subject": "construction",
+      "credit": "25 July 2025 | John Williams",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63138.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63138-thumb.jpg",
+      "caption": "25 July 2025 Courtesy of John Williams"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62537-thumb.jpg",
+      "caption": "21 July 2025 Courtesy of Shane Child",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "21 July 2025 | Shane Child",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62537.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62472-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62472.jpg",
+      "credit": "19 July 2025 | Ayden Draper",
+      "type": "photograph",
+      "caption": "19 July 2025 Courtesy of Ayden Draper",
+      "subject": "construction"
+    },
+    {
+      "caption": "18 July 2025 Courtesy of Keith Crane",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62452-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62452.jpg",
+      "credit": "18 July 2025 | Keith Crane",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62404-thumb.jpg",
+      "subject": "construction",
+      "credit": "16 July 2025 | Ayden Draper",
+      "caption": "16 July 2025 Courtesy of Ayden Draper",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62404.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62378.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62378-thumb.jpg",
+      "credit": "15 July 2025 | Ethan Searle",
+      "caption": "15 July 2025 Courtesy of Ethan Searle",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "15 July 2025 | Ethan Searle",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62379-thumb.jpg",
+      "caption": "15 July 2025 Courtesy of Ethan Searle",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62379.jpg"
+    },
+    {
+      "caption": "15 July 2025 Courtesy of Ethan Searle",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62380.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62380-thumb.jpg",
+      "credit": "15 July 2025 | Ethan Searle",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62381.jpg",
+      "credit": "15 July 2025 | Ethan Searle",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62381-thumb.jpg",
+      "caption": "15 July 2025 Courtesy of Ethan Searle",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62382.jpg",
+      "type": "photograph",
+      "credit": "15 July 2025 | Ethan Searle",
+      "caption": "15 July 2025 Courtesy of Ethan Searle",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62382-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62383-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62383.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "15 July 2025 | Ethan Searle",
+      "caption": "15 July 2025 Courtesy of Ethan Searle"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62384-thumb.jpg",
+      "subject": "construction",
+      "credit": "15 July 2025 | Ethan Searle",
+      "type": "photograph",
+      "caption": "15 July 2025 Courtesy of Ethan Searle",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62384.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62385-thumb.jpg",
+      "caption": "15 July 2025 Courtesy of Ethan Searle Watering system fixed",
+      "subject": "construction",
+      "credit": "15 July 2025 | Ethan Searle",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62385.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62201.jpg",
+      "subject": "construction",
+      "credit": "11 July 2025 | Brooklyn P",
+      "caption": "11 July 2025 Courtesy of Brooklyn P",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62201-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "11 July 2025 Courtesy of Brooklyn P",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62202-thumb.jpg",
+      "credit": "11 July 2025 | Brooklyn P",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62202.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62203-thumb.jpg",
+      "caption": "11 July 2025 Courtesy of Brooklyn P",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62203.jpg",
+      "credit": "11 July 2025 | Brooklyn P"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62189.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62189-thumb.jpg",
+      "type": "photograph",
+      "caption": "10 July 2025 Courtesy of Ayden Draper",
+      "credit": "10 July 2025 | Ayden Draper",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62233-thumb.jpg",
+      "subject": "construction",
+      "credit": "9 July 2025 | Pam Burt",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62233.jpg",
+      "caption": "9 July 2025 Courtesy of Pam Burt"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62234.jpg",
+      "credit": "9 July 2025 | Pam Burt",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62234-thumb.jpg",
+      "caption": "9 July 2025 Courtesy of Pam Burt",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "9 July 2025 Courtesy of Pam Burt",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62235-thumb.jpg",
+      "credit": "9 July 2025 | Pam Burt",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62235.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62236.jpg",
+      "type": "photograph",
+      "caption": "9 July 2025 Courtesy of Pam Burt",
+      "subject": "construction",
+      "credit": "9 July 2025 | Pam Burt",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62236-thumb.jpg"
+    },
+    {
+      "credit": "9 July 2025 | Pam Burt",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62237.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62237-thumb.jpg",
+      "caption": "9 July 2025 Courtesy of Pam Burt",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "caption": "9 July 2025 Courtesy of Pam Burt",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62239-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62239.jpg",
+      "type": "photograph",
+      "credit": "9 July 2025 | Pam Burt"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62240.jpg",
+      "subject": "construction",
+      "caption": "9 July 2025 Courtesy of Pam Burt",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62240-thumb.jpg",
+      "credit": "9 July 2025 | Pam Burt",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62241.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62241-thumb.jpg",
+      "type": "photograph",
+      "caption": "9 July 2025 Courtesy of Pam Burt",
+      "subject": "construction",
+      "credit": "9 July 2025 | Pam Burt"
+    },
+    {
+      "credit": "1 July 2025 | Hyrum Bodily",
+      "caption": "1 July 2025 Courtesy of Hyrum Bodily",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62130-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62130.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62131.jpg",
+      "caption": "1 July 2025 Courtesy of Hyrum Bodily",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "1 July 2025 | Hyrum Bodily",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-62131-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61925.jpg",
+      "caption": "30 June 2025 Courtesy of Ethan Searle",
+      "credit": "30 June 2025 | Ethan Searle",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61925-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61926.jpg",
+      "credit": "30 June 2025 | Ethan Searle",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61926-thumb.jpg",
+      "caption": "30 June 2025 Courtesy of Ethan Searle"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61927-thumb.jpg",
+      "type": "photograph",
+      "credit": "30 June 2025 | Ethan Searle",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61927.jpg",
+      "caption": "30 June 2025 Courtesy of Ethan Searle",
+      "subject": "construction"
+    },
+    {
+      "caption": "30 June 2025 Courtesy of Ethan Searle",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61928.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61928-thumb.jpg",
+      "subject": "construction",
+      "credit": "30 June 2025 | Ethan Searle",
+      "type": "photograph"
+    },
+    {
+      "credit": "30 June 2025 | Ethan Searle",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61929.jpg",
+      "type": "photograph",
+      "caption": "30 June 2025 Courtesy of Ethan Searle",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61929-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "30 June 2025 Courtesy of Brooklyn P",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61944-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61944.jpg",
+      "credit": "30 June 2025 | Brooklyn P"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61945.jpg",
+      "credit": "30 June 2025 | Brooklyn P",
+      "caption": "30 June 2025 Courtesy of Brooklyn P",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61945-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "30 June 2025 | Brooklyn P",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61946-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61946.jpg",
+      "caption": "30 June 2025 Courtesy of Brooklyn P"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61760-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61760.jpg",
+      "credit": "28 June 2025 | Ethan Searle",
+      "subject": "construction",
+      "caption": "28 June 2025 Courtesy of Ethan Searle",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61766-thumb.jpg",
+      "caption": "28 June 2025 Courtesy of Ethan Searle",
+      "type": "photograph",
+      "credit": "28 June 2025 | Ethan Searle",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61766.jpg"
+    },
+    {
+      "credit": "28 June 2025 | Ethan Searle",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61767-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61767.jpg",
+      "caption": "28 June 2025 Courtesy of Ethan Searle"
+    },
+    {
+      "caption": "28 June 2025 Courtesy of Ethan Searle",
+      "credit": "28 June 2025 | Ethan Searle",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61770.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61770-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61771.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61771-thumb.jpg",
+      "type": "photograph",
+      "credit": "28 June 2025 | Ethan Searle",
+      "caption": "28 June 2025 Courtesy of Ethan Searle"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "28 June 2025 | Ethan Searle",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61772-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61772.jpg",
+      "caption": "28 June 2025 Courtesy of Ethan Searle"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61763-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61763.jpg",
+      "credit": "27 June 2025 | Ethan Searle",
+      "caption": "27 June 2025 Courtesy of Ethan Searle"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61764.jpg",
+      "caption": "27 June 2025 Courtesy of Ethan Searle",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61764-thumb.jpg",
+      "credit": "27 June 2025 | Ethan Searle",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "caption": "27 June 2025 Courtesy of Ethan Searle",
+      "credit": "27 June 2025 | Ethan Searle",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61765-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61765.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61783.jpg",
+      "credit": "24 June 2025 | Stephen Haws",
+      "type": "photograph",
+      "caption": "24 June 2025 Courtesy of Stephen Haws",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61783-thumb.jpg"
+    },
+    {
+      "caption": "21 June 2025 Courtesy of Ayden Draper",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61504.jpg",
+      "credit": "21 June 2025 | Ayden Draper",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61504-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "credit": "19 June 2025 | Ayden Draper",
+      "caption": "19 June 2025 Courtesy of Ayden Draper",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61389.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-61389-thumb.jpg"
+    },
+    {
+      "thumb": null,
+      "subject": "unofficial",
+      "type": "photograph",
+      "caption": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/burley-idaho-temple/burley-idaho-temple-63338-main.jpg",
+      "credit": "© Greg Farley. All rights reserved."
+    },
+    {
+      "youtubeID": "ymOVRyI5K00",
+      "subject": "3d model",
+      "caption": "3D Model created by Brian Olson",
+      "type": "video"
+    },
+    {
+      "type": "video",
+      "subject": "other",
+      "youtubeID": "j7lq0kCMjB4",
+      "caption": "Groundbreaking history video created by Groundbreaking Committee"
+    },
+    {
+      "subject": "other",
+      "type": "video",
+      "youtubeID": "rFE7Dfraalo",
+      "caption": "Groundbreaking video created by The Church of Jesus Christ of Latter-day Saints"
+    }
+  ]
+}

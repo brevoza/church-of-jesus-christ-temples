@@ -1,0 +1,734 @@
+{
+  "id": "fort-worth-texas-temple",
+  "name": "Fort Worth Texas Temple",
+  "description": "The Fort Worth Texas Temple's groundbreaking took place on October 28, 2023, with Elder Jose L. Alonso presiding. The temple is set to be built on a 9.37-acre site in Burleson, north of SW Hulen Street and Greenridge Drive. It will be a single-story structure covering approximately 30,000 square feet. Announced by President Russell M. Nelson during the October 2021 General Conference, this temple will be the sixth in Texas, joining the Dallas, Houston, Lubbock, San Antonio, and McAllen temples. Texas is home to over 360,000 Latter-day Saints, and missionary work in the state began in 1843.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:11.814365Z",
+  "__createTime": "2025-10-17T01:24:11.814365Z",
+  "info": {
+    "rooms": {
+      "baptistry": 1,
+      "sealing": 2,
+      "instruction": 2
+    },
+    "totalfloorarea": "30,000 square feet",
+    "site": "9.37 acres",
+    "elevation": "768 feet"
+  },
+  "location": {
+    "city": "Burleson",
+    "postalCode": null,
+    "address": "1851 Greenridge Dr",
+    "state": "Texas",
+    "phone": null,
+    "longitude": -97.3575068,
+    "officialLocation": "Texas, United States",
+    "latitude": 32.51684225,
+    "country": "United States"
+  },
+  "services": {
+    "arrivalCenter": false,
+    "cafeteria": false,
+    "templeClothing": false,
+    "distributionCenter": false,
+    "templeHousing": false
+  },
+  "more": {
+    "flag": "🇺🇸",
+    "nativeName": "Fort Worth Texas Temple (English)",
+    "FHECode": "FORTW"
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/fort-worth-texas-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/fort-worth-texas-temple/",
+    "appointment": null,
+    "dedicatoryPrayer": null
+  },
+  "dedicatoryPrayer": {},
+  "closures": {},
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "October 3, 2021"
+    },
+    {
+      "milestone": "Groundbreaking",
+      "date": "October 28, 2023",
+      "by": "Jose L. Alonso"
+    }
+  ],
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/ba32441913a611efbaf3eeeeac1ebbbe1dc0f23a/full/800%2C/0/default",
+      "type": "photograph",
+      "caption": "Fort Worth Texas Temple",
+      "full": "https://www.churchofjesuschrist.org/imgs/ba32441913a611efbaf3eeeeac1ebbbe1dc0f23a/full/1600%2C/0/default"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-31684.jpg",
+      "subject": "official",
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-31684-thumb.jpg",
+      "caption": "© 2022, Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "credit": "25 September 2025 | Robert A. Stancliffe",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-64589.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-64589-thumb.jpg",
+      "caption": "25 September 2025 Courtesy of Robert A. Stancliffe Front view of the temple",
+      "subject": "construction"
+    },
+    {
+      "credit": "25 September 2025 | Robert A. Stancliffe",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-64590-thumb.jpg",
+      "caption": "25 September 2025 Courtesy of Robert A. Stancliffe Decorative window header ornamentation added over the double-arched windows at the front of the temple",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-64590.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-64587.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-64587-thumb.jpg",
+      "credit": "25 September 2025 | Robert A. Stancliffe",
+      "caption": "25 September 2025 Courtesy of Robert A. Stancliffe Front plaza progress",
+      "subject": "construction"
+    },
+    {
+      "credit": "25 September 2025 | Robert A. Stancliffe",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-64588-thumb.jpg",
+      "caption": "25 September 2025 Courtesy of Robert A. Stancliffe Heavy equipment and crews working together",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-64588.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-64591-thumb.jpg",
+      "caption": "25 September 2025 Courtesy of Robert A. Stancliffe Stone cladding installation in the front plaza area",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-64591.jpg",
+      "credit": "25 September 2025 | Robert A. Stancliffe"
+    },
+    {
+      "type": "photograph",
+      "credit": "19 September 2025 | Robert A. Stancliffe",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-64429-thumb.jpg",
+      "caption": "19 September 2025 Courtesy of Robert A. Stancliffe Coping stones added to the monument sign and to hardscape features in the entrance plaza",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-64429.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "19 September 2025 Courtesy of Robert A. Stancliffe Coping stones added to the monument sign and to hardscape features in the entrance plaza",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-64430-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-64430.jpg",
+      "credit": "19 September 2025 | Robert A. Stancliffe"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-64431.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-64431-thumb.jpg",
+      "credit": "19 September 2025 | Robert A. Stancliffe",
+      "subject": "construction",
+      "caption": "19 September 2025 Courtesy of Robert A. Stancliffe Coping stones added to the monument sign and to hardscape features in the entrance plaza"
+    },
+    {
+      "caption": "12 September 2025 Courtesy of Friends of the Fort Worth Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-64259-thumb.jpg",
+      "credit": "12 September 2025 | Friends of the Fort Worth Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-64259.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-64256-thumb.jpg",
+      "credit": "12 September 2025 | Robert A. Stancliffe",
+      "caption": "12 September 2025 Courtesy of Robert A. Stancliffe Stone cladding being applied in the entrance plaza area",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-64256.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "credit": "12 September 2025 | Robert A. Stancliffe",
+      "caption": "12 September 2025 Courtesy of Robert A. Stancliffe Front of the temple with the monument sign in the foreground; scaffolding removed from the front portico",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-64257.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-64257-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-64258-thumb.jpg",
+      "caption": "12 September 2025 Courtesy of Robert A. Stancliffe Monument sign panels attached",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-64258.jpg",
+      "credit": "12 September 2025 | Robert A. Stancliffe",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-64255.jpg",
+      "caption": "12 September 2025 Courtesy of Robert A. Stancliffe Stone cladding being applied in the entrance plaza area",
+      "credit": "12 September 2025 | Robert A. Stancliffe",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-64255-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-64098-thumb.jpg",
+      "caption": "7 September 2025 Courtesy of Patricia Ann Diers",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-64098.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "7 September 2025 | Patricia Ann Diers"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63961-thumb.jpg",
+      "caption": "25 August 2025 Courtesy of Robert Hill",
+      "credit": "25 August 2025 | Robert Hill",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63961.jpg"
+    },
+    {
+      "credit": "25 August 2025 | Robert Hill",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63962-thumb.jpg",
+      "caption": "25 August 2025 Courtesy of Robert Hill",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63962.jpg"
+    },
+    {
+      "credit": "25 August 2025 | Robert Hill",
+      "caption": "25 August 2025 Courtesy of Robert Hill",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63963.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63963-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "25 August 2025 | Robert Hill",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63964.jpg",
+      "caption": "25 August 2025 Courtesy of Robert Hill",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63964-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63965-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63965.jpg",
+      "subject": "construction",
+      "caption": "25 August 2025 Courtesy of Robert Hill",
+      "credit": "25 August 2025 | Robert Hill"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63966.jpg",
+      "credit": "25 August 2025 | Robert Hill",
+      "caption": "25 August 2025 Courtesy of Robert Hill",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63966-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "25 August 2025 Courtesy of Robert Hill",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63967.jpg",
+      "credit": "25 August 2025 | Robert Hill",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63967-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "25 August 2025 | Robert Hill",
+      "type": "photograph",
+      "caption": "25 August 2025 Courtesy of Robert Hill",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63968.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63968-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63969.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63969-thumb.jpg",
+      "caption": "25 August 2025 Courtesy of Robert Hill",
+      "credit": "25 August 2025 | Robert Hill"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63970-thumb.jpg",
+      "caption": "25 August 2025 Courtesy of Robert Hill",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63970.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "25 August 2025 | Robert Hill"
+    },
+    {
+      "caption": "25 August 2025 Courtesy of Robert Hill",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63971.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63971-thumb.jpg",
+      "type": "photograph",
+      "credit": "25 August 2025 | Robert Hill"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63509-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63509.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "23 August 2025 | Donald S. Martin II",
+      "caption": "23 August 2025 Courtesy of Donald S. Martin II"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63508-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63508.jpg",
+      "caption": "23 August 2025 Courtesy of Friends of the Fort Worth Temple Facebook page",
+      "type": "photograph",
+      "credit": "23 August 2025 | Friends of the Fort Worth Temple Facebook page"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63400.jpg",
+      "caption": "22 August 2025 Courtesy of Robert A. Stancliffe Retaining wall completed; bushes and grass sod planted along the wall, sidewalk, and road",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63400-thumb.jpg",
+      "subject": "construction",
+      "credit": "22 August 2025 | Robert A. Stancliffe"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63401-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63401.jpg",
+      "credit": "22 August 2025 | Robert A. Stancliffe",
+      "type": "photograph",
+      "caption": "22 August 2025 Courtesy of Robert A. Stancliffe Inscription panels installed over the entry"
+    },
+    {
+      "credit": "22 August 2025 | Robert A. Stancliffe",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63402-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "22 August 2025 Courtesy of Robert A. Stancliffe Inscription panels installed over the entry",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63402.jpg"
+    },
+    {
+      "credit": "22 August 2025 | Robert A. Stancliffe",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63403-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63403.jpg",
+      "caption": "22 August 2025 Courtesy of Robert A. Stancliffe Rebar is installed for the entrance plaza concrete",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "17 August 2025 Courtesy of Friends of the Fort Worth Temple Facebook page",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63323.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63323-thumb.jpg",
+      "credit": "17 August 2025 | Friends of the Fort Worth Temple Facebook page"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63324-thumb.jpg",
+      "subject": "construction",
+      "credit": "17 August 2025 | Friends of the Fort Worth Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63324.jpg",
+      "type": "photograph",
+      "caption": "17 August 2025 Courtesy of Friends of the Fort Worth Temple Facebook page"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63325.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63325-thumb.jpg",
+      "credit": "17 August 2025 | Friends of the Fort Worth Temple Facebook page",
+      "caption": "17 August 2025 Courtesy of Friends of the Fort Worth Temple Facebook page",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63326-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63326.jpg",
+      "caption": "17 August 2025 Courtesy of Friends of the Fort Worth Temple Facebook page",
+      "credit": "17 August 2025 | Friends of the Fort Worth Temple Facebook page"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63327-thumb.jpg",
+      "caption": "17 August 2025 Courtesy of Friends of the Fort Worth Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63327.jpg",
+      "credit": "17 August 2025 | Friends of the Fort Worth Temple Facebook page"
+    },
+    {
+      "type": "photograph",
+      "caption": "17 August 2025 Courtesy of Friends of the Fort Worth Temple Facebook page",
+      "credit": "17 August 2025 | Friends of the Fort Worth Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63328.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63328-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63329.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "17 August 2025 Courtesy of Friends of the Fort Worth Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63329-thumb.jpg",
+      "credit": "17 August 2025 | Friends of the Fort Worth Temple Facebook page"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63330.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-63330-thumb.jpg",
+      "caption": "17 August 2025 Courtesy of Friends of the Fort Worth Temple Facebook page",
+      "credit": "17 August 2025 | Friends of the Fort Worth Temple Facebook page",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62676-thumb.jpg",
+      "caption": "25 July 2025 Courtesy of Robert A. Stancliffe Work is progressing on filling in the gaps between the stone panels on the retaining wall",
+      "credit": "25 July 2025 | Robert A. Stancliffe",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62676.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "25 July 2025 Courtesy of Robert A. Stancliffe Tower windows installed",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62677.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62677-thumb.jpg",
+      "credit": "25 July 2025 | Robert A. Stancliffe",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "13 July 2025 Courtesy of Friends of the Fort Worth Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62367-thumb.jpg",
+      "credit": "13 July 2025 | Friends of the Fort Worth Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62367.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62368-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "13 July 2025 Courtesy of Friends of the Fort Worth Temple Facebook page",
+      "credit": "13 July 2025 | Friends of the Fort Worth Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62368.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "13 July 2025 | Friends of the Fort Worth Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62369-thumb.jpg",
+      "caption": "13 July 2025 Courtesy of Friends of the Fort Worth Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62369.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62370-thumb.jpg",
+      "caption": "13 July 2025 Courtesy of Friends of the Fort Worth Temple Facebook page",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62370.jpg",
+      "credit": "13 July 2025 | Friends of the Fort Worth Temple Facebook page"
+    },
+    {
+      "caption": "13 July 2025 Courtesy of Friends of the Fort Worth Temple Facebook page",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62371.jpg",
+      "credit": "13 July 2025 | Friends of the Fort Worth Temple Facebook page",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62371-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62372.jpg",
+      "type": "photograph",
+      "caption": "13 July 2025 Courtesy of Friends of the Fort Worth Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62372-thumb.jpg",
+      "credit": "13 July 2025 | Friends of the Fort Worth Temple Facebook page",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "13 July 2025 Courtesy of Friends of the Fort Worth Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62373-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62373.jpg",
+      "credit": "13 July 2025 | Friends of the Fort Worth Temple Facebook page"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62374.jpg",
+      "caption": "13 July 2025 Courtesy of Friends of the Fort Worth Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62374-thumb.jpg",
+      "subject": "construction",
+      "credit": "13 July 2025 | Friends of the Fort Worth Temple Facebook page"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62375.jpg",
+      "caption": "13 July 2025 Courtesy of Friends of the Fort Worth Temple Facebook page",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62375-thumb.jpg",
+      "credit": "13 July 2025 | Friends of the Fort Worth Temple Facebook page"
+    },
+    {
+      "credit": "13 July 2025 | Friends of the Fort Worth Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62376.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62376-thumb.jpg",
+      "caption": "13 July 2025 Courtesy of Friends of the Fort Worth Temple Facebook page"
+    },
+    {
+      "caption": "5 July 2025 Courtesy of Tifanie Forsberg",
+      "credit": "5 July 2025 | Tifanie Forsberg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62252-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62252.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62253.jpg",
+      "type": "photograph",
+      "credit": "5 July 2025 | Tifanie Forsberg",
+      "caption": "5 July 2025 Courtesy of Tifanie Forsberg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62253-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "4 July 2025 | Robert A. Stancliffe",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62081.jpg",
+      "caption": "4 July 2025 Courtesy of Robert A. Stancliffe Stone cladding installation on the retaining walls is progressing",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62081-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "4 July 2025 Courtesy of Robert A. Stancliffe Street address number is inscribed in the stone cladding on the retaining walls; work has begun on filling the joints between the stone panels",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62083.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "4 July 2025 | Robert A. Stancliffe",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62083-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62084.jpg",
+      "type": "photograph",
+      "credit": "4 July 2025 | Robert A. Stancliffe",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62084-thumb.jpg",
+      "subject": "construction",
+      "caption": "4 July 2025 Courtesy of Robert A. Stancliffe Stone cladding installation on the retaining walls of the temple is progressing"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62087-thumb.jpg",
+      "caption": "4 July 2025 Courtesy of Robert A. Stancliffe Stone cladding installation on the retaining walls of the temple is progressing",
+      "credit": "4 July 2025 | Robert A. Stancliffe",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62087.jpg"
+    },
+    {
+      "caption": "30 June 2025 Courtesy of Mary Abby Goss | Fort Worth Report",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62012-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-62012.jpg",
+      "credit": "30 June 2025 | Mary Abby Goss | Fort Worth Report"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-61465.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "20 June 2025 | Robert A. Stancliffe",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-61465-thumb.jpg",
+      "caption": "20 June 2025 Courtesy of Robert A. Stancliffe Stone cladding the retaining walls along the perimeter of the temple grounds"
+    },
+    {
+      "subject": "construction",
+      "credit": "20 June 2025 | Robert A. Stancliffe",
+      "caption": "20 June 2025 Courtesy of Robert A. Stancliffe Stone cladding the retaining walls along the perimeter of the temple grounds",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-61466-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-61466.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "20 June 2025 Courtesy of Robert A. Stancliffe Stone cladding the retaining walls along the perimeter of the temple grounds",
+      "subject": "construction",
+      "credit": "20 June 2025 | Robert A. Stancliffe",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-61467-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-61467.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "20 June 2025 Courtesy of Robert A. Stancliffe Paving the meetinghouse parking lot; laying sod; installing landscape",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-61468.jpg",
+      "type": "photograph",
+      "credit": "20 June 2025 | Robert A. Stancliffe",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-61468-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-61469-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-61469.jpg",
+      "caption": "20 June 2025 Courtesy of Robert A. Stancliffe Paving the meetinghouse parking lot; laying sod; installing landscape",
+      "type": "photograph",
+      "credit": "20 June 2025 | Robert A. Stancliffe"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-61534-thumb.jpg",
+      "subject": "construction",
+      "credit": "19 June 2025 | Cynthia Ledbetter",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-61534.jpg",
+      "caption": "19 June 2025 Courtesy of Cynthia Ledbetter",
+      "type": "photograph"
+    },
+    {
+      "caption": "9 June 2025 Courtesy of Carla Burke",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-61200.jpg",
+      "subject": "construction",
+      "credit": "9 June 2025 | Carla Burke",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-61200-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-60809.jpg",
+      "credit": "29 May 2025 | Danel Mayo",
+      "caption": "29 May 2025 Courtesy of Danel Mayo",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-60809-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-60810-thumb.jpg",
+      "subject": "construction",
+      "caption": "29 May 2025 Courtesy of Danel Mayo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-60810.jpg",
+      "credit": "29 May 2025 | Danel Mayo"
+    },
+    {
+      "caption": "23 May 2025 Courtesy of Robert A. Stancliffe View of the temple with the gold cupola installed earlier that day",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-60614.jpg",
+      "credit": "23 May 2025 | Robert A. Stancliffe",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-60614-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-60615.jpg",
+      "type": "photograph",
+      "credit": "23 May 2025 | Robert A. Stancliffe",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-60615-thumb.jpg",
+      "subject": "construction",
+      "caption": "23 May 2025 Courtesy of Robert A. Stancliffe View of the temple with the gold cupola installed earlier that day"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-60616.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-60616-thumb.jpg",
+      "caption": "23 May 2025 Courtesy of Robert A. Stancliffe View of the temple with the gold cupola installed earlier that day (front view)",
+      "credit": "23 May 2025 | Robert A. Stancliffe"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-60603.jpg",
+      "caption": "23 May 2025 Courtesy of Friends of the Fort Worth Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-60603-thumb.jpg",
+      "credit": "23 May 2025 | Friends of the Fort Worth Temple Facebook page",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-60602-thumb.jpg",
+      "subject": "construction",
+      "credit": "23 May 2025 | Friends of the Fort Worth Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-60602.jpg",
+      "caption": "23 May 2025 Courtesy of Friends of the Fort Worth Temple Facebook page"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-60604-thumb.jpg",
+      "credit": "23 May 2025 | Friends of the Fort Worth Temple Facebook page",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "23 May 2025 Courtesy of Friends of the Fort Worth Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-60604.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "23 May 2025 | Friends of the Fort Worth Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-60606.jpg",
+      "caption": "23 May 2025 Courtesy of Friends of the Fort Worth Temple Facebook page",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-60606-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "23 May 2025 | Friends of the Fort Worth Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-60605-thumb.jpg",
+      "caption": "23 May 2025 Courtesy of Friends of the Fort Worth Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-60605.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-60598-thumb.jpg",
+      "caption": "23 May 2025 Courtesy of Tim Harlan",
+      "type": "photograph",
+      "credit": "23 May 2025 | Tim Harlan",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-60598.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-60599.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-60599-thumb.jpg",
+      "subject": "construction",
+      "credit": "23 May 2025 | Tim Harlan",
+      "caption": "23 May 2025 Courtesy of Tim Harlan"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-60600.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-60600-thumb.jpg",
+      "caption": "23 May 2025 Courtesy of Tim Harlan",
+      "credit": "23 May 2025 | Tim Harlan"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-60601.jpg",
+      "credit": "23 May 2025 | Tim Harlan",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-60601-thumb.jpg",
+      "caption": "23 May 2025 Courtesy of Tim Harlan"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-59755-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-59755.jpg",
+      "caption": "28 April 2025 Courtesy of Robert A. Stancliffe View of the temple and meetinghouse on the 18-month anniversary of the groundbreaking",
+      "credit": "28 April 2025 | Robert A. Stancliffe"
+    },
+    {
+      "thumb": null,
+      "caption": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-worth-texas-temple/fort-worth-texas-temple-31684-main.jpg",
+      "subject": "unofficial",
+      "type": "photograph",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved."
+    },
+    {
+      "subject": "3d model",
+      "caption": "3D Model created by Brian Olson",
+      "type": "video",
+      "youtubeID": "cHASVIBRVYI"
+    }
+  ]
+}

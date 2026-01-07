@@ -1,0 +1,793 @@
+{
+  "id": "fresno-california-temple",
+  "name": "Fresno California Temple",
+  "description": "The Fresno California Temple is the fourth temple established in California and the first in the Central Valley. Its groundbreaking took place on March 20, 1999, alongside the Fukuoka Japan Temple, Melbourne Australia Temple, and Tuxtla Gutiérrez Mexico Temple. Elder John B. Dickson, who presided over the ceremony, highlighted California's significant role in the history of the Church. He emphasized the importance of families in God's plan and the temple's purpose in supporting eternal family connections. The temple features an exterior of White Sierra granite and includes a single spire topped with a statue of the angel Moroni.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:12.405133Z",
+  "__createTime": "2025-10-17T01:24:12.405133Z",
+  "info": {
+    "totalfloorarea": "10,850 square feet",
+    "rooms": {
+      "instruction": 2,
+      "sealing": 2,
+      "baptistry": 1
+    },
+    "numberDedicated": 78,
+    "elevation": "319 feet",
+    "site": "2.34 acres"
+  },
+  "location": {
+    "city": "Fresno",
+    "address": "6290 N Valentine Ave",
+    "state": "California",
+    "postalCode": "93711",
+    "latitude": 36.828257,
+    "country": "United States",
+    "longitude": -119.852911,
+    "phone": "(+1) 559-437-9451",
+    "officialLocation": "Fresno, California, United States"
+  },
+  "more": {
+    "nativeName": "Fresno California Temple (English)",
+    "flag": "🇺🇸",
+    "FHECode": "FRESN"
+  },
+  "timeline": [
+    {
+      "date": "January 8, 1999",
+      "milestone": "Announced"
+    },
+    {
+      "date": "March 20, 1999",
+      "by": "John B. Dickson",
+      "milestone": "Groundbreaking"
+    },
+    {
+      "by": "Gordon B. Hinckley",
+      "milestone": "Dedicated",
+      "date": "April 9, 2000"
+    },
+    {
+      "milestone": "Rededicated",
+      "date": "March 23, 2025"
+    },
+    {
+      "milestone": "Open House",
+      "date": "25 March–4 April 2000"
+    }
+  ],
+  "dedicatoryPrayer": {
+    "text": "O God our Eternal Father, \"Hallowed be Thy name. . . . Thy will be done in earth, as it is in heaven\" (Matt. 6:9). We are met together in reverence and love as we Thy sons and daughters dedicate this Thy holy house.\nWe are grateful that it has been completed, and that the hearts of many will be made glad because of its very presence.\nActing in the authority of the holy priesthood, that priesthood which comes from Thee, and in the name of Jesus Christ, we consecrate and dedicate unto Thee and unto Thy Beloved Son this the Fresno California Temple of The Church of Jesus Christ of Latter-day Saints.\nPlease accept it, Father. It is our offering unto Thee given with love and with great appreciation for Thy many blessings upon us. We dedicate the ground on which it stands, and all of the structure from the footings to the figure of Moroni. We dedicate the walls and pray that they may never be desecrated by disrespectful hands, and that they shall stand against the elements of nature and any trembling of the earth. We dedicate the interior facilities, the beautiful Baptistry, the endowment rooms, the magnificent celestial room, the sealing rooms, the offices and every other facility found in this structure.\nWilt Thou cause that Thy Holy Spirit may dwell here and that all who enter this house may do so with a spirit of love for Thee and for the Lord Jesus Christ.\nWilt Thou bless all who will serve within this sacred structure. They will come here to assist in bringing to pass Thy work and Thy glory, even the immortality and eternal life of man. May they not weary in well doing. May they be blessed with strength and vitality to carry on the rigorous activity which lies before them. Bless the temple president and his counselors, the matron and her assistants, and everyone who serves in any capacity in this Thy sacred house. Bless those who will come here as patrons that they may be many and that they may experience great joy in their service. May they carry in their hearts a sense of appreciation for the presence of this temple in their midst. May its doors be open to all who gather here with clean hands and pure hearts to assist in bringing to pass Thy great work in behalf of the living and the dead. May the work in this house unlock the prison doors beyond the veil that those who there receive the gospel may rejoice in the vicarious work performed here in their behalf.\nDear Father, we pray that Thy servants who are called to preach to the people of the earth may come here to be endowed, thence to go forth with power from on high to declare the restoration of the gospel and to extend to all an invitation to learn of the ways of the Lord.\nBless Thy cause and kingdom in all the earth. May it roll forth and grow with power and majesty. Open the doors of the nations where it cannot now be taught, that Thy great purposes may come to pass. We pray for all who serve in Thy kingdom in whatever capacity and wherever they may be, that happiness may grow in their hearts as they give of their time and strength to the advancement of Thy kingdom.\nNow, dear Father, bless the faithful of Thy Church who consecrate their tithes and offerings. It is these who have made possible this sacred house. Bless them for their faith and their faithfulness. May their testimonies of this work grow ever stronger in their hearts. May they teach their children of Thy divine ways and of Thy great promises.\nWe thank Thee for this nation of which we are a part. We are grateful for the Constitution under which it functions. May the precious liberties guaranteed thereunder ever assure freedom of worship to Thy people.\nTo Thee be the honor and the praise and the glory now and forever more, and to Thy Son, our Redeemer, likewise praise and honor and glory. Smile with favor upon us and let Thy blessings attend us as we look to Thee in faith and appreciation, we humbly pray in the name of Jesus Christ, amen.",
+    "heading": "Dedicated 9 April 2000 by Gordon B. Hinckley"
+  },
+  "services": {
+    "templeHousing": false,
+    "visitorsCenter": false,
+    "templeClothing": false,
+    "distributionCenter": false,
+    "arrivalCenter": false
+  },
+  "links": {
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=37354",
+    "official": "https://www.churchofjesuschrist.org/temples/details/fresno-california-temple?lang=eng",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/fresno-california-temple/2000-04-09?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/fresno-california-temple/"
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Wednesday, November 26, 2025 (Limited Operations)",
+      "Thursday, November 27, 2025",
+      "Wednesday, December 24, 2025",
+      "Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025 (Limited Operations)"
+    ],
+    "2026": [
+      "Monday, April 6, 2026 - Monday, April 20, 2026",
+      "Monday, October 12, 2026 - Monday, October 26, 2026"
+    ]
+  },
+  "presidents": [
+    {
+      "matron": "Shawna Moser Pace",
+      "president": "Robert Leon Pace",
+      "years": "2025–2025"
+    },
+    {
+      "years": "2022–2025",
+      "president": "Cliff Keith Woolley",
+      "matron": "Zonda Dee Barnhart Woolley"
+    },
+    {
+      "president": "Thomas Mark Weed",
+      "years": "2019–2022",
+      "matron": "Janet Lynn Callister Weed"
+    },
+    {
+      "president": "David Heber Crane",
+      "years": "2016–2019",
+      "matron": "Jeanette Linford Crane"
+    },
+    {
+      "president": "Jerry Eldon Callister",
+      "years": "2013–2016",
+      "matron": "Kathryn Ruth Armstrong Callister"
+    },
+    {
+      "matron": "Judith Lynne Horne Hansen",
+      "president": "Paul Brown Hansen",
+      "years": "2010–2013"
+    },
+    {
+      "president": "Noel Golden Stoker",
+      "matron": "Carol Ralphs Stoker",
+      "years": "2007–2010"
+    },
+    {
+      "president": "Charles Allen Kropf",
+      "matron": "Shirlee Ann Morrison Kropf",
+      "years": "2004–2007"
+    },
+    {
+      "president": "Wilford Lynn Dredge",
+      "matron": "Annette Kelly Dredge",
+      "years": "2000–2004"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Fresno California East Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Fresno California North Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Fresno California Stake"
+    },
+    {
+      "name": "Fresno California West Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Hanford California Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Merced California Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Porterville California Stake"
+    },
+    {
+      "name": "Visalia California Stake",
+      "type": "stake"
+    }
+  ],
+  "media": [
+    {
+      "subject": "cover",
+      "type": "photograph",
+      "caption": "Fresno California Temple",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/afe9eb9888bd6c7a011b33a41aac6e03fdc39282/full/800%2C/0/default",
+      "full": "https://www.churchofjesuschrist.org/imgs/afe9eb9888bd6c7a011b33a41aac6e03fdc39282/full/1600%2C/0/default",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-55020.jpg",
+      "credit": "11 October 2024 | Darren Ensign",
+      "caption": "© 11 October 2024, Darren Ensign.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-55020-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "11 October 2024 | Darren Ensign",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-55021-thumb.jpg",
+      "caption": "© 11 October 2024, Darren Ensign.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-55021.jpg"
+    },
+    {
+      "credit": "11 October 2024 | Darren Ensign",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-55022-thumb.jpg",
+      "caption": "© 11 October 2024, Darren Ensign.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-55022.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 27 September 2024, Rick Satterfield.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53534-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53534.jpg",
+      "credit": "27 September 2024 | Rick Satterfield"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53535-thumb.jpg",
+      "caption": "© 27 September 2024, Rick Satterfield.",
+      "credit": "27 September 2024 | Rick Satterfield",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53535.jpg"
+    },
+    {
+      "caption": "© 27 September 2024, Rick Satterfield.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53536-thumb.jpg",
+      "credit": "27 September 2024 | Rick Satterfield",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53536.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 27 September 2024, Rick Satterfield.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53537.jpg",
+      "credit": "27 September 2024 | Rick Satterfield",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53537-thumb.jpg"
+    },
+    {
+      "credit": "27 September 2024 | Rick Satterfield",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53538.jpg",
+      "caption": "© 27 September 2024, Rick Satterfield.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53538-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53539-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 27 September 2024, Rick Satterfield.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53539.jpg",
+      "credit": "27 September 2024 | Rick Satterfield",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53540-thumb.jpg",
+      "credit": "27 September 2024 | Rick Satterfield",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 27 September 2024, Rick Satterfield.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53540.jpg"
+    },
+    {
+      "credit": "27 September 2024 | Rick Satterfield",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53541-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 27 September 2024, Rick Satterfield.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53541.jpg"
+    },
+    {
+      "credit": "27 September 2024 | Rick Satterfield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53542-thumb.jpg",
+      "caption": "© 27 September 2024, Rick Satterfield.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53542.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53543.jpg",
+      "subject": "gallery",
+      "caption": "© 27 September 2024, Rick Satterfield.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53543-thumb.jpg",
+      "credit": "27 September 2024 | Rick Satterfield",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "credit": "27 September 2024 | Rick Satterfield",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53544.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53544-thumb.jpg",
+      "caption": "© 27 September 2024, Rick Satterfield."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53545-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "27 September 2024 | Rick Satterfield",
+      "caption": "© 27 September 2024, Rick Satterfield.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53545.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53546-thumb.jpg",
+      "caption": "© 27 September 2024, Rick Satterfield.",
+      "credit": "27 September 2024 | Rick Satterfield",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53546.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "27 September 2024 | Rick Satterfield",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53547.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53547-thumb.jpg",
+      "caption": "© 27 September 2024, Rick Satterfield.",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 27 September 2024, Rick Satterfield.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53548-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53548.jpg",
+      "credit": "27 September 2024 | Rick Satterfield",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53549.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53549-thumb.jpg",
+      "credit": "27 September 2024 | Rick Satterfield",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 27 September 2024, Rick Satterfield."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53550-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 27 September 2024, Rick Satterfield.",
+      "credit": "27 September 2024 | Rick Satterfield",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-53550.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-50638.jpg",
+      "credit": "15 August 2023 | Scott Smith",
+      "type": "photograph",
+      "caption": "© 15 August 2023, Scott Smith.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-50638-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "credit": "15 August 2023 | Scott Smith",
+      "caption": "© 15 August 2023, Scott Smith.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-50639.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-50639-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-50640-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-50640.jpg",
+      "type": "photograph",
+      "credit": "15 August 2023 | Scott Smith",
+      "caption": "© 15 August 2023, Scott Smith.",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 15 August 2023, Scott Smith.",
+      "credit": "15 August 2023 | Scott Smith",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-50641.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-50641-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-50642-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-50642.jpg",
+      "credit": "15 August 2023 | Scott Smith",
+      "caption": "© 15 August 2023, Scott Smith."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-50643-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 15 August 2023, Scott Smith.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-50643.jpg",
+      "subject": "gallery",
+      "credit": "15 August 2023 | Scott Smith"
+    },
+    {
+      "credit": "15 August 2023 | Scott Smith",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-50644-thumb.jpg",
+      "caption": "© 15 August 2023, Scott Smith.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-50644.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "credit": "15 April 2022 | Scott Smith",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-50637-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-50637.jpg",
+      "caption": "© 15 April 2022, Scott Smith."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-36135.jpg",
+      "caption": "© 26 May 2016, Neal Hendricks.",
+      "credit": "26 May 2016 | Neal Hendricks",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-36135-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14352.jpg",
+      "caption": "© 23 June 2014, Aaron Nuffer.",
+      "credit": "23 June 2014 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14352-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14353-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 23 June 2014, Aaron Nuffer.",
+      "credit": "23 June 2014 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14353.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14354-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14354.jpg",
+      "credit": "23 June 2014 | Aaron Nuffer",
+      "caption": "© 23 June 2014, Aaron Nuffer.",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 23 June 2014, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14355.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "23 June 2014 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14355-thumb.jpg"
+    },
+    {
+      "caption": "© 23 June 2014, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14356.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14356-thumb.jpg",
+      "subject": "gallery",
+      "credit": "23 June 2014 | Aaron Nuffer"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14357-thumb.jpg",
+      "credit": "23 June 2014 | Aaron Nuffer",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14357.jpg",
+      "type": "photograph",
+      "caption": "© 23 June 2014, Aaron Nuffer."
+    },
+    {
+      "credit": "May 2014 | Pam Burt",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14371.jpg",
+      "caption": "© May 2014, Pam Burt.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14371-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© May 2014, Pam Burt.",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "May 2014 | Pam Burt",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14372-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14372.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14374-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14374.jpg",
+      "subject": "gallery",
+      "caption": "© May 2014, Pam Burt.",
+      "credit": "May 2014 | Pam Burt",
+      "type": "photograph"
+    },
+    {
+      "credit": "May 2014 | Pam Burt",
+      "type": "photograph",
+      "caption": "© May 2014, Pam Burt.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14375.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14375-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14376.jpg",
+      "caption": "© May 2014, Pam Burt.",
+      "subject": "gallery",
+      "credit": "May 2014 | Pam Burt",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14376-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14378.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14378-thumb.jpg",
+      "caption": "© May 2014, Pam Burt.",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "May 2014 | Pam Burt"
+    },
+    {
+      "subject": "gallery",
+      "credit": "May 2014 | Pam Burt",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14380.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14380-thumb.jpg",
+      "caption": "© May 2014, Pam Burt.",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14381-thumb.jpg",
+      "caption": "© 3 August 2011, James W. Young.",
+      "subject": "gallery",
+      "credit": "3 August 2011 | James W. Young",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14381.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14382.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14382-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 3 August 2011, James W. Young.",
+      "credit": "3 August 2011 | James W. Young",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 8 April 2011, Dave Andrew.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14345-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14345.jpg",
+      "subject": "gallery",
+      "credit": "8 April 2011 | Dave Andrew"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 8 April 2011, Dave Andrew.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14346-thumb.jpg",
+      "credit": "8 April 2011 | Dave Andrew",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14346.jpg"
+    },
+    {
+      "credit": "21 November 2010 | Nicole Waxman",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14367.jpg",
+      "caption": "© 21 November 2010, Nicole Waxman.",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14367-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "21 November 2010 | Nicole Waxman",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14368-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14368.jpg",
+      "caption": "© 21 November 2010, Nicole Waxman.",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 2 September 2010, Ken Brown.",
+      "type": "photograph",
+      "credit": "2 September 2010 | Ken Brown",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14362-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14362.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14363.jpg",
+      "credit": "2 September 2010 | Ken Brown",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14363-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 2 September 2010, Ken Brown."
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14364.jpg",
+      "caption": "© 2 September 2010, Ken Brown.",
+      "credit": "2 September 2010 | Ken Brown",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14364-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14365-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2 September 2010, Ken Brown.",
+      "subject": "gallery",
+      "credit": "2 September 2010 | Ken Brown",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14365.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14343-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14343.jpg",
+      "credit": "February 2010 | Carl V. Larson",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© February 2010, Carl V. Larson."
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14344.jpg",
+      "caption": "© February 2010, Carl V. Larson.",
+      "credit": "February 2010 | Carl V. Larson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14344-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14348.jpg",
+      "credit": "8 August 2009 | Eric Matthew Reese",
+      "caption": "© 8 August 2009, Eric Matthew Reese.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14348-thumb.jpg"
+    },
+    {
+      "caption": "© 8 August 2009, Eric Matthew Reese.",
+      "credit": "8 August 2009 | Eric Matthew Reese",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14349.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14349-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14350.jpg",
+      "caption": "© 8 August 2009, Eric Matthew Reese.",
+      "type": "photograph",
+      "credit": "8 August 2009 | Eric Matthew Reese",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14350-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "2009 | Ken Brown",
+      "caption": "© 2009, Ken Brown.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14358-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14358.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14361.jpg",
+      "type": "photograph",
+      "credit": "2009 | Ken Brown",
+      "caption": "© 2009, Ken Brown.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14361-thumb.jpg"
+    },
+    {
+      "caption": "© 19 February 2008, Remy Burnham.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14383-thumb.jpg",
+      "subject": "gallery",
+      "credit": "19 February 2008 | Remy Burnham",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14383.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14384.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14384-thumb.jpg",
+      "credit": "19 February 2008 | Remy Burnham",
+      "subject": "gallery",
+      "caption": "© 19 February 2008, Remy Burnham."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14387.jpg",
+      "credit": "19 February 2008 | Remy Burnham",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 19 February 2008, Remy Burnham.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14387-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14388-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14388.jpg",
+      "type": "photograph",
+      "caption": "© 19 February 2008, Remy Burnham.",
+      "credit": "19 February 2008 | Remy Burnham",
+      "subject": "gallery"
+    },
+    {
+      "credit": "19 February 2008 | Remy Burnham",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14389.jpg",
+      "caption": "© 19 February 2008, Remy Burnham.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14389-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14391.jpg",
+      "credit": "19 February 2008 | Remy Burnham",
+      "caption": "© 19 February 2008, Remy Burnham.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14391-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14392.jpg",
+      "credit": "19 February 2008 | Remy Burnham",
+      "type": "photograph",
+      "caption": "© 19 February 2008, Remy Burnham.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14392-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "19 February 2008 | Remy Burnham",
+      "type": "photograph",
+      "caption": "© 19 February 2008, Remy Burnham.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14393.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14393-thumb.jpg"
+    },
+    {
+      "credit": "19 February 2008 | Remy Burnham",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14394-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14394.jpg",
+      "caption": "© 19 February 2008, Remy Burnham.",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14341-thumb.jpg",
+      "caption": "© 18 December 2006, Bruce A. Neilson.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14341.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "18 December 2006 | Bruce A. Neilson"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14342.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14342-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 18 December 2006, Bruce A. Neilson.",
+      "credit": "18 December 2006 | Bruce A. Neilson",
+      "subject": "gallery"
+    },
+    {
+      "credit": "12 March 2006 | Mark Gudmundsen",
+      "subject": "gallery",
+      "caption": "© 12 March 2006, Mark Gudmundsen.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14366.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14366-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14395-thumb.jpg",
+      "credit": "3 February 2005 | Ronald Firestine",
+      "caption": "© 3 February 2005, Ronald Firestine.",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14395.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14369.jpg",
+      "subject": "gallery",
+      "credit": "10 July 2004 | Robert C. Pauline",
+      "type": "photograph",
+      "caption": "© 10 July 2004, Robert C. Pauline.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14369-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14370-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-14370.jpg",
+      "type": "photograph",
+      "credit": "10 July 2004 | Robert C. Pauline",
+      "caption": "© 10 July 2004, Robert C. Pauline."
+    },
+    {
+      "caption": null,
+      "subject": "unofficial",
+      "thumb": null,
+      "type": "photograph",
+      "credit": "© Scott Smith. All rights reserved.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fresno-california-temple/fresno-california-temple-50642-main.jpg"
+    },
+    {
+      "type": "video",
+      "subject": "3d model",
+      "caption": "3D Model created by Brian Olson",
+      "youtubeID": "wrYtvBy6EOY"
+    },
+    {
+      "youtubeID": "HtXcKHmeyH0",
+      "caption": "Video Presentation created by Temple Aerials",
+      "subject": "other",
+      "type": "video"
+    }
+  ]
+}

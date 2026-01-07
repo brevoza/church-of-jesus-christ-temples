@@ -1,0 +1,65 @@
+{
+  "id": "iloilo-philippines-temple",
+  "name": "Iloilo Philippines Temple",
+  "description": "The Iloilo Philippines Temple is in the planning phase, with no groundbreaking date or official site location announced yet. President Russell M. Nelson revealed the intention to build this temple during the April 2023 General Conference, marking it as the 12th temple for the Philippines. Iloilo City serves as the capital of Iloilo province, located approximately 400 miles south of Manila. Since the Church began missionary work in the Philippines in 1961, membership has grown rapidly, with over 850,000 Latter-day Saints in nearly 1,275 congregations at the time of the announcement. An official rendering of the temple has not yet been made public.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:15.327998Z",
+  "__createTime": "2025-10-17T01:24:15.327998Z",
+  "location": {
+    "longitude": null,
+    "latitude": null,
+    "city": "Iloilo",
+    "postalCode": null,
+    "state": null,
+    "country": "Philippines",
+    "phone": null,
+    "officialLocation": "Philippines",
+    "address": null
+  },
+  "links": {
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/iloilo-philippines-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/iloilo-philippines-temple?lang=eng",
+    "dedicatoryPrayer": null
+  },
+  "services": {
+    "distributionCenter": false,
+    "arrivalCenter": false,
+    "templeClothing": false,
+    "cafeteria": false,
+    "templeHousing": false
+  },
+  "closures": {},
+  "more": {
+    "nativeName": "Templo de Iloilo (English)",
+    "flag": null,
+    "FHECode": "ILOIL"
+  },
+  "timeline": [
+    {
+      "date": "April 2, 2023",
+      "milestone": "Announced"
+    }
+  ],
+  "dedicatoryPrayer": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/iloilo-philippines-temple/iloilo-philippines-temple-35337.jpg",
+      "type": "photograph",
+      "subject": "cover",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/iloilo-philippines-temple/iloilo-philippines-temple-35337.jpg",
+      "caption": "Iloilo Philippines Temple",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "credit": "16 March 2016 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/iloilo-philippines-temple/iloilo-philippines-temple-35337.jpg",
+      "caption": "16 March 2016 Courtesy of Google",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/iloilo-philippines-temple/iloilo-philippines-temple-35337-thumb.jpg"
+    }
+  ]
+}

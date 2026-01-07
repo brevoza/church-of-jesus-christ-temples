@@ -1,0 +1,65 @@
+{
+  "id": "el-paso-texas-temple",
+  "name": "El Paso Texas Temple",
+  "description": "The El Paso Texas Temple is currently in the planning phase, with no groundbreaking date or official site location announced. President Russell M. Nelson revealed plans for the temple during the 194th Semiannual General Conference on October 6, 2024. This temple will be the tenth in Texas, which already has several others, including the Austin Texas Temple and the Dallas Texas Temple. El Paso, the sixth-largest city in Texas, is situated in the state's westernmost region. Texas has a significant Latter-day Saint community, with over 385,000 members across more than 750 congregations.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:10.615784Z",
+  "__createTime": "2025-10-17T01:24:10.615784Z",
+  "location": {
+    "state": "Texas",
+    "officialLocation": "Texas, United States",
+    "longitude": null,
+    "postalCode": null,
+    "phone": null,
+    "country": "United States",
+    "latitude": null,
+    "city": "El Paso",
+    "address": null
+  },
+  "closures": {},
+  "links": {
+    "appointment": null,
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/el-paso-texas-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/el-paso-texas-temple/"
+  },
+  "more": {
+    "nativeName": "El Paso Texas Temple (English)",
+    "FHECode": "ELPAS",
+    "flag": "🇺🇸"
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "October 6, 2024"
+    }
+  ],
+  "dedicatoryPrayer": {},
+  "services": {
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "distributionCenter": false,
+    "templeClothing": false,
+    "cafeteria": false
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "subject": "cover",
+      "caption": "El Paso Texas Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/el-paso-texas-temple/el-paso-texas-temple-53839.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/el-paso-texas-temple/el-paso-texas-temple-53839.jpg"
+    },
+    {
+      "caption": "27 February 2020 Courtesy of Google",
+      "credit": "27 February 2020 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/el-paso-texas-temple/el-paso-texas-temple-53839.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/el-paso-texas-temple/el-paso-texas-temple-53839-thumb.jpg"
+    }
+  ]
+}

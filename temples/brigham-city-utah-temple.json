@@ -1,0 +1,1028 @@
+{
+  "id": "brigham-city-utah-temple",
+  "name": "Brigham City Utah Temple",
+  "description": "The Brigham City Utah Temple had its gold-leafed statue of the angel Moroni installed on July 12, 2011, between 1:40 and 2:30 p.m., after weather delays pushed back the original noon schedule. Approximately 5,000 spectators gathered as all surrounding streets were closed for the event. The temple's groundbreaking took place on July 31, 2010, led by President Boyd K. Packer, who expressed a vision of the temple reflecting the design of earlier temples, particularly the Salt Lake Temple. The site, located on Main Street known as Central Square, was previously home to Central Elementary School and was officially purchased on November 5, 2009. The temple, which features a 9,000-square-foot footprint and three above-ground levels, won the PCI Design Award for Best Religious Structure in 2014.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:02.806712Z",
+  "__createTime": "2025-10-17T01:24:02.806712Z",
+  "info": {
+    "site": "3.14 acres",
+    "numberDedicated": 139,
+    "totalfloorarea": "36,000 square feet",
+    "rooms": {
+      "sealing": 3,
+      "instruction": 2,
+      "baptistry": 1
+    },
+    "height": "165 feet",
+    "elevation": "4,454 feet"
+  },
+  "location": {
+    "state": "Utah",
+    "latitude": 41.505376,
+    "officialLocation": "Brigham City, Utah, United States",
+    "address": "250 S Main St",
+    "country": "United States",
+    "city": "Brigham City",
+    "longitude": -112.016592,
+    "phone": "(+1) 435-695-2170",
+    "postalCode": "84302-2560"
+  },
+  "services": {
+    "templeClothing": false,
+    "arrivalCenter": false,
+    "distributionCenter": false,
+    "visitorsCenter": false,
+    "templeHousing": false
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 23 September 2012 by Boyd K. Packer",
+    "text": "Almighty Father, Thou great Elohim, our God than whom there is none greater, we come before Thee in solemn and sacred prayer to dedicate this Thy holy house, the Brigham City Utah Temple of The Church of Jesus Christ of Latter-day Saints. We do so filled with humility and awe, by the authority of \"the Holy Priesthood, after the Order of the Son of God\" vested in us, and in the name of Thy Beloved Son and our Savior, even Jehovah our Redeemer.\nWe consecrate this as Thy holy house and that of Thy Beloved Son Jesus Christ and ask Thee, Dear Father, to accept this offering built upon land which has been preserved and protected for this very purpose. It has been erected by our hands as an expression of our profound love and commitment to Thee and to Thy Divine Son. Wilt Thou be pleased to visit it and permit Thy Holy Spirit of peace and instruction to be here to bless and sanctify it for the purpose for which it has been constructed.\nWe dedicate the grounds upon which this beautiful temple stands that Thy earth may bring forth its great beauty upon this land to be celebrated and enjoyed by all who may feel impressed to visit. We dedicate the structure from the footings and foundation to the top of the spires that it may stand firm and remain strong against any forces of nature.\nWe dedicate the interior, the sacred baptistery, the endowment and sealing rooms, this wondrous and beautiful celestial room, and all other offices and features of this divine building. Wilt Thou accept it and bless it always. Keep it safe from any who may seek to deface or defile it in any way.\nWe honor the memory of those who came to this valley as pioneers and have raised their families to honor the order of the principles and ordinances of the gospel. When they first came, this was an untamed wilderness. Now we see the homes and the gardens and the communities which they have built.\nWe know that the family is a sacred institution and that in this temple a man and a woman may be sealed for time and all eternity. May those who are so sealed honor the covenants they make to find true, everlasting happiness and joy in their posterity.\nWe sense the presence today of Presidents Brigham Young and Lorenzo Snow and Elder Rudger Clawson, each of whom would be very interested in the dedication of this temple.\nBless those who will serve as president and matron of the temple with all who attend them. May Thy Spirit rest upon all who enter Thy house that they may feel of Thy power and acceptance of their offerings. Bless any who seek peace and understanding to find them in this place of holiness.\nWe invoke Thy blessings upon the stately Brigham City Tabernacle which for generations has stood as a beacon for this community.\nWe seek Thy favor, Father, in pouring out Thy blessings upon all those who reside in the Brigham City Utah Temple District and in the surrounding communities. Prosper them as they honor this Thy house. Strengthen their resolve to stand firm in their knowledge of the gospel of Jesus Christ. Shower down Thy blessings upon those who are faithful. Forbid the adversary from having power and influence over them. Rebuke the devourer and he who seeks to disrupt and destroy.\nBless the children and youth in a world that is increasingly unworthy. Show them a pattern of living that will keep this Thy holy people close to Thee.\nWe pray for people everywhere, Father. May they be a covenant-keeping people and enjoy the fruits of happiness and joy that come from righteous living.\nWe pray for Thy servants who are called to stand as witnesses. May they speak with power and authority from on high. Let those who hear their witness know that they speak by the power of God.\nCause Thy kingdom, Father, to roll forth. Reveal Thy will to Thy servants.\nNow, Almighty Father, please accept of our thanks and let our prayers be heard before Thee as we consecrate this hallowed structure, we humbly ask in the name of our Lord and Savior Jesus Christ, amen."
+  },
+  "timeline": [
+    {
+      "date": "October 3, 2009",
+      "milestone": "Announced"
+    },
+    {
+      "milestone": "Groundbreaking",
+      "date": "July 31, 2010",
+      "by": "Boyd K. Packer"
+    },
+    {
+      "by": "Boyd K. Packer",
+      "date": "September 23, 2012",
+      "milestone": "Dedicated"
+    },
+    {
+      "milestone": "Open House",
+      "date": "18 August–15 September 2012"
+    }
+  ],
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Wednesday, November 26, 2025 - Thursday, November 27, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025"
+    ],
+    "2026": [
+      "Thursday, January 1, 2026",
+      "Monday, March 2, 2026 - Monday, March 16, 2026",
+      "Saturday, April 4, 2026",
+      "Saturday, July 4, 2026",
+      "Friday, July 24, 2026",
+      "Monday, August 31, 2026 - Monday, September 21, 2026",
+      "Saturday, October 3, 2026",
+      "Wednesday, November 25, 2026 - Thursday, November 26, 2026",
+      "Thursday, December 24, 2026 - Friday, December 25, 2026",
+      "Thursday, December 31, 2026"
+    ]
+  },
+  "more": {
+    "FHECode": "BRIGH",
+    "flag": "🇺🇸",
+    "nativeName": "Brigham City Utah Temple (English)"
+  },
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/brigham-city-utah-temple/",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4007349",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/brigham-city-utah-temple/2012-09-23?lang=eng",
+    "official": "https://www.churchofjesuschrist.org/temples/details/brigham-city-utah-temple?lang=eng"
+  },
+  "presidents": [
+    {
+      "president": "Michael Joseph Hess",
+      "matron": "Danece Daniels Hess",
+      "years": "2024–2024"
+    },
+    {
+      "years": "2021–2024",
+      "president": "Robert Ellis Steed",
+      "matron": "Debbie Smith Steed"
+    },
+    {
+      "years": "2018–2021",
+      "matron": "Deborah Lee Demille Laing",
+      "president": "Steven Olson Laing"
+    },
+    {
+      "years": "2015–2018",
+      "president": "Jay Charles Stuart",
+      "matron": "Marcia Hillam Stuart"
+    },
+    {
+      "matron": "Louise Backman Checketts",
+      "president": "Preston James Checketts",
+      "years": "2012–2015"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Brigham City Utah Box Elder Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Brigham City Utah North Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Brigham City Utah South Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Brigham City Utah Stake"
+    },
+    {
+      "name": "Brigham City Utah West Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Fielding Utah Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Garland Utah Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Perry Utah Stake"
+    },
+    {
+      "name": "Tremonton Utah South Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Tremonton Utah Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Tremonton Utah West Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Willard Utah Stake",
+      "type": "stake"
+    }
+  ],
+  "media": [
+    {
+      "caption": "Brigham City Utah Temple",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/154ee0c38f920aa66074c0338fe29f535e0d0a65/full/800%2C/0/default",
+      "full": "https://www.churchofjesuschrist.org/imgs/154ee0c38f920aa66074c0338fe29f535e0d0a65/full/1600%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "subject": "cover"
+    },
+    {
+      "credit": "2012 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-3896.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-3896-thumb.jpg",
+      "caption": "© 2012, Intellectual Reserve, Inc. Baptistry"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-3897-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-3897.jpg",
+      "caption": "© 2012, Intellectual Reserve, Inc. Instruction Room",
+      "type": "photograph",
+      "credit": "2012 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-3898-thumb.jpg",
+      "credit": "2012 | Intellectual Reserve, Inc.",
+      "caption": "© 2012, Intellectual Reserve, Inc. Instruction Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-3898.jpg",
+      "subject": "official"
+    },
+    {
+      "credit": "2012 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-3899.jpg",
+      "caption": "© 2012, Intellectual Reserve, Inc. Bride's Room",
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-3899-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-3900.jpg",
+      "subject": "official",
+      "credit": "2012 | Intellectual Reserve, Inc.",
+      "caption": "© 2012, Intellectual Reserve, Inc. Celestial Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-3900-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2012, Intellectual Reserve, Inc. Celestial Room",
+      "credit": "2012 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-3901.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-3901-thumb.jpg"
+    },
+    {
+      "credit": "2012 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-3902.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-3902-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2012, Intellectual Reserve, Inc. Window Detail"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-3903.jpg",
+      "caption": "© 2012, Intellectual Reserve, Inc. Bannister Detail",
+      "credit": "2012 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-3903-thumb.jpg",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2012, Intellectual Reserve, Inc. Welcome Desk",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2012 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-3904.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-3904-thumb.jpg"
+    },
+    {
+      "credit": "2012 | Intellectual Reserve, Inc.",
+      "caption": "© 2012, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-3905-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-3905.jpg",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "credit": "2012 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-3906-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2012, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-3906.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-3907-thumb.jpg",
+      "caption": "© 2012, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-3907.jpg",
+      "credit": "2012 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-3908-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-3908.jpg",
+      "caption": "© 2012, Intellectual Reserve, Inc. Hallway",
+      "credit": "2012 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-3909-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-3909.jpg",
+      "credit": "2012 | Intellectual Reserve, Inc.",
+      "caption": "© 2012, Intellectual Reserve, Inc. Sealing Room",
+      "subject": "official"
+    },
+    {
+      "credit": "8 August 2025 | Brayden Barney",
+      "caption": "© 8 August 2025, Brayden Barney.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-63032.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-63032-thumb.jpg"
+    },
+    {
+      "caption": "© 8 August 2025, Brayden Barney.",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-63033.jpg",
+      "credit": "8 August 2025 | Brayden Barney",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-63033-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-63034-thumb.jpg",
+      "type": "photograph",
+      "credit": "8 August 2025 | Brayden Barney",
+      "subject": "gallery",
+      "caption": "© 8 August 2025, Brayden Barney.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-63034.jpg"
+    },
+    {
+      "caption": "© 8 August 2025, Brayden Barney.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-63035-thumb.jpg",
+      "credit": "8 August 2025 | Brayden Barney",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-63035.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55255-thumb.jpg",
+      "type": "photograph",
+      "credit": "3 November 2024 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55255.jpg",
+      "subject": "gallery",
+      "caption": "© 3 November 2024, Frank Lewis. Autumn foliage covers the west side of the Brigham City Utah Temple"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55256-thumb.jpg",
+      "credit": "3 November 2024 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55256.jpg",
+      "type": "photograph",
+      "caption": "© 3 November 2024, Frank Lewis. Autumn foliage covers the west side of the Brigham City Utah Temple",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55257.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55257-thumb.jpg",
+      "caption": "© 3 November 2024, Frank Lewis. Autumn foliage covers the west side of the Brigham City Utah Temple",
+      "credit": "3 November 2024 | Frank Lewis",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 3 November 2024, Frank Lewis. Autumn foliage covers the west side of the Brigham City Utah Temple",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55258.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55258-thumb.jpg",
+      "credit": "3 November 2024 | Frank Lewis"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 3 November 2024, Frank Lewis. Autumn foliage covers the south side of the Brigham City Utah Temple",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55259-thumb.jpg",
+      "credit": "3 November 2024 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55259.jpg"
+    },
+    {
+      "caption": "© 3 November 2024, Frank Lewis. Autumn foliage covers the south side of the Brigham City Utah Temple",
+      "credit": "3 November 2024 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55260-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55260.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 3 November 2024, Frank Lewis. Autumn foliage covers the south side of the Brigham City Utah Temple",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55261.jpg",
+      "credit": "3 November 2024 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55261-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55262.jpg",
+      "credit": "3 November 2024 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55262-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 3 November 2024, Frank Lewis. Autumn foliage covers the south side of the Brigham City Utah Temple"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 3 November 2024, Frank Lewis. Brilliant Autumn Colors at the Brigham City Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55263.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55263-thumb.jpg",
+      "credit": "3 November 2024 | Frank Lewis"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55264-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55264.jpg",
+      "credit": "3 November 2024 | Frank Lewis",
+      "caption": "© 3 November 2024, Frank Lewis. Brilliant Autumn Colors at the Brigham City Utah Temple"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55265.jpg",
+      "subject": "gallery",
+      "caption": "© 3 November 2024, Frank Lewis. Brilliant Autumn Colors at the Brigham City Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55265-thumb.jpg",
+      "credit": "3 November 2024 | Frank Lewis",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 3 November 2024, Frank Lewis. Brilliant Autumn Colors at the Brigham City Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55266-thumb.jpg",
+      "type": "photograph",
+      "credit": "3 November 2024 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55266.jpg",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55274-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55274.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 3 November 2024, Frank Lewis. Autumn foliage covers the north side of the Brigham City Utah Temple",
+      "credit": "3 November 2024 | Frank Lewis"
+    },
+    {
+      "caption": "© 3 November 2024, Frank Lewis. Autumn foliage covers the north side of the Brigham City Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55275.jpg",
+      "subject": "gallery",
+      "credit": "3 November 2024 | Frank Lewis",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55275-thumb.jpg"
+    },
+    {
+      "credit": "3 November 2024 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55276-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55276.jpg",
+      "caption": "© 3 November 2024, Frank Lewis. Autumn foliage covers the north side of the Brigham City Utah Temple"
+    },
+    {
+      "credit": "3 November 2024 | Frank Lewis",
+      "caption": "© 3 November 2024, Frank Lewis. Autumn foliage covers the north side of the Brigham City Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55277-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55277.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55278.jpg",
+      "subject": "gallery",
+      "credit": "3 November 2024 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-55278-thumb.jpg",
+      "caption": "© 3 November 2024, Frank Lewis. Autumn foliage covers the north side of the Brigham City Utah Temple"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 4 October 2024, Lorenzo Pimenta de Oliveira. Front doors",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-58524.jpg",
+      "subject": "gallery",
+      "credit": "4 October 2024 | Lorenzo Pimenta de Oliveira",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-58524-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-58525.jpg",
+      "caption": "© 4 October 2024, Lorenzo Pimenta de Oliveira. Monument sign",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-58525-thumb.jpg",
+      "credit": "4 October 2024 | Lorenzo Pimenta de Oliveira"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-52344.jpg",
+      "credit": "30 August 2024 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-52344-thumb.jpg",
+      "caption": "© 30 August 2024, Frank Lewis. A warm glow of the sun setting on the Brigham City Utah Temple",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-52359.jpg",
+      "credit": "30 August 2024 | Frank Lewis",
+      "type": "photograph",
+      "caption": "© 30 August 2024, Frank Lewis. A warm glow as the sun sets on the Brigham City Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-52359-thumb.jpg"
+    },
+    {
+      "credit": "30 August 2024 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-52360-thumb.jpg",
+      "caption": "© 30 August 2024, Frank Lewis. A warm glow as the sun sets on the Brigham City Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-52360.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-52361.jpg",
+      "type": "photograph",
+      "credit": "30 August 2024 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-52361-thumb.jpg",
+      "caption": "© 30 August 2024, Frank Lewis. A warm glow as the sun sets on the Brigham City Utah Temple"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-52393.jpg",
+      "caption": "© 30 August 2024, Frank Lewis. A warm glow as the sun sets on the Brigham City Utah Temple",
+      "credit": "30 August 2024 | Frank Lewis",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-52393-thumb.jpg"
+    },
+    {
+      "caption": "© 30 August 2024, Frank Lewis. Fountain on the east side entrance of the Brigham City Utah Temple",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-52713-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-52713.jpg",
+      "credit": "30 August 2024 | Frank Lewis",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-48706-thumb.jpg",
+      "subject": "gallery",
+      "credit": "11 May 2024 | Matthew Marshall",
+      "type": "photograph",
+      "caption": "© 11 May 2024, Matthew Marshall. Northern lights over the temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-48706.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "16 April 2024 | Jonathon Floyd",
+      "caption": "© 16 April 2024, Jonathon Floyd.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-47212.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-47212-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-47242-thumb.jpg",
+      "credit": "12 April 2024 | Frank Lewis",
+      "subject": "gallery",
+      "caption": "© 12 April 2024, Frank Lewis. Early-spring tulips begin to bloom at the Brigham City Utah Temple",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-47242.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-47243.jpg",
+      "credit": "12 April 2024 | Frank Lewis",
+      "type": "photograph",
+      "caption": "© 12 April 2024, Frank Lewis. Early-spring tulips begin to bloom at the Brigham City Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-47243-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-44907-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-44907.jpg",
+      "credit": "6 February 2024 | Frank Lewis",
+      "caption": "© 6 February 2024, Frank Lewis. Rear view of the Brigham City Utah Temple"
+    },
+    {
+      "credit": "6 February 2024 | Frank Lewis",
+      "subject": "gallery",
+      "caption": "© 6 February 2024, Frank Lewis. Rear view of the Brigham City Utah Temple",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-44908.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-44908-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-44909-thumb.jpg",
+      "caption": "© 6 February 2024, Frank Lewis. Rear view of the Brigham City Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-44909.jpg",
+      "credit": "6 February 2024 | Frank Lewis"
+    },
+    {
+      "credit": "3 February 2024 | Frank Lewis",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-44826.jpg",
+      "caption": "© 3 February 2024, Frank Lewis. A colorful moment at sunset with rain clouds at the Brigham City Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-44826-thumb.jpg"
+    },
+    {
+      "credit": "3 February 2024 | Frank Lewis",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-44827-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-44827.jpg",
+      "subject": "gallery",
+      "caption": "© 3 February 2024, Frank Lewis. A colorful moment at sunset with rain clouds at the Brigham City Utah Temple"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-44828-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-44828.jpg",
+      "caption": "© 3 February 2024, Frank Lewis. A colorful moment at sunset with rain clouds at the Brigham City Utah Temple",
+      "type": "photograph",
+      "credit": "3 February 2024 | Frank Lewis"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-44829-thumb.jpg",
+      "caption": "© 3 February 2024, Frank Lewis. A colorful moment at sunset with rain clouds at the Brigham City Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-44829.jpg",
+      "credit": "3 February 2024 | Frank Lewis",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "credit": "20 October 2023 | Abigail Nelson",
+      "type": "photograph",
+      "caption": "© 20 October 2023, Abigail Nelson.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-46010.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-46010-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-40710.jpg",
+      "type": "photograph",
+      "caption": "© 2 September 2023, Jessica Nielsen.",
+      "credit": "2 September 2023 | Jessica Nielsen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-40710-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-46282.jpg",
+      "caption": "© September 2023, Judy Taylor.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-46282-thumb.jpg",
+      "credit": "September 2023 | Judy Taylor",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "24 July 2023 | Greg Farley",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-39612.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-39612-thumb.jpg",
+      "caption": "© 24 July 2023, Greg Farley."
+    },
+    {
+      "credit": "5 May 2023 | Abigail Nelson",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-46009.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-46009-thumb.jpg",
+      "caption": "© 5 May 2023, Abigail Nelson."
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-31699-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-31699.jpg",
+      "caption": "© 1 November 2022, Randy Christensen .",
+      "credit": "1 November 2022 | Randy Christensen"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-31687.jpg",
+      "credit": "27 October 2022 | Cindy Tom",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-31687-thumb.jpg",
+      "caption": "© 27 October 2022, Cindy Tom."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-31688-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-31688.jpg",
+      "caption": "© 27 October 2022, Cindy Tom.",
+      "credit": "27 October 2022 | Cindy Tom"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-30880.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-30880-thumb.jpg",
+      "type": "photograph",
+      "credit": "30 September 2022 | Brayden Campbell",
+      "subject": "gallery",
+      "caption": "© 30 September 2022, Brayden Campbell."
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-30725.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-30725-thumb.jpg",
+      "caption": "© 21 September 2022, Randy Christensen.",
+      "type": "photograph",
+      "credit": "21 September 2022 | Randy Christensen"
+    },
+    {
+      "caption": "© 28 June 2022, Randy Christensen.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-28347.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-28347-thumb.jpg",
+      "credit": "28 June 2022 | Randy Christensen"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-28348-thumb.jpg",
+      "caption": "© 28 June 2022, Randy Christensen.",
+      "credit": "28 June 2022 | Randy Christensen",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-28348.jpg",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-28093-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 17 May 2022, Annetta Weber.",
+      "credit": "17 May 2022 | Annetta Weber",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-28093.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 17 May 2022, Annetta Weber.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-28094.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-28094-thumb.jpg",
+      "type": "photograph",
+      "credit": "17 May 2022 | Annetta Weber"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-28096.jpg",
+      "caption": "© 17 May 2022, Annetta Weber.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-28096-thumb.jpg",
+      "credit": "17 May 2022 | Annetta Weber",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-22970-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 26 October 2021, Natalie Kremer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-22970.jpg",
+      "credit": "26 October 2021 | Natalie Kremer",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 26 October 2021, Natalie Kremer.",
+      "credit": "26 October 2021 | Natalie Kremer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-22971-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-22971.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-46008.jpg",
+      "credit": "21 October 2021 | Abigail Nelson",
+      "subject": "gallery",
+      "caption": "© 21 October 2021, Abigail Nelson.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-46008-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-22642.jpg",
+      "credit": "13 October 2021 | Randy Christensen",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-22642-thumb.jpg",
+      "caption": "© 13 October 2021, Randy Christensen."
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-22530.jpg",
+      "credit": "9 October 2021 | Michael Provard",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-22530-thumb.jpg",
+      "caption": "© 9 October 2021, Michael Provard."
+    },
+    {
+      "subject": "gallery",
+      "credit": "11 August 2021 | Shawn Van Dyke",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-28935-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 11 August 2021, Shawn Van Dyke.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-28935.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-28936.jpg",
+      "caption": "© 11 August 2021, Shawn Van Dyke.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-28936-thumb.jpg",
+      "credit": "11 August 2021 | Shawn Van Dyke"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-3559.jpg",
+      "type": "photograph",
+      "credit": "11 March 2019 | Andrew McCorristin",
+      "caption": "© 11 March 2019, Andrew McCorristin. Aerial view at sunset",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-3559-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "credit": "October 2018 | David Peters",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-3203.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-3203-thumb.jpg",
+      "type": "photograph",
+      "caption": "© October 2018, David Peters."
+    },
+    {
+      "subject": "gallery",
+      "caption": "© October 2018, David Peters.",
+      "credit": "October 2018 | David Peters",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-14807-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-14807.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "October 2018 | David Peters",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© October 2018, David Peters.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-14808.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-14808-thumb.jpg"
+    },
+    {
+      "caption": "© July 2018, Derek Cordon.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-4459-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-4459.jpg",
+      "credit": "July 2018 | Derek Cordon",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-4461.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-4461-thumb.jpg",
+      "credit": "July 2018 | Derek Cordon",
+      "caption": "© July 2018, Derek Cordon."
+    },
+    {
+      "type": "photograph",
+      "credit": "July 2018 | Derek Cordon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-14788-thumb.jpg",
+      "caption": "© July 2018, Derek Cordon.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-14788.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-334-thumb.jpg",
+      "caption": "© 7 June 2017, Dale Edwards.",
+      "credit": "7 June 2017 | Dale Edwards",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-334.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-336.jpg",
+      "credit": "7 June 2017 | Dale Edwards",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-336-thumb.jpg",
+      "caption": "© 7 June 2017, Dale Edwards."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-14782-thumb.jpg",
+      "credit": "21 April 2017 | David Peters",
+      "subject": "gallery",
+      "caption": "© 21 April 2017, David Peters.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-14782.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 12 November 2016, Andrew Nieto.",
+      "credit": "12 November 2016 | Andrew Nieto",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-14761.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-14761-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-14762-thumb.jpg",
+      "credit": "12 November 2016 | Andrew Nieto",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-14762.jpg",
+      "caption": "© 12 November 2016, Andrew Nieto.",
+      "subject": "gallery"
+    },
+    {
+      "credit": "12 November 2016 | Andrew Nieto",
+      "subject": "gallery",
+      "caption": "© 12 November 2016, Andrew Nieto.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-14763-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-14763.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-14764.jpg",
+      "credit": "12 November 2016 | Andrew Nieto",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-14764-thumb.jpg",
+      "caption": "© 12 November 2016, Andrew Nieto."
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-14765-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-14765.jpg",
+      "caption": "© 12 November 2016, Andrew Nieto.",
+      "credit": "12 November 2016 | Andrew Nieto"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-14766-thumb.jpg",
+      "caption": "© 12 November 2016, Andrew Nieto.",
+      "credit": "12 November 2016 | Andrew Nieto",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-14766.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-14767-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 12 November 2016, Andrew Nieto.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-14767.jpg",
+      "credit": "12 November 2016 | Andrew Nieto"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-14768.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-14768-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 12 November 2016, Andrew Nieto.",
+      "credit": "12 November 2016 | Andrew Nieto"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-22211-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-22211.jpg",
+      "credit": "28 September 2021 | Randy Christensen",
+      "type": "photograph",
+      "caption": "28 September 2021 Courtesy of Randy Christensen Replacement of the angel Moroni statue"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-22212-thumb.jpg",
+      "type": "photograph",
+      "credit": "28 September 2021 | Randy Christensen",
+      "caption": "28 September 2021 Courtesy of Randy Christensen Replacement of the angel Moroni statue",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-22212.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-22213.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-22213-thumb.jpg",
+      "credit": "28 September 2021 | Randy Christensen",
+      "type": "photograph",
+      "caption": "28 September 2021 Courtesy of Randy Christensen Replacement of the angel Moroni statue"
+    },
+    {
+      "type": "photograph",
+      "credit": "28 September 2021 | Randy Christensen",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-22214-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-22214.jpg",
+      "caption": "28 September 2021 Courtesy of Randy Christensen Replacement of the angel Moroni statue"
+    },
+    {
+      "credit": "28 September 2021 | Randy Christensen",
+      "caption": "28 September 2021 Courtesy of Randy Christensen Replacement of the angel Moroni statue",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-22215.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-22215-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-22216-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-22216.jpg",
+      "credit": "28 September 2021 | Randy Christensen",
+      "caption": "28 September 2021 Courtesy of Randy Christensen Replacement of the angel Moroni statue",
+      "type": "photograph"
+    },
+    {
+      "credit": "28 September 2021 | Randy Christensen",
+      "caption": "28 September 2021 Courtesy of Randy Christensen Replacement of the angel Moroni statue",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-22217.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-22217-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-22218-thumb.jpg",
+      "credit": "28 September 2021 | Randy Christensen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-22218.jpg",
+      "type": "photograph",
+      "caption": "28 September 2021 Courtesy of Randy Christensen Replacement of the angel Moroni statue"
+    },
+    {
+      "credit": "© Greg Farley. All rights reserved.",
+      "subject": "unofficial",
+      "thumb": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brigham-city-utah-temple/brigham-city-utah-temple-39612-main.jpg",
+      "type": "photograph",
+      "caption": null
+    },
+    {
+      "subject": "3d model",
+      "caption": "3D Model created by Brian Olson",
+      "type": "video",
+      "youtubeID": "wWoTi4POLfQ"
+    },
+    {
+      "type": "video",
+      "subject": "virtual tour",
+      "youtubeID": "vstpP2WUt8U",
+      "caption": "Virtual Tour created by Daniel Smith"
+    },
+    {
+      "youtubeID": "JAIbvLGyBik",
+      "subject": "other",
+      "caption": "Video Presentation created by Andrew McCorristin",
+      "type": "video"
+    },
+    {
+      "type": "video",
+      "youtubeID": "NdmTcJeasvs",
+      "caption": "Video Presentation created by Temple Aerials",
+      "subject": "other"
+    }
+  ]
+}

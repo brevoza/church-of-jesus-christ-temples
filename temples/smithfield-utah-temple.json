@@ -1,0 +1,740 @@
+{
+  "id": "smithfield-utah-temple",
+  "name": "Smithfield Utah Temple",
+  "description": "The Smithfield Utah Temple is set to be constructed in a beautiful valley surrounded by mountains. Elder Quentin L. Cook and Elder Gary E. Stevenson, both from the Quorum of the Twelve Apostles and raised in Cache Valley, attended the groundbreaking ceremony. This temple will be built on a 13.3-acre site at the intersection of N 800 West and W 100 North, where the LaMont Poulsen family farmed for over 160 years. Announced by President Russell M. Nelson on April 4, 2021, the three-story temple will span approximately 81,000 square feet and will be the second temple in Cache County, joining the Logan Utah Temple, dedicated in 1884. The Smithfield Utah Temple is the 26th temple announced in Utah, where about two-thirds of the state's population are members of the Church.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:33.471117Z",
+  "__createTime": "2025-10-17T01:24:33.471117Z",
+  "info": {
+    "totalfloorarea": "81,000 square feet",
+    "site": "13.3 acres",
+    "elevation": "4,506 feet",
+    "rooms": {
+      "sealing": 4,
+      "instruction": 4,
+      "baptistry": 2
+    }
+  },
+  "location": {
+    "country": "United States",
+    "postalCode": null,
+    "latitude": 41.84012916,
+    "longitude": -111.852673,
+    "city": "Smithfield",
+    "officialLocation": "Utah, United States",
+    "state": "Utah",
+    "address": "N 800 West and W 100 North",
+    "phone": null
+  },
+  "more": {
+    "FHECode": "SMITH",
+    "nativeName": "Smithfield Utah Temple (English)",
+    "flag": "🇺🇸"
+  },
+  "dedicatoryPrayer": {},
+  "timeline": [
+    {
+      "date": "April 4, 2021",
+      "milestone": "Announced"
+    },
+    {
+      "milestone": "Groundbreaking",
+      "by": "Quentin L. Cook",
+      "date": "June 18, 2022"
+    }
+  ],
+  "services": {
+    "templeClothing": false,
+    "arrivalCenter": false,
+    "distributionCenter": false,
+    "cafeteria": false,
+    "templeHousing": false
+  },
+  "closures": {},
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/smithfield-utah-temple?lang=eng",
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/smithfield-utah-temple/",
+    "appointment": null
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschrist.org/imgs/bc4191dc4d6d11ec81e4eeeeac1e6f4d02fadcf4/full/1600%2C/0/default",
+      "thumb": "https://churchofjesuschrist.org/imgs/bc4191dc4d6d11ec81e4eeeeac1e6f4d02fadcf4/full/800%2C/0/default",
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org",
+      "caption": "Smithfield Utah Temple"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-23671-thumb.jpg",
+      "credit": "2021 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-23671.jpg",
+      "caption": "© 2021, Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "17 September 2025 Courtesy of Pam Burt",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-64537.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-64537-thumb.jpg",
+      "credit": "17 September 2025 | Pam Burt"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-64538-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-64538.jpg",
+      "credit": "17 September 2025 | Pam Burt",
+      "caption": "17 September 2025 Courtesy of Pam Burt",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-64539.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-64539-thumb.jpg",
+      "caption": "17 September 2025 Courtesy of Pam Burt",
+      "credit": "17 September 2025 | Pam Burt",
+      "type": "photograph"
+    },
+    {
+      "caption": "17 September 2025 Courtesy of Pam Burt",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-64540-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-64540.jpg",
+      "subject": "construction",
+      "credit": "17 September 2025 | Pam Burt"
+    },
+    {
+      "credit": "17 September 2025 | Nate Currey",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-64398.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-64398-thumb.jpg",
+      "caption": "17 September 2025 Courtesy of Nate Currey"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-64399-thumb.jpg",
+      "subject": "construction",
+      "caption": "17 September 2025 Courtesy of Nate Currey",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-64399.jpg",
+      "credit": "17 September 2025 | Nate Currey"
+    },
+    {
+      "subject": "construction",
+      "caption": "17 September 2025 Courtesy of Nate Currey",
+      "type": "photograph",
+      "credit": "17 September 2025 | Nate Currey",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-64400.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-64400-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-64401.jpg",
+      "credit": "17 September 2025 | Nate Currey",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-64401-thumb.jpg",
+      "caption": "17 September 2025 Courtesy of Nate Currey"
+    },
+    {
+      "type": "photograph",
+      "caption": "13 September 2025 Courtesy of Lincoln Johnson The temple glows in the evening light",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-64299.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-64299-thumb.jpg",
+      "credit": "13 September 2025 | Lincoln Johnson"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-64300-thumb.jpg",
+      "caption": "13 September 2025 Courtesy of Lincoln Johnson The temple glows in the evening light",
+      "credit": "13 September 2025 | Lincoln Johnson",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-64300.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "13 September 2025 | Lincoln Johnson",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "13 September 2025 Courtesy of Lincoln Johnson The temple glows in the evening light",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-64301-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-64301.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-64303-thumb.jpg",
+      "subject": "construction",
+      "credit": "13 September 2025 | Lincoln Johnson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-64303.jpg",
+      "caption": "13 September 2025 Courtesy of Lincoln Johnson The temple glows in the evening light",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "7 September 2025 | Harry Meadows",
+      "subject": "construction",
+      "caption": "7 September 2025 Courtesy of Harry Meadows",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-64288-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-64288.jpg"
+    },
+    {
+      "credit": "7 September 2025 | Harry Meadows",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-64289-thumb.jpg",
+      "caption": "7 September 2025 Courtesy of Harry Meadows",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-64289.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "7 September 2025 | Harry Meadows",
+      "type": "photograph",
+      "caption": "7 September 2025 Courtesy of Harry Meadows",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-64290.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-64290-thumb.jpg"
+    },
+    {
+      "caption": "4 September 2025 Courtesy of Jan Bishop Bigler",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-63960.jpg",
+      "credit": "4 September 2025 | Jan Bishop Bigler",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-63960-thumb.jpg"
+    },
+    {
+      "credit": "3 September 2025 | Frank Lewis",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "3 September 2025 Courtesy of Frank Lewis The copper-domed tower stands tall at the Smithfield Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-63976.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-63976-thumb.jpg"
+    },
+    {
+      "caption": "3 September 2025 Courtesy of Frank Lewis The copper-domed tower stands tall at the Smithfield Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-63977-thumb.jpg",
+      "credit": "3 September 2025 | Frank Lewis",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-63977.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "3 September 2025 | Frank Lewis",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-63978.jpg",
+      "caption": "3 September 2025 Courtesy of Frank Lewis The copper-domed tower stands tall at the Smithfield Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-63978-thumb.jpg"
+    },
+    {
+      "caption": "22 August 2025 Courtesy of Gene Taylor",
+      "credit": "22 August 2025 | Gene Taylor",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-63404.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-63404-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": "16 August 2025 Courtesy of Echo Taylor Stained-glass windows",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-63915.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-63915-thumb.jpg",
+      "subject": "construction",
+      "credit": "16 August 2025 | Echo Taylor"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-63225.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-63225-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "13 August 2025 | Harry Meadows",
+      "caption": "13 August 2025 Courtesy of Harry Meadows"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-63226.jpg",
+      "subject": "construction",
+      "credit": "13 August 2025 | Harry Meadows",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-63226-thumb.jpg",
+      "caption": "13 August 2025 Courtesy of Harry Meadows"
+    },
+    {
+      "subject": "construction",
+      "credit": "8 August 2025 | Brayden Barney",
+      "type": "photograph",
+      "caption": "8 August 2025 Courtesy of Brayden Barney Mounds of mulch and landscape rock",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-63024.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-63024-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-63025.jpg",
+      "credit": "8 August 2025 | Brayden Barney",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-63025-thumb.jpg",
+      "subject": "construction",
+      "caption": "8 August 2025 Courtesy of Brayden Barney West side of temple"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-63026.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-63026-thumb.jpg",
+      "caption": "8 August 2025 Courtesy of Brayden Barney Landscaping on the west side of the temple",
+      "subject": "construction",
+      "credit": "8 August 2025 | Brayden Barney"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "8 August 2025 | Brayden Barney",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-63028-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-63028.jpg",
+      "caption": "8 August 2025 Courtesy of Brayden Barney West lawn sprinkler system operating"
+    },
+    {
+      "caption": "8 August 2025 Courtesy of Brayden Barney Applying mortar to the cladding joints",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-63029.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-63029-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "8 August 2025 | Brayden Barney"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-63030.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-63030-thumb.jpg",
+      "caption": "8 August 2025 Courtesy of Brayden Barney Installing sprinklers head for the flowerbed around the monument sign",
+      "credit": "8 August 2025 | Brayden Barney",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "8 August 2025 Courtesy of Brayden Barney Preparing to clad the retaining walls and hardscape features",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-63031.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-63031-thumb.jpg",
+      "credit": "8 August 2025 | Brayden Barney"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62798.jpg",
+      "credit": "2 August 2025 | Keith Sorenson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62798-thumb.jpg",
+      "type": "photograph",
+      "caption": "2 August 2025 Courtesy of Keith Sorenson",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62799-thumb.jpg",
+      "credit": "2 August 2025 | Keith Sorenson",
+      "caption": "2 August 2025 Courtesy of Keith Sorenson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62799.jpg"
+    },
+    {
+      "credit": "2 August 2025 | Keith Sorenson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62800.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62800-thumb.jpg",
+      "caption": "2 August 2025 Courtesy of Keith Sorenson",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62801.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62801-thumb.jpg",
+      "caption": "2 August 2025 Courtesy of Keith Sorenson",
+      "credit": "2 August 2025 | Keith Sorenson"
+    },
+    {
+      "caption": "2 August 2025 Courtesy of Keith Sorenson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62802-thumb.jpg",
+      "credit": "2 August 2025 | Keith Sorenson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62802.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "caption": "23 July 2025 Courtesy of Ryan Bradley",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62600-thumb.jpg",
+      "subject": "construction",
+      "credit": "23 July 2025 | Ryan Bradley",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62600.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62478-thumb.jpg",
+      "caption": "20 July 2025 Courtesy of Kim and June McCammon",
+      "credit": "20 July 2025 | Kim and June McCammon",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62478.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62479.jpg",
+      "caption": "20 July 2025 Courtesy of Kim and June McCammon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62479-thumb.jpg",
+      "credit": "20 July 2025 | Kim and June McCammon",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "20 July 2025 | Kim and June McCammon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62480.jpg",
+      "subject": "construction",
+      "caption": "20 July 2025 Courtesy of Kim and June McCammon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62480-thumb.jpg"
+    },
+    {
+      "caption": "20 July 2025 Courtesy of Kim and June McCammon",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62481.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62481-thumb.jpg",
+      "credit": "20 July 2025 | Kim and June McCammon"
+    },
+    {
+      "credit": "20 July 2025 | Kim and June McCammon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62482.jpg",
+      "subject": "construction",
+      "caption": "20 July 2025 Courtesy of Kim and June McCammon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62482-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62483.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62483-thumb.jpg",
+      "type": "photograph",
+      "credit": "20 July 2025 | Kim and June McCammon",
+      "caption": "20 July 2025 Courtesy of Kim and June McCammon"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62272-thumb.jpg",
+      "caption": "13 July 2025 Courtesy of Jeff Browning",
+      "type": "photograph",
+      "credit": "13 July 2025 | Jeff Browning",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62272.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62377.jpg",
+      "caption": "10 July 2025 Courtesy of Cynthia Banks",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62377-thumb.jpg",
+      "credit": "10 July 2025 | Cynthia Banks",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62187.jpg",
+      "subject": "construction",
+      "caption": "10 July 2025 Courtesy of Wade Lindley",
+      "credit": "10 July 2025 | Wade Lindley",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62187-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "5 July 2025 | Brad Mickelson",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62063.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62063-thumb.jpg",
+      "subject": "construction",
+      "caption": "5 July 2025 Courtesy of Brad Mickelson Remaining trees and other plants on the southeast corner waiting to be planted"
+    },
+    {
+      "caption": "5 July 2025 Courtesy of Brad Mickelson Beautiful sunset view looking toward the northwest",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62064-thumb.jpg",
+      "type": "photograph",
+      "credit": "5 July 2025 | Brad Mickelson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62064.jpg"
+    },
+    {
+      "caption": "5 July 2025 Courtesy of Brad Mickelson Landscaping progress in front of the southeast fence",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62065.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62065-thumb.jpg",
+      "credit": "5 July 2025 | Brad Mickelson",
+      "type": "photograph"
+    },
+    {
+      "caption": "5 July 2025 Courtesy of Brad Mickelson Front east lawn area ready to lay sod",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62066.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62066-thumb.jpg",
+      "credit": "5 July 2025 | Brad Mickelson"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62067-thumb.jpg",
+      "credit": "5 July 2025 | Brad Mickelson",
+      "type": "photograph",
+      "caption": "5 July 2025 Courtesy of Brad Mickelson Engraved monument sign in place, ready for gold lettering",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62067.jpg"
+    },
+    {
+      "caption": "5 July 2025 Courtesy of Brad Mickelson Stone cladding of front portico continues to rise",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62068.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62068-thumb.jpg",
+      "credit": "5 July 2025 | Brad Mickelson",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": "5 July 2025 Courtesy of Brad Mickelson Setting concrete forms for the front entrance sidewalk and flowerbeds",
+      "credit": "5 July 2025 | Brad Mickelson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62071-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62071.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62072-thumb.jpg",
+      "credit": "5 July 2025 | Brad Mickelson",
+      "caption": "5 July 2025 Courtesy of Brad Mickelson View from the south-southwest, showing the perimeter fence, and an aggregate stone pillar awaiting a decorative capping feature",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62072.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62073.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62073-thumb.jpg",
+      "subject": "construction",
+      "caption": "5 July 2025 Courtesy of Brad Mickelson Large southwest corner section of the front lawn is ready for sod laying",
+      "credit": "5 July 2025 | Brad Mickelson"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62074.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62074-thumb.jpg",
+      "caption": "5 July 2025 Courtesy of Brad Mickelson View from the west-southwest",
+      "credit": "5 July 2025 | Brad Mickelson",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "5 July 2025 | Brad Mickelson",
+      "caption": "5 July 2025 Courtesy of Brad Mickelson Just a few remaining spots left to cover in stone cladding on the west side",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62075.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62075-thumb.jpg"
+    },
+    {
+      "credit": "5 July 2025 | Brad Mickelson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62076-thumb.jpg",
+      "caption": "5 July 2025 Courtesy of Brad Mickelson View from the west-northwest, showing the rear portico still awaiting stone cladding; Flat Top Mountain above Richmond seen in the distance",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62076.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "5 July 2025 | Brad Mickelson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62077.jpg",
+      "caption": "5 July 2025 Courtesy of Brad Mickelson West side landscaping progress, installing in the sprinkler system",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62077-thumb.jpg"
+    },
+    {
+      "caption": "5 July 2025 Courtesy of Brad Mickelson View from the northwest corner",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62078.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62078-thumb.jpg",
+      "credit": "5 July 2025 | Brad Mickelson"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62079.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-62079-thumb.jpg",
+      "credit": "5 July 2025 | Brad Mickelson",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "5 July 2025 Courtesy of Brad Mickelson View from the north-northwest; waiting for stone cladding on the rear portico"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "2 July 2025 | Jenna von Benedikt",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-61976.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-61976-thumb.jpg",
+      "caption": "2 July 2025 Courtesy of Jenna von Benedikt"
+    },
+    {
+      "subject": "construction",
+      "caption": "2 July 2025 Courtesy of William von Benedikt",
+      "credit": "2 July 2025 | William von Benedikt",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-61977.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-61977-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-61978.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-61978-thumb.jpg",
+      "caption": "2 July 2025 Courtesy of Rebekah Margetts Hunt",
+      "type": "photograph",
+      "credit": "2 July 2025 | Rebekah Margetts Hunt"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-61711-thumb.jpg",
+      "caption": "27 June 2025 Courtesy of Ruth Blau Aerial view of the temple taken during a ride in a WWII B-25 bomber",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-61711.jpg",
+      "type": "photograph",
+      "credit": "27 June 2025 | Ruth Blau",
+      "subject": "construction"
+    },
+    {
+      "credit": "20 June 2025 | Jackie Shelline",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-61456.jpg",
+      "caption": "20 June 2025 Courtesy of Jackie Shelline",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-61456-thumb.jpg"
+    },
+    {
+      "credit": "20 June 2025 | Jackie Shelline",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-61457.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-61457-thumb.jpg",
+      "caption": "20 June 2025 Courtesy of Jackie Shelline"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-61426.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-61426-thumb.jpg",
+      "subject": "construction",
+      "caption": "17 June 2025 Courtesy of Wade Lindley Laying sod",
+      "credit": "17 June 2025 | Wade Lindley"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-61472.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-61472-thumb.jpg",
+      "credit": "15 June 2025 | Brian Olson",
+      "caption": "15 June 2025 Courtesy of Brian Olson",
+      "subject": "construction"
+    },
+    {
+      "credit": "15 June 2025 | Brian Olson",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-61473.jpg",
+      "caption": "15 June 2025 Courtesy of Brian Olson",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-61473-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-61474.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-61474-thumb.jpg",
+      "caption": "15 June 2025 Courtesy of Brian Olson",
+      "credit": "15 June 2025 | Brian Olson",
+      "type": "photograph"
+    },
+    {
+      "caption": "15 June 2025 Courtesy of Brian Olson",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-61475-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-61475.jpg",
+      "credit": "15 June 2025 | Brian Olson"
+    },
+    {
+      "caption": "13 June 2025 Courtesy of Annie Allred Davies",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-61455.jpg",
+      "credit": "13 June 2025 | Annie Allred Davies",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-61455-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-61195.jpg",
+      "caption": "8 June 2025 Courtesy of Tim Nielsen",
+      "credit": "8 June 2025 | Tim Nielsen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-61195-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-61196-thumb.jpg",
+      "type": "photograph",
+      "credit": "8 June 2025 | Tim Nielsen",
+      "subject": "construction",
+      "caption": "8 June 2025 Courtesy of Tim Nielsen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-61196.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-61197-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-61197.jpg",
+      "caption": "8 June 2025 Courtesy of Tim Nielsen",
+      "credit": "8 June 2025 | Tim Nielsen",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-60910.jpg",
+      "credit": "3 June 2025 | Bruce Christensen",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-60910-thumb.jpg",
+      "caption": "3 June 2025 Courtesy of Bruce Christensen Progress on the monument sign"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-60987-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-60987.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "30 May 2025 | Ben",
+      "caption": "30 May 2025 Courtesy of Ben"
+    },
+    {
+      "type": "photograph",
+      "credit": "25 May 2025 | Micah B. J. Jarvis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-60745.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-60745-thumb.jpg",
+      "caption": "25 May 2025 Courtesy of Micah B. J. Jarvis"
+    },
+    {
+      "subject": "construction",
+      "caption": "25 May 2025 Courtesy of Micah B. J. Jarvis",
+      "credit": "25 May 2025 | Micah B. J. Jarvis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-60746.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-60746-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-60747.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-60747-thumb.jpg",
+      "credit": "25 May 2025 | Micah B. J. Jarvis",
+      "caption": "25 May 2025 Courtesy of Micah B. J. Jarvis",
+      "type": "photograph"
+    },
+    {
+      "thumb": null,
+      "caption": null,
+      "subject": "unofficial",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/smithfield-utah-temple/smithfield-utah-temple-23671-main.jpg",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved."
+    },
+    {
+      "subject": "3d model",
+      "youtubeID": "PQDyAnCD5Ns",
+      "type": "video",
+      "caption": "3D Model created by Brian Olson"
+    },
+    {
+      "caption": "Groundbreaking video created by The Church of Jesus Christ of Latter-day Saints",
+      "subject": "other",
+      "youtubeID": "u0xgIcxj6OU",
+      "type": "video"
+    }
+  ]
+}

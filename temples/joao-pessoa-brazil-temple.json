@@ -1,0 +1,91 @@
+{
+  "id": "joao-pessoa-brazil-temple",
+  "name": "João Pessoa Brazil Temple",
+  "description": "The João Pessoa Brazil Temple is currently in the planning phase, with no groundbreaking date set. The official exterior rendering was made public on July 8, 2024. The temple will be situated on a 3.9-acre site at the intersection of Rua Paulino Pinto and Avenida Ministro José Américo de Almeida in the Cabo Branco neighborhood. It is designed to be approximately 18,850 square feet. This temple will be the 22nd in Brazil, a country with nearly 1.5 million members of The Church of Jesus Christ of Latter-day Saints.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:15.700833Z",
+  "__createTime": "2025-10-17T01:24:15.700833Z",
+  "info": {
+    "rooms": {
+      "instruction": 1,
+      "baptistry": 1,
+      "sealing": 2
+    },
+    "elevation": "10 feet",
+    "site": "3.9 acres",
+    "totalfloorarea": "18,850 square feet"
+  },
+  "location": {
+    "postalCode": null,
+    "longitude": -34.829102,
+    "address": "Rua Paulino Pinto and Avenida Ministro José Américo de Almeida Cabo Branco",
+    "phone": null,
+    "city": "João Pessoa",
+    "country": "Brazil",
+    "officialLocation": "Brazil",
+    "latitude": -7.1242103,
+    "state": "Paraíba"
+  },
+  "closures": {},
+  "services": {
+    "templeClothing": false,
+    "cafeteria": false,
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "distributionCenter": false
+  },
+  "links": {
+    "appointment": null,
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/joao-pessoa-brazil-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/joao-pessoa-brazil-temple/"
+  },
+  "dedicatoryPrayer": {},
+  "timeline": [
+    {
+      "date": "October 1, 2023",
+      "milestone": "Announced"
+    }
+  ],
+  "more": {
+    "FHECode": "JOAO",
+    "nativeName": "Templo de João Pessoa (Portuguese)",
+    "flag": "🇧🇷"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "thumb": "https://www.churchofjesuschrist.org/imgs/Aaj0BmsHHKfXVxHIQSX6w7uTnVKvawH4FJVatrHD/full/800%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "caption": "João Pessoa Brazil Temple",
+      "type": "photograph",
+      "subject": "cover",
+      "full": "https://www.churchofjesuschrist.org/imgs/Aaj0BmsHHKfXVxHIQSX6w7uTnVKvawH4FJVatrHD/full/1600%2C/0/default"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/joao-pessoa-brazil-temple/joao-pessoa-brazil-temple-50370.jpg",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/joao-pessoa-brazil-temple/joao-pessoa-brazil-temple-50370-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/joao-pessoa-brazil-temple/joao-pessoa-brazil-temple-43020.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/joao-pessoa-brazil-temple/joao-pessoa-brazil-temple-43020-thumb.jpg",
+      "caption": "May 2022 Courtesy of Google Temple site",
+      "credit": "May 2022 | Google"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/joao-pessoa-brazil-temple/joao-pessoa-brazil-temple-50370-main.jpg",
+      "type": "photograph",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "thumb": null,
+      "caption": null,
+      "subject": "unofficial"
+    }
+  ]
+}

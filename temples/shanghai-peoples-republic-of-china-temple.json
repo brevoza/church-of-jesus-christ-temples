@@ -1,0 +1,44 @@
+{
+  "id": "shanghai-peoples-republic-of-china-temple",
+  "name": "Shanghai People’s Republic of China Temple",
+  "status": null,
+  "__updateTime": "2025-10-17T01:24:39.501585Z",
+  "__createTime": "2025-10-17T01:24:33.303120Z",
+  "location": {
+    "postalCode": null,
+    "phone": null,
+    "state": null,
+    "officialLocation": "China",
+    "country": null,
+    "address": null,
+    "latitude": null,
+    "city": null,
+    "longitude": null
+  },
+  "links": {
+    "dedicatoryPrayer": null,
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/shanghai-people%E2%80%99s-republic-of-china-temple?lang=eng",
+    "unofficial": null
+  },
+  "closures": {},
+  "dedicatoryPrayer": {},
+  "more": {
+    "flag": null,
+    "nativeName": "上海人民公园寺 (Chinese)"
+  },
+  "timeline": [
+    {
+      "date": "April 5, 2020",
+      "milestone": "Announced"
+    }
+  ],
+  "services": {
+    "cafeteria": false,
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "templeClothing": false,
+    "distributionCenter": false
+  },
+  "media": []
+}

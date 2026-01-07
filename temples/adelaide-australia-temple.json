@@ -1,0 +1,270 @@
+{
+  "id": "adelaide-australia-temple",
+  "name": "Adelaide Australia Temple",
+  "description": "The Adelaide Australia Temple is situated a few miles northeast of Adelaide's city center in the suburb of Marden, adjacent to a college campus on Lower Portrush Road. This granite structure features a gold-leafed statue of the angel Moroni and is surrounded by gardens and gathering plazas on all sides. It was the second temple established in Australia, following the Sydney Australia Temple, which was dedicated in 1984. The groundbreaking for the Adelaide Australia Temple took place on the same day as ceremonies for the Louisville Kentucky Temple and Veracruz Mexico Temple, with Elder Vaughn J. Featherstone presiding. President Gordon B. Hinckley dedicated the temple on June 15, 2000, during a trip where he dedicated four temples across Asia and the Pacific.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:23:57.301538Z",
+  "__createTime": "2025-10-17T01:23:57.301538Z",
+  "info": {
+    "site": "6.94 acres",
+    "rooms": {
+      "instruction": 2,
+      "baptistry": 1,
+      "sealing": 2
+    },
+    "numberDedicated": 89,
+    "elevation": "137 feet",
+    "totalfloorarea": "10,700 square feet"
+  },
+  "location": {
+    "state": "South Australia",
+    "latitude": -34.892473,
+    "longitude": 138.635002,
+    "postalCode": "5070",
+    "address": "53-59 Lower Portrush Rd",
+    "phone": "(+61) 8-8363-8000",
+    "city": "Marden",
+    "officialLocation": "Marden, South Australia, Australia",
+    "country": "Australia"
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/adelaide-australia-temple?lang=eng",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/adelaide-australia-temple/2000-06-15?lang=eng",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=38298",
+    "unofficial": "https://churchofjesuschristtemples.org/adelaide-australia-temple/"
+  },
+  "closures": {
+    "2025": [
+      "Monday, June 30, 2025 - Monday, April 20, 2026"
+    ]
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 15 June 2000 by Gordon B. Hinckley",
+    "text": "Beloved and Eternal Father, we Thy covenant children bow before Thee in reverent prayer on this historic day. We feel so profoundly blessed in having this sacred temple in our midst so that we might more fully serve Thee in faith and in obedience to Thy divine will. Thou hast heard our prayers and answered them with this magnificent blessing.\nActing in the authority of the eternal priesthood which Thou hast bestowed upon us, and in the name of the Lord Jesus Christ, we dedicate this the Adelaide Australia Temple of The Church of Jesus Christ of Latter-day Saints unto Thee and unto Thy Beloved Son as the House of the Lord.\nAccept of our offering we humbly ask Thee. It is our gift to Thee in response to Thy revealed will that we should build such houses that the great work of salvation may go forward, not only for the living, but also for the numberless generations of the dead. They will be made to rejoice because of the ordinances which will be administered herein. They will rise from the bondage of the past, shake off the fetters which have bound them, and move forward on the way of immortality and eternal life.\nAll that is done here will be in recognition of the immortality of the human soul. Because of the atoning sacrifice of our Redeemer, Thy Beloved Son, the great gift of everlasting life is made available to us, as well as to the generations who have gone before us. We are blessed by Thy great plan of happiness. Help us to live worthy of the blessings Thou hast promised those who walk in obedience to Thy commandments and hold Thy name sacred before the world.\nDear Father, we dedicate and consecrate this entire structure, the ground on which it stands, and all of the rooms and facilities found herein. May no unclean hand or impure heart desecrate this sacred edifice. May none unworthily breach its portals. It is Thy house, and we recognize that it must be maintained in holiness.\nWe are grateful for this nation of Australia, where there is freedom of worship, freedom of assembly, and freedom to take upon ourselves the name of our Divine Redeemer, and to keep sacred the covenants which we make with Him.\nWe express our profound thanks for the Prophet Joseph Smith to whom Thou didst reveal Thy will and Thine authority. Based on these revelations, there will be carried forward in this house a great work of redemption in behalf of the dead, many of whom have waited long for these saving ordinances. May this be a day of rejoicing on both sides of the veil, and may all who have the privilege of working here feel the obligation and responsibility of this great vicarious service.\nWe remember before Thee all who serve in Thy kingdom wherever it may be established. May it roll forth to fill the earth as a small stone cut from the mountain without hands rolls forth to fill the earth. We remember the missionaries of Thy Church and pray that their testimonies may ring as with Thy divine voice. May they have the power and the capacity to find those who will accept the truth, and to teach them the doctrine which will bring gladness to their hearts, and to the hearts of the generations who have gone before them.\nWe pray that Thy blessings may rest upon the temple presidency and the matron and her assistants, and upon all who serve here in whatever capacity. May all count it a great privilege and may they give of their time and their energy in a spirit of overwhelming love for Thee and Thy Son. Give them strength and vitality according to their need. Accept of their consecrated service.\nNow all that we have and are we place in Thy hands as Thy sons and daughters, praying that Thou wilt accept of our love and that Thou wilt smile upon us as those who have sought to accomplish Thy divine will, we humbly ask in the name of the Savior of all mankind, even the Lord Jesus Christ, amen."
+  },
+  "timeline": [
+    {
+      "date": "March 17, 1999",
+      "milestone": "Announced"
+    },
+    {
+      "milestone": "Groundbreaking",
+      "by": "Vaughn J. Featherstone",
+      "date": "May 29, 1999"
+    },
+    {
+      "by": "Gordon B. Hinckley",
+      "date": "June 15, 2000",
+      "milestone": "Dedicated"
+    },
+    {
+      "milestone": "Open House",
+      "date": "3–10 June 2000"
+    }
+  ],
+  "more": {
+    "nativeName": "Adelaide Australia Temple (English)",
+    "FHECode": "ADELA",
+    "flag": "🇦🇺"
+  },
+  "services": {
+    "templeClothing": false,
+    "distributionCenter": false,
+    "visitorsCenter": false,
+    "templeHousing": false,
+    "arrivalCenter": false
+  },
+  "presidents": [
+    {
+      "matron": "Caroline Isobel Spreckley McIlwaine",
+      "president": "Michael William McIlwaine",
+      "years": "2023–2023"
+    },
+    {
+      "president": "David Guy Crosley",
+      "years": "2020–2023",
+      "matron": "Susan Jan Bennallack Crosley"
+    },
+    {
+      "years": "2017–2020",
+      "matron": "Lorelei Anne Knight Hill",
+      "president": "Robin Frederick Hill"
+    },
+    {
+      "president": "Jouni Eric Soininen",
+      "years": "2014–2017",
+      "matron": "Christina Smylie Souininen"
+    },
+    {
+      "years": "2011–2014",
+      "matron": "Pauline Joy Ramsey Lee",
+      "president": "Barry Lee"
+    },
+    {
+      "president": "Philip Francis Howes",
+      "matron": "Judith Leslie Brownjohn Howes",
+      "years": "2008–2011"
+    },
+    {
+      "president": "Charles Parsons",
+      "years": "2005–2008",
+      "matron": "Anne Lorraine Stevenson Parsons"
+    },
+    {
+      "president": "Thomas Frederick Hooper",
+      "matron": "Margaret Faunt Hooper",
+      "years": "2003–2005"
+    },
+    {
+      "matron": "Barbara Beatrice Foster Wilmott",
+      "president": "Robert James Wilmott",
+      "years": "2000–2003"
+    }
+  ],
+  "districts": [
+    {
+      "type": "stake",
+      "name": "Adelaide Australia Marion Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Adelaide Australia North Stake"
+    }
+  ],
+  "media": [
+    {
+      "subject": "cover",
+      "full": "https://www.churchofjesuschrist.org/imgs/ac55d0df60be2627d4e67f5aab5eece766f672c0/full/1600%2C/0/default",
+      "type": "photograph",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/ac55d0df60be2627d4e67f5aab5eece766f672c0/full/800%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "caption": "Adelaide Australia Temple"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/adelaide-australia-temple/adelaide-australia-temple-4366-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/adelaide-australia-temple/adelaide-australia-temple-4366.jpg",
+      "caption": "© 16 February 2015, Tracy Crump.",
+      "type": "photograph",
+      "credit": "16 February 2015 | Tracy Crump"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/adelaide-australia-temple/adelaide-australia-temple-4368-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/adelaide-australia-temple/adelaide-australia-temple-4368.jpg",
+      "credit": "16 February 2015 | Tracy Crump",
+      "caption": "© 16 February 2015, Tracy Crump."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/adelaide-australia-temple/adelaide-australia-temple-4369.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "16 February 2015 | Tracy Crump",
+      "caption": "© 16 February 2015, Tracy Crump.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/adelaide-australia-temple/adelaide-australia-temple-4369-thumb.jpg"
+    },
+    {
+      "caption": "© 16 February 2015, Tracy Crump.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/adelaide-australia-temple/adelaide-australia-temple-4370.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/adelaide-australia-temple/adelaide-australia-temple-4370-thumb.jpg",
+      "subject": "gallery",
+      "credit": "16 February 2015 | Tracy Crump"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/adelaide-australia-temple/adelaide-australia-temple-4371.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/adelaide-australia-temple/adelaide-australia-temple-4371-thumb.jpg",
+      "credit": "16 February 2015 | Tracy Crump",
+      "caption": "© 16 February 2015, Tracy Crump.",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 16 February 2015, Tracy Crump.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/adelaide-australia-temple/adelaide-australia-temple-4372-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/adelaide-australia-temple/adelaide-australia-temple-4372.jpg",
+      "credit": "16 February 2015 | Tracy Crump"
+    },
+    {
+      "credit": "16 February 2015 | Tracy Crump",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/adelaide-australia-temple/adelaide-australia-temple-4373.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/adelaide-australia-temple/adelaide-australia-temple-4373-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 16 February 2015, Tracy Crump.",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/adelaide-australia-temple/adelaide-australia-temple-4360.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "5 May 2014 | John R. Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/adelaide-australia-temple/adelaide-australia-temple-4360-thumb.jpg",
+      "caption": "© 5 May 2014, John R. Lewis."
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 5 May 2014, John R. Lewis.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/adelaide-australia-temple/adelaide-australia-temple-4361.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/adelaide-australia-temple/adelaide-australia-temple-4361-thumb.jpg",
+      "type": "photograph",
+      "credit": "5 May 2014 | John R. Lewis"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/adelaide-australia-temple/adelaide-australia-temple-4362.jpg",
+      "credit": "5 May 2014 | John R. Lewis",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/adelaide-australia-temple/adelaide-australia-temple-4362-thumb.jpg",
+      "caption": "© 5 May 2014, John R. Lewis."
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 5 May 2014, John R. Lewis.",
+      "type": "photograph",
+      "credit": "5 May 2014 | John R. Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/adelaide-australia-temple/adelaide-australia-temple-4363-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/adelaide-australia-temple/adelaide-australia-temple-4363.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/adelaide-australia-temple/adelaide-australia-temple-4364-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 5 May 2014, John R. Lewis.",
+      "credit": "5 May 2014 | John R. Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/adelaide-australia-temple/adelaide-australia-temple-4364.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/adelaide-australia-temple/adelaide-australia-temple-4374-thumb.jpg",
+      "credit": "2014 | Russell Willoughby",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 2014, Russell Willoughby.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/adelaide-australia-temple/adelaide-australia-temple-4374.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 2005, Mark Anthony Hancock.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/adelaide-australia-temple/adelaide-australia-temple-4359.jpg",
+      "credit": "2005 | Mark Anthony Hancock",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/adelaide-australia-temple/adelaide-australia-temple-4359-thumb.jpg"
+    },
+    {
+      "subject": "unofficial",
+      "type": "photograph",
+      "caption": null,
+      "thumb": null,
+      "credit": "© Mark Anthony Hancock. All rights reserved.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/adelaide-australia-temple/adelaide-australia-temple-4359-main.jpg"
+    },
+    {
+      "caption": "3D Model created by Brian Olson",
+      "subject": "3d model",
+      "youtubeID": "1Uo7-aU4fgQ",
+      "type": "video"
+    }
+  ]
+}

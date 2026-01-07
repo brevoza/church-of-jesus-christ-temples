@@ -1,0 +1,64 @@
+{
+  "id": "juchitan-de-zaragoza-mexico-temple",
+  "name": "Juchitán de Zaragoza Mexico Temple",
+  "description": "The Juchitán de Zaragoza Mexico Temple is in the planning phase, with no groundbreaking date or official site location announced. President Russell M. Nelson revealed the intention to build this temple during the 194th Semiannual General Conference on October 6, 2024. This temple will be the 26th house of the Lord in Mexico, which currently has several dedicated temples, including the Ciudad Juárez Mexico Temple and the Mexico City Mexico Temple. Additionally, there are multiple temples either under construction or in planning stages across the country. Mexico is home to over 1.5 million Latter-day Saints organized into nearly 1,900 congregations, with missionary efforts beginning in 1875.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:16.007790Z",
+  "__createTime": "2025-10-17T01:24:16.007790Z",
+  "location": {
+    "postalCode": null,
+    "state": null,
+    "country": "Mexico",
+    "phone": null,
+    "officialLocation": "Mexico",
+    "city": "Juchitán de Zaragoza",
+    "address": null,
+    "latitude": null,
+    "longitude": null
+  },
+  "dedicatoryPrayer": {},
+  "services": {
+    "templeHousing": false,
+    "cafeteria": false,
+    "templeClothing": false,
+    "arrivalCenter": false,
+    "distributionCenter": false
+  },
+  "more": {
+    "nativeName": "Templo de Juchitán de Zaragoza (Spanish)",
+    "flag": "🇲🇽"
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "October 6, 2024"
+    }
+  ],
+  "closures": {},
+  "links": {
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/juchitan-de-zaragoza-mexico-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/juchitan-de-zaragoza-mexico-temple?lang=eng",
+    "appointment": null
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/juchitan-de-zaragoza-mexico-temple/juchitan-de-zaragoza-mexico-temple-53827.jpg",
+      "type": "photograph",
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org",
+      "caption": "Juchitán de Zaragoza Mexico Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/juchitan-de-zaragoza-mexico-temple/juchitan-de-zaragoza-mexico-temple-53827.jpg"
+    },
+    {
+      "caption": "24 February 2024 Courtesy of Google",
+      "credit": "24 February 2024 | Google",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/juchitan-de-zaragoza-mexico-temple/juchitan-de-zaragoza-mexico-temple-53827-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/juchitan-de-zaragoza-mexico-temple/juchitan-de-zaragoza-mexico-temple-53827.jpg"
+    }
+  ]
+}

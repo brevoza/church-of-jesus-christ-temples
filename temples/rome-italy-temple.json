@@ -1,0 +1,1617 @@
+{
+  "id": "rome-italy-temple",
+  "name": "Rome Italy Temple",
+  "description": "The Rome Italy Temple is located on a 15-acre elevated site in northeast Rome, close to the Grande Raccordo Anulare. This scenic area, previously home to a quaint villetta, features Roman pines and olive trees. It includes a stake center, visitors' center, family history center, and accommodation center. As the first temple in Italy and the thirteenth in Europe, it was dedicated in March 2019 by President Russell M. Nelson, marking a historic gathering of the First Presidency and Quorum of the Twelve Apostles outside the United States. The temple's design incorporates Italian materials, including Bianco Sardo granite and Perlato Svevo marble, and features artistic elements inspired by Michelangelo.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:30.417368Z",
+  "__createTime": "2025-10-17T01:24:30.417368Z",
+  "info": {
+    "numberDedicated": 162,
+    "elevation": "167 feet",
+    "rooms": {
+      "sealing": 3,
+      "instruction": 2,
+      "baptistry": 1
+    },
+    "height": "156 feet 3 inches",
+    "totalfloorarea": "41,010 square feet",
+    "site": "14.5 acres"
+  },
+  "location": {
+    "address": "Via di Settebagni 376",
+    "city": "Rome",
+    "country": "Italy",
+    "officialLocation": "Rome, Roma, Italy",
+    "latitude": 41.970437,
+    "postalCode": null,
+    "phone": "(+39) 06-9480-5050",
+    "state": "RM",
+    "longitude": 12.544764
+  },
+  "services": {
+    "templeHousing": true,
+    "arrivalCenter": true,
+    "distributionCenter": true,
+    "visitorsCenter": true,
+    "templeClothing": true
+  },
+  "closures": {
+    "2025": [
+      "Monday, September 22, 2025 - Monday, October 6, 2025",
+      "Wednesday, December 24, 2025 - Sunday, December 28, 2025",
+      "Wednesday, December 31, 2025 - Thursday, January 1, 2026"
+    ],
+    "2026": [
+      "Monday, March 23, 2026 - Monday, April 6, 2026",
+      "Monday, September 21, 2026 - Monday, October 5, 2026",
+      "Thursday, December 24, 2026 - Monday, December 28, 2026",
+      "Thursday, December 31, 2026 - Monday, January 4, 2027"
+    ]
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 10–12 March 2019 by Russell M. Nelson",
+    "text": "O God, our Eternal Father, Thou great Elohim, we come before Thee on this sacred occasion in the name of Thy Beloved Son, Jesus Christ, to dedicate the Rome Italy Temple.\nWe thank Thee for Thy Son, Jesus Christ, who assures us of immortality and invites us to repent and have enduring joy here and hereafter. We are grateful to Thee for providing us with Thy great plan of happiness, that enables us to return to live with Thee.\nWe thank Thee for the Restoration of the fulness of the gospel of Jesus Christ through Thy Prophet Joseph Smith. We are thankful that keys of the priesthood have been restored that enable sacred ordinances to be performed on earth for the benefit of Thy children on both sides of the veil.\nIn this ancient and great city that has stood since biblical times — in this historic nation of Italy — we acknowledge the ministry of two of Thy Son’s early Apostles, Peter and Paul, who once blessed this land with their labors. May the influence of their abiding testimony of Jesus Christ continue to be felt among the vital values of this great country. We express gratitude for the feelings of faith in and service to Jesus Christ that have long established this area as a bastion of Christianity.\nWe thank Thee that Thou hast called Apostles in these latter days to bear special witness of the name of Jesus Christ throughout the world. We pray for Thy blessings to be upon them as they teach and testify of Thy Son and His gospel. We are grateful that all living Apostles are participating in these dedicatory services.\nWe are thankful for the early missionaries of this dispensation who dedicated this part of Thy vineyard for the preaching of the restored gospel. We give thanks for those who have labored here ever since. May Thy work continue to flourish and righteousness prevail in this important part of the world.\nWe are grateful for the support of church, government, and civic leaders who have offered much-appreciated goodwill in our desire to build this holy temple here in Rome. Wilt Thou bless them for their kindness and fortify their continued desire to preserve religious liberty for all.\nBless Thy children that they may be imbued with an earnest desire to learn of Thee. Help them to be receptive to the promptings of Thy Holy Spirit, seek the path of righteousness, and choose to be blessed by obedience to Thy commandments.\nWe pray for members of Thy Church who reside within this temple district. Please bless them and their families with faith in and devotion to Thy Son. Bless the youth that they may be valiant in their testimonies of Jesus Christ. Bless the parents that they will be exemplary and committed covenant keepers who strive to follow Thy Son and become more like Him.\nMay all Latter-day Saints in this area — young and old — be drawn frequently to this holy temple. Bless them to feel Thy Spirit as they participate in the great redemptive work performed here. May they be infused with the spirit of the gathering of Israel. May they receive and perform sacred ordinances here with a commitment to stay on the covenant path that leads to eternal life with their families.\nNow, Beloved Father, in the sacred name of Jesus Christ, and by the authority of the holy Melchizedek Priesthood, we hereby dedicate unto Thee and unto Thy Son the Rome Italy Temple of The Church of Jesus Christ of Latter-day Saints.\nWe dedicate this beautiful temple — from its footings to its spires — to be a house of the Lord, raised up unto Thy Son for His holy redemptive work. We dedicate each room for Thy sacred use. We dedicate the furnishings, fixtures, and supporting systems for their specific purposes.\nWe dedicate each of the ancillary buildings. We dedicate the adjacent landscaping and grounds, that they may be attractive and kept safe from harm. As we dedicate the beautiful visitors’ center, we are mindful that Jesus Christ and His early Apostles are magnificently memorialized there in marble sculpture. May Thy blessings be upon all who visit the center, that they may desire to come closer to Thy Son, learn more of His life and teachings, and be numbered among the Lord’s devoted disciples.\nBless all workers who have helped to prepare these beautiful buildings and grounds. Wilt Thou protect these facilities from natural disasters and any human acts of evil intent.\nWilt Thou bless the temple presidency and matrons who will render consecrated service. Protect them and their families as they fulfill their callings. Bless all who serve here, that their efforts may be extended with love and kindness as they assist patrons who come to receive exalting ordinances for themselves and for their ancestors. Bless all those who come here seeking to know Thy will in their lives, that they may receive needed inspiration and revelation.\nBeloved Father, we honor Thy holy name and that of Thy Son. We pray that Thy great plan of salvation will continue to roll forward throughout the earth in accordance with Thy desire to bless Thy children everywhere. On this sacred day, we express unto Thee our love and gratitude for the privilege of dedicating this, the Rome Italy Temple, and do so in the sacred name of Jesus Christ, amen."
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "October 4, 2008"
+    },
+    {
+      "milestone": "Groundbreaking",
+      "by": "Thomas S. Monson",
+      "date": "October 23, 2010"
+    },
+    {
+      "date": "March 10, 2019",
+      "milestone": "Dedicated",
+      "by": "Russell M. Nelson"
+    },
+    {
+      "milestone": "Open House",
+      "date": "28 January–16 February 2019"
+    }
+  ],
+  "more": {
+    "flag": "🇮🇹",
+    "FHECode": "ROMEI",
+    "nativeName": "Tempio di Roma (Italian)"
+  },
+  "links": {
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4005415",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/rome-italy-temple/2019-03-10?lang=eng",
+    "official": "https://www.churchofjesuschrist.org/temples/details/rome-italy-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/rome-italy-temple/"
+  },
+  "presidents": [
+    {
+      "years": "2024–2024",
+      "president": "Daniele Lui",
+      "matron": "Settimia Lucia Petarra"
+    },
+    {
+      "years": "2022–2024",
+      "president": "James Albert Toronto",
+      "matron": "Diane Gillett Toronto"
+    },
+    {
+      "president": "Craig Neil Pacini",
+      "years": "2019–2022",
+      "matron": "Julie Anne Metcalfe Pacini"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Alessandria Italy Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Florence Italy Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Palermo Italy Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Puglia Italy Stake"
+    },
+    {
+      "name": "Rome Italy East Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Rome Italy West Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Venice Italy Stake"
+    },
+    {
+      "name": "Verona Italy Stake",
+      "type": "stake"
+    }
+  ],
+  "media": [
+    {
+      "caption": "Rome Italy Temple",
+      "subject": "cover",
+      "full": "https://www.churchofjesuschrist.org/imgs/17e2c70d687fffedfe115197e57fa8f5d1d369bb/full/1600%2C/0/default",
+      "type": "photograph",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/17e2c70d687fffedfe115197e57fa8f5d1d369bb/full/800%2C/0/default",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "subject": "official",
+      "credit": "11 March 2019 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3556-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3556.jpg",
+      "caption": "© 11 March 2019, Intellectual Reserve, Inc. The First Presidency and Quorum of the Twelve Apostles in the Visitors' Center"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-11034.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-11034-thumb.jpg",
+      "type": "photograph",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "caption": "© 2019, Intellectual Reserve, Inc. Baptistry"
+    },
+    {
+      "caption": "© 2019, Intellectual Reserve, Inc. Instruction Room",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-11035.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-11035-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2019, Intellectual Reserve, Inc. Celestial Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-11036-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-11036.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "caption": "© 2019, Intellectual Reserve, Inc. Celestial Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-11037.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-11037-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2019, Intellectual Reserve, Inc. Sealing Room",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-11038-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-11038.jpg"
+    },
+    {
+      "caption": "© 2019, Intellectual Reserve, Inc. Grand Staircase",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-11039.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-11039-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "credit": "2019 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-11040.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Foyer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-11040-thumb.jpg",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2616.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2616-thumb.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Visitors' Center",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2617.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2617-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2019, Intellectual Reserve, Inc. Plaza",
+      "subject": "official",
+      "credit": "2019 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2618.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2019, Intellectual Reserve, Inc. Light Fixture",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2618-thumb.jpg"
+    },
+    {
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "caption": "© 2019, Intellectual Reserve, Inc. Art Glass Window",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2619.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2619-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2620.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "caption": "© 2019, Intellectual Reserve, Inc. Marble Sculptures of Jesus Christ and the Original Twelve Apostles in Visitors' Center",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2620-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2019, Intellectual Reserve, Inc. Marble Sculptures of Original Twelve Apostles in Visitors' Center",
+      "type": "photograph",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2621.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2621-thumb.jpg"
+    },
+    {
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2019, Intellectual Reserve, Inc. Visitors' Center Exhibit",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2622-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2622.jpg",
+      "subject": "official"
+    },
+    {
+      "caption": "© 2019, Intellectual Reserve, Inc. Instruction Room",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2623.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2623-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2624.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Sealing Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2624-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2625-thumb.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2019, Intellectual Reserve, Inc. Celestial Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2625.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2626.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2626-thumb.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Baptistry",
+      "subject": "official",
+      "credit": "2019 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2627.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "caption": "© 2019, Intellectual Reserve, Inc. Baptismal Font",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2627-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2628.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2628-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2019, Intellectual Reserve, Inc. Welcome Desk"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2629.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2629-thumb.jpg",
+      "type": "photograph",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "caption": "© 2019, Intellectual Reserve, Inc. Grand Staircase"
+    },
+    {
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2631.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Light Fixture and Ceiling Detail",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2631-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2632.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2632-thumb.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Stained Glass Detail",
+      "subject": "official"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2633-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2633.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Celestial Room",
+      "type": "photograph",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2634.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2634-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2019, Intellectual Reserve, Inc. Stained-Glass Skylight"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2635-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2635.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "caption": "© 2019, Intellectual Reserve, Inc. Door Handle Detail"
+    },
+    {
+      "credit": "14 January 2019 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2636-thumb.jpg",
+      "subject": "official",
+      "caption": "© 14 January 2019, Intellectual Reserve, Inc. Furniture Detail",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2636.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2637-thumb.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Floor Detail",
+      "type": "photograph",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2637.jpg",
+      "subject": "official"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2638-thumb.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Bride's Room",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2638.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2639-thumb.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2639.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2019, Intellectual Reserve, Inc. Celestial Room Chandelier"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2640.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Grand Staircase",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2640-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2641-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2019, Intellectual Reserve, Inc. Plaza",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2641.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "caption": "© 2019, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2642.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2642-thumb.jpg"
+    },
+    {
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2643-thumb.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Water Feature",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2643.jpg",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3544.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3544-thumb.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3545.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3545-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3546.jpg",
+      "subject": "official",
+      "caption": "© 2019, Intellectual Reserve, Inc.",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3546-thumb.jpg"
+    },
+    {
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "caption": "© 2019, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3547.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3547-thumb.jpg"
+    },
+    {
+      "caption": "© 2019, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3548.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3548-thumb.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3549.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3549-thumb.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "credit": "2019 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3550.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3550-thumb.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3551.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3551-thumb.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "credit": "September 2018 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© September 2018, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-1389.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-1389-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-58.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-58-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2010, Intellectual Reserve, Inc.",
+      "credit": "2010 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-59-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-59.jpg",
+      "credit": "2010 | Intellectual Reserve, Inc.",
+      "caption": "© 2010, Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-35984.jpg",
+      "credit": "2010 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-35984-thumb.jpg",
+      "caption": "© 2010, Intellectual Reserve, Inc. Concept site plan",
+      "subject": "official"
+    },
+    {
+      "credit": "30 August 2025 | Jesus Perdomo",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-63749-thumb.jpg",
+      "caption": "© 30 August 2025, Jesus Perdomo.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-63749.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-63751-thumb.jpg",
+      "credit": "30 August 2025 | Jesus Perdomo",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 30 August 2025, Jesus Perdomo.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-63751.jpg"
+    },
+    {
+      "caption": "© 3 July 2025, Xavier Raveau .",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-62027.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-62027-thumb.jpg",
+      "credit": "3 July 2025 | Xavier Raveau"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-47635.jpg",
+      "caption": "© 23 April 2024, Mosiah Dennis Rivera Hernandez .",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-47635-thumb.jpg",
+      "credit": "23 April 2024 | Mosiah Dennis Rivera Hernandez"
+    },
+    {
+      "credit": "23 April 2024 | Mosiah Dennis Rivera Hernandez",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-47636.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-47636-thumb.jpg",
+      "caption": "© 23 April 2024, Mosiah Dennis Rivera Hernandez ."
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-47637.jpg",
+      "caption": "© 23 April 2024, Mosiah Dennis Rivera Hernandez .",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-47637-thumb.jpg",
+      "credit": "23 April 2024 | Mosiah Dennis Rivera Hernandez",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 23 April 2024, Mosiah Dennis Rivera Hernandez .",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-47638.jpg",
+      "type": "photograph",
+      "credit": "23 April 2024 | Mosiah Dennis Rivera Hernandez",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-47638-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-47639-thumb.jpg",
+      "caption": "© 23 April 2024, Mosiah Dennis Rivera Hernandez .",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-47639.jpg",
+      "credit": "23 April 2024 | Mosiah Dennis Rivera Hernandez",
+      "subject": "gallery"
+    },
+    {
+      "credit": "23 April 2024 | Mosiah Dennis Rivera Hernandez",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-47640-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 23 April 2024, Mosiah Dennis Rivera Hernandez .",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-47640.jpg"
+    },
+    {
+      "credit": "23 April 2024 | Mosiah Dennis Rivera Hernandez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-47641-thumb.jpg",
+      "caption": "© 23 April 2024, Mosiah Dennis Rivera Hernandez .",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-47641.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-43512-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-43512.jpg",
+      "subject": "gallery",
+      "caption": "© 16 November 2023, Frank Lewis. Sun rising behind the temple",
+      "credit": "16 November 2023 | Frank Lewis"
+    },
+    {
+      "caption": "© 16 November 2023, Frank Lewis. Sun rising behind the temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-43513.jpg",
+      "credit": "16 November 2023 | Frank Lewis",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-43513-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-43514-thumb.jpg",
+      "caption": "© 16 November 2023, Frank Lewis. Sun rising behind the temple",
+      "credit": "16 November 2023 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-43514.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-43515-thumb.jpg",
+      "subject": "gallery",
+      "credit": "16 November 2023 | Frank Lewis",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-43515.jpg",
+      "caption": "© 16 November 2023, Frank Lewis. Sun rising behind the temple"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-53779.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-53779-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 15 November 2023, Frank Lewis. Christus and apostles in the natural daylight at the Rome Italy Temple",
+      "credit": "15 November 2023 | Frank Lewis"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-53780.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-53780-thumb.jpg",
+      "caption": "© 15 November 2023, Frank Lewis. Christus and apostles in the natural daylight at the Rome Italy Temple",
+      "credit": "15 November 2023 | Frank Lewis",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-53781-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 15 November 2023, Frank Lewis. Christus and apostles in the natural daylight at the Rome Italy Temple",
+      "credit": "15 November 2023 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-53781.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-53782-thumb.jpg",
+      "credit": "15 November 2023 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-53782.jpg",
+      "type": "photograph",
+      "caption": "© 15 November 2023, Frank Lewis. Christus and apostles in the warm glow of evening lights at the Rome Italy Temple",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-53783.jpg",
+      "subject": "gallery",
+      "caption": "© 15 November 2023, Frank Lewis. Christus and apostles in the warm glow of evening lights at the Rome Italy Temple",
+      "credit": "15 November 2023 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-53783-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "15 November 2023 | Frank Lewis",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-53784.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-53784-thumb.jpg",
+      "caption": "© 15 November 2023, Frank Lewis. Christus and apostles in the warm glow of evening lights at the Rome Italy Temple"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-42837.jpg",
+      "type": "photograph",
+      "caption": "© 14 November 2023, Frank Lewis. Early morning view of the temple",
+      "credit": "14 November 2023 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-42837-thumb.jpg"
+    },
+    {
+      "credit": "14 November 2023 | Frank Lewis",
+      "caption": "© 14 November 2023, Frank Lewis. Gesù Cristo; Christus statue of the resurrected Christ",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-42846-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-42846.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-39998-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-39998.jpg",
+      "subject": "gallery",
+      "caption": "© 4 August 2023, Dale Boman. A summer rain breaks at sunset",
+      "type": "photograph",
+      "credit": "4 August 2023 | Dale Boman"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-39999-thumb.jpg",
+      "type": "photograph",
+      "credit": "4 August 2023 | Dale Boman",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-39999.jpg",
+      "caption": "© 4 August 2023, Dale Boman. Sunset after summer rain",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-40000.jpg",
+      "credit": "4 August 2023 | Dale Boman",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-40000-thumb.jpg",
+      "caption": "© 4 August 2023, Dale Boman. Sunset after summer rain",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-40001.jpg",
+      "credit": "4 August 2023 | Dale Boman",
+      "caption": "© 4 August 2023, Dale Boman. Summer evening reflection",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-40001-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "credit": "7 May 2023 | Michael McCorristin",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-36820-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-36820.jpg",
+      "caption": "© 7 May 2023, Michael McCorristin.",
+      "subject": "gallery"
+    },
+    {
+      "credit": "7 May 2023 | Michael McCorristin",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-36821.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-36821-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 7 May 2023, Michael McCorristin."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-36822.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-36822-thumb.jpg",
+      "caption": "© 7 May 2023, Michael McCorristin.",
+      "subject": "gallery",
+      "credit": "7 May 2023 | Michael McCorristin",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-36823.jpg",
+      "caption": "© 7 May 2023, Michael McCorristin.",
+      "subject": "gallery",
+      "credit": "7 May 2023 | Michael McCorristin",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-36823-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "10 September 2022 | Ruthann Bartschi",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-30765.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-30765-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 10 September 2022, Ruthann Bartschi ."
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-30661.jpg",
+      "credit": "8 September 2022 | Pam Burt",
+      "caption": "© 8 September 2022, Pam Burt.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-30661-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-30662.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-30662-thumb.jpg",
+      "type": "photograph",
+      "credit": "8 September 2022 | Pam Burt",
+      "subject": "gallery",
+      "caption": "© 8 September 2022, Pam Burt."
+    },
+    {
+      "credit": "8 September 2022 | Pam Burt",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-30663-thumb.jpg",
+      "caption": "© 8 September 2022, Pam Burt.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-30663.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-30664-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 8 September 2022, Pam Burt.",
+      "credit": "8 September 2022 | Pam Burt",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-30664.jpg"
+    },
+    {
+      "caption": "© 8 September 2022, Pam Burt.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-30665.jpg",
+      "credit": "8 September 2022 | Pam Burt",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-30665-thumb.jpg"
+    },
+    {
+      "caption": "© 8 September 2022, Pam Burt.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-30666.jpg",
+      "credit": "8 September 2022 | Pam Burt",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-30666-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "1 September 2022 | Sean Christian",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-56097.jpg",
+      "caption": "© 1 September 2022, Sean Christian.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-56097-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-49239.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-49239-thumb.jpg",
+      "credit": "September 2022 | John Seaman",
+      "caption": "© September 2022, John Seaman. A dramatic sky behind the temple",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-40376.jpg",
+      "credit": "September 2022 | John Seaman",
+      "caption": "© September 2022, John Seaman.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-40376-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-21224.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-21224-thumb.jpg",
+      "credit": "5 September 2020 | Vicky Bruyninckx",
+      "subject": "gallery",
+      "caption": "© 5 September 2020, Vicky Bruyninckx."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-21225-thumb.jpg",
+      "credit": "5 September 2020 | Vicky Bruyninckx",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 5 September 2020, Vicky Bruyninckx.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-21225.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-21226-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "5 September 2020 | Vicky Bruyninckx",
+      "caption": "© 5 September 2020, Vicky Bruyninckx.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-21226.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-21227.jpg",
+      "caption": "© 5 September 2020, Vicky Bruyninckx.",
+      "credit": "5 September 2020 | Vicky Bruyninckx",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-21227-thumb.jpg"
+    },
+    {
+      "caption": "© 5 September 2020, Vicky Bruyninckx.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-21228-thumb.jpg",
+      "credit": "5 September 2020 | Vicky Bruyninckx",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-21228.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-6087-thumb.jpg",
+      "credit": "22 July 2019 | Xavier Raveau",
+      "caption": "© 22 July 2019, Xavier Raveau.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-6087.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-6088-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 22 July 2019, Xavier Raveau.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-6088.jpg",
+      "credit": "22 July 2019 | Xavier Raveau"
+    },
+    {
+      "credit": "29 May 2019 | Ryan",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-37146.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-37146-thumb.jpg",
+      "caption": "© 29 May 2019, Ryan.",
+      "subject": "gallery"
+    },
+    {
+      "credit": "4 April 2019 | Jorge Araya",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-4598.jpg",
+      "caption": "© 4 April 2019, Jorge Araya.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-4598-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-4599.jpg",
+      "caption": "© 4 April 2019, Jorge Araya.",
+      "credit": "4 April 2019 | Jorge Araya",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-4599-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "credit": "4 April 2019 | Jorge Araya",
+      "subject": "gallery",
+      "caption": "© 4 April 2019, Jorge Araya.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-4601.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-4601-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-4602.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-4602-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "4 April 2019 | Jorge Araya",
+      "caption": "© 4 April 2019, Jorge Araya."
+    },
+    {
+      "caption": "© 11 March 2019, Victor Anderson.",
+      "credit": "11 March 2019 | Victor Anderson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-7319.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-7319-thumb.jpg"
+    },
+    {
+      "credit": "10 March 2019 | Cosimo Epicoco",
+      "caption": "© 10 March 2019, Cosimo Epicoco.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3507-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3507.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3511-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3511.jpg",
+      "caption": "© 10 March 2019, Cosimo Epicoco. Flowerbed",
+      "credit": "10 March 2019 | Cosimo Epicoco",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 16 February 2019, Justin McKeown.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-37015-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-37015.jpg",
+      "credit": "16 February 2019 | Justin McKeown",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-37016.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-37016-thumb.jpg",
+      "credit": "16 February 2019 | Justin McKeown",
+      "caption": "© 16 February 2019, Justin McKeown."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3181.jpg",
+      "type": "photograph",
+      "caption": "© 15 February 2019, Brigitte Medgyesy.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3181-thumb.jpg",
+      "credit": "15 February 2019 | Brigitte Medgyesy"
+    },
+    {
+      "caption": "© 15 February 2019, Brigitte Medgyesy.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3183-thumb.jpg",
+      "subject": "gallery",
+      "credit": "15 February 2019 | Brigitte Medgyesy",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3183.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 15 February 2019, Brigitte Medgyesy.",
+      "credit": "15 February 2019 | Brigitte Medgyesy",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3188.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3188-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "credit": "15 February 2019 | Brigitte Medgyesy",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3190.jpg",
+      "subject": "gallery",
+      "caption": "© 15 February 2019, Brigitte Medgyesy.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3190-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 15 February 2019, Brigitte Medgyesy.",
+      "type": "photograph",
+      "credit": "15 February 2019 | Brigitte Medgyesy",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3192.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3192-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 15 February 2019, Brigitte Medgyesy.",
+      "subject": "gallery",
+      "credit": "15 February 2019 | Brigitte Medgyesy",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3197.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3197-thumb.jpg"
+    },
+    {
+      "caption": "© 15 February 2019, Brigitte Medgyesy.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3201.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "15 February 2019 | Brigitte Medgyesy",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3201-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3202.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3202-thumb.jpg",
+      "credit": "15 February 2019 | Brigitte Medgyesy",
+      "type": "photograph",
+      "caption": "© 15 February 2019, Brigitte Medgyesy."
+    },
+    {
+      "type": "photograph",
+      "caption": "© 15 February 2019, Justin McKeown.",
+      "credit": "15 February 2019 | Justin McKeown",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-37017.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-37017-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "15 February 2019 | Justin McKeown",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-37018-thumb.jpg",
+      "caption": "© 15 February 2019, Justin McKeown.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-37018.jpg"
+    },
+    {
+      "credit": "9 February 2019 | Ivan Majc",
+      "caption": "© 9 February 2019, Ivan Majc.",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-5429-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-5429.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-5021.jpg",
+      "credit": "February 2019 | Marco Aarts | Morion Photography",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-5021-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© February 2019, Marco Aarts | Morion Photography."
+    },
+    {
+      "credit": "February 2019 | Marco Aarts | Morion Photography",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-5022-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© February 2019, Marco Aarts | Morion Photography.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-5022.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© February 2019, Marco Aarts | Morion Photography.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-5023.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-5023-thumb.jpg",
+      "credit": "February 2019 | Marco Aarts | Morion Photography"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3027.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3027-thumb.jpg",
+      "credit": "12 January 2019 | Tom Holdman",
+      "caption": "© 12 January 2019, Tom Holdman.",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3508-thumb.jpg",
+      "caption": "10 March 2019 Courtesy of Cosimo Epicoco",
+      "credit": "10 March 2019 | Cosimo Epicoco",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3508.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3509.jpg",
+      "subject": "construction",
+      "credit": "10 March 2019 | Cosimo Epicoco",
+      "caption": "10 March 2019 Courtesy of Cosimo Epicoco",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3509-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3510.jpg",
+      "credit": "10 March 2019 | Cosimo Epicoco",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3510-thumb.jpg",
+      "subject": "construction",
+      "caption": "10 March 2019 Courtesy of Cosimo Epicoco"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3182.jpg",
+      "caption": "15 February 2019 Courtesy of Brigitte Medgyesy",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3182-thumb.jpg",
+      "subject": "construction",
+      "credit": "15 February 2019 | Brigitte Medgyesy",
+      "type": "photograph"
+    },
+    {
+      "caption": "15 February 2019 Courtesy of Brigitte Medgyesy",
+      "type": "photograph",
+      "credit": "15 February 2019 | Brigitte Medgyesy",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3184.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3184-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "15 February 2019 | Brigitte Medgyesy",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3185.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3185-thumb.jpg",
+      "caption": "15 February 2019 Courtesy of Brigitte Medgyesy"
+    },
+    {
+      "type": "photograph",
+      "credit": "15 February 2019 | Brigitte Medgyesy",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3186.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3186-thumb.jpg",
+      "caption": "15 February 2019 Courtesy of Brigitte Medgyesy",
+      "subject": "construction"
+    },
+    {
+      "caption": "15 February 2019 Courtesy of Brigitte Medgyesy",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3187.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3187-thumb.jpg",
+      "credit": "15 February 2019 | Brigitte Medgyesy",
+      "type": "photograph"
+    },
+    {
+      "credit": "15 February 2019 | Brigitte Medgyesy",
+      "caption": "15 February 2019 Courtesy of Brigitte Medgyesy",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3189.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3189-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3191.jpg",
+      "credit": "15 February 2019 | Brigitte Medgyesy",
+      "caption": "15 February 2019 Courtesy of Brigitte Medgyesy",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3191-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "15 February 2019 | Brigitte Medgyesy",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3193.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3193-thumb.jpg",
+      "subject": "construction",
+      "caption": "15 February 2019 Courtesy of Brigitte Medgyesy"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3194-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "15 February 2019 | Brigitte Medgyesy",
+      "caption": "15 February 2019 Courtesy of Brigitte Medgyesy",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3194.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3195-thumb.jpg",
+      "caption": "15 February 2019 Courtesy of Brigitte Medgyesy",
+      "type": "photograph",
+      "credit": "15 February 2019 | Brigitte Medgyesy",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3195.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3199.jpg",
+      "subject": "construction",
+      "caption": "15 February 2019 Courtesy of Brigitte Medgyesy",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3199-thumb.jpg",
+      "credit": "15 February 2019 | Brigitte Medgyesy",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3200.jpg",
+      "caption": "15 February 2019 Courtesy of Brigitte Medgyesy",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3200-thumb.jpg",
+      "type": "photograph",
+      "credit": "15 February 2019 | Brigitte Medgyesy"
+    },
+    {
+      "type": "photograph",
+      "credit": "11 February 2019 | Carol Duranceau",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-11777.jpg",
+      "caption": "11 February 2019 Courtesy of Carol Duranceau",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-11777-thumb.jpg"
+    },
+    {
+      "credit": "10 February 2019 | Ivan Majc",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3053.jpg",
+      "caption": "10 February 2019 Courtesy of Ivan Majc",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3053-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3057.jpg",
+      "credit": "8 February 2019 | Ivan Majc",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3057-thumb.jpg",
+      "type": "photograph",
+      "caption": "8 February 2019 Courtesy of Ivan Majc",
+      "subject": "construction"
+    },
+    {
+      "credit": "5 February 2019 | Rome Temple Dedication-Trip Planning Facebook page",
+      "type": "photograph",
+      "caption": "5 February 2019 Courtesy of Rome Temple Dedication-Trip Planning Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2961.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2961-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "4 February 2019 | Gerald Merrill",
+      "caption": "4 February 2019 Courtesy of Gerald Merrill",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3135.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3135-thumb.jpg"
+    },
+    {
+      "caption": "4 February 2019 Courtesy of Gerald Merrill",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3137-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3137.jpg",
+      "credit": "4 February 2019 | Gerald Merrill"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3138.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-3138-thumb.jpg",
+      "caption": "4 February 2019 Courtesy of Gerald Merrill",
+      "credit": "4 February 2019 | Gerald Merrill"
+    },
+    {
+      "type": "photograph",
+      "caption": "4 February 2019 Courtesy of Sean Bruton",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2923.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2923-thumb.jpg",
+      "credit": "4 February 2019 | Sean Bruton"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2924.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2924-thumb.jpg",
+      "credit": "4 February 2019 | Sean Bruton",
+      "caption": "4 February 2019 Courtesy of Sean Bruton",
+      "type": "photograph"
+    },
+    {
+      "credit": "4 February 2019 | Sean Bruton",
+      "caption": "4 February 2019 Courtesy of Sean Bruton",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2934-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2934.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "3 February 2019 | Nathan Smith",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2963.jpg",
+      "caption": "3 February 2019 Courtesy of Nathan Smith",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2963-thumb.jpg"
+    },
+    {
+      "caption": "3 February 2019 Courtesy of Nathan Smith",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2962.jpg",
+      "type": "photograph",
+      "credit": "3 February 2019 | Nathan Smith",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2962-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2964-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2964.jpg",
+      "caption": "3 February 2019 Courtesy of Nathan Smith",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "3 February 2019 | Nathan Smith"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2918.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2918-thumb.jpg",
+      "credit": "1 February 2019 | Bless Manongdo Gabrillo",
+      "caption": "1 February 2019 Courtesy of Bless Manongdo Gabrillo",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2842.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2842-thumb.jpg",
+      "type": "photograph",
+      "caption": "28 January 2019 Courtesy of Rome Temple Dedication-Trip Planning Facebook page",
+      "credit": "28 January 2019 | Rome Temple Dedication-Trip Planning Facebook page"
+    },
+    {
+      "type": "photograph",
+      "caption": "28 January 2019 Courtesy of Rome Temple Dedication-Trip Planning Facebook page",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2843.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2843-thumb.jpg",
+      "credit": "28 January 2019 | Rome Temple Dedication-Trip Planning Facebook page"
+    },
+    {
+      "credit": "28 January 2019 | Rome Temple Dedication-Trip Planning Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2844-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2844.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "28 January 2019 Courtesy of Rome Temple Dedication-Trip Planning Facebook page"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2845-thumb.jpg",
+      "caption": "28 January 2019 Courtesy of Rome Temple Dedication-Trip Planning Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2845.jpg",
+      "credit": "28 January 2019 | Rome Temple Dedication-Trip Planning Facebook page"
+    },
+    {
+      "type": "photograph",
+      "credit": "15 January 2019 | Justin Kunz",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2784.jpg",
+      "caption": "15 January 2019 Courtesy of Justin Kunz",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2784-thumb.jpg"
+    },
+    {
+      "credit": "4 January 2019 | Maria Teresa Gasparro",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2543.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2543-thumb.jpg",
+      "caption": "4 January 2019 Courtesy of Maria Teresa Gasparro"
+    },
+    {
+      "subject": "construction",
+      "caption": "4 January 2019 Courtesy of Maria Teresa Gasparro",
+      "credit": "4 January 2019 | Maria Teresa Gasparro",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2544.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2544-thumb.jpg"
+    },
+    {
+      "credit": "4 January 2019 | Maria Teresa Gasparro",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2545.jpg",
+      "subject": "construction",
+      "caption": "4 January 2019 Courtesy of Maria Teresa Gasparro",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2545-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "4 January 2019 Courtesy of Maria Teresa Gasparro",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2546-thumb.jpg",
+      "credit": "4 January 2019 | Maria Teresa Gasparro",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2546.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2547.jpg",
+      "caption": "4 January 2019 Courtesy of Maria Teresa Gasparro",
+      "credit": "4 January 2019 | Maria Teresa Gasparro",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2547-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2534.jpg",
+      "caption": "2 January 2019 Courtesy of Maria Teresa Gasparro",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2534-thumb.jpg",
+      "credit": "2 January 2019 | Maria Teresa Gasparro"
+    },
+    {
+      "subject": "construction",
+      "caption": "2 January 2019 Courtesy of Maria Teresa Gasparro",
+      "credit": "2 January 2019 | Maria Teresa Gasparro",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2535.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2535-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2418.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2418-thumb.jpg",
+      "subject": "construction",
+      "credit": "5 December 2018 | Pasquale Longobardi",
+      "caption": "5 December 2018 Courtesy of Pasquale Longobardi",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2532-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2532.jpg",
+      "type": "photograph",
+      "credit": "18 November 2018 | Kristin Murphy | Deseret News",
+      "caption": "18 November 2018 Courtesy of Kristin Murphy | Deseret News",
+      "subject": "construction"
+    },
+    {
+      "caption": "18 November 2018 Courtesy of Kristin Murphy | Deseret News",
+      "credit": "18 November 2018 | Kristin Murphy | Deseret News",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2533-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2533.jpg"
+    },
+    {
+      "caption": "17 November 2018 Courtesy of Rob Sivulka",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2161.jpg",
+      "credit": "17 November 2018 | Rob Sivulka",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2161-thumb.jpg"
+    },
+    {
+      "caption": "17 November 2018 Courtesy of Rob Sivulka",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2162.jpg",
+      "credit": "17 November 2018 | Rob Sivulka",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2162-thumb.jpg"
+    },
+    {
+      "credit": "17 November 2018 | Rob Sivulka",
+      "subject": "construction",
+      "caption": "17 November 2018 Courtesy of Rob Sivulka",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2163.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2163-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2164.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2164-thumb.jpg",
+      "type": "photograph",
+      "credit": "17 November 2018 | Rob Sivulka",
+      "subject": "construction",
+      "caption": "17 November 2018 Courtesy of Rob Sivulka"
+    },
+    {
+      "credit": "17 November 2018 | Rob Sivulka",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2165-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2165.jpg",
+      "subject": "construction",
+      "caption": "17 November 2018 Courtesy of Rob Sivulka",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2408-thumb.jpg",
+      "caption": "10 November 2018 Courtesy of Charles L. Eads",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2408.jpg",
+      "subject": "construction",
+      "credit": "10 November 2018 | Charles L. Eads",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2099.jpg",
+      "caption": "5 November 2018 Courtesy of Pippo Portera",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2099-thumb.jpg",
+      "credit": "5 November 2018 | Pippo Portera"
+    },
+    {
+      "caption": "16 October 2018 Courtesy of Jorge Antonio Ordinola",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-1974.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-1974-thumb.jpg",
+      "credit": "16 October 2018 | Jorge Antonio Ordinola"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-1471-thumb.jpg",
+      "subject": "construction",
+      "caption": "16 October 2018 Courtesy of Mormon Heritage Association",
+      "credit": "16 October 2018 | Mormon Heritage Association",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-1471.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "16 October 2018 Courtesy of Mormon Heritage Association",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-1472.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-1472-thumb.jpg",
+      "credit": "16 October 2018 | Mormon Heritage Association"
+    },
+    {
+      "credit": "7 October 2018 | Ugo A. Perego",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-1249.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-1249-thumb.jpg",
+      "caption": "7 October 2018 Courtesy of Ugo A. Perego Monument sign",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2481.jpg",
+      "type": "photograph",
+      "caption": "October 2018 Courtesy of Heather & Bronson Evertsen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2481-thumb.jpg",
+      "subject": "construction",
+      "credit": "October 2018 | Heather & Bronson Evertsen"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-162-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "15 September 2018 | Sarah Fox-Walker",
+      "caption": "15 September 2018 Courtesy of Sarah Fox-Walker",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-162.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-163.jpg",
+      "type": "photograph",
+      "caption": "15 September 2018 Courtesy of Sarah Fox-Walker",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-163-thumb.jpg",
+      "credit": "15 September 2018 | Sarah Fox-Walker"
+    },
+    {
+      "caption": "15 September 2018 Courtesy of Sarah Fox-Walker",
+      "credit": "15 September 2018 | Sarah Fox-Walker",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-164.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-164-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-118.jpg",
+      "subject": "construction",
+      "caption": "5 September 2018 Courtesy of Linda Carroll",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-118-thumb.jpg",
+      "type": "photograph",
+      "credit": "5 September 2018 | Linda Carroll"
+    },
+    {
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "type": "photograph",
+      "caption": null,
+      "subject": "unofficial",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2642-main.jpg",
+      "thumb": null
+    },
+    {
+      "youtubeID": "-biFmKtuehY",
+      "subject": "3d model",
+      "type": "video",
+      "caption": "3D Model created by Brian Olson"
+    },
+    {
+      "youtubeID": "dhWgPwEQQ98",
+      "type": "video",
+      "subject": "virtual tour",
+      "caption": "Virtual Tour created by The Church of Jesus Christ of Latter-day Saints"
+    },
+    {
+      "type": "video",
+      "caption": "Living Christ excerpts video created by The Church of Jesus Christ of Latter-day Saints",
+      "youtubeID": "j6G1CtoJqQU",
+      "subject": "other"
+    },
+    {
+      "subject": "other",
+      "type": "video",
+      "caption": "Apostle photographs video created by The Church of Jesus Christ of Latter-day Saints",
+      "youtubeID": "DVzIptrAHmM"
+    },
+    {
+      "type": "video",
+      "caption": "Dedication video created by The Church of Jesus Christ of Latter-day Saints",
+      "youtubeID": "_V-rZulYi0U",
+      "subject": "other"
+    }
+  ]
+}

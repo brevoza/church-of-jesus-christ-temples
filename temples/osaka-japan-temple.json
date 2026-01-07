@@ -1,0 +1,219 @@
+{
+  "id": "osaka-japan-temple",
+  "name": "Osaka Japan Temple",
+  "description": "The Osaka Japan Temple is currently in the planning phase, with no groundbreaking date set. The temple's location was announced on March 4, 2024, as a 16.74-acre site at 3-50-1 Sugi, Hirakata City, Osaka Prefecture. An official exterior rendering was made public on September 8, 2025. President Russell M. Nelson revealed plans for the temple during the October 2023 General Conference, marking it as the fifth temple in Japan. The temple will be a single-story structure covering approximately 29,630 square feet.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:25.051586Z",
+  "__createTime": "2025-10-17T01:24:25.051586Z",
+  "info": {
+    "rooms": {
+      "instruction": 2,
+      "sealing": 2,
+      "baptistry": 1
+    },
+    "totalfloorarea": "34,320 square feet",
+    "elevation": "290 feet",
+    "site": "10 acres"
+  },
+  "location": {
+    "address": "3-50-1 Sugi",
+    "officialLocation": "Japan",
+    "country": "Japan",
+    "latitude": 34.81677777,
+    "longitude": 135.715121,
+    "postalCode": "573-0117",
+    "state": "Osaka",
+    "phone": null,
+    "city": "Hirakata City"
+  },
+  "services": {
+    "arrivalCenter": false,
+    "cafeteria": false,
+    "templeHousing": false,
+    "templeClothing": false,
+    "distributionCenter": false
+  },
+  "closures": {},
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "October 1, 2023"
+    }
+  ],
+  "links": {
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/osaka-japan-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/osaka-japan-temple?lang=eng",
+    "dedicatoryPrayer": null
+  },
+  "more": {
+    "flag": "🇯🇵",
+    "nativeName": "大阪日本神殿 (Japanese)",
+    "FHECode": "OSAKA"
+  },
+  "dedicatoryPrayer": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "caption": "Osaka Japan Temple",
+      "type": "photograph",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/webtkq0287yjkbbxml8tpziexew8bui61vqwfuwo/full/800%2C/0/default",
+      "subject": "cover",
+      "full": "https://www.churchofjesuschrist.org/imgs/webtkq0287yjkbbxml8tpziexew8bui61vqwfuwo/full/1600%2C/0/default"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-64083.jpg",
+      "type": "photograph",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-64083-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-61212-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-61212.jpg",
+      "caption": "19 May 2025 Courtesy of Ken-pa Construction signage",
+      "credit": "19 May 2025 | Ken-pa"
+    },
+    {
+      "credit": "8 March 2025 | Ken-pa",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-58176.jpg",
+      "caption": "8 March 2025 Courtesy of Ken-pa Notice posted",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-58176-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "25 July 2024 | Kenpa",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-50992.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-50992-thumb.jpg",
+      "caption": "25 July 2024 Courtesy of Kenpa"
+    },
+    {
+      "credit": "25 July 2024 | Kenpa",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-50993-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-50993.jpg",
+      "caption": "25 July 2024 Courtesy of Kenpa",
+      "type": "photograph"
+    },
+    {
+      "credit": "25 July 2024 | Kenpa",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-50994.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-50994-thumb.jpg",
+      "caption": "25 July 2024 Courtesy of Kenpa",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-50995.jpg",
+      "type": "photograph",
+      "credit": "25 July 2024 | Kenpa",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-50995-thumb.jpg",
+      "caption": "25 July 2024 Courtesy of Kenpa"
+    },
+    {
+      "credit": "25 July 2024 | Kenpa",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-50996.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-50996-thumb.jpg",
+      "caption": "25 July 2024 Courtesy of Kenpa",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-50997-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-50997.jpg",
+      "caption": "25 July 2024 Courtesy of Kenpa",
+      "subject": "construction",
+      "credit": "25 July 2024 | Kenpa"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-50998.jpg",
+      "type": "photograph",
+      "caption": "25 July 2024 Courtesy of Kenpa",
+      "credit": "25 July 2024 | Kenpa",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-50998-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "25 July 2024 | Kenpa",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-50999.jpg",
+      "caption": "25 July 2024 Courtesy of Kenpa",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-50999-thumb.jpg"
+    },
+    {
+      "caption": "25 July 2024 Courtesy of Kenpa",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-51000.jpg",
+      "credit": "25 July 2024 | Kenpa",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-51000-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-50913.jpg",
+      "caption": "25 July 2024 Courtesy of Kenpa",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-50913-thumb.jpg",
+      "credit": "25 July 2024 | Kenpa"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-50914.jpg",
+      "type": "photograph",
+      "caption": "25 July 2024 Courtesy of Kenpa",
+      "subject": "construction",
+      "credit": "25 July 2024 | Kenpa",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-50914-thumb.jpg"
+    },
+    {
+      "caption": "25 July 2024 Courtesy of Kenpa",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-50915-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-50915.jpg",
+      "subject": "construction",
+      "credit": "25 July 2024 | Kenpa"
+    },
+    {
+      "credit": "25 July 2024 | Kenpa",
+      "caption": "25 July 2024 Courtesy of Kenpa",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-50916-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-50916.jpg"
+    },
+    {
+      "caption": "25 July 2024 Courtesy of Kenpa",
+      "credit": "25 July 2024 | Kenpa",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-50917.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-50917-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-45606-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-45606.jpg",
+      "credit": "March 2022 | Google",
+      "caption": "March 2022 Courtesy of Google Temple site"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/osaka-japan-temple/osaka-japan-temple-64083-main.jpg",
+      "subject": "unofficial",
+      "thumb": null,
+      "type": "photograph",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "caption": null
+    }
+  ]
+}

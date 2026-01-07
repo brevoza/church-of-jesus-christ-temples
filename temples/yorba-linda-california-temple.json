@@ -1,0 +1,763 @@
+{
+  "id": "yorba-linda-california-temple",
+  "name": "Yorba Linda California Temple",
+  "description": "The Yorba Linda California Temple is set to be built on a 5.4-acre site at the intersection of Bastanchury Road and Osmond Street, where a previous meetinghouse was recently demolished. Announced by President Russell M. Nelson during the 191st Annual General Conference on April 4, 2021, the temple will cover approximately 30,000 square feet and will be the second temple in Orange County, joining the Newport Beach California Temple. The groundbreaking ceremony took place on June 18, 2022, led by Elder Mark A. Bragg, who offered a dedicatory prayer for the site. This temple will be the ninth in California, complementing the existing temples in the state. Yorba Linda is located about 35 miles southeast of downtown Los Angeles and has a significant population of Church members.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:39.261459Z",
+  "__createTime": "2025-10-17T01:24:39.261459Z",
+  "info": {
+    "totalfloorarea": "30,872 square feet",
+    "site": "5.46 acres",
+    "rooms": {
+      "baptistry": 1,
+      "instruction": 2,
+      "sealing": 2
+    },
+    "height": "70 feet",
+    "elevation": "361 feet"
+  },
+  "location": {
+    "address": "17130 Bastanchury Road",
+    "longitude": -117.834721,
+    "latitude": 33.8983749,
+    "postalCode": null,
+    "country": "United States",
+    "phone": null,
+    "city": "Yorba Linda",
+    "state": "California",
+    "officialLocation": "California, United States"
+  },
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/yorba-linda-california-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/yorba-linda-california-temple?lang=eng",
+    "dedicatoryPrayer": null,
+    "appointment": null
+  },
+  "services": {
+    "templeHousing": false,
+    "arrivalCenter": false,
+    "templeClothing": false,
+    "cafeteria": false,
+    "distributionCenter": false
+  },
+  "timeline": [
+    {
+      "date": "April 4, 2021",
+      "milestone": "Announced"
+    },
+    {
+      "milestone": "Groundbreaking",
+      "date": "June 18, 2022",
+      "by": "Mark A. Bragg"
+    }
+  ],
+  "dedicatoryPrayer": {},
+  "more": {
+    "flag": "🇺🇸",
+    "FHECode": "YORBA",
+    "nativeName": "Yorba Linda California Temple (English)"
+  },
+  "closures": {},
+  "presidents": [
+    {
+      "years": "",
+      "matron": "Lisa Marie Spaulding Powell",
+      "president": "Robert Wyatt Powell"
+    }
+  ],
+  "districts": [],
+  "media": [
+    {
+      "type": "photograph",
+      "full": "https://www.churchofjesuschrist.org/imgs/x447w89am2b8ics024824l3bpwfa6h4e88pfv12a/full/1600%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "caption": "Yorba Linda California Temple",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/x447w89am2b8ics024824l3bpwfa6h4e88pfv12a/full/800%2C/0/default",
+      "subject": "cover"
+    },
+    {
+      "caption": "© 2022, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-27767.jpg",
+      "type": "photograph",
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-27767-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-27066-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2022, Intellectual Reserve, Inc. Concept site plan",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-27066.jpg",
+      "credit": "2022 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-21917.jpg",
+      "caption": "© 2021, Intellectual Reserve, Inc. Original official rendering",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-21917-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "credit": "2021 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-64274.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "9 September 2025 Courtesy of Esteban Perez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-64274-thumb.jpg",
+      "credit": "9 September 2025 | Esteban Perez"
+    },
+    {
+      "credit": "9 September 2025 | Esteban Perez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-64275-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-64275.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "9 September 2025 Courtesy of Esteban Perez"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-64276-thumb.jpg",
+      "caption": "9 September 2025 Courtesy of Esteban Perez",
+      "subject": "construction",
+      "credit": "9 September 2025 | Esteban Perez",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-64276.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-63604.jpg",
+      "caption": "27 August 2025 Courtesy of Yorba Linda California Temple Friends Facebook page",
+      "credit": "27 August 2025 | Yorba Linda California Temple Friends Facebook page",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-63604-thumb.jpg"
+    },
+    {
+      "credit": "27 August 2025 | Yorba Linda California Temple Friends Facebook page",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-63605.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-63605-thumb.jpg",
+      "subject": "construction",
+      "caption": "27 August 2025 Courtesy of Yorba Linda California Temple Friends Facebook page"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-63606.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-63606-thumb.jpg",
+      "caption": "27 August 2025 Courtesy of Yorba Linda California Temple Friends Facebook page",
+      "credit": "27 August 2025 | Yorba Linda California Temple Friends Facebook page",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "credit": "27 August 2025 | Yorba Linda California Temple Friends Facebook page",
+      "caption": "27 August 2025 Courtesy of Yorba Linda California Temple Friends Facebook page",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-63607.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-63607-thumb.jpg"
+    },
+    {
+      "credit": "27 August 2025 | Yorba Linda California Temple Friends Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-63608-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-63608.jpg",
+      "type": "photograph",
+      "caption": "27 August 2025 Courtesy of Yorba Linda California Temple Friends Facebook page",
+      "subject": "construction"
+    },
+    {
+      "credit": "25 August 2025 | Steve Liu",
+      "type": "photograph",
+      "caption": "25 August 2025 Courtesy of Steve Liu",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-63548-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-63548.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "25 August 2025 | Hugh Harrington",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-63547-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-63547.jpg",
+      "subject": "construction",
+      "caption": "25 August 2025 Courtesy of Hugh Harrington"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-63550-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-63550.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "25 August 2025 | Hugh Harrington",
+      "caption": "25 August 2025 Courtesy of Hugh Harrington"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-63436-thumb.jpg",
+      "caption": "22 August 2025 Courtesy of Ricky Rod",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-63436.jpg",
+      "type": "photograph",
+      "credit": "22 August 2025 | Ricky Rod"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-63011-thumb.jpg",
+      "credit": "6 August 2025 | Elder and Sister Allen",
+      "type": "photograph",
+      "caption": "6 August 2025 Courtesy of Elder and Sister Allen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-63011.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "6 August 2025 | Elder and Sister Allen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-63012-thumb.jpg",
+      "subject": "construction",
+      "caption": "6 August 2025 Courtesy of Elder and Sister Allen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-63012.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62519-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62519.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "19 July 2025 Courtesy of Todd W. Love",
+      "credit": "19 July 2025 | Todd W. Love"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62520-thumb.jpg",
+      "credit": "19 July 2025 | Todd W. Love",
+      "caption": "19 July 2025 Courtesy of Todd W. Love",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62520.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "caption": "19 July 2025 Courtesy of Todd W. Love",
+      "credit": "19 July 2025 | Todd W. Love",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62521.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62521-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62522-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62522.jpg",
+      "type": "photograph",
+      "caption": "19 July 2025 Courtesy of Todd W. Love",
+      "subject": "construction",
+      "credit": "19 July 2025 | Todd W. Love"
+    },
+    {
+      "credit": "19 July 2025 | Todd W. Love",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62523.jpg",
+      "caption": "19 July 2025 Courtesy of Todd W. Love",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62523-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62524-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62524.jpg",
+      "type": "photograph",
+      "credit": "19 July 2025 | Todd W. Love",
+      "caption": "19 July 2025 Courtesy of Todd W. Love"
+    },
+    {
+      "subject": "construction",
+      "credit": "19 July 2025 | Todd W. Love",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62525.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62525-thumb.jpg",
+      "caption": "19 July 2025 Courtesy of Todd W. Love"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62526.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "19 July 2025 Courtesy of Todd W. Love",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62526-thumb.jpg",
+      "credit": "19 July 2025 | Todd W. Love"
+    },
+    {
+      "type": "photograph",
+      "caption": "19 July 2025 Courtesy of Todd W. Love",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62527-thumb.jpg",
+      "credit": "19 July 2025 | Todd W. Love",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62527.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62528-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62528.jpg",
+      "caption": "19 July 2025 Courtesy of Todd W. Love",
+      "type": "photograph",
+      "credit": "19 July 2025 | Todd W. Love"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "19 July 2025 Courtesy of Todd W. Love",
+      "credit": "19 July 2025 | Todd W. Love",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62529-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62529.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62530.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62530-thumb.jpg",
+      "subject": "construction",
+      "credit": "19 July 2025 | Todd W. Love",
+      "type": "photograph",
+      "caption": "19 July 2025 Courtesy of Todd W. Love"
+    },
+    {
+      "caption": "19 July 2025 Courtesy of Todd W. Love",
+      "subject": "construction",
+      "credit": "19 July 2025 | Todd W. Love",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62531-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62531.jpg"
+    },
+    {
+      "credit": "17 July 2025 | Lincoln Johnson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62405.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62405-thumb.jpg",
+      "caption": "17 July 2025 Courtesy of Lincoln Johnson Landscaping nearly complete",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62406-thumb.jpg",
+      "subject": "construction",
+      "caption": "17 July 2025 Courtesy of Lincoln Johnson Landscaping nearly complete",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62406.jpg",
+      "credit": "17 July 2025 | Lincoln Johnson"
+    },
+    {
+      "credit": "17 July 2025 | Lincoln Johnson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62407.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62407-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "17 July 2025 Courtesy of Lincoln Johnson Landscaping nearly complete"
+    },
+    {
+      "caption": "17 July 2025 Courtesy of Lincoln Johnson Landscaping nearly complete",
+      "type": "photograph",
+      "credit": "17 July 2025 | Lincoln Johnson",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62408-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62408.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62409-thumb.jpg",
+      "credit": "17 July 2025 | Lincoln Johnson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62409.jpg",
+      "type": "photograph",
+      "caption": "17 July 2025 Courtesy of Lincoln Johnson Landscaping nearly complete"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62410-thumb.jpg",
+      "caption": "17 July 2025 Courtesy of Lincoln Johnson Landscaping nearly complete",
+      "subject": "construction",
+      "credit": "17 July 2025 | Lincoln Johnson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62410.jpg"
+    },
+    {
+      "caption": "12 July 2025 Courtesy of Steve Liu Preparing to remove scaffolding",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "12 July 2025 | Steve Liu",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62228.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62228-thumb.jpg"
+    },
+    {
+      "caption": "12 July 2025 Courtesy of Steve Liu Grass sod laid",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62229.jpg",
+      "credit": "12 July 2025 | Steve Liu",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62229-thumb.jpg"
+    },
+    {
+      "credit": "10 July 2025 | Wayne Van Hoose",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62215-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62215.jpg",
+      "type": "photograph",
+      "caption": "10 July 2025 Courtesy of Wayne Van Hoose"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62216-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "10 July 2025 Courtesy of Wayne Van Hoose",
+      "credit": "10 July 2025 | Wayne Van Hoose",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62216.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62217.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62217-thumb.jpg",
+      "caption": "10 July 2025 Courtesy of Wayne Van Hoose",
+      "credit": "10 July 2025 | Wayne Van Hoose"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62218-thumb.jpg",
+      "caption": "10 July 2025 Courtesy of Wayne Van Hoose",
+      "type": "photograph",
+      "credit": "10 July 2025 | Wayne Van Hoose",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62218.jpg"
+    },
+    {
+      "credit": "10 July 2025 | Wayne Van Hoose",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62219-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62219.jpg",
+      "caption": "10 July 2025 Courtesy of Wayne Van Hoose"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62220.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62220-thumb.jpg",
+      "type": "photograph",
+      "caption": "10 July 2025 Courtesy of Wayne Van Hoose",
+      "credit": "10 July 2025 | Wayne Van Hoose"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62036.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62036-thumb.jpg",
+      "credit": "5 July 2025 | Eric Sorensen",
+      "caption": "5 July 2025 Courtesy of Eric Sorensen"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62037.jpg",
+      "caption": "5 July 2025 Courtesy of Eric Sorensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-62037-thumb.jpg",
+      "credit": "5 July 2025 | Eric Sorensen",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-61692-thumb.jpg",
+      "credit": "27 June 2025 | Ale Gal",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-61692.jpg",
+      "caption": "27 June 2025 Courtesy of Ale Gal"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-61693-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-61693.jpg",
+      "type": "photograph",
+      "caption": "27 June 2025 Courtesy of Ale Gal",
+      "credit": "27 June 2025 | Ale Gal",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-61633.jpg",
+      "caption": "25 June 2025 Courtesy of Becca Whiteman",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-61633-thumb.jpg",
+      "subject": "construction",
+      "credit": "25 June 2025 | Becca Whiteman"
+    },
+    {
+      "credit": "25 June 2025 | Becca Whiteman",
+      "caption": "25 June 2025 Courtesy of Becca Whiteman",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-61634-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-61634.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "caption": "25 June 2025 Courtesy of Becca Whiteman",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-61635-thumb.jpg",
+      "type": "photograph",
+      "credit": "25 June 2025 | Becca Whiteman",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-61635.jpg"
+    },
+    {
+      "caption": "25 June 2025 Courtesy of Becca Whiteman",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-61636-thumb.jpg",
+      "credit": "25 June 2025 | Becca Whiteman",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-61636.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-61637-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-61637.jpg",
+      "subject": "construction",
+      "credit": "25 June 2025 | Becca Whiteman",
+      "caption": "25 June 2025 Courtesy of Becca Whiteman",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-61189-thumb.jpg",
+      "credit": "10 June 2025 | Cindy Hernandez",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-61189.jpg",
+      "caption": "10 June 2025 Courtesy of Cindy Hernandez"
+    },
+    {
+      "credit": "10 June 2025 | Cindy Hernandez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-61190-thumb.jpg",
+      "caption": "10 June 2025 Courtesy of Cindy Hernandez",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-61190.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-61187-thumb.jpg",
+      "credit": "8 June 2025 | Megan Cavish",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-61187.jpg",
+      "subject": "construction",
+      "caption": "8 June 2025 Courtesy of Megan Cavish"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-61188.jpg",
+      "caption": "8 June 2025 Courtesy of Megan Cavish",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-61188-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "8 June 2025 | Megan Cavish"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-60804-thumb.jpg",
+      "credit": "28 May 2025 | Kathy Brown",
+      "caption": "28 May 2025 Courtesy of Kathy Brown",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-60804.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-60805-thumb.jpg",
+      "subject": "construction",
+      "caption": "28 May 2025 Courtesy of Kathy Brown",
+      "credit": "28 May 2025 | Kathy Brown",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-60805.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-60806.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-60806-thumb.jpg",
+      "subject": "construction",
+      "credit": "28 May 2025 | Kathy Brown",
+      "caption": "28 May 2025 Courtesy of Kathy Brown",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-60750-thumb.jpg",
+      "credit": "17 May 2025 | Anaheim California Stake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-60750.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "17 May 2025 Courtesy of Anaheim California Stake"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-60277-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-60277.jpg",
+      "caption": "15 May 2025 Courtesy of Wayne Van Hoose",
+      "credit": "15 May 2025 | Wayne Van Hoose"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59985-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59985.jpg",
+      "caption": "2 May 2025 Courtesy of Yorba Linda California Temple Friends Facebook page",
+      "credit": "2 May 2025 | Yorba Linda California Temple Friends Facebook page",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "caption": "27 April 2025 Courtesy of Yorba Linda California Temple Friends Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59980.jpg",
+      "credit": "27 April 2025 | Yorba Linda California Temple Friends Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59980-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59981-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59981.jpg",
+      "credit": "27 April 2025 | Yorba Linda California Temple Friends Facebook page",
+      "subject": "construction",
+      "caption": "27 April 2025 Courtesy of Yorba Linda California Temple Friends Facebook page"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "27 April 2025 Courtesy of Yorba Linda California Temple Friends Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59982.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59982-thumb.jpg",
+      "credit": "27 April 2025 | Yorba Linda California Temple Friends Facebook page"
+    },
+    {
+      "credit": "27 April 2025 | Yorba Linda California Temple Friends Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59984-thumb.jpg",
+      "subject": "construction",
+      "caption": "27 April 2025 Courtesy of Yorba Linda California Temple Friends Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59984.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59961-thumb.jpg",
+      "type": "photograph",
+      "credit": "19 April 2025 | Alita Watkins",
+      "caption": "19 April 2025 Courtesy of Alita Watkins",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59961.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "19 April 2025 | Alita Watkins",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59962-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59962.jpg",
+      "caption": "19 April 2025 Courtesy of Alita Watkins"
+    },
+    {
+      "type": "photograph",
+      "caption": "19 April 2025 Courtesy of Alita Watkins",
+      "credit": "19 April 2025 | Alita Watkins",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59963-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59963.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59964.jpg",
+      "caption": "19 April 2025 Courtesy of Alita Watkins",
+      "credit": "19 April 2025 | Alita Watkins",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59964-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "19 April 2025 Courtesy of Alita Watkins",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59965-thumb.jpg",
+      "credit": "19 April 2025 | Alita Watkins",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59965.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59966.jpg",
+      "caption": "19 April 2025 Courtesy of Alita Watkins",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59966-thumb.jpg",
+      "subject": "construction",
+      "credit": "19 April 2025 | Alita Watkins"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59967-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59967.jpg",
+      "subject": "construction",
+      "credit": "19 April 2025 | Alita Watkins",
+      "caption": "19 April 2025 Courtesy of Alita Watkins",
+      "type": "photograph"
+    },
+    {
+      "caption": "6 April 2025 Courtesy of Steve Liu",
+      "credit": "6 April 2025 | Steve Liu",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59606-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59606.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "6 April 2025 Courtesy of Steve Liu",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59607.jpg",
+      "credit": "6 April 2025 | Steve Liu",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59607-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59608-thumb.jpg",
+      "subject": "construction",
+      "caption": "6 April 2025 Courtesy of Steve Liu",
+      "type": "photograph",
+      "credit": "6 April 2025 | Steve Liu",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59608.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "6 April 2025 Courtesy of Steve Liu",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59609.jpg",
+      "credit": "6 April 2025 | Steve Liu",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59609-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59610.jpg",
+      "credit": "6 April 2025 | Steve Liu",
+      "caption": "6 April 2025 Courtesy of Steve Liu",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59610-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59611-thumb.jpg",
+      "credit": "6 April 2025 | Steve Liu",
+      "caption": "6 April 2025 Courtesy of Steve Liu",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59611.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59612-thumb.jpg",
+      "caption": "6 April 2025 Courtesy of Steve Liu",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59612.jpg",
+      "type": "photograph",
+      "credit": "6 April 2025 | Steve Liu"
+    },
+    {
+      "credit": "6 April 2025 | Steve Liu",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59613-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59613.jpg",
+      "caption": "6 April 2025 Courtesy of Steve Liu"
+    },
+    {
+      "type": "photograph",
+      "caption": "6 April 2025 Courtesy of Steve Liu",
+      "credit": "6 April 2025 | Steve Liu",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59614-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-59614.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/yorba-linda-california-temple/yorba-linda-california-temple-27767-main.jpg",
+      "subject": "unofficial",
+      "thumb": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved."
+    },
+    {
+      "subject": "3d model",
+      "youtubeID": "FzXxh4hQYpo",
+      "type": "video",
+      "caption": "3D Model created by Brian Olson"
+    },
+    {
+      "youtubeID": "ETHsVcaEhUQ",
+      "type": "video",
+      "subject": "other",
+      "caption": "Groundbreaking video created by The Church of Jesus Christ of Latter-day Saints"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "rivera-uruguay-temple",
+  "name": "Rivera Uruguay Temple",
+  "description": "The Rivera Uruguay Temple is in the planning phase, with no groundbreaking date or official site location announced. President Russell M. Nelson revealed plans for the temple during the 195th Annual General Conference on April 6, 2025. This temple will be the second in Uruguay, following the Montevideo Uruguay Temple, which was dedicated in March 2001 by President Gordon B. Hinckley. Rivera serves as the capital of the Rivera Department and is adjacent to the Brazilian city of Santana do Livramento, together forming an urban area of approximately 200,000 residents. Uruguay is home to nearly 110,000 Latter-day Saints across about 130 congregations.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:30.202845Z",
+  "__createTime": "2025-10-17T01:24:30.202845Z",
+  "location": {
+    "longitude": null,
+    "postalCode": null,
+    "country": "Uruguay",
+    "address": null,
+    "state": null,
+    "latitude": null,
+    "city": "Rivera",
+    "officialLocation": "Uruguay",
+    "phone": null
+  },
+  "timeline": [
+    {
+      "date": "April 6, 2025",
+      "milestone": "Announced"
+    }
+  ],
+  "links": {
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/rivera-uruguay-temple?lang=eng",
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/rivera-uruguay-temple/"
+  },
+  "closures": {},
+  "dedicatoryPrayer": {},
+  "more": {
+    "FHECode": "RVERA",
+    "nativeName": "Templo de Rivera (Spanish)",
+    "flag": "🇺🇾"
+  },
+  "services": {
+    "templeHousing": false,
+    "distributionCenter": false,
+    "arrivalCenter": false,
+    "cafeteria": false,
+    "templeClothing": false
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "caption": "Rivera Uruguay Temple",
+      "credit": "churchofjesuschrist.org",
+      "subject": "cover",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rivera-uruguay-temple/rivera-uruguay-temple-59002.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rivera-uruguay-temple/rivera-uruguay-temple-59002.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "23 July 2024 Courtesy of Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rivera-uruguay-temple/rivera-uruguay-temple-59002.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rivera-uruguay-temple/rivera-uruguay-temple-59002-thumb.jpg",
+      "credit": "23 July 2024 | Google"
+    }
+  ]
+}

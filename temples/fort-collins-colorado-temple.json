@@ -1,0 +1,623 @@
+{
+  "id": "fort-collins-colorado-temple",
+  "name": "Fort Collins Colorado Temple",
+  "description": "The Fort Collins Colorado Temple is located on Majestic Drive at the intersection of Timberline Road and Trilby Road in southeast Fort Collins. The property includes a small distribution center and a Church meetinghouse nearby. The temple grounds feature a serene entrance plaza with a water feature and landscaped planters, welcoming the public to enjoy the peaceful atmosphere. Announced by President Thomas S. Monson on April 2, 2011, this temple is the second in Colorado, serving Latter-day Saints in northern Colorado and southern Wyoming. The temple was dedicated by President Dieter F. Uchtdorf on October 16, 2016, after a three-week open house that attracted 105,000 visitors.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:11.569588Z",
+  "__createTime": "2025-10-17T01:24:11.569588Z",
+  "info": {
+    "totalfloorarea": "42,000 square feet",
+    "site": "15.69 acres",
+    "rooms": {
+      "sealing": 3,
+      "instruction": 2,
+      "baptistry": 1
+    },
+    "height": "112 feet",
+    "numberDedicated": 153,
+    "elevation": "4,921 feet"
+  },
+  "location": {
+    "longitude": -105.038685,
+    "city": "Fort Collins",
+    "postalCode": "80528",
+    "officialLocation": "Fort Collins, Colorado, United States",
+    "country": "United States",
+    "phone": "(+1) 970-797-4630",
+    "state": "Colorado",
+    "latitude": 40.494269,
+    "address": "2180 Majestic Dr"
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 2, 2011"
+    },
+    {
+      "by": "Ronald A. Rasband",
+      "milestone": "Groundbreaking",
+      "date": "August 24, 2013"
+    },
+    {
+      "by": "Dieter F. Uchtdorf",
+      "milestone": "Dedicated",
+      "date": "October 16, 2016"
+    },
+    {
+      "milestone": "Open House",
+      "date": "19 August–10 September 2016"
+    }
+  ],
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Wednesday, November 26, 2025 - Thursday, November 27, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025"
+    ],
+    "2026": [
+      "Monday, February 23, 2026 - Monday, March 9, 2026",
+      "Saturday, April 4, 2026",
+      "Saturday, July 4, 2026",
+      "Monday, August 24, 2026 - Monday, September 7, 2026",
+      "Saturday, October 3, 2026",
+      "Wednesday, November 25, 2026 - Thursday, November 26, 2026",
+      "Thursday, December 24, 2026 - Friday, December 25, 2026",
+      "Thursday, December 31, 2026"
+    ]
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 16 October 2016 by Dieter F. Uchtdorf",
+    "text": "O God our Eternal Father, we come unto Thee in the name of Thy Beloved Son, the Lord Jesus Christ, our Savior and our Redeemer. Our hearts are filled with gratitude as we assemble in this Thy holy house to dedicate the Fort Collins Colorado Temple for the accomplishment of Thy revealed purposes.\nThis is a day of rejoicing and thanksgiving. We thank Thee for the gift of Thy Son, who gave His life for each of us. We thank Thee for the everlasting gospel which He taught. We thank Thee for His supreme sacrifice in our behalf and for the redemption of all mankind.\nWe thank Thee for the restoration of Thy glorious work in this “dispensation of the fulness of times.” We thank Thee for the Prophet Joseph Smith, Thy chosen and ordained servant, through whom this work was revealed. We thank Thee for a living prophet in our day, even President Thomas S. Monson; we love him, we sustain him, and we pray for him.\nWe thank Thee for the generations of faithful Saints who have gone before in this sacred work; for their sacrifices, courage, and faith and for all who are building Thy work and kingdom today.\nWe give thanks and pray for a blessing for the many who were instrumental in building this beautiful house of the Lord. We ask Thee to touch the lives and hearts of the people who live in this temple district that they will seek out and hearken to the message of truth and come into the fold of Christ. Please continue to bring about the miracle of conversion among the great and good people of this nation.\nDearest Father, forgive us our many shortcomings. Strengthen our faith and fortify us against weakness. Give us power to resist the deceits of the adversary. May love for Thee and Thy Son grow in our hearts, and may it be expressed in our kindness and love to one another as Thy covenant sons and daughters.\nThou hast sent Thy prophet Elijah to turn the hearts of the fathers to the children and the hearts of the children to their fathers. This holy temple opens the gates to eternity that these purposes may be fulfilled.\nAnd now, acting in the authority of the everlasting priesthood, and as Thy humble servants, we dedicate to Thee and Thy Beloved Son the Fort Collins Colorado Temple of The Church of Jesus Christ of Latter-day Saints.\nWe dedicate the building from the footings to the top of the steeple with its crowning figure of Moroni. Wilt Thou, O God, accept it as the gift of Thy thankful children. Wilt Thou sanctify it by Thy Holy Spirit for Thy sacred work and purposes. We dedicate the grounds with all its vegetation together with all ancillary structures.\nBless this temple with a mantle of holiness. May it stand as a beacon of everlasting truth and light and as an invitation to come unto Thee. Wilt Thou protect this temple from any harm or defilement.\nMay all who come to this temple do so worthily before Thee. May their hearts be lifted and their minds be elevated to things divine.\nFather, we plead with Thee to bless the youth of Thy Church with a desire to receive an understanding of Thy work by study and also by faith. Bless them with courage, moral strength, and an enduring trust in Thee to press forward and become true disciples of Thy Son.\nBless all who attend this temple in any capacity that Thy sacred covenants and ordinances may be deeply anchored in their minds and hearts. May they know that the service they give is service unto Thee, and may they find joy therein.\nWe thank Thee for faithful tithe-payers throughout the world whose consecrated offerings have made possible this and other temples. Open the windows of heaven and shower down blessings upon them. May they feel Thy love, and may Thine encircling arms of mercy be round about them.\nOur Father in Heaven, we love Thee and Thy Beloved Son. We thank Thee for His atoning sacrifice. All of the blessings of this temple rest upon that great divine act of Thy love and the love of Thy Son, the Savior of all mankind.\nWith gratitude and love, we dedicate the Fort Collins Colorado Temple unto Thee, and we rededicate ourselves to Thee and Thy service in the name of our Redeemer, the Lord Jesus Christ, amen"
+  },
+  "services": {
+    "templeHousing": false,
+    "templeClothing": false,
+    "distributionCenter": true,
+    "arrivalCenter": false,
+    "visitorsCenter": false
+  },
+  "more": {
+    "flag": "🇺🇸",
+    "nativeName": "Fort Collins Colorado Temple (English)",
+    "FHECode": "FORTC"
+  },
+  "links": {
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/fort-collins-colorado-temple/2016-10-16?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/fort-collins-colorado-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/fort-collins-colorado-temple?lang=eng",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4010939"
+  },
+  "presidents": [
+    {
+      "years": "2025–2025",
+      "president": "Alan James Baker",
+      "matron": "Mary Kay McEntire Baker"
+    },
+    {
+      "matron": "Jan Ellen Hillstead Stock",
+      "president": "Wallace Lavon Stock",
+      "years": "2022–2025"
+    },
+    {
+      "matron": "Joan Ann Maddox Rhodes",
+      "years": "2019–2022",
+      "president": "George Forrest Rhodes Jr."
+    },
+    {
+      "president": "John Steven Garrett",
+      "years": "2016–2019",
+      "matron": "Sandra Gail Kimball Garrett"
+    }
+  ],
+  "districts": [
+    {
+      "type": "stake",
+      "name": "Boulder Colorado Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Brighton Colorado Stake"
+    },
+    {
+      "name": "Denver Colorado North Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Fort Collins Colorado Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Greeley Colorado Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Longmont Colorado Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Loveland Colorado Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Westminster Colorado Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Windsor Colorado Stake"
+    }
+  ],
+  "media": [
+    {
+      "full": "https://www.churchofjesuschrist.org/imgs/0eaefc0418fa18839483f3c54f1d44733ee99610/full/1600%2C/0/default",
+      "type": "photograph",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/0eaefc0418fa18839483f3c54f1d44733ee99610/full/800%2C/0/default",
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org",
+      "caption": "Fort Collins Colorado Temple"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-3328-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-3328.jpg",
+      "caption": "© 2016, Intellectual Reserve, Inc. Door handle detail",
+      "subject": "official",
+      "credit": "2016 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-3329-thumb.jpg",
+      "type": "photograph",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "caption": "© 2016, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-3329.jpg",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-3330.jpg",
+      "caption": "© 2016, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-3330-thumb.jpg",
+      "subject": "official",
+      "credit": "2016 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2016, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-3331-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-3331.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-3332.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-3332-thumb.jpg",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2016, Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-3333.jpg",
+      "caption": "© 2016, Intellectual Reserve, Inc. Hallway",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-3333-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-3334.jpg",
+      "subject": "official",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-3334-thumb.jpg",
+      "caption": "© 2016, Intellectual Reserve, Inc. Instruction Room"
+    },
+    {
+      "subject": "official",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-3335.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-3335-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2016, Intellectual Reserve, Inc. Instruction Room"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-3336.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-3336-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2016, Intellectual Reserve, Inc. Sealing Room",
+      "credit": "2016 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-3337.jpg",
+      "caption": "© 2016, Intellectual Reserve, Inc.",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-3337-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-11058.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-11058-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2016, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "credit": "2016 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-11059.jpg",
+      "caption": "© 2016, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-11059-thumb.jpg"
+    },
+    {
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "caption": "© 2016, Intellectual Reserve, Inc. Celestial Room",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-11060.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-11060-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-11061-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-11061.jpg",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2016, Intellectual Reserve, Inc. Foyer",
+      "type": "photograph"
+    },
+    {
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-11062-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-11062.jpg",
+      "caption": "© 2016, Intellectual Reserve, Inc. Sealing Room"
+    },
+    {
+      "credit": "| Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-38752-thumb.jpg",
+      "type": "photograph",
+      "caption": "© Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-38752.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-3324.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-3324-thumb.jpg",
+      "caption": "© 2016, Intellectual Reserve, Inc. Baptistry",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-3325.jpg",
+      "type": "photograph",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "caption": "© 2016, Intellectual Reserve, Inc. Bride's Room Vanity",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-3325-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "caption": "© 2016, Intellectual Reserve, Inc. Bride's Room",
+      "type": "photograph",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-3326.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-3326-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-3327-thumb.jpg",
+      "caption": "© 2016, Intellectual Reserve, Inc. Celestial Room",
+      "subject": "official",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-3327.jpg"
+    },
+    {
+      "caption": "© 2012, Intellectual Reserve, Inc. Concept site plan",
+      "subject": "official",
+      "credit": "2012 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-35909.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-35909-thumb.jpg"
+    },
+    {
+      "caption": "© 2012, Intellectual Reserve, Inc.",
+      "credit": "2012 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-35982-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-35982.jpg",
+      "subject": "official"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-60288-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-60288.jpg",
+      "caption": "© 10 May 2025, Erika Larocque.",
+      "credit": "10 May 2025 | Erika Larocque",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-50577-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-50577.jpg",
+      "credit": "22 June 2024 | Greg Farley",
+      "type": "photograph",
+      "caption": "© 22 June 2024, Greg Farley."
+    },
+    {
+      "caption": "© 15 November 2023, Robert Cocran.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-42972.jpg",
+      "credit": "15 November 2023 | Robert Cocran",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-42972-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "credit": "3 August 2023 | Mark Heward",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-39348-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-39348.jpg",
+      "caption": "© 3 August 2023, Mark Heward."
+    },
+    {
+      "type": "photograph",
+      "credit": "July 2023 | John Trau",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-38708-thumb.jpg",
+      "caption": "© July 2023, John Trau.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-38708.jpg",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© July 2023, John Trau.",
+      "credit": "July 2023 | John Trau",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-38709.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-38709-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 25 March 2023, Angelica Mecham. Front fountain",
+      "credit": "25 March 2023 | Angelica Mecham",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-34968-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-34968.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 19 November 2020, Andrew McCorristin.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-14455-thumb.jpg",
+      "credit": "19 November 2020 | Andrew McCorristin",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-14455.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "10 October 2020 | Dale Edwards",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-12211.jpg",
+      "subject": "gallery",
+      "caption": "© 10 October 2020, Dale Edwards.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-12211-thumb.jpg"
+    },
+    {
+      "credit": "2019 | Maryann Watrous",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-5740-thumb.jpg",
+      "caption": "© 2019, Maryann Watrous.",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-5740.jpg"
+    },
+    {
+      "caption": "© 16 October 2018, Melissa Moon.",
+      "credit": "16 October 2018 | Melissa Moon",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-47710-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-47710.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-47711-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 16 October 2018, Melissa Moon.",
+      "credit": "16 October 2018 | Melissa Moon",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-47711.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "16 October 2018 | Melissa Moon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-47713.jpg",
+      "type": "photograph",
+      "caption": "© 16 October 2018, Melissa Moon.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-47713-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-1956-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-1956.jpg",
+      "caption": "© 29 September 2018, Maria Stewart.",
+      "subject": "gallery",
+      "credit": "29 September 2018 | Maria Stewart"
+    },
+    {
+      "credit": "12 September 2018 | Craig Reynolds",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-5410.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-5410-thumb.jpg",
+      "caption": "© 12 September 2018, Craig Reynolds. East fountain at sunrise"
+    },
+    {
+      "credit": "June 2017 | David Peters",
+      "caption": "© June 2017, David Peters.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-6066.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-6066-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "credit": "June 2017 | David Peters",
+      "caption": "© June 2017, David Peters.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-6067-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-6067.jpg"
+    },
+    {
+      "credit": "June 2017 | David Peters",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-6068.jpg",
+      "caption": "© June 2017, David Peters.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-6068-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-6069.jpg",
+      "caption": "© June 2017, David Peters.",
+      "type": "photograph",
+      "credit": "June 2017 | David Peters",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-6069-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-288-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 21 October 2016, Dale Edwards.",
+      "credit": "21 October 2016 | Dale Edwards",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-288.jpg",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-292.jpg",
+      "type": "photograph",
+      "caption": "© 21 October 2016, Dale Edwards.",
+      "credit": "21 October 2016 | Dale Edwards",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-292-thumb.jpg"
+    },
+    {
+      "caption": "© 21 October 2016, Dale Edwards.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-293.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-293-thumb.jpg",
+      "credit": "21 October 2016 | Dale Edwards",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 21 October 2016, Dale Edwards.",
+      "type": "photograph",
+      "credit": "21 October 2016 | Dale Edwards",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-294-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-294.jpg"
+    },
+    {
+      "credit": "21 October 2016 | Dale Edwards",
+      "caption": "© 21 October 2016, Dale Edwards.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-332.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-332-thumb.jpg"
+    },
+    {
+      "credit": "21 October 2016 | Dale Edwards",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-333.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-333-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 21 October 2016, Dale Edwards.",
+      "subject": "gallery"
+    },
+    {
+      "credit": "30 July 2016 | Dale Edwards",
+      "caption": "© 30 July 2016, Dale Edwards.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-289.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-289-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-285.jpg",
+      "type": "photograph",
+      "caption": "© 13 May 2016, Dale Edwards.",
+      "credit": "13 May 2016 | Dale Edwards",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-285-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 13 May 2016, Dale Edwards.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-286-thumb.jpg",
+      "credit": "13 May 2016 | Dale Edwards",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-286.jpg"
+    },
+    {
+      "credit": "13 May 2016 | Dale Edwards",
+      "type": "photograph",
+      "caption": "© 13 May 2016, Dale Edwards.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-287.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-287-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-12209-thumb.jpg",
+      "caption": "10 October 2020 Courtesy of Dale Edwards Construction of distribution center outlet on temple grounds",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-12209.jpg",
+      "credit": "10 October 2020 | Dale Edwards"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-12210-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-12210.jpg",
+      "credit": "10 October 2020 | Dale Edwards",
+      "caption": "10 October 2020 Courtesy of Dale Edwards Construction of distribution center outlet on temple grounds",
+      "subject": "construction"
+    },
+    {
+      "credit": "© Greg Farley. All rights reserved.",
+      "subject": "unofficial",
+      "thumb": null,
+      "caption": null,
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fort-collins-colorado-temple/fort-collins-colorado-temple-50577-main.jpg"
+    },
+    {
+      "type": "video",
+      "caption": "3D Model created by Brian Olson",
+      "youtubeID": "ZJDkJ7nWSEE",
+      "subject": "3d model"
+    },
+    {
+      "caption": "Virtual Tour created by Daniel Smith",
+      "youtubeID": "mg0u3VeMwac",
+      "type": "video",
+      "subject": "virtual tour"
+    },
+    {
+      "subject": "other",
+      "caption": "Temple dedication video created by The Church of Jesus Christ of Latter-day Saints",
+      "type": "video",
+      "youtubeID": "yx3BeYGf-Yg"
+    },
+    {
+      "caption": "Youth Cultural Celebration highlights video created by The Church of Jesus Christ of Latter-day Saints",
+      "subject": "other",
+      "type": "video",
+      "youtubeID": "DnUdo_ey7lQ"
+    },
+    {
+      "type": "video",
+      "subject": "other",
+      "youtubeID": "MUk15MS__S4",
+      "caption": "Youth Cultural Celebration video created by JC Sousa"
+    }
+  ]
+}

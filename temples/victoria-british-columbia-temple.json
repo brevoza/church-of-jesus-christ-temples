@@ -1,0 +1,72 @@
+{
+  "id": "victoria-british-columbia-temple",
+  "name": "Victoria British Columbia Temple",
+  "description": "The Victoria British Columbia Temple is set to be constructed on a 4.6-acre site at 2750 Leigh Road, following a unanimous zoning amendment approval by the Langford City Council on August 18, 2025. While no official site location or groundbreaking date has been disclosed, a conceptual exterior rendering and site plan were shared with the Langford Sustainable Development Advisory Committee on August 11, 2025. President Russell M. Nelson announced the plans for the temple during the 194th Annual General Conference on April 7, 2024. This temple will be the eleventh in Canada, joining existing temples in cities such as Calgary, Edmonton, and Vancouver. Victoria, the capital of British Columbia, is located on the southeastern tip of Vancouver Island and has a significant Latter-day Saint community.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:37.932757Z",
+  "__createTime": "2025-10-17T01:24:37.932757Z",
+  "location": {
+    "address": null,
+    "latitude": 48.45100261,
+    "city": "Langford",
+    "postalCode": null,
+    "country": "Canada",
+    "state": "British Columbia",
+    "phone": null,
+    "longitude": -123.52195,
+    "officialLocation": "Canada"
+  },
+  "services": {
+    "cafeteria": false,
+    "templeHousing": false,
+    "distributionCenter": false,
+    "arrivalCenter": false,
+    "templeClothing": false
+  },
+  "dedicatoryPrayer": {},
+  "closures": {},
+  "timeline": [
+    {
+      "date": "April 7, 2024",
+      "milestone": "Announced"
+    }
+  ],
+  "more": {
+    "nativeName": "Victoria British Columbia Temple (English)",
+    "flag": "🇨🇦"
+  },
+  "links": {
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/victoria-british-columbia-temple?lang=eng",
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/victoria-british-columbia-temple/"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/victoria-british-columbia-temple/victoria-british-columbia-temple-63257.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/victoria-british-columbia-temple/victoria-british-columbia-temple-63257.jpg",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "caption": "Victoria British Columbia Temple",
+      "subject": "cover"
+    },
+    {
+      "subject": "construction",
+      "caption": "22 April 2025 Courtesy of Google Candidate property in Langford",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/victoria-british-columbia-temple/victoria-british-columbia-temple-63257-thumb.jpg",
+      "credit": "22 April 2025 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/victoria-british-columbia-temple/victoria-british-columbia-temple-63257.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/victoria-british-columbia-temple/victoria-british-columbia-temple-46863.jpg",
+      "caption": "13 March 2024 Courtesy of Google",
+      "credit": "13 March 2024 | Google",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/victoria-british-columbia-temple/victoria-british-columbia-temple-46863-thumb.jpg"
+    }
+  ]
+}

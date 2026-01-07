@@ -1,0 +1,102 @@
+{
+  "id": "barcelona-spain-temple",
+  "name": "Barcelona Spain Temple",
+  "description": "The Barcelona Spain Temple is in the planning phase, with no groundbreaking date confirmed yet. The official exterior rendering was unveiled on November 20, 2023. The temple will be situated on a 5.4-acre site at the intersection of Avinguda de la Vía Augusta and Avinguda de la Clota in Sant Cugat del Vallès, north of Barcelona. It will feature a two-story structure of about 27,500 square feet, along with a 13,600 square foot ancillary building for patron housing, an arrival center, and a distribution center. This temple will be the second in Spain, following the Madrid Spain Temple, which was dedicated in 1999.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:23:59.701391Z",
+  "__createTime": "2025-10-17T01:23:59.701391Z",
+  "info": {
+    "elevation": "572 feet",
+    "totalfloorarea": "27,500 square feet",
+    "site": "5.4 acres"
+  },
+  "location": {
+    "longitude": 2.06931235,
+    "postalCode": null,
+    "state": "Barcelona",
+    "latitude": 41.48746553,
+    "country": "Spain",
+    "address": "Avinguda de la Vía Augusta y Avinguda de la Clota",
+    "phone": null,
+    "city": "Sant Cugat del Vallès",
+    "officialLocation": "Spain"
+  },
+  "services": {
+    "templeClothing": false,
+    "distributionCenter": false,
+    "cafeteria": false,
+    "arrivalCenter": false,
+    "templeHousing": false
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 3, 2022"
+    }
+  ],
+  "dedicatoryPrayer": {},
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/barcelona-spain-temple/",
+    "dedicatoryPrayer": null,
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/barcelona-spain-temple?lang=eng"
+  },
+  "closures": {},
+  "more": {
+    "nativeName": "Templo de Barcelona España (Spanish)",
+    "flag": "🇪🇸",
+    "FHECode": "BARCE"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "full": "https://www.churchofjesuschrist.org/imgs/b42fb8e513a611ef810ceeeeac1e1bfbd6b8bda8/full/1600%2C/0/default",
+      "type": "photograph",
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/b42fb8e513a611ef810ceeeeac1e1bfbd6b8bda8/full/800%2C/0/default",
+      "caption": "Barcelona Spain Temple"
+    },
+    {
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barcelona-spain-temple/barcelona-spain-temple-43015.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barcelona-spain-temple/barcelona-spain-temple-43015-thumb.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Exterior rendering"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barcelona-spain-temple/barcelona-spain-temple-63834.jpg",
+      "subject": "construction",
+      "credit": "1 September 2025 | Juan Esteban Alejandre",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barcelona-spain-temple/barcelona-spain-temple-63834-thumb.jpg",
+      "type": "photograph",
+      "caption": "1 September 2025 Courtesy of Juan Esteban Alejandre The temple site has been cleared"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barcelona-spain-temple/barcelona-spain-temple-34453.jpg",
+      "type": "photograph",
+      "caption": "5 March 2023 Courtesy of Larry Arnett Senior missionaries from the Spain Barcelona Mission gather at the temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barcelona-spain-temple/barcelona-spain-temple-34453-thumb.jpg",
+      "subject": "construction",
+      "credit": "5 March 2023 | Larry Arnett"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barcelona-spain-temple/barcelona-spain-temple-33201-thumb.jpg",
+      "credit": "June 2022 | Google",
+      "type": "photograph",
+      "caption": "June 2022 Courtesy of Google",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barcelona-spain-temple/barcelona-spain-temple-33201.jpg"
+    },
+    {
+      "thumb": null,
+      "caption": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barcelona-spain-temple/barcelona-spain-temple-43015-main.jpg",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "type": "photograph",
+      "subject": "unofficial"
+    }
+  ]
+}

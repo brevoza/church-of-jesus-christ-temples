@@ -1,0 +1,115 @@
+{
+  "id": "la-paz-bolivia-temple",
+  "name": "La Paz Bolivia Temple",
+  "description": "The La Paz Bolivia Temple is in the planning phase, with no groundbreaking date set yet. The official exterior rendering was made public on January 22, 2024. The temple will be situated on a 3.8-acre site near Avenida Los Sauces and Calle 8 de Calacoto in the Calacoto neighborhood of La Paz. It is designed to be approximately 18,850 square feet. Announced by President Russell M. Nelson during the October 2021 General Conference, this temple will be the third in Bolivia, serving members in La Paz and El Alto.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:17.108033Z",
+  "__createTime": "2025-10-17T01:24:17.108033Z",
+  "info": {
+    "rooms": {
+      "sealing": 2,
+      "baptistry": 1,
+      "instruction": 1
+    },
+    "totalfloorarea": "18,850 square feet",
+    "elevation": "10,680 feet",
+    "site": "3.8 acres"
+  },
+  "location": {
+    "country": "Bolivia",
+    "longitude": -68.089215,
+    "state": null,
+    "city": "La Paz",
+    "postalCode": null,
+    "latitude": -16.54371222,
+    "phone": null,
+    "officialLocation": "Bolivia",
+    "address": "Avenida Los Sauces and Calle 8 de Calacoto Calacoto"
+  },
+  "timeline": [
+    {
+      "date": "October 3, 2021",
+      "milestone": "Announced"
+    }
+  ],
+  "closures": {},
+  "links": {
+    "appointment": null,
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/la-paz-bolivia-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/la-paz-bolivia-temple/"
+  },
+  "dedicatoryPrayer": {},
+  "services": {
+    "templeHousing": false,
+    "cafeteria": false,
+    "arrivalCenter": false,
+    "distributionCenter": false,
+    "templeClothing": false
+  },
+  "more": {
+    "FHECode": "LAPAZ",
+    "nativeName": "Templo de La Paz, Bolivia (Spanish)",
+    "flag": null
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "thumb": "https://www.churchofjesuschrist.org/imgs/b7e260aa13a611ef9048eeeeac1eee0f360f4c1d/full/800%2C/0/default",
+      "type": "photograph",
+      "full": "https://www.churchofjesuschrist.org/imgs/b7e260aa13a611ef9048eeeeac1eee0f360f4c1d/full/1600%2C/0/default",
+      "subject": "cover",
+      "caption": "La Paz Bolivia Temple",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/la-paz-bolivia-temple/la-paz-bolivia-temple-44435-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/la-paz-bolivia-temple/la-paz-bolivia-temple-44435.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "construction",
+      "credit": "16 August 2025 | Wayne",
+      "caption": "16 August 2025 Courtesy of Wayne Street view of temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/la-paz-bolivia-temple/la-paz-bolivia-temple-63390.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/la-paz-bolivia-temple/la-paz-bolivia-temple-63390-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "16 August 2025 Courtesy of Wayne Temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/la-paz-bolivia-temple/la-paz-bolivia-temple-63391.jpg",
+      "type": "photograph",
+      "credit": "16 August 2025 | Wayne",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/la-paz-bolivia-temple/la-paz-bolivia-temple-63391-thumb.jpg"
+    },
+    {
+      "credit": "16 August 2025 | Wayne",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/la-paz-bolivia-temple/la-paz-bolivia-temple-63392-thumb.jpg",
+      "caption": "16 August 2025 Courtesy of Wayne Temple site",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/la-paz-bolivia-temple/la-paz-bolivia-temple-63392.jpg"
+    },
+    {
+      "caption": "April 2015 Courtesy of Google",
+      "credit": "April 2015 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/la-paz-bolivia-temple/la-paz-bolivia-temple-40083.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/la-paz-bolivia-temple/la-paz-bolivia-temple-40083-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/la-paz-bolivia-temple/la-paz-bolivia-temple-44435-main.jpg",
+      "type": "photograph",
+      "thumb": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "subject": "unofficial"
+    }
+  ]
+}

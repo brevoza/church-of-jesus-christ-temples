@@ -1,0 +1,312 @@
+{
+  "id": "tampa-florida-temple",
+  "name": "Tampa Florida Temple",
+  "description": "The Tampa Florida Temple will be constructed following a groundbreaking ceremony led by Elder Neil L. Andersen of the Quorum of the Twelve Apostles on August 23, 2025. Elder Andersen offered a dedicatory prayer, seeking blessings for the temple and the surrounding community. An exterior rendering of the temple was made public on March 20, 2023, and a new site was announced on April 22, 2024, at 9445 Camden Fields Parkway in Riverview, Florida, covering 12 acres. This single-story temple will span approximately 29,000 square feet. The Tampa Florida Temple, the fourth in the state, was first announced by President Russell M. Nelson on April 3, 2022, during the General Conference.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:35.224434Z",
+  "__createTime": "2025-10-17T01:24:35.224434Z",
+  "info": {
+    "elevation": "24 feet",
+    "rooms": {
+      "baptistry": 1,
+      "sealing": 2,
+      "instruction": 2
+    },
+    "site": "12 acres",
+    "totalfloorarea": "29,000 square feet"
+  },
+  "location": {
+    "postalCode": null,
+    "latitude": 27.90897415,
+    "country": "United States",
+    "address": "9445 Camden Fields Parkway",
+    "state": "Florida",
+    "city": "Riverview",
+    "officialLocation": "Florida, United States",
+    "longitude": -82.349924,
+    "phone": null
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/tampa-florida-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/tampa-florida-temple/",
+    "dedicatoryPrayer": null,
+    "appointment": null
+  },
+  "more": {
+    "FHECode": "TAMPA",
+    "flag": "🇺🇸",
+    "nativeName": "Tampa Florida Temple (English)"
+  },
+  "services": {
+    "distributionCenter": false,
+    "templeClothing": false,
+    "cafeteria": false,
+    "arrivalCenter": false,
+    "templeHousing": false
+  },
+  "timeline": [
+    {
+      "date": "April 3, 2022",
+      "milestone": "Announced"
+    },
+    {
+      "by": "Neil L. Andersen",
+      "date": "August 23, 2025",
+      "milestone": "Groundbreaking"
+    }
+  ],
+  "closures": {},
+  "dedicatoryPrayer": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "full": "https://www.churchofjesuschrist.org/imgs/kvll72iia24af2g4hpdiqsrj5tkz38inhcikm39x/full/1600%2C/0/default",
+      "subject": "cover",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/kvll72iia24af2g4hpdiqsrj5tkz38inhcikm39x/full/800%2C/0/default",
+      "caption": "Tampa Florida Temple"
+    },
+    {
+      "caption": "© 2023, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-34775-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-34775.jpg",
+      "subject": "official",
+      "credit": "2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-64704-thumb.jpg",
+      "subject": "construction",
+      "caption": "28 September 2025 Courtesy of Kenny Larsen Work getting underway at the temple and meetinghouse site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-64704.jpg",
+      "type": "photograph",
+      "credit": "28 September 2025 | Kenny Larsen"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-64705.jpg",
+      "type": "photograph",
+      "credit": "28 September 2025 | Kenny Larsen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-64705-thumb.jpg",
+      "subject": "construction",
+      "caption": "28 September 2025 Courtesy of Kenny Larsen Work getting underway at the temple and meetinghouse site"
+    },
+    {
+      "credit": "28 September 2025 | Kenny Larsen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-64706-thumb.jpg",
+      "subject": "construction",
+      "caption": "28 September 2025 Courtesy of Kenny Larsen Work getting underway at the temple and meetinghouse site",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-64706.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-64185-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-64185.jpg",
+      "credit": "11 September 2025 | Donavan Johnston",
+      "caption": "11 September 2025 Courtesy of Donavan Johnston Site clearing and preparations underway"
+    },
+    {
+      "credit": "11 September 2025 | Donavan Johnston",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-64186.jpg",
+      "caption": "11 September 2025 Courtesy of Donavan Johnston Site clearing and preparations underway",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-64186-thumb.jpg"
+    },
+    {
+      "caption": "11 September 2025 Courtesy of Donavan Johnston Site clearing and preparations underway",
+      "credit": "11 September 2025 | Donavan Johnston",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-64187.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-64187-thumb.jpg"
+    },
+    {
+      "credit": "23 August 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-63457.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "23 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-63457-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-63458.jpg",
+      "caption": "23 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "23 August 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-63458-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-63459.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-63459-thumb.jpg",
+      "subject": "construction",
+      "credit": "23 August 2025 | Intellectual Reserve, Inc.",
+      "caption": "23 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-63460.jpg",
+      "type": "photograph",
+      "credit": "23 August 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-63460-thumb.jpg",
+      "subject": "construction",
+      "caption": "23 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-63461.jpg",
+      "caption": "23 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-63461-thumb.jpg",
+      "credit": "23 August 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-63462-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "23 August 2025 | Intellectual Reserve, Inc.",
+      "caption": "23 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-63462.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-63463-thumb.jpg",
+      "caption": "23 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-63463.jpg",
+      "subject": "construction",
+      "credit": "23 August 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "construction",
+      "credit": "22 August 2025 | Doug Andersen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-63981-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-63981.jpg",
+      "caption": "22 August 2025 Courtesy of Doug Andersen Groundbreaking tent set up on the temple site"
+    },
+    {
+      "subject": "construction",
+      "credit": "15 June 2025 | Jon Walken",
+      "caption": "15 June 2025 Courtesy of Jon Walken Construction debris has been removed",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-62019.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-62019-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "15 June 2025 | Jon Walken",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-62020-thumb.jpg",
+      "caption": "15 June 2025 Courtesy of Jon Walken Construction debris has been removed",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-62020.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-62021.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-62021-thumb.jpg",
+      "subject": "construction",
+      "caption": "15 June 2025 Courtesy of Jon Walken Construction debris has been removed",
+      "credit": "15 June 2025 | Jon Walken",
+      "type": "photograph"
+    },
+    {
+      "credit": "15 June 2025 | Jon Walken",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-62022.jpg",
+      "caption": "15 June 2025 Courtesy of Jon Walken Construction debris has been removed",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-62022-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "26 April 2025 Courtesy of David A Neilsen Demolition completed at the temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-59598.jpg",
+      "subject": "construction",
+      "credit": "26 April 2025 | David A Neilsen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-59598-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-59617-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-59617.jpg",
+      "credit": "26 April 2025 | David Neilsen",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "26 April 2025 Courtesy of David Neilsen Demolition work completed at the temple site"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "26 April 2025 | David Neilsen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-59618-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-59618.jpg",
+      "caption": "26 April 2025 Courtesy of David Neilsen Demolition work completed at the temple site"
+    },
+    {
+      "subject": "construction",
+      "caption": "31 March 2025 Courtesy of Kenny Larsen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-58734.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-58734-thumb.jpg",
+      "credit": "31 March 2025 | Kenny Larsen"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-58735-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-58735.jpg",
+      "type": "photograph",
+      "credit": "31 March 2025 | Kenny Larsen",
+      "subject": "construction",
+      "caption": "31 March 2025 Courtesy of Kenny Larsen"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-47589.jpg",
+      "subject": "construction",
+      "caption": "23 April 2024 Courtesy of Kenny Larsen Temple site",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-47589-thumb.jpg",
+      "credit": "23 April 2024 | Kenny Larsen"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-47590-thumb.jpg",
+      "credit": "23 April 2024 | Kenny Larsen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-47590.jpg",
+      "caption": "23 April 2024 Courtesy of Kenny Larsen Temple site",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "credit": "23 April 2024 | Kenny Larsen",
+      "type": "photograph",
+      "caption": "23 April 2024 Courtesy of Kenny Larsen Temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-47591.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-47591-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "1 November 2022 | Alexander Walker",
+      "caption": "1 November 2022 Courtesy of Alexander Walker Formerly selected temple site",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-31720.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-31720-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-47516.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-47516-thumb.jpg",
+      "caption": "March 2022 Courtesy of Google Temple site",
+      "subject": "construction",
+      "credit": "March 2022 | Google",
+      "type": "photograph"
+    },
+    {
+      "caption": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tampa-florida-temple/tampa-florida-temple-34775-main.jpg",
+      "type": "photograph",
+      "subject": "unofficial",
+      "thumb": null
+    }
+  ]
+}

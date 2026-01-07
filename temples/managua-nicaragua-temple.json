@@ -1,0 +1,746 @@
+{
+  "id": "managua-nicaragua-temple",
+  "name": "Managua Nicaragua Temple",
+  "description": "The Managua Nicaragua Temple is set to be the first temple in Nicaragua and the seventh in Central America. Elder Taylor G. Godoy, the first counselor in the Central America Area presidency, led the groundbreaking ceremony on November 26, 2022. The event included speakers from the youth and pioneering members, a youth choir, and remarks from Elder Godoy, who emphasized the importance of strengthening testimonies of Jesus Christ. The temple will occupy an 8.9-acre site in southern Managua and will be a single-level structure of approximately 25,000 square feet. The official announcement of the temple was made by President Russell M. Nelson during the April 2018 General Conference, fulfilling a promise made to Nicaraguan Saints six years prior.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:19.644191Z",
+  "__createTime": "2025-10-17T01:24:19.644191Z",
+  "info": {
+    "rooms": {
+      "sealing": 2,
+      "instruction": 2,
+      "baptistry": 1
+    },
+    "elevation": "817 feet",
+    "site": "8.9 acres",
+    "totalfloorarea": "25,000 square feet"
+  },
+  "location": {
+    "postalCode": null,
+    "longitude": -86.234252,
+    "latitude": 12.09094774,
+    "address": "Highway to Masaya",
+    "country": "Nicaragua",
+    "state": null,
+    "phone": null,
+    "officialLocation": "Nicaragua",
+    "city": "Managua"
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 1, 2018"
+    },
+    {
+      "milestone": "Groundbreaking",
+      "date": "November 26, 2022",
+      "by": "Taylor G. Godoy"
+    }
+  ],
+  "services": {
+    "cafeteria": false,
+    "templeClothing": false,
+    "templeHousing": false,
+    "arrivalCenter": false,
+    "distributionCenter": false
+  },
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/managua-nicaragua-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/managua-nicaragua-temple?lang=eng",
+    "appointment": null,
+    "dedicatoryPrayer": null
+  },
+  "dedicatoryPrayer": {},
+  "closures": {},
+  "more": {
+    "FHECode": "MANAG",
+    "flag": "🇳🇮",
+    "nativeName": "Templo de Managua (Spanish)"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-31300.jpg",
+      "caption": "© 2022, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-31300-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-31442-thumb.jpg",
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-31442.jpg",
+      "caption": "© 2022, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "subject": "construction",
+      "caption": "1 October 2025 Courtesy of Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64809.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64809-thumb.jpg",
+      "type": "photograph",
+      "credit": "1 October 2025 | Freddy A. Molina"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64791.jpg",
+      "caption": "30 September 2025 Courtesy of Freddy A. Molina",
+      "credit": "30 September 2025 | Freddy A. Molina",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64791-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64792-thumb.jpg",
+      "caption": "30 September 2025 Courtesy of Freddy A. Molina",
+      "credit": "30 September 2025 | Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64792.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64793-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64793.jpg",
+      "credit": "30 September 2025 | Freddy A. Molina",
+      "subject": "construction",
+      "caption": "30 September 2025 Courtesy of Freddy A. Molina"
+    },
+    {
+      "caption": "30 September 2025 Courtesy of Freddy A. Molina",
+      "credit": "30 September 2025 | Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64794.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64794-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64795.jpg",
+      "credit": "30 September 2025 | Freddy A. Molina",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64795-thumb.jpg",
+      "type": "photograph",
+      "caption": "30 September 2025 Courtesy of Freddy A. Molina"
+    },
+    {
+      "type": "photograph",
+      "credit": "30 September 2025 | Freddy A. Molina",
+      "caption": "30 September 2025 Courtesy of Freddy A. Molina",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64796.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64796-thumb.jpg"
+    },
+    {
+      "credit": "30 September 2025 | Freddy A. Molina",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64797.jpg",
+      "subject": "construction",
+      "caption": "30 September 2025 Courtesy of Freddy A. Molina",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64797-thumb.jpg"
+    },
+    {
+      "caption": "30 September 2025 Courtesy of Freddy A. Molina",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64798-thumb.jpg",
+      "credit": "30 September 2025 | Freddy A. Molina",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64798.jpg"
+    },
+    {
+      "caption": "30 September 2025 Courtesy of Freddy A. Molina",
+      "credit": "30 September 2025 | Freddy A. Molina",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64799-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64799.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "caption": "30 September 2025 Courtesy of Freddy A. Molina",
+      "credit": "30 September 2025 | Freddy A. Molina",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64800-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64800.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64801.jpg",
+      "subject": "construction",
+      "caption": "30 September 2025 Courtesy of Freddy A. Molina",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64801-thumb.jpg",
+      "type": "photograph",
+      "credit": "30 September 2025 | Freddy A. Molina"
+    },
+    {
+      "type": "photograph",
+      "caption": "30 September 2025 Courtesy of Freddy A. Molina",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64802-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64802.jpg",
+      "credit": "30 September 2025 | Freddy A. Molina",
+      "subject": "construction"
+    },
+    {
+      "caption": "23 September 2025 Courtesy of Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64516.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64516-thumb.jpg",
+      "type": "photograph",
+      "credit": "23 September 2025 | Freddy A. Molina"
+    },
+    {
+      "type": "photograph",
+      "credit": "23 September 2025 | Freddy A. Molina",
+      "caption": "23 September 2025 Courtesy of Freddy A. Molina",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64517.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64517-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64518.jpg",
+      "caption": "23 September 2025 Courtesy of Freddy A. Molina",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64518-thumb.jpg",
+      "type": "photograph",
+      "credit": "23 September 2025 | Freddy A. Molina"
+    },
+    {
+      "caption": "23 September 2025 Courtesy of Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64519.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64519-thumb.jpg",
+      "credit": "23 September 2025 | Freddy A. Molina",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64520-thumb.jpg",
+      "type": "photograph",
+      "caption": "23 September 2025 Courtesy of Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64520.jpg",
+      "subject": "construction",
+      "credit": "23 September 2025 | Freddy A. Molina"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64521-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64521.jpg",
+      "subject": "construction",
+      "credit": "23 September 2025 | Freddy A. Molina",
+      "caption": "23 September 2025 Courtesy of Freddy A. Molina"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64522.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "23 September 2025 Courtesy of Freddy A. Molina",
+      "credit": "23 September 2025 | Freddy A. Molina",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64522-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64523-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "23 September 2025 | Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64523.jpg",
+      "caption": "23 September 2025 Courtesy of Freddy A. Molina"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64524-thumb.jpg",
+      "subject": "construction",
+      "credit": "23 September 2025 | Freddy A. Molina",
+      "type": "photograph",
+      "caption": "23 September 2025 Courtesy of Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64524.jpg"
+    },
+    {
+      "credit": "23 September 2025 | Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64525.jpg",
+      "type": "photograph",
+      "caption": "23 September 2025 Courtesy of Freddy A. Molina",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64525-thumb.jpg"
+    },
+    {
+      "credit": "23 September 2025 | Freddy A. Molina",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64526.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64526-thumb.jpg",
+      "caption": "23 September 2025 Courtesy of Freddy A. Molina",
+      "subject": "construction"
+    },
+    {
+      "credit": "23 September 2025 | Freddy A. Molina",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64527.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-64527-thumb.jpg",
+      "caption": "23 September 2025 Courtesy of Freddy A. Molina",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-63658-thumb.jpg",
+      "caption": "28 August 2025 Courtesy of Freddy A. Molina",
+      "credit": "28 August 2025 | Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-63658.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-63659-thumb.jpg",
+      "caption": "28 August 2025 Courtesy of Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-63659.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "28 August 2025 | Freddy A. Molina"
+    },
+    {
+      "credit": "28 August 2025 | Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-63660.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-63660-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "28 August 2025 Courtesy of Freddy A. Molina"
+    },
+    {
+      "caption": "28 August 2025 Courtesy of Freddy A. Molina",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-63661.jpg",
+      "credit": "28 August 2025 | Freddy A. Molina",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-63661-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-63662.jpg",
+      "caption": "28 August 2025 Courtesy of Freddy A. Molina",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-63662-thumb.jpg",
+      "credit": "28 August 2025 | Freddy A. Molina",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "27 August 2025 | Sergio Alexander Morales Molina",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-63591-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-63591.jpg",
+      "caption": "27 August 2025 Courtesy of Sergio Alexander Morales Molina"
+    },
+    {
+      "caption": "27 August 2025 Courtesy of Sergio Alexander Morales Molina",
+      "credit": "27 August 2025 | Sergio Alexander Morales Molina",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-63592.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-63592-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-63517-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-63517.jpg",
+      "caption": "23 August 2025 Courtesy of Richard Hernandez",
+      "credit": "23 August 2025 | Richard Hernandez"
+    },
+    {
+      "caption": "17 August 2025 Courtesy of Freddy A. Molina",
+      "type": "photograph",
+      "credit": "17 August 2025 | Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-63340.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-63340-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "17 August 2025 | Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-63342.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-63342-thumb.jpg",
+      "caption": "17 August 2025 Courtesy of Freddy A. Molina"
+    },
+    {
+      "subject": "construction",
+      "credit": "17 August 2025 | Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-63343.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-63343-thumb.jpg",
+      "type": "photograph",
+      "caption": "17 August 2025 Courtesy of Freddy A. Molina"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-63173-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-63173.jpg",
+      "caption": "12 August 2025 Courtesy of Freddy A. Molina",
+      "credit": "12 August 2025 | Freddy A. Molina"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62957-thumb.jpg",
+      "caption": "7 August 2025 Courtesy of Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62957.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "7 August 2025 | Freddy A. Molina"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62928-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62928.jpg",
+      "caption": "7 August 2025 Courtesy of Freddy A. Molina",
+      "type": "photograph",
+      "credit": "7 August 2025 | Freddy A. Molina"
+    },
+    {
+      "type": "photograph",
+      "credit": "7 August 2025 | Freddy A. Molina",
+      "subject": "construction",
+      "caption": "7 August 2025 Courtesy of Freddy A. Molina",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62929-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62929.jpg"
+    },
+    {
+      "caption": "7 August 2025 Courtesy of Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62930.jpg",
+      "subject": "construction",
+      "credit": "7 August 2025 | Freddy A. Molina",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62930-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62931-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62931.jpg",
+      "subject": "construction",
+      "credit": "7 August 2025 | Freddy A. Molina",
+      "type": "photograph",
+      "caption": "7 August 2025 Courtesy of Freddy A. Molina"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62932-thumb.jpg",
+      "caption": "7 August 2025 Courtesy of Freddy A. Molina",
+      "subject": "construction",
+      "credit": "7 August 2025 | Freddy A. Molina",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62932.jpg"
+    },
+    {
+      "caption": "29 July 2025 Courtesy of Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62733.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "29 July 2025 | Freddy A. Molina",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62733-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62644-thumb.jpg",
+      "credit": "24 July 2025 | Freddy A. Molina",
+      "caption": "24 July 2025 Courtesy of Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62644.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62645.jpg",
+      "caption": "24 July 2025 Courtesy of Freddy A. Molina",
+      "type": "photograph",
+      "credit": "24 July 2025 | Freddy A. Molina",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62645-thumb.jpg"
+    },
+    {
+      "caption": "24 July 2025 Courtesy of Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62647.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62647-thumb.jpg",
+      "type": "photograph",
+      "credit": "24 July 2025 | Freddy A. Molina",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62648.jpg",
+      "subject": "construction",
+      "credit": "24 July 2025 | Freddy A. Molina",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62648-thumb.jpg",
+      "type": "photograph",
+      "caption": "24 July 2025 Courtesy of Freddy A. Molina"
+    },
+    {
+      "credit": "24 July 2025 | Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62649.jpg",
+      "caption": "24 July 2025 Courtesy of Freddy A. Molina",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62649-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62651.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62651-thumb.jpg",
+      "type": "photograph",
+      "caption": "24 July 2025 Courtesy of Freddy A. Molina",
+      "credit": "24 July 2025 | Freddy A. Molina",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62653-thumb.jpg",
+      "caption": "24 July 2025 Courtesy of Freddy A. Molina",
+      "type": "photograph",
+      "credit": "24 July 2025 | Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62653.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "17 July 2025 | Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62428.jpg",
+      "caption": "17 July 2025 Courtesy of Freddy A. Molina",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62428-thumb.jpg"
+    },
+    {
+      "caption": "17 July 2025 Courtesy of Freddy A. Molina",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62429.jpg",
+      "credit": "17 July 2025 | Freddy A. Molina",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62429-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "9 July 2025 | Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62120.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62120-thumb.jpg",
+      "caption": "9 July 2025 Courtesy of Freddy A. Molina"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62095.jpg",
+      "subject": "construction",
+      "credit": "7 July 2025 | Freddy A. Molina",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62095-thumb.jpg",
+      "type": "photograph",
+      "caption": "7 July 2025 Courtesy of Freddy A. Molina"
+    },
+    {
+      "credit": "7 July 2025 | Freddy A. Molina",
+      "caption": "7 July 2025 Courtesy of Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62096.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62096-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62097.jpg",
+      "caption": "7 July 2025 Courtesy of Freddy A. Molina",
+      "credit": "7 July 2025 | Freddy A. Molina",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62097-thumb.jpg"
+    },
+    {
+      "caption": "7 July 2025 Courtesy of Freddy A. Molina",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62098.jpg",
+      "credit": "7 July 2025 | Freddy A. Molina",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-62098-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-61804.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-61804-thumb.jpg",
+      "credit": "29 June 2025 | Freddy A. Molina",
+      "type": "photograph",
+      "caption": "29 June 2025 Courtesy of Freddy A. Molina"
+    },
+    {
+      "caption": "29 June 2025 Courtesy of Freddy A. Molina",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-61805.jpg",
+      "type": "photograph",
+      "credit": "29 June 2025 | Freddy A. Molina",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-61805-thumb.jpg"
+    },
+    {
+      "caption": "25 June 2025 Courtesy of Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-61599.jpg",
+      "subject": "construction",
+      "credit": "25 June 2025 | Freddy A. Molina",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-61599-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-61253-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-61253.jpg",
+      "credit": "14 June 2025 | Diriomo Ward",
+      "caption": "14 June 2025 Courtesy of Diriomo Ward Primary children visit the temple site",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": "12 June 2025 Courtesy of Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-61210.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-61210-thumb.jpg",
+      "subject": "construction",
+      "credit": "12 June 2025 | Freddy A. Molina"
+    },
+    {
+      "credit": "12 June 2025 | Freddy A. Molina",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-61204-thumb.jpg",
+      "type": "photograph",
+      "caption": "12 June 2025 Courtesy of Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-61204.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "12 June 2025 Courtesy of Freddy A. Molina",
+      "credit": "12 June 2025 | Freddy A. Molina",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-61205-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-61205.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "12 June 2025",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-61238-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-61238.jpg",
+      "caption": "12 June 2025"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-60994.jpg",
+      "caption": "8 June 2025 Courtesy of Freddy A. Molina",
+      "credit": "8 June 2025 | Freddy A. Molina",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-60994-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": "5 June 2025 Courtesy of Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-60917.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-60917-thumb.jpg",
+      "credit": "5 June 2025 | Freddy A. Molina",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": "5 June 2025 Courtesy of Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-60918.jpg",
+      "subject": "construction",
+      "credit": "5 June 2025 | Freddy A. Molina",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-60918-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-60919.jpg",
+      "caption": "5 June 2025 Courtesy of Freddy A. Molina",
+      "credit": "5 June 2025 | Freddy A. Molina",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-60919-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-60920-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-60920.jpg",
+      "caption": "5 June 2025 Courtesy of Freddy A. Molina",
+      "type": "photograph",
+      "credit": "5 June 2025 | Freddy A. Molina"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-60921-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-60921.jpg",
+      "credit": "5 June 2025 | Freddy A. Molina",
+      "caption": "5 June 2025 Courtesy of Freddy A. Molina"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-60922-thumb.jpg",
+      "caption": "5 June 2025 Courtesy of Freddy A. Molina",
+      "type": "photograph",
+      "credit": "5 June 2025 | Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-60922.jpg"
+    },
+    {
+      "caption": "5 June 2025 Courtesy of Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-60923.jpg",
+      "credit": "5 June 2025 | Freddy A. Molina",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-60923-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-60924-thumb.jpg",
+      "caption": "5 June 2025 Courtesy of Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-60924.jpg",
+      "subject": "construction",
+      "credit": "5 June 2025 | Freddy A. Molina",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-60906.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-60906-thumb.jpg",
+      "credit": "3 June 2025 | Freddy A. Molina",
+      "type": "photograph",
+      "caption": "3 June 2025 Courtesy of Freddy A. Molina"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-60887.jpg",
+      "caption": "2 June 2025 Courtesy of Freddy A. Molina",
+      "credit": "2 June 2025 | Freddy A. Molina",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-60887-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "24 May 2025 | Freddy A. Molina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-60626.jpg",
+      "type": "photograph",
+      "caption": "24 May 2025 Courtesy of Freddy A. Molina",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-60626-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-60627-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-60627.jpg",
+      "credit": "24 May 2025 | Freddy A. Molina",
+      "caption": "24 May 2025 Courtesy of Freddy A. Molina",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-60628-thumb.jpg",
+      "credit": "24 May 2025 | Freddy A. Molina",
+      "subject": "construction",
+      "caption": "24 May 2025 Courtesy of Freddy A. Molina",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-60628.jpg"
+    },
+    {
+      "thumb": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "subject": "unofficial",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/managua-nicaragua-temple/managua-nicaragua-temple-31300-main.jpg",
+      "caption": null,
+      "type": "photograph"
+    },
+    {
+      "subject": "3d model",
+      "youtubeID": "8RSOtutUJlc",
+      "caption": "3D Model created by Brian Olson",
+      "type": "video"
+    },
+    {
+      "subject": "other",
+      "youtubeID": "3R3S-H0qXiU",
+      "type": "video",
+      "caption": "Groundbeaking video created by The Church of Jesus Christ of Latter-day Saints - Central America"
+    },
+    {
+      "subject": "other",
+      "type": "video",
+      "youtubeID": "6lEc4_621iI",
+      "caption": "Video Presentation created by Central America Newsroom"
+    }
+  ]
+}

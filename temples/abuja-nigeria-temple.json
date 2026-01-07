@@ -1,0 +1,65 @@
+{
+  "id": "abuja-nigeria-temple",
+  "name": "Abuja Nigeria Temple",
+  "description": "The Abuja Nigeria Temple is in the planning phase, with no groundbreaking date or official site location announced. President Russell M. Nelson revealed the intention to build the temple during the 194th Semiannual General Conference on October 6, 2024. This temple will be the sixth in Nigeria, following the dedication of the Aba Nigeria Temple in 2005. Other planned temples in Nigeria include the Benin City, Calabar, Eket, and Lagos Nigeria Temples. Nigeria is home to over 230,000 Latter-day Saints across approximately 810 congregations, with Abuja serving as the capital.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:23:57.034724Z",
+  "__createTime": "2025-10-17T01:23:57.034724Z",
+  "location": {
+    "city": "Abuja",
+    "country": "Nigeria",
+    "longitude": null,
+    "state": null,
+    "phone": null,
+    "address": null,
+    "officialLocation": "Nigeria",
+    "latitude": null,
+    "postalCode": null
+  },
+  "more": {
+    "nativeName": "Abuja Nigeria Temple (English)",
+    "FHECode": "ABUJA",
+    "flag": "🇳🇬"
+  },
+  "timeline": [
+    {
+      "date": "October 6, 2024",
+      "milestone": "Announced"
+    }
+  ],
+  "services": {
+    "templeClothing": false,
+    "cafeteria": false,
+    "templeHousing": false,
+    "arrivalCenter": false,
+    "distributionCenter": false
+  },
+  "dedicatoryPrayer": {},
+  "closures": {},
+  "links": {
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/abuja-nigeria-temple/",
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/abuja-nigeria-temple?lang=eng"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abuja-nigeria-temple/abuja-nigeria-temple-53834.jpg",
+      "caption": "Abuja Nigeria Temple",
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org",
+      "subject": "cover",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abuja-nigeria-temple/abuja-nigeria-temple-53834.jpg"
+    },
+    {
+      "caption": "25 February 2024 Courtesy of Google",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/abuja-nigeria-temple/abuja-nigeria-temple-53834.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/abuja-nigeria-temple/abuja-nigeria-temple-53834-thumb.jpg",
+      "credit": "25 February 2024 | Google"
+    }
+  ]
+}

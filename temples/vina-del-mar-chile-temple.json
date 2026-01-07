@@ -1,0 +1,78 @@
+{
+  "id": "vina-del-mar-chile-temple",
+  "name": "Viña del Mar Chile Temple",
+  "description": "The Viña del Mar Chile Temple is in the planning phase, with no groundbreaking date set. The temple will be situated on a 1.87-acre site where the Viña del Mar Chile Stake center currently stands, located between 3rd North Street and 4th North Street in Viña del Mar. Announced by President Russell M. Nelson on October 1, 2023, the temple is expected to cover approximately 30,000 square feet. This temple will be the first in the Valparaíso region and the fifth in Chile, which has a significant Latter-day Saint population. Viña del Mar, the fourth-largest city in Chile, is part of the Valparaíso metropolitan area.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:38.124208Z",
+  "__createTime": "2025-10-17T01:24:38.124208Z",
+  "info": {
+    "totalfloorarea": "30,000 square feet",
+    "site": "1.87 acres",
+    "elevation": "52 feet"
+  },
+  "location": {
+    "postalCode": null,
+    "city": "Viña del Mar",
+    "latitude": -33.02085481,
+    "officialLocation": "Chile",
+    "state": null,
+    "address": "Tres Norte 1105",
+    "longitude": -71.5456912,
+    "country": "Chile",
+    "phone": null
+  },
+  "services": {
+    "templeHousing": false,
+    "templeClothing": false,
+    "distributionCenter": false,
+    "cafeteria": false,
+    "arrivalCenter": false
+  },
+  "closures": {},
+  "dedicatoryPrayer": {},
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/vina-del-mar-chile-temple?lang=eng",
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/vina-del-mar-chile-temple/",
+    "dedicatoryPrayer": null
+  },
+  "timeline": [
+    {
+      "date": "October 1, 2023",
+      "milestone": "Announced"
+    }
+  ],
+  "more": {
+    "FHECode": "VINA",
+    "nativeName": "Templo de Viña del Mar (Spanish)",
+    "flag": "🇨🇱"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vina-del-mar-chile-temple/vina-del-mar-chile-temple-62664.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vina-del-mar-chile-temple/vina-del-mar-chile-temple-62664.jpg",
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org",
+      "caption": "Viña del Mar Chile Temple"
+    },
+    {
+      "credit": "25 July 2025 | Ronald Robert",
+      "caption": "25 July 2025 Courtesy of Ronald Robert Taking soil samples at the temple site",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vina-del-mar-chile-temple/vina-del-mar-chile-temple-62664.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vina-del-mar-chile-temple/vina-del-mar-chile-temple-62664-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vina-del-mar-chile-temple/vina-del-mar-chile-temple-42539.jpg",
+      "subject": "construction",
+      "caption": "May 2023 Courtesy of Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vina-del-mar-chile-temple/vina-del-mar-chile-temple-42539-thumb.jpg",
+      "credit": "May 2023 | Google",
+      "type": "photograph"
+    }
+  ]
+}

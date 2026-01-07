@@ -1,0 +1,114 @@
+{
+  "id": "vitoria-brazil-temple",
+  "name": "Vitória Brazil Temple",
+  "description": "The Vitória Brazil Temple is in the planning phase, with no groundbreaking date set yet. The temple will be located at Avenida Leitão da Silva #2055 in the Iteraré neighborhood of Vitória, near the Santa Maria de Vitória River. Announced on February 27, 2023, the temple will cover 10,600 square feet. President Russell M. Nelson revealed plans for the temple during the October 2021 General Conference. This temple will be the 14th in Brazil, joining others such as the Belém and São Paulo temples.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:38.198101Z",
+  "__createTime": "2025-10-17T01:24:38.198101Z",
+  "info": {
+    "rooms": {
+      "instruction": 1,
+      "sealing": 1,
+      "baptistry": 1
+    },
+    "totalfloorarea": "10,600 square feet",
+    "elevation": "0 feet"
+  },
+  "location": {
+    "officialLocation": "Brazil",
+    "country": "Brazil",
+    "address": "Avenida Leitão da Silva #2055 Iteraré",
+    "phone": null,
+    "longitude": -40.304767,
+    "state": "Espírito Santo",
+    "postalCode": null,
+    "latitude": -20.29637999,
+    "city": "Vitória"
+  },
+  "more": {
+    "nativeName": "Templo de Vitória (Portuguese)",
+    "flag": "🇧🇷",
+    "FHECode": "VITOR"
+  },
+  "services": {
+    "distributionCenter": false,
+    "arrivalCenter": false,
+    "cafeteria": false,
+    "templeClothing": false,
+    "templeHousing": false
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "October 3, 2021"
+    }
+  ],
+  "dedicatoryPrayer": {},
+  "closures": {},
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/vitoria-brazil-temple?lang=eng",
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/vitoria-brazil-temple/",
+    "appointment": null
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "subject": "cover",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vitoria-brazil-temple/vitoria-brazil-temple-46557.jpg",
+      "caption": "Vitória Brazil Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vitoria-brazil-temple/vitoria-brazil-temple-46557.jpg",
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "subject": "construction",
+      "credit": "26 February 2024 | Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vitoria-brazil-temple/vitoria-brazil-temple-46557-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vitoria-brazil-temple/vitoria-brazil-temple-46557.jpg",
+      "caption": "26 February 2024 Courtesy of Google"
+    },
+    {
+      "caption": "15 September 2023 Courtesy of Felipe Lopes",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vitoria-brazil-temple/vitoria-brazil-temple-41000-thumb.jpg",
+      "subject": "construction",
+      "credit": "15 September 2023 | Felipe Lopes",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vitoria-brazil-temple/vitoria-brazil-temple-41000.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vitoria-brazil-temple/vitoria-brazil-temple-41001-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vitoria-brazil-temple/vitoria-brazil-temple-41001.jpg",
+      "caption": "15 September 2023 Courtesy of Felipe Lopes",
+      "credit": "15 September 2023 | Felipe Lopes"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vitoria-brazil-temple/vitoria-brazil-temple-40303-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vitoria-brazil-temple/vitoria-brazil-temple-40303.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "1 September 2023 Courtesy of Tadeu Morais",
+      "credit": "1 September 2023 | Tadeu Morais"
+    },
+    {
+      "subject": "construction",
+      "credit": "1 September 2023 | Tadeu Morais",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vitoria-brazil-temple/vitoria-brazil-temple-40304-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vitoria-brazil-temple/vitoria-brazil-temple-40304.jpg",
+      "caption": "1 September 2023 Courtesy of Tadeu Morais"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vitoria-brazil-temple/vitoria-brazil-temple-40346.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vitoria-brazil-temple/vitoria-brazil-temple-40346-thumb.jpg",
+      "credit": "March 2023 | Google",
+      "caption": "March 2023 Courtesy of Google"
+    }
+  ]
+}

@@ -1,0 +1,566 @@
+{
+  "id": "torreon-mexico-temple",
+  "name": "Torreón Mexico Temple",
+  "description": "The Torreón Mexico Temple is set to be built in Gómez Palacio, with groundbreaking services led by Elder Hugo Montoya on December 10, 2022. This single-story temple will cover approximately 10,000 square feet and will be located on a 0.89-acre site at the intersection of Paris and Amsterdam Streets, across from an existing meetinghouse. Plans include an ancillary building for patron accommodations, a distribution center, and a residence for the temple president and matron, along with an expansion of the meetinghouse for an arrival center. Announced by President Russell M. Nelson during the 191st Annual General Conference on April 4, 2021, this temple will be the 16th in Mexico. The country has a significant Latter-day Saint population of about 1.5 million, with missionary work beginning in 1875.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:36.470660Z",
+  "__createTime": "2025-10-17T01:24:36.470660Z",
+  "info": {
+    "elevation": "3,726 feet",
+    "site": "0.89 acres",
+    "totalfloorarea": "10,000 square feet",
+    "rooms": {
+      "instruction": 1,
+      "sealing": 1,
+      "baptistry": 1
+    }
+  },
+  "location": {
+    "phone": null,
+    "state": "Durango",
+    "country": "Mexico",
+    "latitude": 25.55331849,
+    "postalCode": "35080",
+    "officialLocation": "Mexico",
+    "address": "París 266 El Campestre",
+    "longitude": -103.499227,
+    "city": "Gómez Palacio"
+  },
+  "services": {
+    "templeClothing": false,
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "cafeteria": false,
+    "distributionCenter": false
+  },
+  "closures": {},
+  "more": {
+    "flag": "🇲🇽",
+    "FHECode": "TORRE",
+    "nativeName": "Templo de Torreón, México (Spanish)"
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/torreon-mexico-temple?lang=eng",
+    "dedicatoryPrayer": null,
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/torreon-mexico-temple/"
+  },
+  "dedicatoryPrayer": {},
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 4, 2021"
+    },
+    {
+      "by": "Hugo Montoya",
+      "milestone": "Groundbreaking",
+      "date": "December 10, 2022"
+    }
+  ],
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "subject": "cover",
+      "type": "photograph",
+      "caption": "Torreón Mexico Temple",
+      "full": "https://churchofjesuschrist.org/imgs/d0959253205e11ec99eeeeeeac1ea220793cc76d/full/1600%2C/0/default",
+      "thumb": "https://churchofjesuschrist.org/imgs/d0959253205e11ec99eeeeeeac1ea220793cc76d/full/800%2C/0/default",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "caption": "© 2021, Intellectual Reserve, Inc.",
+      "credit": "2021 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-22103-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-22103.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-63737-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-63737.jpg",
+      "credit": "23 July 2025 | Venir a Cristo en Durango y La Laguna Facebook page",
+      "type": "photograph",
+      "caption": "23 July 2025 Courtesy of Venir a Cristo en Durango y La Laguna Facebook page"
+    },
+    {
+      "caption": "7 July 2025 Courtesy of Venir a Él Facebook page",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-62323-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-62323.jpg",
+      "type": "photograph",
+      "credit": "7 July 2025 | Venir a Él Facebook page"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-62152.jpg",
+      "subject": "construction",
+      "caption": "28 June 2025 Courtesy of Nancy M Valtierra",
+      "credit": "28 June 2025 | Nancy M Valtierra",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-62152-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "28 June 2025 | Nancy M Valtierra",
+      "subject": "construction",
+      "caption": "28 June 2025 Courtesy of Nancy M Valtierra",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-62153.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-62153-thumb.jpg"
+    },
+    {
+      "credit": "7 June 2025 | Rama Purísima",
+      "type": "photograph",
+      "caption": "7 June 2025 Courtesy of Rama Purísima",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-61199.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-61199-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "25 April 2025 Courtesy of Angie Yare",
+      "subject": "construction",
+      "credit": "25 April 2025 | Angie Yare",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-59826.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-59826-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-59762.jpg",
+      "caption": "23 April 2025 Courtesy of Luis Cuauhtemoc Navarro Morales",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "23 April 2025 | Luis Cuauhtemoc Navarro Morales",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-59762-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-60839-thumb.jpg",
+      "credit": "9 April 2025 | El Siglo de Torreón",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-60839.jpg",
+      "subject": "construction",
+      "caption": "9 April 2025 Courtesy of El Siglo de Torreón"
+    },
+    {
+      "caption": "7 April 2025 Courtesy of Vic Rodriguez",
+      "credit": "7 April 2025 | Vic Rodriguez",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-59022-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-59022.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-58629-thumb.jpg",
+      "subject": "construction",
+      "credit": "7 March 2025 | Jeff Sugden",
+      "type": "photograph",
+      "caption": "7 March 2025 Courtesy of Jeff Sugden",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-58629.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "7 March 2025 Courtesy of Jeff Sugden",
+      "credit": "7 March 2025 | Jeff Sugden",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-58630-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-58630.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "7 March 2025 | Jeff Sugden",
+      "caption": "7 March 2025 Courtesy of Jeff Sugden",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-58631.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-58631-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "4 March 2025 Courtesy of Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-58778.jpg",
+      "credit": "4 March 2025 | Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-58778-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "28 February 2025 Courtesy of Bermejillo District",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-57990.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-57990-thumb.jpg",
+      "credit": "28 February 2025 | Bermejillo District"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-58568.jpg",
+      "type": "photograph",
+      "caption": "23 February 2025 Courtesy of Violeta Bonita",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-58568-thumb.jpg",
+      "subject": "construction",
+      "credit": "23 February 2025 | Violeta Bonita"
+    },
+    {
+      "credit": "13 February 2025 | Google",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-58507-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-58507.jpg",
+      "caption": "13 February 2025 Courtesy of Google"
+    },
+    {
+      "credit": "22 January 2025 | Nayeli Torres",
+      "type": "photograph",
+      "caption": "22 January 2025 Courtesy of Nayeli Torres",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-57024.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-57024-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-56424.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-56424-thumb.jpg",
+      "type": "photograph",
+      "credit": "31 December 2024 | Víctor Manuel Cueto Sanchez",
+      "subject": "construction",
+      "caption": "31 December 2024 Courtesy of Víctor Manuel Cueto Sanchez"
+    },
+    {
+      "caption": "8 December 2024 Courtesy of Jaqueline Baltierrez Macias",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-55781-thumb.jpg",
+      "credit": "8 December 2024 | Jaqueline Baltierrez Macias",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-55781.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-55783-thumb.jpg",
+      "credit": "8 December 2024 | Jaqueline Baltierrez Macias",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-55783.jpg",
+      "type": "photograph",
+      "caption": "8 December 2024 Courtesy of Jaqueline Baltierrez Macias"
+    },
+    {
+      "caption": "8 December 2024 Courtesy of Jaqueline Baltierrez Macias",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-55786-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-55786.jpg",
+      "credit": "8 December 2024 | Jaqueline Baltierrez Macias"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-56055-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-56055.jpg",
+      "subject": "construction",
+      "credit": "29 November 2024 | Torreón Mexico Stake",
+      "caption": "29 November 2024 Courtesy of Torreón Mexico Stake"
+    },
+    {
+      "credit": "29 November 2024 | Torreón Mexico Stake",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-56056.jpg",
+      "caption": "29 November 2024 Courtesy of Torreón Mexico Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-56056-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-56057.jpg",
+      "caption": "29 November 2024 Courtesy of Torreón Mexico Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-56057-thumb.jpg",
+      "type": "photograph",
+      "credit": "29 November 2024 | Torreón Mexico Stake",
+      "subject": "construction"
+    },
+    {
+      "caption": "16 November 2024 Courtesy of Jesús Rivera",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-55216-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-55216.jpg",
+      "credit": "16 November 2024 | Jesús Rivera"
+    },
+    {
+      "caption": "16 November 2024 Courtesy of Jesús Rivera",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-55217.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-55217-thumb.jpg",
+      "credit": "16 November 2024 | Jesús Rivera",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": "16 November 2024 Courtesy of Jesús Rivera",
+      "subject": "construction",
+      "credit": "16 November 2024 | Jesús Rivera",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-55218-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-55218.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-55219.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "16 November 2024 Courtesy of Jesús Rivera",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-55219-thumb.jpg",
+      "credit": "16 November 2024 | Jesús Rivera"
+    },
+    {
+      "credit": "14 October 2024 | Richard Martinez",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-54864-thumb.jpg",
+      "caption": "14 October 2024 Courtesy of Richard Martinez",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-54864.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "13 October 2024 | Jonatan de la Riva",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-54020.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-54020-thumb.jpg",
+      "caption": "13 October 2024 Courtesy of Jonatan de la Riva"
+    },
+    {
+      "subject": "construction",
+      "credit": "25 September 2024 | Jacarandas Torreon Ward",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-53424.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-53424-thumb.jpg",
+      "caption": "25 September 2024 Courtesy of Jacarandas Torreon Ward"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-53425.jpg",
+      "credit": "25 September 2024 | Jacarandas Torreon Ward",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-53425-thumb.jpg",
+      "caption": "25 September 2024 Courtesy of Jacarandas Torreon Ward",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-53426-thumb.jpg",
+      "type": "photograph",
+      "caption": "25 September 2024 Courtesy of Jacarandas Torreon Ward",
+      "subject": "construction",
+      "credit": "25 September 2024 | Jacarandas Torreon Ward",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-53426.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-52126.jpg",
+      "subject": "construction",
+      "credit": "30 August 2024 | Shelem C. Ruiz",
+      "type": "photograph",
+      "caption": "30 August 2024 Courtesy of Shelem C. Ruiz",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-52126-thumb.jpg"
+    },
+    {
+      "caption": "16 April 2024 Courtesy of Joseph F CorHer Temple foundation",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-47213.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-47213-thumb.jpg",
+      "credit": "16 April 2024 | Joseph F CorHer"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-51094.jpg",
+      "type": "photograph",
+      "caption": "9 April 2024",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-51094-thumb.jpg",
+      "credit": "9 April 2024",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-51095-thumb.jpg",
+      "credit": "9 April 2024",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-51095.jpg",
+      "type": "photograph",
+      "caption": "9 April 2024"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-51096-thumb.jpg",
+      "caption": "9 April 2024",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-51096.jpg",
+      "credit": "9 April 2024",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-46758-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-46758.jpg",
+      "caption": "30 March 2024 Courtesy of Joseph F CorHer",
+      "type": "photograph",
+      "credit": "30 March 2024 | Joseph F CorHer",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-46757-thumb.jpg",
+      "credit": "30 March 2024 | Joseph F CorHer",
+      "caption": "30 March 2024 Courtesy of Joseph F CorHer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-46757.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-46759-thumb.jpg",
+      "caption": "30 March 2024 Courtesy of Joseph F CorHer",
+      "credit": "30 March 2024 | Joseph F CorHer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-46759.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "18 October 2023",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-41930.jpg",
+      "caption": "18 October 2023",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-41930-thumb.jpg"
+    },
+    {
+      "credit": "October 2023 | Google",
+      "type": "photograph",
+      "caption": "October 2023 Courtesy of Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-44026-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-44026.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-36609.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-36609-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "17 April 2023 Courtesy of Google",
+      "credit": "17 April 2023 | Google"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-32706.jpg",
+      "subject": "construction",
+      "caption": "10 December 2022 Courtesy of Jaime Baltierrez Macias Groundbreaking ceremony",
+      "credit": "10 December 2022 | Jaime Baltierrez Macias",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-32706-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "10 December 2022 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-32707-thumb.jpg",
+      "caption": "10 December 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking ceremony",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-32707.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-32708-thumb.jpg",
+      "caption": "10 December 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking ceremony",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-32708.jpg",
+      "credit": "10 December 2022 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-32709.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-32709-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "10 December 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking ceremony",
+      "credit": "10 December 2022 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "10 December 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking ceremony",
+      "credit": "10 December 2022 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-32710.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-32710-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-32711.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-32711-thumb.jpg",
+      "type": "photograph",
+      "caption": "10 December 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking ceremony",
+      "credit": "10 December 2022 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "construction",
+      "caption": "10 December 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking ceremony",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-32712-thumb.jpg",
+      "type": "photograph",
+      "credit": "10 December 2022 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-32712.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-32713.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-32713-thumb.jpg",
+      "caption": "10 December 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking ceremony",
+      "credit": "10 December 2022 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "10 December 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking ceremony",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-32714.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-32714-thumb.jpg",
+      "credit": "10 December 2022 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-32715.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-32715-thumb.jpg",
+      "credit": "10 December 2022 | Intellectual Reserve, Inc.",
+      "caption": "10 December 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking ceremony",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-32716.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-32716-thumb.jpg",
+      "caption": "10 December 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking ceremony",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "10 December 2022 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "10 December 2022 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-32717-thumb.jpg",
+      "caption": "10 December 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking ceremony",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-32717.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-32718-thumb.jpg",
+      "caption": "10 December 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking ceremony",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-32718.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "10 December 2022 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "August 2014 Courtesy of Google Temple site",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-28736.jpg",
+      "credit": "August 2014 | Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-28736-thumb.jpg"
+    },
+    {
+      "caption": "August 2014 Courtesy of Google The temple will be constructed across from the Campestre Ward meetinghouse",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-22105-thumb.jpg",
+      "credit": "August 2014 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-22105.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "caption": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/torreon-mexico-temple/torreon-mexico-temple-22103-main.jpg",
+      "thumb": null,
+      "type": "photograph",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "subject": "unofficial"
+    },
+    {
+      "caption": "3D Model created by Brian Olson",
+      "youtubeID": "shGYU0TjeTo",
+      "type": "video",
+      "subject": "3d model"
+    }
+  ]
+}

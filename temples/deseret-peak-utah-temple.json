@@ -1,0 +1,1750 @@
+{
+  "id": "deseret-peak-utah-temple",
+  "name": "Deseret Peak Utah Temple",
+  "description": "The Deseret Peak Utah Temple is the twenty-third temple constructed in Utah and the first in Tooele County. Announced on April 7, 2019, it is located in the Tooele Valley, which has twelve organized stakes. The temple site was confirmed on September 25, 2019, in Erda, and it will feature a three-story building of about 70,000 square feet alongside a 20,000-square-foot meetinghouse. Groundbreaking took place on May 15, 2021, with the temple dedicated by President Russell M. Nelson on November 10, 2024. The temple's design incorporates local flora in its art glass and features a unique exterior finish of glass fiber reinforced concrete.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:09.644253Z",
+  "__createTime": "2025-10-17T01:24:09.644253Z",
+  "info": {
+    "height": "182 feet 8 inches",
+    "totalfloorarea": "71,998 square feet",
+    "rooms": {
+      "sealing": 4,
+      "instruction": 4,
+      "baptistry": 1
+    },
+    "numberDedicated": 200,
+    "elevation": "4,603 feet",
+    "site": "15.5 acres"
+  },
+  "location": {
+    "city": "Tooele",
+    "latitude": 40.57266168,
+    "phone": "(+1) 435-728-0130",
+    "address": "2400 N 400 W",
+    "country": "United States",
+    "officialLocation": "Tooele, Utah, United States",
+    "postalCode": "84074",
+    "state": "Utah",
+    "longitude": -112.31397
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Monday, November 3, 2025 - Monday, November 17, 2025",
+      "Wednesday, November 26, 2025 - Thursday, November 27, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025 - Thursday, January 1, 2026"
+    ],
+    "2026": [
+      "Saturday, April 4, 2026",
+      "Monday, May 11, 2026 - Monday, May 25, 2026",
+      "Saturday, July 4, 2026",
+      "Friday, July 24, 2026",
+      "Saturday, October 3, 2026",
+      "Monday, November 2, 2026 - Monday, November 16, 2026",
+      "Wednesday, November 25, 2026 - Thursday, November 26, 2026",
+      "Thursday, December 24, 2026 - Friday, December 25, 2026",
+      "Thursday, December 31, 2026 - Friday, January 1, 2027"
+    ]
+  },
+  "timeline": [
+    {
+      "date": "April 7, 2019",
+      "milestone": "Announced"
+    },
+    {
+      "date": "May 15, 2021",
+      "milestone": "Groundbreaking",
+      "by": "Brook P. Hales"
+    },
+    {
+      "by": "Russell M. Nelson",
+      "date": "November 10, 2024",
+      "milestone": "Dedicated"
+    },
+    {
+      "date": "26 September–19 October 2024",
+      "milestone": "Open House"
+    }
+  ],
+  "services": {
+    "distributionCenter": false,
+    "templeHousing": false,
+    "visitorsCenter": false,
+    "templeClothing": true,
+    "arrivalCenter": false
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 10 November 2024 by Russell M. Nelson",
+    "text": "O, God our Eternal Father, in the name of Jesus Christ, we are assembled to dedicate this, the Deseret Peak Utah Temple of The Church of Jesus Christ of Latter-day Saints.\nWe are grateful to be Thy covenant children. We thank Thee for Thy beloved Son, Jesus Christ, our Savior and Redeemer. We are grateful that, because of His Atonement, we have the possibility of eternal life with Thee and with our loved ones.\nHeavenly Father, we praise and honor Thee and Thy Beloved Son.\nWe are grateful for Joseph Smith, Prophet of the Restoration. His faithfulness made it possible for the gospel to roll forth throughout the earth as a stone cut out of the mountain without hands.\nWe are thankful for Thy faithful tithe-payers, throughout the world, who have helped to fund this temple.\nNow, invoking the keys of the holy apostleship vested in me, and by the authority of the holy Melchizedek Priesthood, I now dedicate to Thee and Thy Beloved Son, Jesus Christ, the Deseret Peak Utah Temple for its sacred purposes.\nWe dedicate this temple from its footings to its tower. We dedicate each room for its designated purpose. We dedicate the baptistry and the altars, where sacred covenants are made. We dedicate the celestial room to be a place of personal revelation and peace.\nWe ask Thee to bless the audiovisual equipment, and all other essential systems. Please bless the sacred ground upon which this magnificent structure stands.\nWe also dedicate the adjacent meetinghouse with its grounds and facilities for its designated purpose.\nWilt Thou protect Thy house and its surroundings from the elements and from any who might approach these sacred premises with evil intent? May this sacred structure bring beauty and peace to the Tooele Valley. May Thy holy house become a beacon of hope to all who see it.\nWe ask Thee to bless the temple presidency, the matron and her assistants, and all those who will serve as temple workers.\nWe are grateful to be disciples of Jesus Christ and to know that He stands at the head of His Church. He directs His work through those whom we sustain as prophets, seers, and revelators.\nWe pray that this temple may be a house of peace and personal revelation for all who worthily enter these doors. May their families be strengthened and protected as they serve here.\nPlease inspire our youth to attend Thy house often. Help them to discern truth from error. Please bless them with a desire to always be worthy of a temple recommend. Please inspire all who enter Thy house to stand as witnesses of Thee and Thy Beloved Son.\nFor these blessings, and all else that Thou seest fit to grant unto us, we thank Thee.\nWe love Thee, dear Father, and we love Thy Son Jesus Christ. Humbly, we offer this prayer of dedication in the sacred name of Jesus Christ, amen."
+  },
+  "more": {
+    "flag": "🇺🇸",
+    "FHECode": "DPEAK",
+    "nativeName": "Deseret Peak Utah Temple (English)"
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/deseret-peak-utah-temple?lang=eng",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4119593",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/deseret-peak-utah-temple/2024-11-10?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/deseret-peak-utah-temple/"
+  },
+  "presidents": [
+    {
+      "president": "Kenneth Lee Hale",
+      "matron": "Jennie Williamson Hale",
+      "years": "2024–2024"
+    }
+  ],
+  "districts": [
+    {
+      "type": "stake",
+      "name": "Erda Utah Stake"
+    },
+    {
+      "name": "Grantsville Utah Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Grantsville Utah West Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Lake Point Utah Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Stansbury Park Utah South Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Stansbury Park Utah Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Tooele Utah East Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Tooele Utah North Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Tooele Utah South Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Tooele Utah Stake"
+    },
+    {
+      "name": "Tooele Utah Valley View Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Tooele Utah West Stake"
+    },
+    {
+      "name": "Wendover Utah District",
+      "type": "district"
+    }
+  ],
+  "media": [
+    {
+      "subject": "cover",
+      "caption": "Deseret Peak Utah Temple",
+      "full": "https://www.churchofjesuschrist.org/imgs/tlt3bx603mu8w1gzxwx5eyw8f5yt3qk47spco3yd/full/1600%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/tlt3bx603mu8w1gzxwx5eyw8f5yt3qk47spco3yd/full/800%2C/0/default"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53162-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53162.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53165.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53165-thumb.jpg",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53172.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53172-thumb.jpg",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53188.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53188-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53191-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53191.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53196.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53196-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53198.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53198-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53207.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Waiting Area",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53207-thumb.jpg",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc. Baptistry",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53208-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53208.jpg"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53209.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53209-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc. Baptistry",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc. Art Glass Detail",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53210.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53210-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53211.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc. Welcome Desk",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53211-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc. Marriage Waiting Room",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53212-thumb.jpg",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53212.jpg"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53213.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Bridal Area",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53213-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53214.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Foyer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53214-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53215.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53215-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc. Grand Staircase"
+    },
+    {
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53216-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53216.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Baptismal Font Oxen",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53217-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc. Bride's Room",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53217.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53218-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53218.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Baptismal Font Stairs"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53219-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53219.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Chapel",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53220-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Grand Staircase",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53220.jpg"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc. Entry",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53221.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53221-thumb.jpg",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53222.jpg",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc. Waiting Area",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53222-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc. Sealing Room Mirrors",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53223.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53223-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc. Sealing Room",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53224.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53224-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53225.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Celestial Room Chandelier",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53225-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53226-thumb.jpg",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc. Hallway",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53226.jpg"
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc. Sealing Room Altar",
+      "subject": "official",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53227-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53227.jpg"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc. Art Glass",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53228-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53228.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53229-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc. Baptistry",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53229.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc. Bride's Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53230-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53230.jpg",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53231.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53231-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc. Celestial Room"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53232.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Celestial Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53232-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc. Instruction Room",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53233.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53233-thumb.jpg"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc. Marriage Waiting Room",
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53234-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53234.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-17820.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2021, Intellectual Reserve, Inc.",
+      "credit": "2021 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-17820-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-9441.jpg",
+      "type": "photograph",
+      "caption": "© 2020, Intellectual Reserve, Inc. Rendering of the Baptistry",
+      "credit": "2020 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-9441-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2020, Intellectual Reserve, Inc. Rendering of the Celestial Room",
+      "credit": "2020 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-9442.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-9442-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-9443-thumb.jpg",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-9443.jpg",
+      "type": "photograph",
+      "caption": "© 2020, Intellectual Reserve, Inc. Rendering of a Sealing Room",
+      "credit": "2020 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-9444.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-9444-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2020, Intellectual Reserve, Inc. Rendering of an Instruction Room",
+      "credit": "2020 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2020, Intellectual Reserve, Inc. Rendering of the Welcome Desk",
+      "credit": "2020 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-9445.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-9445-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-8962-thumb.jpg",
+      "subject": "official",
+      "credit": "2020 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2020, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-8962.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-61540.jpg",
+      "credit": "13 June 2025 | Frederick D Provoncha",
+      "caption": "© 13 June 2025, Frederick D Provoncha. View of the temple with the at sunset with the Great Salt Lake in the background",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-61540-thumb.jpg"
+    },
+    {
+      "credit": "1 June 2025 | Frank Lewis",
+      "subject": "gallery",
+      "caption": "© 1 June 2025, Frank Lewis. A sunset view of the Deseret Peak Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-60928.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-60928-thumb.jpg"
+    },
+    {
+      "credit": "20 April 2025 | Lindsay Allen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59494.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59494-thumb.jpg",
+      "caption": "© 20 April 2025, Lindsay Allen ."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59495.jpg",
+      "caption": "© 20 April 2025, Lindsay Allen .",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59495-thumb.jpg",
+      "credit": "20 April 2025 | Lindsay Allen",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59387-thumb.jpg",
+      "caption": "© 10 April 2025, Mark Williams.",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59387.jpg",
+      "credit": "10 April 2025 | Mark Williams"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59388-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 10 April 2025, Mark Williams.",
+      "subject": "gallery",
+      "credit": "10 April 2025 | Mark Williams",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59388.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59081-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 28 March 2025, Michael McCorristin.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59081.jpg",
+      "type": "photograph",
+      "credit": "28 March 2025 | Michael McCorristin"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59290.jpg",
+      "credit": "1 March 2025 | Miles Belnap",
+      "caption": "© 1 March 2025, Miles Belnap.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59290-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59293.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59293-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "1 March 2025 | Miles Belnap",
+      "caption": "© 1 March 2025, Miles Belnap."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59854-thumb.jpg",
+      "type": "photograph",
+      "credit": "1 March 2025 | Miles Belnap",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59854.jpg",
+      "caption": "© 1 March 2025, Miles Belnap.",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59855-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59855.jpg",
+      "credit": "1 March 2025 | Miles Belnap",
+      "subject": "gallery",
+      "caption": "© 1 March 2025, Miles Belnap."
+    },
+    {
+      "credit": "1 March 2025 | Miles Belnap",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59856-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59856.jpg",
+      "caption": "© 1 March 2025, Miles Belnap.",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59857-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59857.jpg",
+      "credit": "1 March 2025 | Miles Belnap",
+      "caption": "© 1 March 2025, Miles Belnap."
+    },
+    {
+      "type": "photograph",
+      "caption": "© 1 March 2025, Miles Belnap.",
+      "credit": "1 March 2025 | Miles Belnap",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59858-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59858.jpg",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59860.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59860-thumb.jpg",
+      "caption": "© 1 March 2025, Miles Belnap.",
+      "credit": "1 March 2025 | Miles Belnap"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59861-thumb.jpg",
+      "caption": "© 1 March 2025, Miles Belnap.",
+      "type": "photograph",
+      "credit": "1 March 2025 | Miles Belnap",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59861.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59862.jpg",
+      "subject": "gallery",
+      "caption": "© 1 March 2025, Miles Belnap.",
+      "credit": "1 March 2025 | Miles Belnap",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59862-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59863.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59863-thumb.jpg",
+      "credit": "1 March 2025 | Miles Belnap",
+      "subject": "gallery",
+      "caption": "© 1 March 2025, Miles Belnap."
+    },
+    {
+      "type": "photograph",
+      "credit": "1 March 2025 | Miles Belnap",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59864.jpg",
+      "caption": "© 1 March 2025, Miles Belnap.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59864-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59865.jpg",
+      "caption": "© 1 March 2025, Miles Belnap.",
+      "credit": "1 March 2025 | Miles Belnap",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59865-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 6 February 2025, Calvin.",
+      "credit": "6 February 2025 | Calvin",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-57282-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-57282.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "credit": "January 2025 | Justin Ervin Lehman",
+      "caption": "© January 2025, Justin Ervin Lehman.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-56476.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-56476-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-56477-thumb.jpg",
+      "caption": "© January 2025, Justin Ervin Lehman.",
+      "credit": "January 2025 | Justin Ervin Lehman",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-56477.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-56478.jpg",
+      "credit": "January 2025 | Justin Ervin Lehman",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-56478-thumb.jpg",
+      "type": "photograph",
+      "caption": "© January 2025, Justin Ervin Lehman."
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-56479-thumb.jpg",
+      "caption": "© January 2025, Justin Ervin Lehman.",
+      "type": "photograph",
+      "credit": "January 2025 | Justin Ervin Lehman",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-56479.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-56480-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© January 2025, Justin Ervin Lehman.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-56480.jpg",
+      "credit": "January 2025 | Justin Ervin Lehman"
+    },
+    {
+      "subject": "gallery",
+      "credit": "18 December 2024 | K. Packer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-56080.jpg",
+      "type": "photograph",
+      "caption": "© 18 December 2024, K. Packer. Christmas at the Deseret Peak Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-56080-thumb.jpg"
+    },
+    {
+      "caption": "© 6 December 2024, Rick Satterfield.",
+      "credit": "6 December 2024 | Rick Satterfield",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-56728.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-56728-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "6 December 2024 | Rick Satterfield",
+      "type": "photograph",
+      "caption": "© 6 December 2024, Rick Satterfield.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-56729.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-56729-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-56730-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 6 December 2024, Rick Satterfield.",
+      "credit": "6 December 2024 | Rick Satterfield",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-56730.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-56731.jpg",
+      "type": "photograph",
+      "credit": "6 December 2024 | Rick Satterfield",
+      "caption": "© 6 December 2024, Rick Satterfield.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-56731-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-56732.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-56732-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "6 December 2024 | Rick Satterfield",
+      "caption": "© 6 December 2024, Rick Satterfield."
+    },
+    {
+      "credit": "6 December 2024 | Rick Satterfield",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-56733-thumb.jpg",
+      "caption": "© 6 December 2024, Rick Satterfield.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-56733.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 6 December 2024, Rick Satterfield.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-56734.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-56734-thumb.jpg",
+      "credit": "6 December 2024 | Rick Satterfield"
+    },
+    {
+      "caption": "© 6 December 2024, Rick Satterfield.",
+      "credit": "6 December 2024 | Rick Satterfield",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-56735.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-56735-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53603.jpg",
+      "type": "photograph",
+      "credit": "30 September 2024 | Michael Provard",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53603-thumb.jpg",
+      "caption": "© 30 September 2024, Michael Provard."
+    },
+    {
+      "credit": "18 September 2024 | Greg Farley",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-54400-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-54400.jpg",
+      "type": "photograph",
+      "caption": "© 18 September 2024, Greg Farley."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-57119.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 7 September 2024, Dan Lee. Looking south across the wheat fields",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-57119-thumb.jpg",
+      "credit": "7 September 2024 | Dan Lee"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52794.jpg",
+      "type": "photograph",
+      "caption": "© 3 September 2024, Frank Lewis. During the magical hour before sunset at the Deseret Peak Utah Temple",
+      "credit": "3 September 2024 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52794-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52795-thumb.jpg",
+      "credit": "3 September 2024 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52795.jpg",
+      "caption": "© 3 September 2024, Frank Lewis. Sunlight reflecting vibrant colors on the Deseret Peak Utah Temple",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 3 September 2024, Frank Lewis. Sunlight reflecting vibrant colors on the Deseret Peak Utah Temple",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52796-thumb.jpg",
+      "credit": "3 September 2024 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52796.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 3 September 2024, Frank Lewis. Sunlight reflecting vibrant colors on the Deseret Peak Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52797.jpg",
+      "credit": "3 September 2024 | Frank Lewis",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52797-thumb.jpg"
+    },
+    {
+      "caption": "© 3 September 2024, Frank Lewis. Illuminated under a stormy sky above the Deseret Peak Utah Temple",
+      "credit": "3 September 2024 | Frank Lewis",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52798-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52798.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "3 September 2024 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52799-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52799.jpg",
+      "caption": "© 3 September 2024, Frank Lewis. Illuminated under a stormy sky above the Deseret Peak Utah Temple",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 3 September 2024, Frank Lewis. Illuminated under a stormy sky above the Deseret Peak Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52800-thumb.jpg",
+      "type": "photograph",
+      "credit": "3 September 2024 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52800.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52801.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52801-thumb.jpg",
+      "credit": "3 September 2024 | Frank Lewis",
+      "caption": "© 3 September 2024, Frank Lewis. Serene dusk at west courtyard of the Deseret Peak Utah Temple"
+    },
+    {
+      "caption": "© 3 September 2024, Frank Lewis. Twilight serenity at the gates of the Deseret Peak Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52802.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52802-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "3 September 2024 | Frank Lewis"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52296.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52296-thumb.jpg",
+      "caption": "© 3 September 2024, Frank Lewis. A first glimpse through the gates of the newly built Deseret Peak Utah Temple",
+      "credit": "3 September 2024 | Frank Lewis",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52297.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52297-thumb.jpg",
+      "caption": "© 3 September 2024, Frank Lewis. A close-up view of the newly built Deseret Peak Utah Temple",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "3 September 2024 | Frank Lewis"
+    },
+    {
+      "credit": "3 September 2024 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52390-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52390.jpg",
+      "caption": "© 3 September 2024, Frank Lewis. A dramatic sky above the newly constructed Deseret Peak Utah Temple"
+    },
+    {
+      "credit": "3 September 2024 | Frank Lewis",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52391-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52391.jpg",
+      "caption": "© 3 September 2024, Frank Lewis. A dramatic sky above the newly constructed Deseret Peak Utah Temple"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52392.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52392-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 3 September 2024, Frank Lewis. A dramatic sky above the newly constructed Deseret Peak Utah Temple",
+      "credit": "3 September 2024 | Frank Lewis"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52289.jpg",
+      "credit": "2 September 2024 | Frank Lewis",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52289-thumb.jpg",
+      "caption": "© 2 September 2024, Frank Lewis. When the sunlight turns magical at the Deseret Peak Utah Temple"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52290-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52290.jpg",
+      "credit": "2 September 2024 | Frank Lewis",
+      "subject": "gallery",
+      "caption": "© 2 September 2024, Frank Lewis. Stars and Stripes unfurled at the Deseret Peak Utah Temple",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52293-thumb.jpg",
+      "caption": "© 2 September 2024, Frank Lewis. A twilight sky hints of daylight fading at the Deseret Peak Utah Temple",
+      "credit": "2 September 2024 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52293.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52267-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52267.jpg",
+      "credit": "1 September 2024 | Henry Diaz",
+      "subject": "gallery",
+      "caption": "© 1 September 2024, Henry Diaz."
+    },
+    {
+      "caption": "© 1 September 2024, Henry Diaz.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52268.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52268-thumb.jpg",
+      "credit": "1 September 2024 | Henry Diaz",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52269-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52269.jpg",
+      "credit": "1 September 2024 | Henry Diaz",
+      "caption": "© 1 September 2024, Henry Diaz."
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52270.jpg",
+      "subject": "gallery",
+      "caption": "© 1 September 2024, Henry Diaz.",
+      "credit": "1 September 2024 | Henry Diaz",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52270-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-61539.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-61539-thumb.jpg",
+      "caption": "© 29 August 2024, Frederick D Provoncha. The temple at sunset",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "29 August 2024 | Frederick D Provoncha"
+    },
+    {
+      "credit": "25 August 2024 | Lindsay Allen",
+      "subject": "gallery",
+      "caption": "© 25 August 2024, Lindsay Allen.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59247.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-59247-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-51902.jpg",
+      "credit": "25 August 2024 | Henry Diaz",
+      "caption": "© 25 August 2024, Henry Diaz.",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-51902-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-51903-thumb.jpg",
+      "caption": "© 25 August 2024, Henry Diaz.",
+      "credit": "25 August 2024 | Henry Diaz",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-51903.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-51368-thumb.jpg",
+      "caption": "© 9 August 2024, Frank Lewis. A hazy sky created by wildfire smoke at the Deseret Peak Utah Temple",
+      "type": "photograph",
+      "credit": "9 August 2024 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-51368.jpg",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 9 August 2024, Frank Lewis. Summer colors at the Deseret Peak Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-51369-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "9 August 2024 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-51369.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-51370-thumb.jpg",
+      "credit": "9 August 2024 | Frank Lewis",
+      "caption": "© 9 August 2024, Frank Lewis. Summer colors at the Deseret Peak Utah Temple",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-51370.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "9 August 2024 | Frank Lewis",
+      "caption": "© 9 August 2024, Frank Lewis. Summer colors at the Deseret Peak Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-51371.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-51371-thumb.jpg"
+    },
+    {
+      "caption": "© 27 July 2024, Frank Lewis. Sunset at the Deseret Peak Utah Temple",
+      "credit": "27 July 2024 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-50963-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-50963.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 27 July 2024, Frank Lewis. Sunset at the Deseret Peak Utah Temple",
+      "credit": "27 July 2024 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-50964.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-50964-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-50965.jpg",
+      "caption": "© 27 July 2024, Frank Lewis. Sunset at the Deseret Peak Utah Temple",
+      "credit": "27 July 2024 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-50965-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-50966-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-50966.jpg",
+      "caption": "© 27 July 2024, Frank Lewis. Sunset at the Deseret Peak Utah Temple",
+      "credit": "27 July 2024 | Frank Lewis",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 1 July 2024, Tyler Duersch. Photograph of the Deseret Peak Utah Temple at sunset",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-51380.jpg",
+      "credit": "1 July 2024 | Tyler Duersch",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-51380-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-43552-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 11 December 2023, Greg Farley.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-43552.jpg",
+      "subject": "gallery",
+      "credit": "11 December 2023 | Greg Farley"
+    },
+    {
+      "caption": "10 November 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-54979.jpg",
+      "subject": "construction",
+      "credit": "10 November 2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-54979-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "10 November 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "credit": "10 November 2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-54980-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-54980.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-54981.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-54981-thumb.jpg",
+      "credit": "10 November 2024 | Intellectual Reserve, Inc.",
+      "caption": "10 November 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph"
+    },
+    {
+      "caption": "10 November 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "credit": "10 November 2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-54982.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-54982-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "10 November 2024 | Intellectual Reserve, Inc.",
+      "caption": "10 November 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-54983.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-54983-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-54984-thumb.jpg",
+      "credit": "10 November 2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-54984.jpg",
+      "type": "photograph",
+      "caption": "10 November 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": "10 November 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-54985.jpg",
+      "credit": "10 November 2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-54985-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "10 November 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-54986.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "10 November 2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-54986-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-54987-thumb.jpg",
+      "caption": "10 November 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "10 November 2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-54987.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-54988.jpg",
+      "credit": "10 November 2024 | Intellectual Reserve, Inc.",
+      "caption": "10 November 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-54988-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "23 October 2024 Courtesy of John Bruns",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-54527-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-54527.jpg",
+      "credit": "23 October 2024 | John Bruns",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-54809-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-54809.jpg",
+      "type": "photograph",
+      "caption": "7 October 2024 Courtesy of Jonathan E West",
+      "subject": "construction",
+      "credit": "7 October 2024 | Jonathan E West"
+    },
+    {
+      "type": "photograph",
+      "caption": "7 October 2024 Courtesy of Jonathan E West",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-54810.jpg",
+      "credit": "7 October 2024 | Jonathan E West",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-54810-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-54811.jpg",
+      "type": "photograph",
+      "caption": "7 October 2024 Courtesy of Jonathan E West",
+      "credit": "7 October 2024 | Jonathan E West",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-54811-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-54812.jpg",
+      "subject": "construction",
+      "credit": "7 October 2024 | Jonathan E West",
+      "caption": "7 October 2024 Courtesy of Jonathan E West",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-54812-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53764-thumb.jpg",
+      "caption": "3 October 2024 Courtesy of Miles Belnap Open house",
+      "credit": "3 October 2024 | Miles Belnap",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53764.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": "3 October 2024 Courtesy of Miles Belnap Open house",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53765.jpg",
+      "credit": "3 October 2024 | Miles Belnap",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53765-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "3 October 2024 | Miles Belnap",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53766-thumb.jpg",
+      "type": "photograph",
+      "caption": "3 October 2024 Courtesy of Miles Belnap Open house",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53766.jpg"
+    },
+    {
+      "caption": "3 October 2024 Courtesy of Miles Belnap Open house",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53767.jpg",
+      "credit": "3 October 2024 | Miles Belnap",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53767-thumb.jpg"
+    },
+    {
+      "credit": "3 October 2024 | Miles Belnap",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53768-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "3 October 2024 Courtesy of Miles Belnap Open house",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53768.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53769.jpg",
+      "caption": "3 October 2024 Courtesy of Miles Belnap Open house",
+      "credit": "3 October 2024 | Miles Belnap",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53769-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53393.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53393-thumb.jpg",
+      "type": "photograph",
+      "credit": "28 September 2024 | Clayton Ingram",
+      "caption": "28 September 2024 Courtesy of Clayton Ingram Open house"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "28 September 2024 Courtesy of Clayton Ingram Open house",
+      "credit": "28 September 2024 | Clayton Ingram",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53394-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53394.jpg"
+    },
+    {
+      "credit": "28 September 2024 | Clayton Ingram",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53395.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "28 September 2024 Courtesy of Clayton Ingram Open house",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53395-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53396.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53396-thumb.jpg",
+      "caption": "28 September 2024 Courtesy of Clayton Ingram Open house",
+      "credit": "28 September 2024 | Clayton Ingram",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "28 September 2024 | Clayton Ingram",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53397.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53397-thumb.jpg",
+      "caption": "28 September 2024 Courtesy of Clayton Ingram Open house"
+    },
+    {
+      "credit": "28 September 2024 | Clayton Ingram",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53398.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53398-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "28 September 2024 Courtesy of Clayton Ingram Open house"
+    },
+    {
+      "type": "photograph",
+      "credit": "28 September 2024 | Clayton Ingram",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53399.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53399-thumb.jpg",
+      "caption": "28 September 2024 Courtesy of Clayton Ingram Open house"
+    },
+    {
+      "credit": "28 September 2024 | Clayton Ingram",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53400-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53400.jpg",
+      "caption": "28 September 2024 Courtesy of Clayton Ingram Open house"
+    },
+    {
+      "type": "photograph",
+      "caption": "16 September 2024 Courtesy of Mary",
+      "credit": "16 September 2024 | Mary",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53663-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53663.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53664-thumb.jpg",
+      "caption": "16 September 2024 Courtesy of Mary",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53664.jpg",
+      "credit": "16 September 2024 | Mary"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53665-thumb.jpg",
+      "credit": "16 September 2024 | Mary",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53665.jpg",
+      "caption": "16 September 2024 Courtesy of Mary",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53666-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-53666.jpg",
+      "caption": "16 September 2024 Courtesy of Mary",
+      "credit": "16 September 2024 | Mary",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "15 September 2024 | Henry Diaz",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52764.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52764-thumb.jpg",
+      "caption": "15 September 2024 Courtesy of Henry Diaz"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52765.jpg",
+      "type": "photograph",
+      "credit": "15 September 2024 | Henry Diaz",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52765-thumb.jpg",
+      "subject": "construction",
+      "caption": "15 September 2024 Courtesy of Henry Diaz"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52766-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52766.jpg",
+      "subject": "construction",
+      "caption": "15 September 2024 Courtesy of Henry Diaz",
+      "credit": "15 September 2024 | Henry Diaz"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52767-thumb.jpg",
+      "credit": "15 September 2024 | Henry Diaz",
+      "caption": "15 September 2024 Courtesy of Henry Diaz",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52767.jpg"
+    },
+    {
+      "credit": "15 September 2024 | Henry Diaz",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52768.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52768-thumb.jpg",
+      "caption": "15 September 2024 Courtesy of Henry Diaz",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52769-thumb.jpg",
+      "credit": "15 September 2024 | Henry Diaz",
+      "caption": "15 September 2024 Courtesy of Henry Diaz",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52769.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "15 September 2024 | Henry Diaz",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52770-thumb.jpg",
+      "caption": "15 September 2024 Courtesy of Henry Diaz",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52770.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "15 September 2024 | Henry Diaz",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52771.jpg",
+      "type": "photograph",
+      "caption": "15 September 2024 Courtesy of Henry Diaz",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52771-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52772-thumb.jpg",
+      "credit": "15 September 2024 | Henry Diaz",
+      "type": "photograph",
+      "caption": "15 September 2024 Courtesy of Henry Diaz",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52772.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52603.jpg",
+      "credit": "9 September 2024 | Vaddi Vikram Raj",
+      "type": "photograph",
+      "caption": "9 September 2024 Courtesy of Vaddi Vikram Raj",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52603-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "9 September 2024 Courtesy of Vaddi Vikram Raj",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52604-thumb.jpg",
+      "credit": "9 September 2024 | Vaddi Vikram Raj",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52604.jpg"
+    },
+    {
+      "credit": "8 September 2024 | Dan Lee",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52494-thumb.jpg",
+      "caption": "8 September 2024 Courtesy of Dan Lee",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-52494.jpg"
+    },
+    {
+      "credit": "15 August 2024 | Cyndee Martin",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-51526.jpg",
+      "caption": "15 August 2024 Courtesy of Cyndee Martin",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-51526-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "13 August 2024 Courtesy of Henry Diaz",
+      "credit": "13 August 2024 | Henry Diaz",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-51475.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-51475-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "13 August 2024 | Henry Diaz",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-51476.jpg",
+      "caption": "13 August 2024 Courtesy of Henry Diaz",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-51476-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-51477.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-51477-thumb.jpg",
+      "caption": "13 August 2024 Courtesy of Henry Diaz",
+      "credit": "13 August 2024 | Henry Diaz"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-51478.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-51478-thumb.jpg",
+      "credit": "13 August 2024 | Henry Diaz",
+      "caption": "13 August 2024 Courtesy of Henry Diaz",
+      "subject": "construction"
+    },
+    {
+      "caption": "13 August 2024 Courtesy of Henry Diaz",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-51479.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "13 August 2024 | Henry Diaz",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-51479-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-51480-thumb.jpg",
+      "caption": "13 August 2024 Courtesy of Henry Diaz",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-51480.jpg",
+      "credit": "13 August 2024 | Henry Diaz"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-51332.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-51332-thumb.jpg",
+      "subject": "construction",
+      "credit": "9 August 2024 | Frank Lewis",
+      "caption": "9 August 2024 Courtesy of Frank Lewis"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-51223.jpg",
+      "credit": "31 July 2024 | David Smith",
+      "subject": "construction",
+      "caption": "31 July 2024 Courtesy of David Smith",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-51223-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-50780.jpg",
+      "caption": "16 July 2024 Courtesy of Kris Loertscher",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-50780-thumb.jpg",
+      "credit": "16 July 2024 | Kris Loertscher",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-50595.jpg",
+      "credit": "15 July 2024 | Jaren Bracken",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-50595-thumb.jpg",
+      "caption": "15 July 2024 Courtesy of Jaren Bracken"
+    },
+    {
+      "type": "photograph",
+      "caption": "15 July 2024 Courtesy of Jaren Bracken",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-50596.jpg",
+      "credit": "15 July 2024 | Jaren Bracken",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-50596-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-50597.jpg",
+      "credit": "15 July 2024 | Jaren Bracken",
+      "caption": "15 July 2024 Courtesy of Jaren Bracken",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-50597-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "15 July 2024 Courtesy of Jaren Bracken",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-50598-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-50598.jpg",
+      "credit": "15 July 2024 | Jaren Bracken"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-50599-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-50599.jpg",
+      "credit": "15 July 2024 | Jaren Bracken",
+      "caption": "15 July 2024 Courtesy of Jaren Bracken"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-50600.jpg",
+      "credit": "15 July 2024 | Jaren Bracken",
+      "caption": "15 July 2024 Courtesy of Jaren Bracken",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-50600-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-50601.jpg",
+      "credit": "15 July 2024 | Jaren Bracken",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-50601-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "15 July 2024 Courtesy of Jaren Bracken"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "15 July 2024 | Jaren Bracken",
+      "caption": "15 July 2024 Courtesy of Jaren Bracken",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-50602.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-50602-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-50498-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-50498.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "4 July 2024 | Jaren Bracken",
+      "caption": "4 July 2024 Courtesy of Jaren Bracken"
+    },
+    {
+      "credit": "4 July 2024 | Jaren Bracken",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-50499-thumb.jpg",
+      "caption": "4 July 2024 Courtesy of Jaren Bracken",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-50499.jpg"
+    },
+    {
+      "credit": "4 July 2024 | Jaren Bracken",
+      "caption": "4 July 2024 Courtesy of Jaren Bracken",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-50500.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-50500-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-49919.jpg",
+      "type": "photograph",
+      "credit": "13 June 2024 | 'Henry Diaz",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-49919-thumb.jpg",
+      "caption": "13 June 2024 Courtesy of 'Henry Diaz",
+      "subject": "construction"
+    },
+    {
+      "credit": "30 May 2024 | Crystal Jade Vernon Skeen",
+      "caption": "30 May 2024 Courtesy of Crystal Jade Vernon Skeen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-49458.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-49458-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-49459.jpg",
+      "credit": "25 May 2024 | Wes Cindy Collins",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "25 May 2024 Courtesy of Wes Cindy Collins",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-49459-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-49259.jpg",
+      "caption": "25 May 2024 Courtesy of Kelly Harris Clegg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-49259-thumb.jpg",
+      "subject": "construction",
+      "credit": "25 May 2024 | Kelly Harris Clegg"
+    },
+    {
+      "credit": "25 May 2024 | Wes Cindy Collins",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "25 May 2024 Courtesy of Wes Cindy Collins",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-49260-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-49260.jpg"
+    },
+    {
+      "caption": "19 May 2024 Courtesy of Jaren Bracken",
+      "credit": "19 May 2024 | Jaren Bracken",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-49181.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-49181-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-49188-thumb.jpg",
+      "credit": "19 May 2024 | Jaren Bracken",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-49188.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "19 May 2024 Courtesy of Jaren Bracken"
+    },
+    {
+      "caption": "19 May 2024 Courtesy of Jaren Bracken",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-49189-thumb.jpg",
+      "credit": "19 May 2024 | Jaren Bracken",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-49189.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "18 May 2024 Courtesy of Jaren Bracken",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-49173.jpg",
+      "credit": "18 May 2024 | Jaren Bracken",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-49173-thumb.jpg"
+    },
+    {
+      "credit": "18 May 2024 | Jaren Bracken",
+      "caption": "18 May 2024 Courtesy of Jaren Bracken",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-49174-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-49174.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "18 May 2024 Courtesy of Jaren Bracken",
+      "credit": "18 May 2024 | Jaren Bracken",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-49175.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-49175-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-49176.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-49176-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "18 May 2024 | Jaren Bracken",
+      "caption": "18 May 2024 Courtesy of Jaren Bracken"
+    },
+    {
+      "caption": "18 May 2024 Courtesy of Jaren Bracken",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-49177.jpg",
+      "subject": "construction",
+      "credit": "18 May 2024 | Jaren Bracken",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-49177-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-49178.jpg",
+      "caption": "18 May 2024 Courtesy of Jaren Bracken",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-49178-thumb.jpg",
+      "subject": "construction",
+      "credit": "18 May 2024 | Jaren Bracken"
+    },
+    {
+      "credit": "© Greg Farley. All rights reserved.",
+      "thumb": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/deseret-peak-utah-temple/deseret-peak-utah-temple-54400-main.jpg",
+      "type": "photograph",
+      "subject": "unofficial",
+      "caption": null
+    },
+    {
+      "type": "video",
+      "subject": "3d model",
+      "youtubeID": "z8jh_p6OEVM",
+      "caption": "3D Model created by Brian Olson"
+    },
+    {
+      "youtubeID": "J6wYpUuZCVs",
+      "caption": "Virtual Tour created by The Church of Jesus Christ of Latter-day Saints",
+      "type": "video",
+      "subject": "virtual tour"
+    },
+    {
+      "youtubeID": "lcoK2sL-2Vg",
+      "type": "video",
+      "caption": "Groundbreaking video created by The Church of Jesus Christ of Latter-day Saints",
+      "subject": "other"
+    }
+  ]
+}

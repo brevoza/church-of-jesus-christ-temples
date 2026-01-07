@@ -1,0 +1,64 @@
+{
+  "id": "san-jose-del-monte-philippines-temple",
+  "name": "San Jose del Monte Philippines Temple",
+  "description": "The San Jose del Monte Philippines Temple is in the planning phase, with no groundbreaking date or site location announced yet. President Russell M. Nelson revealed plans for the temple during the 195th Annual General Conference on April 6, 2025. This temple will be the 14th in the Philippines, where there are over 880,000 Latter-day Saints across approximately 1,325 congregations. The country currently has 13 other temples either announced, under construction, or in operation. Since the introduction of missionary work in 1961, the Church has experienced rapid growth in the Philippines.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:31.540643Z",
+  "__createTime": "2025-10-17T01:24:31.540643Z",
+  "location": {
+    "address": null,
+    "postalCode": null,
+    "country": "Philippines",
+    "state": null,
+    "latitude": null,
+    "officialLocation": "Philippines",
+    "phone": null,
+    "city": "San Jose del Monte",
+    "longitude": null
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/san-jose-del-monte-philippines-temple?lang=eng",
+    "dedicatoryPrayer": null,
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/san-jose-del-monte-philippines-temple/"
+  },
+  "services": {
+    "distributionCenter": false,
+    "templeClothing": false,
+    "templeHousing": false,
+    "arrivalCenter": false,
+    "cafeteria": false
+  },
+  "dedicatoryPrayer": {},
+  "more": {
+    "flag": null,
+    "nativeName": "San Jose del Monte Filipinas Templo (Tagalog)"
+  },
+  "timeline": [
+    {
+      "date": "April 6, 2025",
+      "milestone": "Announced"
+    }
+  ],
+  "closures": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-jose-del-monte-philippines-temple/san-jose-del-monte-philippines-temple-59006.jpg",
+      "caption": "San Jose del Monte Philippines Temple",
+      "subject": "cover",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-jose-del-monte-philippines-temple/san-jose-del-monte-philippines-temple-59006.jpg",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph"
+    },
+    {
+      "credit": "11 April 2024 | Google",
+      "type": "photograph",
+      "caption": "11 April 2024 Courtesy of Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-jose-del-monte-philippines-temple/san-jose-del-monte-philippines-temple-59006.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-jose-del-monte-philippines-temple/san-jose-del-monte-philippines-temple-59006-thumb.jpg"
+    }
+  ]
+}

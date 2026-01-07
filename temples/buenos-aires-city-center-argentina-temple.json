@@ -1,0 +1,164 @@
+{
+  "id": "buenos-aires-city-center-argentina-temple",
+  "name": "Buenos Aires City Center Argentina Temple",
+  "description": "The Buenos Aires City Center Argentina Temple is currently in the planning phase, with no groundbreaking date set. The temple's location was announced on December 16, 2024, at a 1.56-acre site at the intersection of Avenida Córdoba and Reconquista in the San Nicolás neighborhood of Downtown Buenos Aires. An exterior rendering was released on June 9, 2025, showcasing a multistory building that will include a replica of the Christus statue. This temple will be the sixth in Argentina and the tenth in Buenos Aires, joining the existing Buenos Aires Argentina Temple dedicated in 1986. Argentina has approximately 475,000 Latter-day Saints and 725 congregations within its population of over 45 million.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:03.493638Z",
+  "__createTime": "2025-10-17T01:24:03.493638Z",
+  "info": {
+    "elevation": "42 feet",
+    "site": "1.56 acres"
+  },
+  "location": {
+    "city": "Buenos Aires",
+    "address": "Avenida Cordoba Esquina Reconquista",
+    "postalCode": null,
+    "phone": null,
+    "officialLocation": "Argentina",
+    "latitude": -34.59917085,
+    "longitude": -58.37306,
+    "country": "Argentina",
+    "state": null
+  },
+  "closures": {},
+  "timeline": [
+    {
+      "date": "October 2, 2022",
+      "milestone": "Announced"
+    }
+  ],
+  "services": {
+    "templeHousing": false,
+    "arrivalCenter": false,
+    "cafeteria": false,
+    "distributionCenter": false,
+    "templeClothing": false
+  },
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/buenos-aires-city-center-argentina-temple/",
+    "dedicatoryPrayer": null,
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/buenos-aires-city-center-argentina-temple?lang=eng"
+  },
+  "more": {
+    "nativeName": "Templo do Centro de Buenos Aires, Argentina (Spanish)",
+    "flag": "🇦🇷"
+  },
+  "dedicatoryPrayer": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "full": "https://www.churchofjesuschrist.org/imgs/zaz1fe9x1u2j9bzrz409ewvtycy7f9uy7n5r9ryi/full/1600%2C/0/default",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/zaz1fe9x1u2j9bzrz409ewvtycy7f9uy7n5r9ryi/full/800%2C/0/default",
+      "type": "photograph",
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org",
+      "caption": "Buenos Aires City Center Argentina Temple"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/buenos-aires-city-center-argentina-temple/buenos-aires-city-center-argentina-temple-61078.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/buenos-aires-city-center-argentina-temple/buenos-aires-city-center-argentina-temple-61078-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "caption": "© 2025, Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/buenos-aires-city-center-argentina-temple/buenos-aires-city-center-argentina-temple-61091.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/buenos-aires-city-center-argentina-temple/buenos-aires-city-center-argentina-temple-61091-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/buenos-aires-city-center-argentina-temple/buenos-aires-city-center-argentina-temple-61092-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/buenos-aires-city-center-argentina-temple/buenos-aires-city-center-argentina-temple-61092.jpg"
+    },
+    {
+      "credit": "21 February 2025 | Gabriel Chard",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/buenos-aires-city-center-argentina-temple/buenos-aires-city-center-argentina-temple-57708.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/buenos-aires-city-center-argentina-temple/buenos-aires-city-center-argentina-temple-57708-thumb.jpg",
+      "caption": "21 February 2025 Courtesy of Gabriel Chard Temple site",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "caption": "21 February 2025 Courtesy of Gabriel Chard Temple site",
+      "credit": "21 February 2025 | Gabriel Chard",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/buenos-aires-city-center-argentina-temple/buenos-aires-city-center-argentina-temple-57709.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/buenos-aires-city-center-argentina-temple/buenos-aires-city-center-argentina-temple-57709-thumb.jpg"
+    },
+    {
+      "credit": "21 February 2025 | Gabriel Chard",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/buenos-aires-city-center-argentina-temple/buenos-aires-city-center-argentina-temple-57710.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/buenos-aires-city-center-argentina-temple/buenos-aires-city-center-argentina-temple-57710-thumb.jpg",
+      "caption": "21 February 2025 Courtesy of Gabriel Chard Temple site"
+    },
+    {
+      "credit": "21 February 2025 | Gabriel Chard",
+      "caption": "21 February 2025 Courtesy of Gabriel Chard Temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/buenos-aires-city-center-argentina-temple/buenos-aires-city-center-argentina-temple-57711-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/buenos-aires-city-center-argentina-temple/buenos-aires-city-center-argentina-temple-57711.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/buenos-aires-city-center-argentina-temple/buenos-aires-city-center-argentina-temple-35151.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "15 March 2023 Courtesy of Ricardo Pristupluk | LA NACION Temple site",
+      "credit": "15 March 2023 | Ricardo Pristupluk | LA NACION",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/buenos-aires-city-center-argentina-temple/buenos-aires-city-center-argentina-temple-35151-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/buenos-aires-city-center-argentina-temple/buenos-aires-city-center-argentina-temple-35152.jpg",
+      "subject": "construction",
+      "caption": "15 March 2023 Courtesy of Ricardo Pristupluk | LA NACION Temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/buenos-aires-city-center-argentina-temple/buenos-aires-city-center-argentina-temple-35152-thumb.jpg",
+      "credit": "15 March 2023 | Ricardo Pristupluk | LA NACION",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/buenos-aires-city-center-argentina-temple/buenos-aires-city-center-argentina-temple-35153-thumb.jpg",
+      "caption": "15 March 2023 Courtesy of Ricardo Pristupluk | LA NACION Temple site",
+      "credit": "15 March 2023 | Ricardo Pristupluk | LA NACION",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/buenos-aires-city-center-argentina-temple/buenos-aires-city-center-argentina-temple-35153.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "15 March 2023 | Ricardo Pristupluk | LA NACION",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/buenos-aires-city-center-argentina-temple/buenos-aires-city-center-argentina-temple-35154.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "15 March 2023 Courtesy of Ricardo Pristupluk | LA NACION Temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/buenos-aires-city-center-argentina-temple/buenos-aires-city-center-argentina-temple-35154-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/buenos-aires-city-center-argentina-temple/buenos-aires-city-center-argentina-temple-36743.jpg",
+      "caption": "August 2022 Courtesy of Google Temple site",
+      "type": "photograph",
+      "credit": "August 2022 | Google",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/buenos-aires-city-center-argentina-temple/buenos-aires-city-center-argentina-temple-36743-thumb.jpg"
+    },
+    {
+      "thumb": null,
+      "type": "photograph",
+      "caption": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/buenos-aires-city-center-argentina-temple/buenos-aires-city-center-argentina-temple-61078-main.jpg",
+      "subject": "unofficial"
+    }
+  ]
+}

@@ -1,0 +1,512 @@
+{
+  "id": "lethbridge-alberta-temple",
+  "name": "Lethbridge Alberta Temple",
+  "description": "The Lethbridge Alberta Temple will have its groundbreaking ceremony presided over by Elder Randall K. Bennett, the North America Central Area President, on April 26, 2025. This temple will be built on a nine-acre site at the intersection of Whoop Up Drive West and Mauretania Road West. The design includes a multistory structure of approximately 45,000 square feet, along with a distribution center. The official exterior rendering was made public on April 29, 2024, following the announcement of the temple's construction by President Russell M. Nelson during the April 2023 General Conference. This temple will be the tenth in Canada, serving a community of around 100,000 residents in Lethbridge.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:17.841198Z",
+  "__createTime": "2025-10-17T01:24:17.841198Z",
+  "info": {
+    "elevation": "3,074 feet",
+    "totalfloorarea": "45,000 square feet",
+    "site": "9 acres",
+    "rooms": {
+      "baptistry": 1,
+      "sealing": 3,
+      "instruction": 4
+    }
+  },
+  "location": {
+    "address": "38 Mauretania Rd W",
+    "latitude": 49.67041434,
+    "postalCode": null,
+    "officialLocation": "Alberta, Canada",
+    "phone": null,
+    "country": "Canada",
+    "state": "Alberta",
+    "longitude": -112.91089,
+    "city": "Lethbridge"
+  },
+  "services": {
+    "templeHousing": false,
+    "distributionCenter": false,
+    "cafeteria": false,
+    "arrivalCenter": false,
+    "templeClothing": false
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/lethbridge-alberta-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/lethbridge-alberta-temple/",
+    "dedicatoryPrayer": null,
+    "appointment": null
+  },
+  "timeline": [
+    {
+      "date": "April 2, 2023",
+      "milestone": "Announced"
+    },
+    {
+      "by": "Randall K. Bennett",
+      "date": "April 26, 2025",
+      "milestone": "Groundbreaking"
+    }
+  ],
+  "more": {
+    "FHECode": "LETHB",
+    "flag": "🇨🇦",
+    "nativeName": "Templo de Lethbridge, Alberta (English)"
+  },
+  "dedicatoryPrayer": {},
+  "closures": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "full": "https://www.churchofjesuschrist.org/imgs/cfd4bfab13a611ef9048eeeeac1eee0fd2727953/full/1600%2C/0/default",
+      "caption": "Lethbridge Alberta Temple",
+      "subject": "cover",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/cfd4bfab13a611ef9048eeeeac1eee0fd2727953/full/800%2C/0/default",
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-48270.jpg",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc. Exterior rendering",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-48270-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc. Site plan",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-64245.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-64245-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "8 September 2025 | Lethbridge Temple Pictures Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-64238-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-64238.jpg",
+      "caption": "8 September 2025 Courtesy of Lethbridge Temple Pictures Facebook page"
+    },
+    {
+      "credit": "8 September 2025 | Lethbridge Temple Pictures Facebook page",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-64239-thumb.jpg",
+      "caption": "8 September 2025 Courtesy of Lethbridge Temple Pictures Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-64239.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-64240.jpg",
+      "caption": "8 September 2025 Courtesy of Lethbridge Temple Pictures Facebook page",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "8 September 2025 | Lethbridge Temple Pictures Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-64240-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-64241.jpg",
+      "type": "photograph",
+      "credit": "8 September 2025 | Lethbridge Temple Pictures Facebook page",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-64241-thumb.jpg",
+      "caption": "8 September 2025 Courtesy of Lethbridge Temple Pictures Facebook page"
+    },
+    {
+      "credit": "8 September 2025 | Lethbridge Temple Pictures Facebook page",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-64242-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-64242.jpg",
+      "caption": "8 September 2025 Courtesy of Lethbridge Temple Pictures Facebook page",
+      "subject": "construction"
+    },
+    {
+      "credit": "8 September 2025 | Lethbridge Temple Pictures Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-64243.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-64243-thumb.jpg",
+      "caption": "8 September 2025 Courtesy of Lethbridge Temple Pictures Facebook page",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-64244-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-64244.jpg",
+      "credit": "8 September 2025 | Lethbridge Temple Pictures Facebook page",
+      "subject": "construction",
+      "caption": "8 September 2025 Courtesy of Lethbridge Temple Pictures Facebook page"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-64202-thumb.jpg",
+      "caption": "6 September 2025 Courtesy of Lethbridge Alberta Temple Facebook page",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-64202.jpg",
+      "credit": "6 September 2025 | Lethbridge Alberta Temple Facebook page"
+    },
+    {
+      "caption": "28 August 2025 Courtesy of Lethbridge Alberta Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-64017-thumb.jpg",
+      "credit": "28 August 2025 | Lethbridge Alberta Temple Facebook page",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-64017.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "28 August 2025 Courtesy of Lethbridge Alberta Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-64018-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "28 August 2025 | Lethbridge Alberta Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-64018.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "13 August 2025 | Mike Harris",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-63286-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-63286.jpg",
+      "caption": "13 August 2025 Courtesy of Mike Harris",
+      "subject": "construction"
+    },
+    {
+      "credit": "13 August 2025 | Mike Harris",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-63287-thumb.jpg",
+      "caption": "13 August 2025 Courtesy of Mike Harris",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-63287.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "13 August 2025 Courtesy of Mike Harris",
+      "credit": "13 August 2025 | Mike Harris",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-63288.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-63288-thumb.jpg"
+    },
+    {
+      "caption": "13 August 2025 Courtesy of Mike Harris",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-63289.jpg",
+      "type": "photograph",
+      "credit": "13 August 2025 | Mike Harris",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-63289-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "25 July 2025 Courtesy of Mike Harris",
+      "credit": "25 July 2025 | Mike Harris",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-62714.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-62714-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-63263-thumb.jpg",
+      "caption": "13 July 2025 Courtesy of Lethbridge Alberta Temple Facebook page",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "13 July 2025 | Lethbridge Alberta Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-63263.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-62088-thumb.jpg",
+      "caption": "6 July 2025 Courtesy of Mike Harris Forming the footings and foundations",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "6 July 2025 | Mike Harris",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-62088.jpg"
+    },
+    {
+      "credit": "19 June 2025 | Mike Harris",
+      "caption": "19 June 2025 Courtesy of Mike Harris Aerial view of the construction site",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-61666.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-61666-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-61148.jpg",
+      "credit": "10 June 2025 | Rick Satterfield",
+      "subject": "construction",
+      "caption": "10 June 2025 Courtesy of Rick Satterfield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-61148-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-61149-thumb.jpg",
+      "credit": "10 June 2025 | Rick Satterfield",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "10 June 2025 Courtesy of Rick Satterfield",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-61149.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-61150-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-61150.jpg",
+      "credit": "10 June 2025 | Rick Satterfield",
+      "caption": "10 June 2025 Courtesy of Rick Satterfield"
+    },
+    {
+      "credit": "10 June 2025 | Rick Satterfield",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-61151.jpg",
+      "type": "photograph",
+      "caption": "10 June 2025 Courtesy of Rick Satterfield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-61151-thumb.jpg"
+    },
+    {
+      "caption": "10 June 2025 Courtesy of Rick Satterfield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-61152-thumb.jpg",
+      "credit": "10 June 2025 | Rick Satterfield",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-61152.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-60983-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-60983.jpg",
+      "type": "photograph",
+      "caption": "26 April 2025 Courtesy of Bonnie Ellis President Mark Ellis of the Fort Macleod Alberta Stake and his wife Bonnie at the temple groundbreaking",
+      "credit": "26 April 2025 | Bonnie Ellis"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59739-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59739.jpg",
+      "credit": "26 April 2025 | Intellectual Reserve, Inc.",
+      "caption": "26 April 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59740-thumb.jpg",
+      "credit": "26 April 2025 | Intellectual Reserve, Inc.",
+      "caption": "26 April 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59740.jpg"
+    },
+    {
+      "credit": "26 April 2025 | Intellectual Reserve, Inc.",
+      "caption": "26 April 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59741.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59741-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59742.jpg",
+      "type": "photograph",
+      "credit": "26 April 2025 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "caption": "26 April 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59742-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59743-thumb.jpg",
+      "credit": "26 April 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "26 April 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59743.jpg"
+    },
+    {
+      "caption": "26 April 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "26 April 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59744.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59744-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59745.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "26 April 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "26 April 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59745-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59746.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59746-thumb.jpg",
+      "credit": "26 April 2025 | Intellectual Reserve, Inc.",
+      "caption": "26 April 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph"
+    },
+    {
+      "caption": "26 April 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59747.jpg",
+      "credit": "26 April 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59747-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "26 April 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59748.jpg",
+      "type": "photograph",
+      "credit": "26 April 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59748-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59749.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59749-thumb.jpg",
+      "caption": "26 April 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "credit": "26 April 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "26 April 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "26 April 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59750-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59750.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-60980.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-60980-thumb.jpg",
+      "credit": "26 April 2025 | Bonnie Ellis",
+      "type": "photograph",
+      "caption": "26 April 2025 Courtesy of Bonnie Ellis Groundbreaking shovels",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-60981-thumb.jpg",
+      "caption": "26 April 2025 Courtesy of Bonnie Ellis Groundbreaking shovels",
+      "subject": "construction",
+      "credit": "26 April 2025 | Bonnie Ellis",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-60981.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "26 April 2025 Courtesy of Bonnie Ellis Groundbreaking program",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-60979-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-60979.jpg",
+      "subject": "construction",
+      "credit": "26 April 2025 | Bonnie Ellis"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-60986.jpg",
+      "type": "photograph",
+      "credit": "26 April 2025 | Bonnie Ellis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-60986-thumb.jpg",
+      "caption": "26 April 2025 Courtesy of Bonnie Ellis Groundbreaking ticket"
+    },
+    {
+      "caption": "26 April 2025 Courtesy of Mike Harris Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59878-thumb.jpg",
+      "credit": "26 April 2025 | Mike Harris",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59878.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "24 April 2025 Courtesy of Lethbridge Alberta Temple Facebook page Final ground preparations for the groundbreaking",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59604.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59604-thumb.jpg",
+      "type": "photograph",
+      "credit": "24 April 2025 | Lethbridge Alberta Temple Facebook page",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59605.jpg",
+      "credit": "24 April 2025 | Lethbridge Alberta Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59605-thumb.jpg",
+      "caption": "24 April 2025 Courtesy of Lethbridge Alberta Temple Facebook page Final ground preparations for the groundbreaking",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59599-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59599.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "31 March 2025 Courtesy of Lethbridge Alberta Temple Facebook page Preparing the ground for the groundbreaking",
+      "credit": "31 March 2025 | Lethbridge Alberta Temple Facebook page"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59600-thumb.jpg",
+      "caption": "7 February 2025 Courtesy of Lethbridge Alberta Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-59600.jpg",
+      "credit": "7 February 2025 | Lethbridge Alberta Temple Facebook page",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-54745.jpg",
+      "caption": "20 October 2024 Courtesy of Lethbridge Alberta Temple Facebook page",
+      "credit": "20 October 2024 | Lethbridge Alberta Temple Facebook page",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-54745-thumb.jpg"
+    },
+    {
+      "caption": "2024 Courtesy of Intellectual Reserve, Inc. Temple site",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-54021.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-54021-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-48535.jpg",
+      "credit": "4 May 2024 | Mike Harris",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-48535-thumb.jpg",
+      "caption": "4 May 2024 Courtesy of Mike Harris Looking northeast at the temple site on a spring day in West Lethbridge"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-41335.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-41335-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "1 October 2023 Courtesy of Mike Harris Aerial photograph of the temple site (looking southwest)",
+      "credit": "1 October 2023 | Mike Harris"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-41336-thumb.jpg",
+      "credit": "1 October 2023 | Mike Harris",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-41336.jpg",
+      "caption": "1 October 2023 Courtesy of Mike Harris Aerial photograph of the temple site (looking northeast)",
+      "subject": "construction"
+    },
+    {
+      "caption": "10 September 2023 Courtesy of Jaden Wright Temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-40563.jpg",
+      "subject": "construction",
+      "credit": "10 September 2023 | Jaden Wright",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-40563-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-40564.jpg",
+      "credit": "10 September 2023 | Jaden Wright",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-40564-thumb.jpg",
+      "caption": "10 September 2023 Courtesy of Jaden Wright Temple site"
+    },
+    {
+      "caption": null,
+      "subject": "unofficial",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "thumb": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lethbridge-alberta-temple/lethbridge-alberta-temple-48270-main.jpg",
+      "type": "photograph"
+    }
+  ]
+}

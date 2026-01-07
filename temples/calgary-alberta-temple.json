@@ -1,0 +1,942 @@
+{
+  "id": "calgary-alberta-temple",
+  "name": "Calgary Alberta Temple",
+  "description": "The Calgary Alberta Temple was the site of a significant event on January 12, 2012, when numerous members gathered at the Royal Oak Chapel to witness the installation of the angel Moroni statue. The atmosphere was filled with excitement as hot chocolate was served, and various activities took place, including media interviews and singing by seminary students. The statue was successfully raised and secured by 9:20 a.m. Groundbreaking for the temple occurred on May 15, 2010, during a ceremony attended by around 1,600 individuals, including Elder Donald L. Hallstrom, who emphasized the temple's purpose of connecting individuals with God. Announced by President Thomas S. Monson on October 4, 2008, the Calgary Alberta Temple is Alberta's third temple, joining those in Cardston and Edmonton.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:04.268099Z",
+  "__createTime": "2025-10-17T01:24:04.268099Z",
+  "info": {
+    "height": "114 feet 9 inches",
+    "site": "10.17 acres",
+    "numberDedicated": 140,
+    "elevation": "4,120 feet",
+    "rooms": {
+      "baptistry": 1,
+      "sealing": 3,
+      "instruction": 2
+    },
+    "totalfloorarea": "33,000 square feet"
+  },
+  "location": {
+    "country": "Canada",
+    "city": "Calgary",
+    "officialLocation": "Calgary, Alberta, Canada",
+    "phone": "(+1) 403-241-4250",
+    "state": "Alberta",
+    "address": "9802 Rocky Ridge Rd NW",
+    "postalCode": "T3G 5J7",
+    "longitude": -114.2333,
+    "latitude": 51.140861
+  },
+  "more": {
+    "FHECode": "CALGA",
+    "flag": "🇨🇦",
+    "nativeName": "Templo de Calgary, Alberta (English)"
+  },
+  "services": {
+    "distributionCenter": false,
+    "visitorsCenter": false,
+    "templeClothing": false,
+    "arrivalCenter": false,
+    "templeHousing": false
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 28 October 2012 by Thomas S. Monson",
+    "text": "Our Eternal Father in heaven, Thou great Elohim, who liveth and reigneth from everlasting to everlasting, who created the heavens, the earth, and all things thereon, we bow before Thee this day in this beautiful edifice to dedicate it unto Thee.\nWe thank Thee for the gift of Thy Beloved Son, who came into the world according to Thy divine plan to show us by His example how we should live. We express our profound gratitude for the infinite love manifested in His atoning sacrifice as He gave Himself a ransom for all mankind, breaking the bands of death and opening the gates of salvation. We praise His holy name, our Redeemer and our Lord.\nOur hearts are filled with thanksgiving unto Thee for the light of Thy everlasting gospel, restored to earth in this, the dispensation of the fulness of times, through the instrumentality of the Prophet Joseph Smith. We are grateful that Thou didst restore, by heavenly messengers, the Aaronic and Melchizedek priesthoods and subsequently all of the keys of the priesthood ever held by Thy prophets from the days of Adam through Abraham and Moses to Malachi.\nWe are grateful for the completion of this Holy House. Wilt thou bless those faithful members here and throughout the world who have contributed their tithes which have made possible this magnificent edifice for Thy name''s honor and glory and for the blessing of all who enter herein.\nWe ask Thee to bless all who walk in righteousness and faith and obedience to the commandments Thou hast given. Wilt thou provide comfort to them when they face adversity. Wilt Thou sustain and strengthen them when the winds of opposition blow against them. Wilt Thou bring joy and peace into their hearts and the assurance of Thy everlasting love.\nFather in Heaven bless, we pray Thee, those called to lead Thy Church here upon the earth, that they may have Thy guiding influence and inspiration. May they have the vitality, the wisdom and the spirituality necessary to accomplish Thy purposes.\nBless the temple president and his counselors, together with their wives, and all who assist in the operation of this temple.\nHelp the youth of Thy church stand firm for truth and righteousness. Open wide to their view the gates of learning, of understanding and of service in Thy kingdom. Build within them strength to resist the temptations of the world. Give them the will to walk in virtue and faith, to be prayerful and to look to Thee as their constant anchor.\nNow, our Beloved Father, acting in the authority of the Holy Priesthood which comes from Thee, and in the name of Thy Beloved Son, our Lord Jesus Christ, we dedicate this, the Calgary Alberta Temple of The Church of Jesus Christ of Latter-day Saints, as Thy house and the house of Thy Son. We dedicate it for the administering of those ordinances and covenants which are eternal and everlasting. We dedicate it for the performing of sacred service for both the living and the dead. We dedicate the baptismal font, the facilities used for the initiatory ordinances, the endowment rooms, the sealing rooms and the altars found therein. We dedicate this beautiful celestial room, and every other facility in this, Thy holy house.\nMay Thy watch care be over this beautiful temple, that it will be holy to all who shall enter it. May those who enter to serve here leave the world behind and reflect on the things of eternity. May no one who is unworthy cross the threshold of this, Thy house. May its sanctity never be violated by those with unclean hands or evil designs. We pray that none shall interfere in any way with the sacred work for which this structure has been erected.\nWe dedicate the ground on which the temple stands. We dedicate this beautiful structure, from the unseen footings to the majestic figure of Moroni crowning its highest point.\nMay this House provide a spirit of peace to all who observe its majesty, and especially to those who enter for their own sacred ordinances and to perform the work for those beyond the veil. Let them feel of Thy divine love and mercy.\nAs we dedicate this sacred edifice, we rededicate our very lives to Thee and to Thy work.\nAnd now we dedicate this temple as an abode for Thee and Thy Son. Let Thy glorious light ever shine upon it. Wilt Thou place Thy ratifying seal of approval upon this dedicatory service and upon all we have done and shall do in this, Thy Holy House, which we now present to Thee.\nMay we, Thy children, merit Thy bounteous blessings and Thy watchful care, we pray, in the name of Thy Beloved Son, even the name of Jesus Christ the Lord, amen."
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "October 4, 2008"
+    },
+    {
+      "date": "May 15, 2010",
+      "by": "Donald L. Hallstrom",
+      "milestone": "Groundbreaking"
+    },
+    {
+      "date": "October 28, 2012",
+      "by": "Thomas S. Monson",
+      "milestone": "Dedicated"
+    },
+    {
+      "milestone": "Open House",
+      "date": "29 September–20 October 2012"
+    }
+  ],
+  "links": {
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4005411",
+    "unofficial": "https://churchofjesuschristtemples.org/calgary-alberta-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/calgary-alberta-temple?lang=eng",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/calgary-alberta-temple/2012-10-28?lang=eng"
+  },
+  "closures": {
+    "2025": [
+      "Monday, September 22, 2025 - Monday, October 6, 2025",
+      "Wednesday, December 24, 2025 - Friday, December 26, 2025",
+      "Wednesday, December 31, 2025 - Thursday, January 1, 2026"
+    ],
+    "2026": [
+      "Monday, March 9, 2026 - Monday, March 23, 2026",
+      "Monday, September 14, 2026 - Monday, September 28, 2026"
+    ]
+  },
+  "presidents": [
+    {
+      "president": "Cameron Lee Olson",
+      "matron": "Valerie Jean Coad Olson",
+      "years": "2025–2025"
+    },
+    {
+      "president": "G. Lawrence Spackman",
+      "years": "2022–2025",
+      "matron": "Flora Elizabeth Walker Spackman"
+    },
+    {
+      "matron": "Catherine Low Munster Swendsen",
+      "years": "2019–2022",
+      "president": "John Wayne Munster Swendsen"
+    },
+    {
+      "president": "Howard Perry Heninger",
+      "years": "2017–2019",
+      "matron": "Sharlene Brooks Heninger"
+    },
+    {
+      "years": "2015–2017",
+      "president": "Ellis Glen Stonehocker",
+      "matron": "Glenda Lucille Bullock Stonehocker"
+    },
+    {
+      "matron": "Mary Jane Edwardine Christie Bennett",
+      "years": "2012–2015",
+      "president": "Blair Shields Bennett"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Calgary Alberta Bow River Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Calgary Alberta Confederation Park Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Calgary Alberta Fish Creek Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Calgary Alberta North Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Calgary Alberta Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Calgary Alberta West Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Calgary Alberta YSA Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Okotoks Alberta Stake",
+      "type": "stake"
+    }
+  ],
+  "media": [
+    {
+      "subject": "cover",
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/eafebe542f696c22dd64a03e622990b9a191c411/full/800%2C/0/default",
+      "full": "https://www.churchofjesuschrist.org/imgs/eafebe542f696c22dd64a03e622990b9a191c411/full/1600%2C/0/default",
+      "caption": "Calgary Alberta Temple"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-3883.jpg",
+      "subject": "official",
+      "credit": "2012 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-3883-thumb.jpg",
+      "caption": "© 2012, Intellectual Reserve, Inc. Angel Moroni"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-3884-thumb.jpg",
+      "caption": "© 2012, Intellectual Reserve, Inc. Art Glass Windows",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-3884.jpg",
+      "credit": "2012 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-3885.jpg",
+      "subject": "official",
+      "caption": "© 2012, Intellectual Reserve, Inc. Bride's Room",
+      "credit": "2012 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-3885-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-3886-thumb.jpg",
+      "type": "photograph",
+      "credit": "2012 | Intellectual Reserve, Inc.",
+      "caption": "© 2012, Intellectual Reserve, Inc. Ceiling Detail",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-3886.jpg"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2012, Intellectual Reserve, Inc. Door Handle Detail",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-3887-thumb.jpg",
+      "credit": "2012 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-3887.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-3888-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-3888.jpg",
+      "caption": "© 2012, Intellectual Reserve, Inc.",
+      "credit": "2012 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-3889.jpg",
+      "caption": "© 2012, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-3889-thumb.jpg",
+      "subject": "official",
+      "credit": "2012 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-3890-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-3890.jpg",
+      "credit": "2012 | Intellectual Reserve, Inc.",
+      "caption": "© 2012, Intellectual Reserve, Inc. Light Fixture"
+    },
+    {
+      "type": "photograph",
+      "credit": "2012 | Intellectual Reserve, Inc.",
+      "caption": "© 2012, Intellectual Reserve, Inc. Instruction Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-3891-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-3891.jpg",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-3892-thumb.jpg",
+      "caption": "© 2012, Intellectual Reserve, Inc. Welcome Desk",
+      "credit": "2012 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-3892.jpg",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-3893.jpg",
+      "subject": "official",
+      "credit": "2012 | Intellectual Reserve, Inc.",
+      "caption": "© 2012, Intellectual Reserve, Inc. Sealing Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-3893-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-3894-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-3894.jpg",
+      "caption": "© 2012, Intellectual Reserve, Inc. Floor Tile Detail",
+      "credit": "2012 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-3895.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-3895-thumb.jpg",
+      "caption": "© 2012, Intellectual Reserve, Inc. Art Glass Windows",
+      "credit": "2012 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-17654.jpg",
+      "credit": "2012 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-17654-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2012, Intellectual Reserve, Inc. Baptistry"
+    },
+    {
+      "credit": "2010 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-35237-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-35237.jpg",
+      "caption": "© 2010, Intellectual Reserve, Inc. Exterior rendering"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-35238-thumb.jpg",
+      "subject": "official",
+      "credit": "2010 | Intellectual Reserve, Inc.",
+      "caption": "© 2010, Intellectual Reserve, Inc. Concept site plan",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-35238.jpg"
+    },
+    {
+      "caption": "© 28 June 2025, Mike Petersen .",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-61720.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-61720-thumb.jpg",
+      "credit": "28 June 2025 | Mike Petersen",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-61721.jpg",
+      "credit": "28 June 2025 | Mike Petersen",
+      "type": "photograph",
+      "caption": "© 28 June 2025, Mike Petersen .",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-61721-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-61722-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-61722.jpg",
+      "caption": "© 28 June 2025, Mike Petersen .",
+      "type": "photograph",
+      "credit": "28 June 2025 | Mike Petersen"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-61608.jpg",
+      "caption": "© 5 June 2025, Rick Satterfield.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-61608-thumb.jpg",
+      "credit": "5 June 2025 | Rick Satterfield"
+    },
+    {
+      "subject": "gallery",
+      "credit": "5 June 2025 | Rick Satterfield",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-61609.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-61609-thumb.jpg",
+      "caption": "© 5 June 2025, Rick Satterfield."
+    },
+    {
+      "credit": "5 June 2025 | Rick Satterfield",
+      "type": "photograph",
+      "caption": "© 5 June 2025, Rick Satterfield.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-61610.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-61610-thumb.jpg"
+    },
+    {
+      "credit": "5 June 2025 | Rick Satterfield",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 5 June 2025, Rick Satterfield.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-61611-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-61611.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-61612.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-61612-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 5 June 2025, Rick Satterfield.",
+      "credit": "5 June 2025 | Rick Satterfield",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-61613.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-61613-thumb.jpg",
+      "caption": "© 5 June 2025, Rick Satterfield.",
+      "credit": "5 June 2025 | Rick Satterfield",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-61614.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-61614-thumb.jpg",
+      "caption": "© 5 June 2025, Rick Satterfield.",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "5 June 2025 | Rick Satterfield"
+    },
+    {
+      "caption": "© 5 June 2025, Rick Satterfield.",
+      "credit": "5 June 2025 | Rick Satterfield",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-61615.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-61615-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-59465-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-59465.jpg",
+      "caption": "© 4 December 2024, Jennifer Hunt.",
+      "credit": "4 December 2024 | Jennifer Hunt",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-51465.jpg",
+      "caption": "© 6 August 2024, Jonathan E West .",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-51465-thumb.jpg",
+      "type": "photograph",
+      "credit": "6 August 2024 | Jonathan E West"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-51466-thumb.jpg",
+      "type": "photograph",
+      "credit": "6 August 2024 | Jonathan E West",
+      "caption": "© 6 August 2024, Jonathan E West .",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-51466.jpg",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-50781.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "14 July 2024 | Lincoln Johnson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-50781-thumb.jpg",
+      "caption": "© 14 July 2024, Lincoln Johnson ."
+    },
+    {
+      "caption": "© 14 July 2024, Lincoln Johnson .",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-50782-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-50782.jpg",
+      "credit": "14 July 2024 | Lincoln Johnson"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-54785.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-54785-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 27 January 2024, Toni Pilling.",
+      "credit": "27 January 2024 | Toni Pilling"
+    },
+    {
+      "caption": "© 27 January 2024, Toni Pilling.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-44762-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-44762.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "27 January 2024 | Toni Pilling"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-34171.jpg",
+      "caption": "© 19 February 2023, Rob Rowland.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-34171-thumb.jpg",
+      "subject": "gallery",
+      "credit": "19 February 2023 | Rob Rowland"
+    },
+    {
+      "caption": "© 8 October 2022, Rob Rowland .",
+      "credit": "8 October 2022 | Rob Rowland",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-31065-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-31065.jpg",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-31066-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-31066.jpg",
+      "subject": "gallery",
+      "caption": "© 8 October 2022, Rob Rowland .",
+      "credit": "8 October 2022 | Rob Rowland"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-29030.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-29030-thumb.jpg",
+      "credit": "29 July 2022 | Rob Rowland",
+      "caption": "© 29 July 2022, Rob Rowland."
+    },
+    {
+      "type": "photograph",
+      "credit": "29 July 2022 | Rob Rowland",
+      "caption": "© 29 July 2022, Rob Rowland.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-29031.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-29031-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "29 July 2022 | Rob Rowland",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-29054-thumb.jpg",
+      "caption": "© 29 July 2022, Rob Rowland.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-29054.jpg"
+    },
+    {
+      "caption": "© 18 May 2022, Rob Rowland.",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-27245.jpg",
+      "credit": "18 May 2022 | Rob Rowland",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-27245-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-26643.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-26643-thumb.jpg",
+      "credit": "17 April 2022 | Rob Rowland",
+      "type": "photograph",
+      "caption": "© 17 April 2022, Rob Rowland."
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 27 February 2022, Rob Rowland.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-25275-thumb.jpg",
+      "credit": "27 February 2022 | Rob Rowland",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-25275.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-20551-thumb.jpg",
+      "subject": "gallery",
+      "credit": "8 July 2021 | Rob Rowland",
+      "caption": "© 8 July 2021, Rob Rowland. Temple spire framed by the trees",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-20551.jpg"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 18 March 2021, Rob Rowland.",
+      "credit": "18 March 2021 | Rob Rowland",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-17722-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-17722.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "24 January 2021 | Rob Rowland",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-17723.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-17723-thumb.jpg",
+      "caption": "© 24 January 2021, Rob Rowland.",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 30 November 2020, Jim Best.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-15272.jpg",
+      "credit": "30 November 2020 | Jim Best",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-15272-thumb.jpg"
+    },
+    {
+      "caption": "© 19 January 2019, Richard Funk.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-2699.jpg",
+      "subject": "gallery",
+      "credit": "19 January 2019 | Richard Funk",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-2699-thumb.jpg"
+    },
+    {
+      "credit": "19 January 2019 | Richard Funk",
+      "caption": "© 19 January 2019, Richard Funk.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-2700-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-2700.jpg",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-1298.jpg",
+      "credit": "October 2018 | Luis Eduardo Del Rio",
+      "caption": "© October 2018, Luis Eduardo Del Rio.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-1298-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-1299.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-1299-thumb.jpg",
+      "credit": "October 2018 | Luis Eduardo Del Rio",
+      "caption": "© October 2018, Luis Eduardo Del Rio."
+    },
+    {
+      "caption": "© 17 September 2018, Pam Burt.",
+      "subject": "gallery",
+      "credit": "17 September 2018 | Pam Burt",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13227.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13227-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13228.jpg",
+      "credit": "17 September 2018 | Pam Burt",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 17 September 2018, Pam Burt.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13228-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13229-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 17 September 2018, Pam Burt.",
+      "credit": "17 September 2018 | Pam Burt",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13229.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "17 September 2018 | Pam Burt",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13230.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13230-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 17 September 2018, Pam Burt."
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13231-thumb.jpg",
+      "caption": "© 17 September 2018, Pam Burt.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13231.jpg",
+      "credit": "17 September 2018 | Pam Burt",
+      "type": "photograph"
+    },
+    {
+      "credit": "17 September 2018 | Pam Burt",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13232-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13232.jpg",
+      "type": "photograph",
+      "caption": "© 17 September 2018, Pam Burt.",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 17 September 2018, Pam Burt.",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "17 September 2018 | Pam Burt",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13233-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13233.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13234.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 17 September 2018, Pam Burt.",
+      "credit": "17 September 2018 | Pam Burt",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13234-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13235-thumb.jpg",
+      "caption": "© 17 September 2018, Pam Burt.",
+      "credit": "17 September 2018 | Pam Burt",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13235.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "17 September 2018 | Pam Burt",
+      "caption": "© 17 September 2018, Pam Burt.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13236-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13236.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13237.jpg",
+      "type": "photograph",
+      "caption": "© 17 September 2018, Pam Burt.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13237-thumb.jpg",
+      "credit": "17 September 2018 | Pam Burt"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 17 September 2018, Pam Burt.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13238.jpg",
+      "credit": "17 September 2018 | Pam Burt",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13238-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13239.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13239-thumb.jpg",
+      "type": "photograph",
+      "credit": "17 September 2018 | Pam Burt",
+      "caption": "© 17 September 2018, Pam Burt."
+    },
+    {
+      "credit": "17 September 2018 | Pam Burt",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 17 September 2018, Pam Burt.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13240.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13240-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13241.jpg",
+      "type": "photograph",
+      "caption": "© 17 September 2018, Pam Burt.",
+      "credit": "17 September 2018 | Pam Burt",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13241-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "credit": "9 September 2017 | Aaron Nuffer",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13165.jpg",
+      "caption": "© 9 September 2017, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13165-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "credit": "9 September 2017 | Aaron Nuffer",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13166.jpg",
+      "type": "photograph",
+      "caption": "© 9 September 2017, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13166-thumb.jpg"
+    },
+    {
+      "credit": "9 September 2017 | Aaron Nuffer",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13167.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13167-thumb.jpg",
+      "caption": "© 9 September 2017, Aaron Nuffer."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13168-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13168.jpg",
+      "credit": "9 September 2017 | Aaron Nuffer",
+      "caption": "© 9 September 2017, Aaron Nuffer.",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13169-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 9 September 2017, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13169.jpg",
+      "credit": "9 September 2017 | Aaron Nuffer",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13170-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13170.jpg",
+      "caption": "© 9 September 2017, Aaron Nuffer.",
+      "credit": "9 September 2017 | Aaron Nuffer",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 9 September 2017, Aaron Nuffer.",
+      "credit": "9 September 2017 | Aaron Nuffer",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13171-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13171.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13172-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 9 September 2017, Aaron Nuffer.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13172.jpg",
+      "credit": "9 September 2017 | Aaron Nuffer"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13173.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13173-thumb.jpg",
+      "subject": "gallery",
+      "credit": "9 September 2017 | Aaron Nuffer",
+      "type": "photograph",
+      "caption": "© 9 September 2017, Aaron Nuffer."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13174-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13174.jpg",
+      "credit": "9 September 2017 | Aaron Nuffer",
+      "caption": "© 9 September 2017, Aaron Nuffer.",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13175.jpg",
+      "type": "photograph",
+      "caption": "© 9 September 2017, Aaron Nuffer.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13175-thumb.jpg",
+      "credit": "9 September 2017 | Aaron Nuffer"
+    },
+    {
+      "type": "photograph",
+      "credit": "9 September 2017 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13176.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13176-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 9 September 2017, Aaron Nuffer."
+    },
+    {
+      "caption": "© 9 September 2017, Aaron Nuffer.",
+      "credit": "9 September 2017 | Aaron Nuffer",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13177.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13177-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "credit": "9 September 2017 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13178.jpg",
+      "caption": "© 9 September 2017, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13178-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13179-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13179.jpg",
+      "credit": "9 September 2017 | Aaron Nuffer",
+      "caption": "© 9 September 2017, Aaron Nuffer.",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13180.jpg",
+      "credit": "9 September 2017 | Aaron Nuffer",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13180-thumb.jpg",
+      "caption": "© 9 September 2017, Aaron Nuffer."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13181.jpg",
+      "credit": "9 September 2017 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13181-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 9 September 2017, Aaron Nuffer.",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13182.jpg",
+      "caption": "© 9 September 2017, Aaron Nuffer.",
+      "type": "photograph",
+      "credit": "9 September 2017 | Aaron Nuffer",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13182-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13183-thumb.jpg",
+      "caption": "© 9 September 2017, Aaron Nuffer.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13183.jpg",
+      "type": "photograph",
+      "credit": "9 September 2017 | Aaron Nuffer"
+    },
+    {
+      "subject": "gallery",
+      "credit": "9 September 2017 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13184-thumb.jpg",
+      "caption": "© 9 September 2017, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13184.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "9 September 2017 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13185-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 9 September 2017, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13185.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 9 September 2017, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13187-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13187.jpg",
+      "credit": "9 September 2017 | Aaron Nuffer"
+    },
+    {
+      "credit": "9 September 2017 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13188.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13188-thumb.jpg",
+      "caption": "© 9 September 2017, Aaron Nuffer."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13189-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "9 September 2017 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13189.jpg",
+      "caption": "© 9 September 2017, Aaron Nuffer."
+    },
+    {
+      "type": "photograph",
+      "credit": "9 September 2017 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13190-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13190.jpg",
+      "caption": "© 9 September 2017, Aaron Nuffer."
+    },
+    {
+      "caption": "© 9 September 2017, Aaron Nuffer.",
+      "type": "photograph",
+      "credit": "9 September 2017 | Aaron Nuffer",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13191-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13191.jpg"
+    },
+    {
+      "caption": "© 9 September 2017, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13192-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13192.jpg",
+      "subject": "gallery",
+      "credit": "9 September 2017 | Aaron Nuffer",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13193-thumb.jpg",
+      "credit": "9 September 2017 | Aaron Nuffer",
+      "type": "photograph",
+      "caption": "© 9 September 2017, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13193.jpg"
+    },
+    {
+      "credit": "9 September 2017 | Aaron Nuffer",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13194.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13194-thumb.jpg",
+      "caption": "© 9 September 2017, Aaron Nuffer."
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 9 September 2017, Aaron Nuffer.",
+      "credit": "9 September 2017 | Aaron Nuffer",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13196-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13196.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/calgary-alberta-temple/calgary-alberta-temple-13199-main.jpg",
+      "thumb": null,
+      "credit": "© Ryan Michelsen. All rights reserved.",
+      "type": "photograph",
+      "subject": "unofficial",
+      "caption": null
+    },
+    {
+      "caption": "3D Model created by Brian Olson",
+      "youtubeID": "CGNhIfR8JFQ",
+      "subject": "3d model",
+      "type": "video"
+    }
+  ]
+}

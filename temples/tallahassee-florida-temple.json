@@ -1,0 +1,1019 @@
+{
+  "id": "tallahassee-florida-temple",
+  "name": "Tallahassee Florida Temple",
+  "description": "The Tallahassee Florida Temple of The Church of Jesus Christ of Latter-day Saints will host a public open house from November 4 to November 23, 2024, excluding Sundays. Prior to the public tours, a media day is scheduled for October 28, followed by two days for invited guests. The temple will be dedicated by Elder Patrick Kearon of the Quorum of the Twelve Apostles on December 8, 2024, at 9:00 a.m. local time. Located at 2440 Papillion Way, the temple spans 29,000 square feet on a 4.97-acre site and is the third temple in Florida, joining the Orlando and Fort Lauderdale temples. Groundbreaking for the temple took place on June 5, 2021, presided over by Elder James B. Martino.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:35.150583Z",
+  "__createTime": "2025-10-17T01:24:35.150583Z",
+  "info": {
+    "numberDedicated": 202,
+    "totalfloorarea": "29,255 square feet",
+    "rooms": {
+      "instruction": 2,
+      "baptistry": 1,
+      "sealing": 2
+    },
+    "site": "4.97 acres",
+    "height": "125 feet",
+    "elevation": "204 feet"
+  },
+  "location": {
+    "city": "Tallahassee",
+    "officialLocation": "Tallahassee, Florida, United States",
+    "phone": "(+1) 850-201-7410",
+    "longitude": -84.238222,
+    "latitude": 30.520117,
+    "state": "Florida",
+    "postalCode": "32309",
+    "address": "2440 Papillion Way",
+    "country": "United States"
+  },
+  "services": {
+    "templeHousing": false,
+    "templeClothing": false,
+    "distributionCenter": true,
+    "visitorsCenter": false,
+    "arrivalCenter": false
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 5, 2020"
+    },
+    {
+      "by": "James B. Martino",
+      "milestone": "Groundbreaking",
+      "date": "June 5, 2021"
+    },
+    {
+      "milestone": "Dedicated",
+      "by": "Patrick Kearon",
+      "date": "December 8, 2024"
+    },
+    {
+      "milestone": "Open House",
+      "date": "4–23 November 2024"
+    }
+  ],
+  "more": {
+    "FHECode": "TALLA",
+    "flag": "🇺🇸",
+    "nativeName": "Tallahassee Florida Temple (English)"
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 8 December 2024 by Patrick Kearon",
+    "text": "Dear Father in Heaven, in the name of Jesus Christ, we thank Thee for the beauty of this day and the faith of those present as we dedicate this, the Tallahassee Florida Temple of The Church of Jesus Christ of Latter-day Saints.\nWe love Thee, and we feel Thy love and the love of Thy Son, Jesus Christ, for us.\nWe are thankful that we are able to gather and worship freely.\nWe are assembled to dedicate this, Thy house, as an expression of our faith, love and devotion to Thee.\nInvoking the keys of the holy apostleship and by the authority of the holy Melchizedek Priesthood, I now dedicate to Thee and Thy Beloved Son the Tallahassee Florida Temple for its sacred purposes. We dedicate it from its foundations to its roof and spire. We dedicate the baptistry, the altars and the sacred rooms where ordinances are performed and covenants are made.\nWe dedicate the structure of the temple and all of the supporting systems and services which control the climate, electrical, audiovisual, and other data and communication systems.\nWe dedicate the ground upon which the temple and ancillary buildings stand.\nWe ask Thee to watch over and protect this sacred building from adverse forces of nature or other harm.\nPlease bless the temple presidency, the matron and her assistants, and all of those who will serve in Thy holy house in any capacity.\nWe pray that all who enter here will feel of Thy love and peace, that patrons and workers will be lifted beyond their daily cares and come to a greater understanding of Thy compassionate will for them. We pray that they will feel Thy joy and be calmed and consoled.\nPlease grant those who come, including those present today, a deeper understanding of Thy love, Thy plan of happiness, and the sanctifying role of ordinances and covenants.\nWe pray that our youth will rejoice in coming here, serving and being blessed with light and spiritual fortitude.\nPlease bless the grieving, the lonely and those who feel lost or rejected. Please help them to more fully receive Thy love and come to experience the atoning blessings of Thy Son, Jesus Christ.\nWe thank Thee for the Prophet Joseph and the ushering in of the Restoration. We give thanks for the line of prophets who have succeeded Him and who continue to serve Thy children.\nWe give joyful thanks for Thy Son and His Atonement, and that through Him we have the potential to live with Thee and our loved ones eternally.\nThis, Thy house, will be a sacred symbol of Thy love for Thy children and of their love for Thee. May it be a house of joy and beacon of light to those who enter and to all who see it.\nWe thank Thee for these blessings and all others that will be extended by Thee.\nWe express our love and gratitude to Thee and to Thy Son, and offer this prayer of dedication in the sacred name of Thy Son, Jesus Christ, amen."
+  },
+  "links": {
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4130711",
+    "official": "https://www.churchofjesuschrist.org/temples/details/tallahassee-florida-temple?lang=eng",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/tallahassee-florida-temple/2024-12-08?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/tallahassee-florida-temple/"
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Monday, October 6, 2025 - Monday, October 20, 2025",
+      "Wednesday, November 26, 2025 - Thursday, November 27, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025 - Thursday, January 1, 2026"
+    ],
+    "2026": [
+      "Saturday, April 4, 2026",
+      "Monday, April 6, 2026 - Monday, April 20, 2026",
+      "Saturday, July 4, 2026",
+      "Saturday, October 3, 2026",
+      "Monday, October 5, 2026 - Monday, October 19, 2026",
+      "Thursday, November 26, 2026 - Friday, November 27, 2026",
+      "Thursday, December 24, 2026 - Friday, December 25, 2026",
+      "Thursday, December 31, 2026 - Friday, January 1, 2027"
+    ]
+  },
+  "presidents": [
+    {
+      "president": "Douglas Dean Gilbert",
+      "years": "2024–2024",
+      "matron": "Kathy Faye Tate Gilbert"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Fort Walton Beach Florida Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Lake City Florida Stake"
+    },
+    {
+      "name": "Panama City Florida Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Pensacola Florida Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Tallahassee Florida Stake"
+    }
+  ],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "caption": "Tallahassee Florida Temple",
+      "type": "photograph",
+      "subject": "cover",
+      "full": "https://www.churchofjesuschrist.org/imgs/eimd0slu9a41hucf9p4n4ue3xurlm716kbaejbxi/full/1600%2C/0/default",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/eimd0slu9a41hucf9p4n4ue3xurlm716kbaejbxi/full/800%2C/0/default"
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc. Nonpatron Waiting Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54642.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54642-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54643.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Furniture Grouping",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54643-thumb.jpg",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54644-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc. Door Header Detail",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54644.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54645.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54645-thumb.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc. Sealing Room"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54646-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54646.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Celestial Room"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54647-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54647.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54648.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54648-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Bride's Room"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc. Vestibule Doors",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54649.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54649-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc. Waiting Area",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54650-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54650.jpg",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54651.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Exterior Doors",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54651-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54652.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Bride's Room Vanity",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54652-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54653.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Celestial Room",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54653-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc. Foyer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54654.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54654-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54655.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54655-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc. Instruction Room",
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54656-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54656.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54657-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Celestial Room Chandelier",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54657.jpg",
+      "subject": "official"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54658.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Baptistry",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54658-thumb.jpg"
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc. Celestial Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54676-thumb.jpg",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54676.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54677-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54677.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54694.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54694-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-16235-thumb.jpg",
+      "caption": "© 2021, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "credit": "2021 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-16235.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "30 October 2024 | Mike Ladle",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54749-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 30 October 2024, Mike Ladle .",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54749.jpg"
+    },
+    {
+      "caption": "© 30 October 2024, Mike Ladle .",
+      "type": "photograph",
+      "credit": "30 October 2024 | Mike Ladle",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54750.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54750-thumb.jpg"
+    },
+    {
+      "credit": "25 September 2024 | Tyler Lowry",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-62430-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-62430.jpg",
+      "caption": "© 25 September 2024, Tyler Lowry. The calm before the storm; the morning before Hurricane Helene passed through the area"
+    },
+    {
+      "credit": "25 September 2024 | Tyler Lowry",
+      "caption": "© 25 September 2024, Tyler Lowry. The calm before the storm; the morning before Hurricane Helene passed through the area",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-62431-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-62431.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "25 September 2024 | Tyler Lowry",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-62432-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-62432.jpg",
+      "type": "photograph",
+      "caption": "© 25 September 2024, Tyler Lowry. The calm before the storm; the morning before Hurricane Helene passed through the area"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-62433.jpg",
+      "credit": "25 September 2024 | Tyler Lowry",
+      "caption": "© 25 September 2024, Tyler Lowry. The calm before the storm; the morning before Hurricane Helene passed through the area",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-62433-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-55787-thumb.jpg",
+      "caption": "8 December 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "8 December 2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-55787.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "8 December 2024 | Intellectual Reserve, Inc.",
+      "caption": "8 December 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-55788.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-55788-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "8 December 2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-55789.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-55789-thumb.jpg",
+      "caption": "8 December 2024 Courtesy of Intellectual Reserve, Inc. Dedication day"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-55790.jpg",
+      "caption": "8 December 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-55790-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "8 December 2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "construction",
+      "caption": "8 December 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-55791-thumb.jpg",
+      "credit": "8 December 2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-55791.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "8 December 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-55792-thumb.jpg",
+      "type": "photograph",
+      "credit": "8 December 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-55792.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-55793-thumb.jpg",
+      "credit": "8 December 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-55793.jpg",
+      "caption": "8 December 2024 Courtesy of Intellectual Reserve, Inc. Dedication day"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-55794-thumb.jpg",
+      "type": "photograph",
+      "credit": "8 December 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-55794.jpg",
+      "caption": "8 December 2024 Courtesy of Intellectual Reserve, Inc. Dedication day"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-55795-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-55795.jpg",
+      "type": "photograph",
+      "caption": "8 December 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "credit": "8 December 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-55796.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-55796-thumb.jpg",
+      "credit": "8 December 2024 | Intellectual Reserve, Inc.",
+      "caption": "8 December 2024 Courtesy of Intellectual Reserve, Inc. Dedication day"
+    },
+    {
+      "caption": "8 December 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-55797-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-55797.jpg",
+      "type": "photograph",
+      "credit": "8 December 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction"
+    },
+    {
+      "credit": "24 November 2024 | Frank Jimenez Jr.",
+      "caption": "24 November 2024 Courtesy of Frank Jimenez Jr.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-55356.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-55356-thumb.jpg"
+    },
+    {
+      "caption": "9 November 2024 Courtesy of Jared Weggeland",
+      "type": "photograph",
+      "credit": "9 November 2024 | Jared Weggeland",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54963.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54963-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "caption": "9 November 2024 Courtesy of Jared Weggeland",
+      "type": "photograph",
+      "credit": "9 November 2024 | Jared Weggeland",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54964.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54964-thumb.jpg"
+    },
+    {
+      "credit": "4 November 2024 | Sister Person",
+      "subject": "construction",
+      "caption": "4 November 2024 Courtesy of Sister Person Cousins serving as ushers at open house",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54905.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54905-thumb.jpg"
+    },
+    {
+      "credit": "4 November 2024 | Joshua Southwick",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-55687-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-55687.jpg",
+      "caption": "4 November 2024 Courtesy of Joshua Southwick",
+      "subject": "construction"
+    },
+    {
+      "credit": "4 November 2024 | Joshua Southwick",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-55688.jpg",
+      "caption": "4 November 2024 Courtesy of Joshua Southwick",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-55688-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-53390.jpg",
+      "credit": "27 September 2024 | Tallahassee Florida Temple Facebook page",
+      "caption": "27 September 2024 Courtesy of Tallahassee Florida Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-53390-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-53391.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-53391-thumb.jpg",
+      "credit": "27 September 2024 | Tallahassee Florida Temple Facebook page",
+      "caption": "27 September 2024 Courtesy of Tallahassee Florida Temple Facebook page",
+      "subject": "construction"
+    },
+    {
+      "credit": "27 September 2024 | Tallahassee Florida Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-53392-thumb.jpg",
+      "caption": "27 September 2024 Courtesy of Tallahassee Florida Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-53392.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "credit": "September 2024 | Tallahassee Florida Temple Facebook page",
+      "caption": "September 2024 Courtesy of Tallahassee Florida Temple Facebook page Tallahassee Stake Youth Council",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54462.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54462-thumb.jpg"
+    },
+    {
+      "caption": "7 August 2024 Courtesy of Noy Ugay",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-51573-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-51573.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "7 August 2024 | Noy Ugay"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-51570-thumb.jpg",
+      "caption": "7 August 2024 Courtesy of Noy Ugay",
+      "credit": "7 August 2024 | Noy Ugay",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-51570.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-51571.jpg",
+      "subject": "construction",
+      "credit": "7 August 2024 | Noy Ugay",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-51571-thumb.jpg",
+      "caption": "7 August 2024 Courtesy of Noy Ugay"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-51572.jpg",
+      "caption": "7 August 2024 Courtesy of Noy Ugay",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-51572-thumb.jpg",
+      "type": "photograph",
+      "credit": "7 August 2024 | Noy Ugay",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "caption": "3 August 2024 Courtesy of Inna Rutz",
+      "credit": "3 August 2024 | Inna Rutz",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-51225-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-51225.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "caption": "30 June 2024 Courtesy of Joseph Torgesen South side of the temple",
+      "credit": "30 June 2024 | Joseph Torgesen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-50229.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-50229-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-49716.jpg",
+      "credit": "15 June 2024 | Mike Ladle",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-49716-thumb.jpg",
+      "caption": "15 June 2024 Courtesy of Mike Ladle"
+    },
+    {
+      "caption": "June 2024 Courtesy of Tallahassee Florida Temple Facebook page",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-49457-thumb.jpg",
+      "credit": "June 2024 | Tallahassee Florida Temple Facebook page",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-49457.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-49171-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-49171.jpg",
+      "credit": "21 May 2024 | Allison Selbe",
+      "subject": "construction",
+      "caption": "21 May 2024 Courtesy of Allison Selbe"
+    },
+    {
+      "credit": "21 May 2024 | Allison Selbe",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-49172.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-49172-thumb.jpg",
+      "caption": "21 May 2024 Courtesy of Allison Selbe",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-49071-thumb.jpg",
+      "caption": "16 May 2024 Courtesy of Brian Creswell",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-49071.jpg",
+      "subject": "construction",
+      "credit": "16 May 2024 | Brian Creswell"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-48003.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-48003-thumb.jpg",
+      "credit": "26 April 2024 | Alise",
+      "subject": "construction",
+      "caption": "26 April 2024 Courtesy of Alise"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-48004.jpg",
+      "type": "photograph",
+      "caption": "26 April 2024 Courtesy of Alise",
+      "credit": "26 April 2024 | Alise",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-48004-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "26 April 2024 Courtesy of Alise",
+      "credit": "26 April 2024 | Alise",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-48005.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-48005-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-47346.jpg",
+      "credit": "16 April 2024 | Kenny Larsen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-47346-thumb.jpg",
+      "subject": "construction",
+      "caption": "16 April 2024 Courtesy of Kenny Larsen"
+    },
+    {
+      "credit": "16 April 2024 | Kenny Larsen",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-47347-thumb.jpg",
+      "caption": "16 April 2024 Courtesy of Kenny Larsen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-47347.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-47014-thumb.jpg",
+      "credit": "11 April 2024 | Ryan S. Gardner",
+      "type": "photograph",
+      "caption": "11 April 2024 Courtesy of Ryan S. Gardner Temple steeple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-47014.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-46386-thumb.jpg",
+      "credit": "24 March 2024 | Madeline Mace Mullen",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-46386.jpg",
+      "caption": "24 March 2024 Courtesy of Madeline Mace Mullen"
+    },
+    {
+      "subject": "construction",
+      "caption": "13 March 2024 Courtesy of Chad White",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-45998.jpg",
+      "type": "photograph",
+      "credit": "13 March 2024 | Chad White",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-45998-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "27 February 2024 | Harry Roark James",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-45516.jpg",
+      "caption": "27 February 2024 Courtesy of Harry Roark James",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-45516-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-45898-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-45898.jpg",
+      "type": "photograph",
+      "caption": "20 February 2024 Courtesy of Sue Brown Stambaugh",
+      "credit": "20 February 2024 | Sue Brown Stambaugh"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44971.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44971-thumb.jpg",
+      "credit": "10 February 2024 | Tom Simpson",
+      "type": "photograph",
+      "caption": "10 February 2024 Courtesy of Tom Simpson",
+      "subject": "construction"
+    },
+    {
+      "credit": "10 February 2024 | Tom Simpson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44972-thumb.jpg",
+      "type": "photograph",
+      "caption": "10 February 2024 Courtesy of Tom Simpson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44972.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "10 February 2024 | Tom Simpson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44973-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "10 February 2024 Courtesy of Tom Simpson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44973.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44974-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44974.jpg",
+      "credit": "10 February 2024 | Tom Simpson",
+      "caption": "10 February 2024 Courtesy of Tom Simpson"
+    },
+    {
+      "credit": "10 February 2024 | Tom Simpson",
+      "subject": "construction",
+      "caption": "10 February 2024 Courtesy of Tom Simpson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44975.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44975-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "10 February 2024 Courtesy of Tom Simpson",
+      "credit": "10 February 2024 | Tom Simpson",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44976.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44976-thumb.jpg"
+    },
+    {
+      "credit": "10 February 2024 | Tom Simpson",
+      "caption": "10 February 2024 Courtesy of Tom Simpson",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44977-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44977.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44978.jpg",
+      "caption": "10 February 2024 Courtesy of Tom Simpson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44978-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "10 February 2024 | Tom Simpson"
+    },
+    {
+      "caption": "10 February 2024 Courtesy of Tom Simpson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44979.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44979-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "10 February 2024 | Tom Simpson"
+    },
+    {
+      "credit": "10 February 2024 | Tom Simpson",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44980-thumb.jpg",
+      "caption": "10 February 2024 Courtesy of Tom Simpson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44980.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "10 February 2024 | Tom Simpson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44981-thumb.jpg",
+      "caption": "10 February 2024 Courtesy of Tom Simpson",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44981.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44982.jpg",
+      "credit": "10 February 2024 | Tom Simpson",
+      "caption": "10 February 2024 Courtesy of Tom Simpson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44982-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44983-thumb.jpg",
+      "credit": "10 February 2024 | Tom Simpson",
+      "caption": "10 February 2024 Courtesy of Tom Simpson",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44983.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44984-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44984.jpg",
+      "subject": "construction",
+      "credit": "10 February 2024 | Tom Simpson",
+      "caption": "10 February 2024 Courtesy of Tom Simpson",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "10 February 2024 | Tom Simpson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44985-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44985.jpg",
+      "caption": "10 February 2024 Courtesy of Tom Simpson"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44986-thumb.jpg",
+      "credit": "10 February 2024 | Tom Simpson",
+      "caption": "10 February 2024 Courtesy of Tom Simpson",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44986.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "10 February 2024 Courtesy of Tom Simpson",
+      "subject": "construction",
+      "credit": "10 February 2024 | Tom Simpson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44987-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44987.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "27 January 2024 | Lee Vass",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-50428-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-50428.jpg",
+      "caption": "27 January 2024 Courtesy of Lee Vass Taken from the back parking lot of the 2 - 3 building",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44811.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44811-thumb.jpg",
+      "caption": "16 January 2024 Courtesy of Claudia Miro",
+      "credit": "16 January 2024 | Claudia Miro"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44526.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "January 2024 Courtesy of Katherine James",
+      "credit": "January 2024 | Katherine James",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-44526-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-43857.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-43857-thumb.jpg",
+      "caption": "23 December 2023 Courtesy of Mike Ladle",
+      "credit": "23 December 2023 | Mike Ladle",
+      "subject": "construction"
+    },
+    {
+      "caption": "29 November 2023 Courtesy of Evan Moore",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-43384.jpg",
+      "credit": "29 November 2023 | Evan Moore",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-43384-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-43385-thumb.jpg",
+      "credit": "29 November 2023 | Evan Moore",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-43385.jpg",
+      "caption": "29 November 2023 Courtesy of Evan Moore",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "16 November 2023 | Diane Evans",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-42958-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-42958.jpg",
+      "caption": "16 November 2023 Courtesy of Diane Evans",
+      "type": "photograph"
+    },
+    {
+      "caption": "16 November 2023 Courtesy of Diane Evans",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-42959.jpg",
+      "credit": "16 November 2023 | Diane Evans",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-42959-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-42335-thumb.jpg",
+      "credit": "23 October 2023 | Trisha M",
+      "type": "photograph",
+      "caption": "23 October 2023 Courtesy of Trisha M",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-42335.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-42336.jpg",
+      "subject": "construction",
+      "caption": "23 October 2023 Courtesy of Trisha M",
+      "type": "photograph",
+      "credit": "23 October 2023 | Trisha M",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-42336-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "1 October 2023 | Marie Bissey Roberts",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-41656.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-41656-thumb.jpg",
+      "caption": "1 October 2023 Courtesy of Marie Bissey Roberts"
+    },
+    {
+      "credit": "1 October 2023 | Marie Bissey Roberts",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-41657-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-41657.jpg",
+      "subject": "construction",
+      "caption": "1 October 2023 Courtesy of Marie Bissey Roberts"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-41658.jpg",
+      "type": "photograph",
+      "caption": "1 October 2023 Courtesy of Marie Bissey Roberts",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-41658-thumb.jpg",
+      "subject": "construction",
+      "credit": "1 October 2023 | Marie Bissey Roberts"
+    },
+    {
+      "caption": "1 October 2023 Courtesy of Marie Bissey Roberts",
+      "credit": "1 October 2023 | Marie Bissey Roberts",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-41659.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-41659-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "1 October 2023 | Marie Bissey Roberts",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-41660.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "1 October 2023 Courtesy of Marie Bissey Roberts",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-41660-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "24 September 2023 Courtesy of William Gentry Developments near the entrance to the temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-41057-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-41057.jpg",
+      "subject": "construction",
+      "credit": "24 September 2023 | William Gentry"
+    },
+    {
+      "type": "photograph",
+      "caption": "24 September 2023 Courtesy of William Gentry Developments near the entrance to the temple site",
+      "credit": "24 September 2023 | William Gentry",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-41058.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-41058-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-40787.jpg",
+      "subject": "construction",
+      "caption": "18 September 2023 Courtesy of Thomas Simpson",
+      "credit": "18 September 2023 | Thomas Simpson",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-40787-thumb.jpg"
+    },
+    {
+      "credit": "18 September 2023 | Thomas Simpson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-40788-thumb.jpg",
+      "caption": "18 September 2023 Courtesy of Thomas Simpson",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-40788.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-40789-thumb.jpg",
+      "caption": "18 September 2023 Courtesy of Thomas Simpson",
+      "type": "photograph",
+      "credit": "18 September 2023 | Thomas Simpson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-40789.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-40790-thumb.jpg",
+      "credit": "18 September 2023 | Thomas Simpson",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "18 September 2023 Courtesy of Thomas Simpson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-40790.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tallahassee-florida-temple/tallahassee-florida-temple-54655-main.jpg",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "subject": "unofficial",
+      "caption": null,
+      "type": "photograph",
+      "thumb": null
+    },
+    {
+      "caption": "3D Model created by Brian Olson",
+      "subject": "3d model",
+      "type": "video",
+      "youtubeID": "lU0DdA3Yzlo"
+    },
+    {
+      "youtubeID": "3Vo1OWmvSaw",
+      "caption": "Virtual Tour created by The Church of Jesus Christ of Latter-day Saints",
+      "subject": "virtual tour",
+      "type": "video"
+    },
+    {
+      "caption": "News story video created by WXTL",
+      "subject": "other",
+      "type": "video",
+      "youtubeID": "eFSGl1vwmf8"
+    },
+    {
+      "subject": "other",
+      "type": "video",
+      "youtubeID": "kHvU1Bguj3M",
+      "caption": "Construction update video created by Tallahassee Florida Stake"
+    }
+  ]
+}

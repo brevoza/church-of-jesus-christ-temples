@@ -1,0 +1,65 @@
+{
+  "id": "hamburg-germany-temple",
+  "name": "Hamburg Germany Temple",
+  "description": "The Hamburg Germany Temple is currently in the planning phase, with no groundbreaking date or official site location announced. President Russell M. Nelson revealed the intention to build this temple during the April 2023 General Conference. This temple will be the third House of the Lord in Germany, following the Frankfurt Germany Temple and the Freiberg Germany Temple. Hamburg is situated approximately 175 miles northwest of Berlin. It will be the first temple constructed in Germany since reunification, serving a community of nearly 40,000 Latter-day Saints across about 150 congregations.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:13.562033Z",
+  "__createTime": "2025-10-17T01:24:13.562033Z",
+  "location": {
+    "officialLocation": "Germany",
+    "city": "Hamburg",
+    "postalCode": null,
+    "address": null,
+    "state": null,
+    "country": "Germany",
+    "latitude": null,
+    "longitude": null,
+    "phone": null
+  },
+  "links": {
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/hamburg-germany-temple?lang=eng",
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/hamburg-germany-temple/"
+  },
+  "services": {
+    "templeClothing": false,
+    "cafeteria": false,
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "distributionCenter": false
+  },
+  "more": {
+    "flag": "🇩🇪",
+    "nativeName": "Hamburg Germany Temple (English)",
+    "FHECode": "HAMBU"
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 2, 2023"
+    }
+  ],
+  "dedicatoryPrayer": {},
+  "closures": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/hamburg-germany-temple/hamburg-germany-temple-35335.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/hamburg-germany-temple/hamburg-germany-temple-35335.jpg",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "subject": "cover",
+      "caption": "Hamburg Germany Temple"
+    },
+    {
+      "caption": "1 August 2022 Courtesy of Google",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/hamburg-germany-temple/hamburg-germany-temple-35335-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/hamburg-germany-temple/hamburg-germany-temple-35335.jpg",
+      "credit": "1 August 2022 | Google"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "maputo-mozambique-temple",
+  "name": "Maputo Mozambique Temple",
+  "description": "The Maputo Mozambique Temple is in the planning phase, with no groundbreaking date or official site location announced. President Russell M. Nelson revealed plans for the temple during the 194th Semiannual General Conference on October 6, 2024. This temple will be the second in Mozambique, following the announcement of the Beira Mozambique Temple in April 2021. Mozambique has nearly 25,000 Latter-day Saints across about 70 congregations. The capital city, Maputo, has a population exceeding 1 million, and missionary work began in the country in 1999.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:20.312295Z",
+  "__createTime": "2025-10-17T01:24:20.312295Z",
+  "location": {
+    "city": "Maputo",
+    "longitude": null,
+    "latitude": null,
+    "state": null,
+    "officialLocation": "Mozambique",
+    "postalCode": null,
+    "address": null,
+    "phone": null,
+    "country": "Mozambique"
+  },
+  "links": {
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/maputo-mozambique-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/maputo-mozambique-temple?lang=eng",
+    "appointment": null
+  },
+  "dedicatoryPrayer": {},
+  "closures": {},
+  "services": {
+    "arrivalCenter": false,
+    "cafeteria": false,
+    "templeHousing": false,
+    "templeClothing": false,
+    "distributionCenter": false
+  },
+  "more": {
+    "nativeName": "Templo de Maputo (Portuguese)",
+    "flag": "🇲🇿",
+    "FHECode": "MAPUT"
+  },
+  "timeline": [
+    {
+      "date": "October 6, 2024",
+      "milestone": "Announced"
+    }
+  ],
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "subject": "cover",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/maputo-mozambique-temple/maputo-mozambique-temple-53836.jpg",
+      "type": "photograph",
+      "caption": "Maputo Mozambique Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/maputo-mozambique-temple/maputo-mozambique-temple-53836.jpg"
+    },
+    {
+      "credit": "6 June 2024 | Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/maputo-mozambique-temple/maputo-mozambique-temple-53836-thumb.jpg",
+      "subject": "construction",
+      "caption": "6 June 2024 Courtesy of Google",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/maputo-mozambique-temple/maputo-mozambique-temple-53836.jpg"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "caldwell-idaho-temple",
+  "name": "Caldwell Idaho Temple",
+  "description": "The Caldwell Idaho Temple is in the planning phase, with no groundbreaking date or site location announced yet. President Russell M. Nelson revealed plans for the temple during the 195th Annual General Conference on April 6, 2025. This temple will be the third in the Boise metropolitan area, joining the Boise Idaho Temple, dedicated in 1984, and the Meridian Idaho Temple, dedicated in 2017. The Caldwell Idaho Temple will be the 11th temple in Idaho, which has over 475,000 Church members across more than 1,225 congregations. Other temples in the state include the Burley, Coeur d'Alene, Idaho Falls, Meridian, Montpelier, Pocatello, Rexburg, Teton River, and Twin Falls Idaho Temples.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:04.135971Z",
+  "__createTime": "2025-10-17T01:24:04.135971Z",
+  "location": {
+    "officialLocation": "Idaho, United States",
+    "postalCode": null,
+    "longitude": null,
+    "city": "Caldwell",
+    "phone": null,
+    "country": "United States",
+    "latitude": null,
+    "state": "Idaho",
+    "address": null
+  },
+  "dedicatoryPrayer": {},
+  "links": {
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/caldwell-idaho-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/caldwell-idaho-temple/",
+    "appointment": null
+  },
+  "closures": {},
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 6, 2025"
+    }
+  ],
+  "more": {
+    "FHECode": "CALDW",
+    "nativeName": "Caldwell Idaho Temple (English)",
+    "flag": "🇺🇸"
+  },
+  "services": {
+    "templeClothing": false,
+    "arrivalCenter": false,
+    "distributionCenter": false,
+    "cafeteria": false,
+    "templeHousing": false
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "type": "photograph",
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caldwell-idaho-temple/caldwell-idaho-temple-59009.jpg",
+      "caption": "Caldwell Idaho Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caldwell-idaho-temple/caldwell-idaho-temple-59009.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "21 July 2022 Courtesy of Google",
+      "credit": "21 July 2022 | Google",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/caldwell-idaho-temple/caldwell-idaho-temple-59009.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/caldwell-idaho-temple/caldwell-idaho-temple-59009-thumb.jpg"
+    }
+  ]
+}

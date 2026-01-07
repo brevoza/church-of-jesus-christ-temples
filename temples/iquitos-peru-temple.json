@@ -1,0 +1,70 @@
+{
+  "id": "iquitos-peru-temple",
+  "name": "Iquitos Peru Temple",
+  "description": "The Iquitos Peru Temple is currently in the planning phase, with no groundbreaking date set. The temple will be situated on a 1.75-acre site at Calle San Marcos 117–137 in the San Juan Bautista District of Iquitos, where the Secoya Ward meetinghouse is located. Announced on April 2, 2023, by President Russell M. Nelson during the April General Conference, this temple will cover approximately 20,000 square feet and will be the seventh temple in Peru. Iquitos, one of the largest cities in the country, is located in Northeast Peru along the Amazon River. Peru has around 630,000 Latter-day Saints across nearly 780 congregations, with the first missionaries arriving in 1956.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:15.517693Z",
+  "__createTime": "2025-10-17T01:24:15.517693Z",
+  "info": {
+    "totalfloorarea": "20,000 square feet",
+    "elevation": "317 feet",
+    "site": "1.75 acres"
+  },
+  "location": {
+    "longitude": -73.26756,
+    "postalCode": "Loreto",
+    "city": "Iquitos",
+    "phone": "Peru",
+    "officialLocation": "Peru",
+    "address": "Calle San Marcos 117?137 San Juan Bautista",
+    "latitude": -3.76081711,
+    "state": "Maynas",
+    "country": "Peru"
+  },
+  "closures": {},
+  "services": {
+    "templeHousing": false,
+    "cafeteria": false,
+    "templeClothing": false,
+    "arrivalCenter": false,
+    "distributionCenter": false
+  },
+  "more": {
+    "nativeName": "Templo de Iquitos (Spanish)",
+    "FHECode": "IQUIT",
+    "flag": "🇵🇪"
+  },
+  "dedicatoryPrayer": {},
+  "timeline": [
+    {
+      "date": "April 2, 2023",
+      "milestone": "Announced"
+    }
+  ],
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/iquitos-peru-temple/",
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/iquitos-peru-temple?lang=eng",
+    "appointment": null
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "subject": "cover",
+      "caption": "Iquitos Peru Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/iquitos-peru-temple/iquitos-peru-temple-44683.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/iquitos-peru-temple/iquitos-peru-temple-44683.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "February 2014 Courtesy of Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/iquitos-peru-temple/iquitos-peru-temple-44683-thumb.jpg",
+      "credit": "February 2014 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/iquitos-peru-temple/iquitos-peru-temple-44683.jpg"
+    }
+  ]
+}

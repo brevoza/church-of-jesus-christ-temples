@@ -1,0 +1,164 @@
+{
+  "id": "bakersfield-california-temple",
+  "name": "Bakersfield California Temple",
+  "description": "The Bakersfield California Temple is in the planning phase, with no groundbreaking date set yet. The temple's location is a 13.07-acre site northwest of Stockdale Highway and Jewetta Avenue in Bakersfield, announced on July 25, 2023. An exterior rendering was released on January 8, 2024, showcasing a single-story design of approximately 30,000 square feet, which will include a distribution center and meetinghouse. President Russell M. Nelson announced the construction plans during the April 2023 General Conference, marking it as the 12th temple for California. Bakersfield, home to nearly 400,000 residents, is situated about 100 miles northwest of Los Angeles.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:23:59.444778Z",
+  "__createTime": "2025-10-17T01:23:59.444778Z",
+  "info": {
+    "elevation": "365 feet",
+    "site": "13.07 acres",
+    "height": "123 feet 6 inches",
+    "rooms": {
+      "baptistry": 1,
+      "sealing": 2,
+      "instruction": 2
+    },
+    "totalfloorarea": "30,000 square feet"
+  },
+  "location": {
+    "country": "United States",
+    "address": "12310 Stockdale Highway",
+    "phone": null,
+    "officialLocation": "California, United States",
+    "postalCode": "93314",
+    "latitude": 35.35502332,
+    "state": "California",
+    "city": "Bakersfield",
+    "longitude": -119.138634
+  },
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/bakersfield-california-temple/",
+    "appointment": null,
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/bakersfield-california-temple?lang=eng"
+  },
+  "dedicatoryPrayer": {},
+  "more": {
+    "nativeName": "Bakersfield California Temple (English)",
+    "FHECode": "BAKER",
+    "flag": "🇺🇸"
+  },
+  "closures": {},
+  "timeline": [
+    {
+      "date": "April 2, 2023",
+      "milestone": "Announced"
+    }
+  ],
+  "services": {
+    "cafeteria": false,
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "distributionCenter": false,
+    "templeClothing": false
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "subject": "cover",
+      "full": "https://www.churchofjesuschrist.org/imgs/cb96c7d813a611efa04ceeeeac1eda3033885104/full/1600%2C/0/default",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/cb96c7d813a611efa04ceeeeac1eda3033885104/full/800%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "caption": "Bakersfield California Temple"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bakersfield-california-temple/bakersfield-california-temple-54668-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Concept site plan",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bakersfield-california-temple/bakersfield-california-temple-54668.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bakersfield-california-temple/bakersfield-california-temple-53638.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bakersfield-california-temple/bakersfield-california-temple-53638-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Rendering presented at neighborhood meeting",
+      "subject": "official"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bakersfield-california-temple/bakersfield-california-temple-53639-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bakersfield-california-temple/bakersfield-california-temple-53639.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Rendering presented at neighborhood meeting",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bakersfield-california-temple/bakersfield-california-temple-54663.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bakersfield-california-temple/bakersfield-california-temple-54663-thumb.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc. Rendering presented at neighborhood meeting"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc. Rendering presented at neighborhood meeting",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bakersfield-california-temple/bakersfield-california-temple-53640-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bakersfield-california-temple/bakersfield-california-temple-53640.jpg"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bakersfield-california-temple/bakersfield-california-temple-53641-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bakersfield-california-temple/bakersfield-california-temple-53641.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Rendering presented at neighborhood meeting"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bakersfield-california-temple/bakersfield-california-temple-53642.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Rendering presented at neighborhood meeting",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bakersfield-california-temple/bakersfield-california-temple-53642-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bakersfield-california-temple/bakersfield-california-temple-53643.jpg",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc. Rendering presented at neighborhood meeting",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bakersfield-california-temple/bakersfield-california-temple-53643-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bakersfield-california-temple/bakersfield-california-temple-44187.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bakersfield-california-temple/bakersfield-california-temple-44187-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "5 May 2025 | Craig Smith",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bakersfield-california-temple/bakersfield-california-temple-59993.jpg",
+      "type": "photograph",
+      "caption": "5 May 2025 Courtesy of Craig Smith Panoramic view of the temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bakersfield-california-temple/bakersfield-california-temple-59993-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bakersfield-california-temple/bakersfield-california-temple-35531.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "March 2022 Courtesy of Google Temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bakersfield-california-temple/bakersfield-california-temple-35531-thumb.jpg",
+      "credit": "March 2022 | Google"
+    },
+    {
+      "subject": "unofficial",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bakersfield-california-temple/bakersfield-california-temple-44187-main.jpg",
+      "caption": null,
+      "thumb": null
+    }
+  ]
+}

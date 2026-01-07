@@ -1,0 +1,1016 @@
+{
+  "id": "memphis-tennessee-temple",
+  "name": "Memphis Tennessee Temple",
+  "description": "The Memphis Tennessee Temple is located adjacent to the stake center for the Memphis Tennessee North Stake in Bartlett, a suburb northeast of Memphis. It was the first temple established in Tennessee, although plans for a Nashville temple had been announced earlier but faced delays. The groundbreaking for the Memphis Tennessee Temple occurred on January 16, 1999, coinciding with the Mérida Mexico Temple's groundbreaking. It was dedicated on the same day as the Reno Nevada Temple. Following a major renovation that began on September 29, 2017, the temple was rededicated on May 5, 2019, enhancing its entry and tower while addressing ventilation and layout improvements.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:20.994301Z",
+  "__createTime": "2025-10-17T01:24:20.994301Z",
+  "info": {
+    "site": "6.35 acres",
+    "rooms": {
+      "instruction": 2,
+      "sealing": 2,
+      "baptistry": 1
+    },
+    "elevation": "323 feet",
+    "totalfloorarea": "10,890 square feet",
+    "numberDedicated": 80,
+    "height": "83 feet 9 inches"
+  },
+  "location": {
+    "city": "Bartlett",
+    "officialLocation": "Bartlett, Tennessee, United States",
+    "latitude": 35.240752,
+    "state": "Tennessee",
+    "longitude": -89.839334,
+    "postalCode": "38135-9245",
+    "phone": "(+1) 901-379-0202",
+    "country": "United States",
+    "address": "4199 Kirby-Whitten Pkwy"
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 23 April 2000 by James E. Faust",
+    "text": "Dedicatory Prayer\n5 May 2019\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tBeloved Father, Thou Great Elohim, the Almighty God of the Universe, we bow before Thee on this historic and sacred occasion. We are met today as Thy sons and daughters who love Thee and who love Thy Son, to present to Thee this the Memphis Tennessee Temple of The Church of Jesus Christ of Latter-day Saints. We consecrate it and dedicate it in the authority of the holy priesthood which Thou hast bestowed upon us, and in the name of Thine Only Begotten, the Lord Jesus Christ.\nThis house is sacred unto us. It has come of our love for Thee and of our love for Thy Son. Wilt Thou accept it and bless it. We pray that Thou wilt be pleased with it. We ask that it may ever be a sanctuary loved by Thy Saints. May they be grateful for Thy beneficent, prospering hand upon them, which has made possible the construction of this and many other temples in this season of Thy work.\nWe love and honor the Prophet Joseph, Thy great seer of this dispensation through whom Thou hast revealed the keys of the everlasting priesthood which will be exercised in this holy house. May his name ever be held in reverent remembrance by the people of Thy Church.\nThou hast declared that The Church of Jesus Christ of Latter-day Saints has been brought forth in this the dispensation of the fulness of times, that Thy great plan of happiness may be experienced by those now living, as well as by those beyond the veil for whom vicarious work is done.\nMagnify Thy kingdom in all the earth. May doors now closed be opened for the on- rolling of Thy work. May the leaders of the nations be friendly to Thy people, and may Thy Church be established in many areas where we are unable to go at this time.\nOur Beloved Father in Heaven, bless Thy work in all the earth. Bless the faithful and shower down blessings upon them as Thou hast promised. We pray also for those who have grown cold in the faith. May there be a rekindling of testimony and a desire to return to the fellowship of the faithful. May they be greeted with open arms and be blessed in their pursuit of understanding.\nWe are grateful for this nation whose Constitution and laws protect us in our worship. May these precious liberties never be lost to the people. May they be safeguarded and kept secure from those who would destroy the precious boon of freedom of worship.\nWe pray for the temple president and his counselors, for the matron and her assistants. Bless them with strength to carry forward Thy great work. May it be a joyful experience for each of them. May they be imbued with a spirit of love to reach out to all who come to serve in this Thy house. Bless those who administer the ordinances of the temple, and bring gladness into the hearts of the patrons.\nBless Thy servants who are responsible for the direction of Thy work in all the world. May they ever serve together in perfect harmony. Wilt Thou cause the spirit of revelation to come down upon them as they struggle with the many problems with which they have to deal.\nNow Father, we thank Thee for this temple. It is an answer to our prayers. It will enrich the lives of countless thousands who will here seek blessings for themselves and stand as proxies in behalf of those who have passed beyond. May hearts leap with joy, and may smiles of satisfaction come to the faces of all who labor herein as they carry forward Thy work of salvation and exaltation.\nDear Father, please accept of our love. And to Thy divine Son, we likewise pledge our love and do it all as Thy thankful children in the name of Jesus Christ, amen."
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Monday, October 6, 2025 - Wednesday, November 26, 2025",
+      "Thursday, November 27, 2025",
+      "Thursday, December 25, 2025"
+    ],
+    "2026": [
+      "Monday, April 6, 2026 - Monday, April 20, 2026",
+      "Monday, October 5, 2026 - Monday, October 19, 2026"
+    ]
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "September 17, 1998"
+    },
+    {
+      "date": "January 16, 1999",
+      "by": "Gordon T. Watts",
+      "milestone": "Groundbreaking"
+    },
+    {
+      "date": "April 23, 2000",
+      "by": "James E. Faust",
+      "milestone": "Dedicated"
+    },
+    {
+      "milestone": "Rededicated",
+      "date": "May 5, 2019",
+      "by": "Jeffrey R. Holland"
+    },
+    {
+      "date": "13–20 April 2019",
+      "milestone": "Open House"
+    }
+  ],
+  "services": {
+    "visitorsCenter": false,
+    "templeHousing": false,
+    "arrivalCenter": false,
+    "distributionCenter": false,
+    "templeClothing": false
+  },
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/memphis-tennessee-temple/",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=36988",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/memphis-tennessee-temple/2000-04-23?lang=eng",
+    "official": "https://www.churchofjesuschrist.org/temples/details/memphis-tennessee-temple?lang=eng"
+  },
+  "more": {
+    "flag": "🇺🇸",
+    "nativeName": "Memphis Tennessee Temple (English)",
+    "FHECode": "MEMPH"
+  },
+  "presidents": [
+    {
+      "matron": "Donna Jeanne Haag Ball",
+      "years": "2023–2023",
+      "president": "Steven Lorin Ball"
+    },
+    {
+      "years": "2020–2023",
+      "matron": "Nancy Wells Moore McBride",
+      "president": "Robert Graham McBride"
+    },
+    {
+      "president": "Darrel Keith Danielson",
+      "matron": "Linda Jean Stay Danielson",
+      "years": "2016–2020"
+    },
+    {
+      "years": "2013–2016",
+      "president": "James Ermon Griffin",
+      "matron": "Marlena Marie Jensen Griffin"
+    },
+    {
+      "matron": "Lou Anne Waters Nebeker",
+      "president": "Thomas Evan Nebeker",
+      "years": "2010–2013"
+    },
+    {
+      "years": "2007–2010",
+      "matron": "Doris Marie Cartmell Black",
+      "president": "Clyde Elmer Black, Jr."
+    },
+    {
+      "president": "John Richard Thorderson",
+      "matron": "Carol King Thorderson",
+      "years": "2004–2007"
+    },
+    {
+      "years": "2000–2004",
+      "president": "Winslow Boyd Lee",
+      "matron": "Dorothy Kenison Lee"
+    }
+  ],
+  "districts": [
+    {
+      "type": "stake",
+      "name": "Little Rock Arkansas Stake"
+    },
+    {
+      "name": "North Little Rock Arkansas Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Searcy Arkansas Stake"
+    }
+  ],
+  "media": [
+    {
+      "subject": "cover",
+      "full": "https://www.churchofjesuschrist.org/imgs/99e615dbbcc2021f6781fa0e2af8b2db239c4b11/full/1600%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/99e615dbbcc2021f6781fa0e2af8b2db239c4b11/full/800%2C/0/default",
+      "caption": "Memphis Tennessee Temple"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4468-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4468.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc.",
+      "credit": "2019 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4469-thumb.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4469.jpg",
+      "type": "photograph",
+      "caption": "© 2019, Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4470.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Holiness to the Lord Inscription Stone",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4470-thumb.jpg",
+      "type": "photograph",
+      "credit": "2019 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4471.jpg",
+      "subject": "official",
+      "caption": "© 2019, Intellectual Reserve, Inc.",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4471-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4472.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4472-thumb.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2019, Intellectual Reserve, Inc. Art Glass"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4473-thumb.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Instruction Room",
+      "type": "photograph",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4473.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4474.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Bride's Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4474-thumb.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4475.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2019, Intellectual Reserve, Inc. Welcome Desk",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4475-thumb.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4476.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2019, Intellectual Reserve, Inc. Sealing Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4476-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4477-thumb.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Art Glass Detail",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4477.jpg",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "caption": "© 2019, Intellectual Reserve, Inc. Sealing Room Mirrors",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4478.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4478-thumb.jpg"
+    },
+    {
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4479-thumb.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Celestial Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4479.jpg"
+    },
+    {
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4480-thumb.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4480.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Celestial Room"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4481.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4481-thumb.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "caption": "© 2019, Intellectual Reserve, Inc. Celestial Room Chandelier"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2019, Intellectual Reserve, Inc. Baptistmal Font",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4482.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4482-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4483-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4483.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Baptistry",
+      "credit": "2019 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4484.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Instruction Room",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4484-thumb.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2019, Intellectual Reserve, Inc. Railing Detail",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4485.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4485-thumb.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4486.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Artwork",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4486-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4487.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4487-thumb.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "caption": "© 2019, Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2017, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1423-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1423.jpg",
+      "credit": "2017 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-63122-thumb.jpg",
+      "caption": "© 8 August 2025, Ted Archdeacon.",
+      "credit": "8 August 2025 | Ted Archdeacon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-63122.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-47764.jpg",
+      "caption": "© 4 May 2025, Melissa Moon.",
+      "credit": "4 May 2025 | Melissa Moon",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-47764-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-47765-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-47765.jpg",
+      "type": "photograph",
+      "caption": "© 4 May 2025, Melissa Moon.",
+      "credit": "4 May 2025 | Melissa Moon"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-59975-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-59975.jpg",
+      "credit": "8 June 2024 | Weston Loertscher",
+      "caption": "© 8 June 2024, Weston Loertscher.",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 9 May 2023, Greg Farley.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-36980.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-36980-thumb.jpg",
+      "credit": "9 May 2023 | Greg Farley"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-36981.jpg",
+      "credit": "9 May 2023 | Greg Farley",
+      "caption": "© 9 May 2023, Greg Farley.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-36981-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-36982-thumb.jpg",
+      "credit": "9 May 2023 | Greg Farley",
+      "caption": "© 9 May 2023, Greg Farley.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-36982.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-47766-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-47766.jpg",
+      "credit": "28 May 2019 | Melissa Moon",
+      "subject": "gallery",
+      "caption": "© 28 May 2019, Melissa Moon.",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-34126.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 9 July 2013, Neal Hendricks.",
+      "credit": "9 July 2013 | Neal Hendricks",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-34126-thumb.jpg"
+    },
+    {
+      "credit": "25 June 2011 | Brian Olson",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-19728-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-19728.jpg",
+      "caption": "© 25 June 2011, Brian Olson."
+    },
+    {
+      "credit": "25 June 2011 | Brian Olson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-19729.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-19729-thumb.jpg",
+      "caption": "© 25 June 2011, Brian Olson."
+    },
+    {
+      "caption": "© 25 June 2011, Brian Olson.",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-19730.jpg",
+      "credit": "25 June 2011 | Brian Olson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-19730-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-19731-thumb.jpg",
+      "credit": "25 June 2011 | Brian Olson",
+      "caption": "© 25 June 2011, Brian Olson.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-19731.jpg",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-19732.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-19732-thumb.jpg",
+      "type": "photograph",
+      "credit": "25 June 2011 | Brian Olson",
+      "caption": "© 25 June 2011, Brian Olson.",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-19733-thumb.jpg",
+      "caption": "© 25 June 2011, Brian Olson.",
+      "credit": "25 June 2011 | Brian Olson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-19733.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4488-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4488.jpg",
+      "caption": "9 April 2019 Courtesy of Ted Archdeacon",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "9 April 2019 | Ted Archdeacon"
+    },
+    {
+      "credit": "9 April 2019 | Ted Archdeacon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4489-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4489.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "9 April 2019 Courtesy of Ted Archdeacon"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4449-thumb.jpg",
+      "caption": "5 April 2019 Courtesy of Ted Archdeacon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4449.jpg",
+      "type": "photograph",
+      "credit": "5 April 2019 | Ted Archdeacon"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4303.jpg",
+      "caption": "31 March 2019 Courtesy of Ted Archdeacon",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4303-thumb.jpg",
+      "credit": "31 March 2019 | Ted Archdeacon"
+    },
+    {
+      "credit": "24 March 2019 | Frank Morgan",
+      "type": "photograph",
+      "caption": "24 March 2019 Courtesy of Frank Morgan",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4300-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4300.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4301.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4301-thumb.jpg",
+      "credit": "24 March 2019 | Frank Morgan",
+      "subject": "construction",
+      "caption": "24 March 2019 Courtesy of Frank Morgan Entrance Doors",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "caption": "24 March 2019 Courtesy of Frank Morgan Pouring concrete walkways",
+      "credit": "24 March 2019 | Frank Morgan",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4302-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4302.jpg"
+    },
+    {
+      "caption": "22 March 2019 Courtesy of Ted Archdeacon",
+      "credit": "22 March 2019 | Ted Archdeacon",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4121.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4121-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4292.jpg",
+      "caption": "19 March 2019 Courtesy of Friends of Searcy Arkansas Stake Facebook page",
+      "credit": "19 March 2019 | Friends of Searcy Arkansas Stake Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4292-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4293.jpg",
+      "caption": "19 March 2019 Courtesy of Friends of Searcy Arkansas Stake Facebook page",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4293-thumb.jpg",
+      "type": "photograph",
+      "credit": "19 March 2019 | Friends of Searcy Arkansas Stake Facebook page"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4294-thumb.jpg",
+      "credit": "19 March 2019 | Friends of Searcy Arkansas Stake Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4294.jpg",
+      "caption": "19 March 2019 Courtesy of Friends of Searcy Arkansas Stake Facebook page",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4295.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4295-thumb.jpg",
+      "credit": "19 March 2019 | Friends of Searcy Arkansas Stake Facebook page",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "19 March 2019 Courtesy of Friends of Searcy Arkansas Stake Facebook page"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4296.jpg",
+      "caption": "19 March 2019 Courtesy of Friends of Searcy Arkansas Stake Facebook page",
+      "credit": "19 March 2019 | Friends of Searcy Arkansas Stake Facebook page",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4296-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4297-thumb.jpg",
+      "credit": "19 March 2019 | Friends of Searcy Arkansas Stake Facebook page",
+      "subject": "construction",
+      "caption": "19 March 2019 Courtesy of Friends of Searcy Arkansas Stake Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4297.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "19 March 2019 Courtesy of Friends of Searcy Arkansas Stake Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4298-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4298.jpg",
+      "credit": "19 March 2019 | Friends of Searcy Arkansas Stake Facebook page",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4299-thumb.jpg",
+      "caption": "19 March 2019 Courtesy of Friends of Searcy Arkansas Stake Facebook page",
+      "credit": "19 March 2019 | Friends of Searcy Arkansas Stake Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-4299.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "17 March 2019 | Ted Archdeacon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-3620.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-3620-thumb.jpg",
+      "caption": "17 March 2019 Courtesy of Ted Archdeacon"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "9 March 2019 Courtesy of Ted Archdeacon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-3564.jpg",
+      "credit": "9 March 2019 | Ted Archdeacon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-3564-thumb.jpg"
+    },
+    {
+      "caption": "26 February 2019 Courtesy of Ted Archdeacon",
+      "credit": "26 February 2019 | Ted Archdeacon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-3249.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-3249-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-3250-thumb.jpg",
+      "caption": "26 February 2019 Courtesy of Ted Archdeacon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-3250.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "26 February 2019 | Ted Archdeacon"
+    },
+    {
+      "type": "photograph",
+      "credit": "23 February 2019 | Ted Archdeacon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-3228-thumb.jpg",
+      "caption": "23 February 2019 Courtesy of Ted Archdeacon Installing entrance doors",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-3228.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-3229.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-3229-thumb.jpg",
+      "credit": "23 February 2019 | Ted Archdeacon",
+      "caption": "23 February 2019 Courtesy of Ted Archdeacon"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-2802.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-2802-thumb.jpg",
+      "caption": "26 January 2019 Courtesy of Matthew Russell",
+      "subject": "construction",
+      "credit": "26 January 2019 | Matthew Russell"
+    },
+    {
+      "type": "photograph",
+      "caption": "16 January 2019 Courtesy of Ted Archdeacon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-2708-thumb.jpg",
+      "credit": "16 January 2019 | Ted Archdeacon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-2708.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-2504.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-2504-thumb.jpg",
+      "caption": "27 December 2018 Courtesy of Ted Archdeacon",
+      "credit": "27 December 2018 | Ted Archdeacon",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-2478-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-2478.jpg",
+      "caption": "14 December 2018 Courtesy of Ted Archdeacon Stained-glass windows",
+      "credit": "14 December 2018 | Ted Archdeacon"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-2443-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-2443.jpg",
+      "credit": "13 December 2018 | Richard Banham",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "13 December 2018 Courtesy of Richard Banham Stained-glass window and stonework on northern wall"
+    },
+    {
+      "credit": "2 December 2018 | Ted Archdeacon",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-2367-thumb.jpg",
+      "type": "photograph",
+      "caption": "2 December 2018 Courtesy of Ted Archdeacon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-2367.jpg"
+    },
+    {
+      "credit": "29 November 2018 | Ted Archdeacon",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-2332-thumb.jpg",
+      "caption": "29 November 2018 Courtesy of Ted Archdeacon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-2332.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-2333-thumb.jpg",
+      "caption": "29 November 2018 Courtesy of Ted Archdeacon",
+      "subject": "construction",
+      "credit": "29 November 2018 | Ted Archdeacon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-2333.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-2334-thumb.jpg",
+      "caption": "29 November 2018 Courtesy of Ted Archdeacon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-2334.jpg",
+      "subject": "construction",
+      "credit": "29 November 2018 | Ted Archdeacon"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-2335.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-2335-thumb.jpg",
+      "credit": "29 November 2018 | Ted Archdeacon",
+      "caption": "29 November 2018 Courtesy of Ted Archdeacon"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-2155.jpg",
+      "subject": "construction",
+      "credit": "18 November 2018 | Ted Archdeacon",
+      "caption": "18 November 2018 Courtesy of Ted Archdeacon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-2155-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-2265-thumb.jpg",
+      "type": "photograph",
+      "credit": "10 November 2018 | Jared Andrew Carter",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-2265.jpg",
+      "caption": "10 November 2018 Courtesy of Jared Andrew Carter"
+    },
+    {
+      "credit": "9 November 2018 | Ted Archdeacon",
+      "caption": "9 November 2018 Courtesy of Ted Archdeacon",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-2153.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-2153-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "9 November 2018 | Ted Archdeacon",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-2154-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-2154.jpg",
+      "caption": "9 November 2018 Courtesy of Ted Archdeacon"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-2264.jpg",
+      "credit": "9 November 2018 | Trevor Vance Day",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "9 November 2018 Courtesy of Trevor Vance Day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-2264-thumb.jpg"
+    },
+    {
+      "caption": "4 November 2018 Courtesy of George Vann Wing‎",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1969.jpg",
+      "subject": "construction",
+      "credit": "4 November 2018 | George Vann Wing‎",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1969-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1669-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1669.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "20 October 2018 | Ted Archdeacon",
+      "caption": "20 October 2018 Courtesy of Ted Archdeacon"
+    },
+    {
+      "subject": "construction",
+      "credit": "29 September 2018 | Ted Archdeacon",
+      "caption": "29 September 2018 Courtesy of Ted Archdeacon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-220.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-220-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1409-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1409.jpg",
+      "credit": "25 August 2018 | Ted Archdeacon",
+      "caption": "25 August 2018 Courtesy of Ted Archdeacon",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "18 August 2018 | Elizabeth Archdeacon",
+      "caption": "18 August 2018 Courtesy of Elizabeth Archdeacon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1410.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1410-thumb.jpg"
+    },
+    {
+      "caption": "12 August 2018 Courtesy of Ted Archdeacon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1411.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1411-thumb.jpg",
+      "credit": "12 August 2018 | Ted Archdeacon",
+      "subject": "construction"
+    },
+    {
+      "credit": "12 August 2018 | Ted Archdeacon",
+      "caption": "12 August 2018 Courtesy of Ted Archdeacon",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1412.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1412-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1413-thumb.jpg",
+      "credit": "15 July 2018 | Ted Archdeacon",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1413.jpg",
+      "type": "photograph",
+      "caption": "15 July 2018 Courtesy of Ted Archdeacon"
+    },
+    {
+      "caption": "15 July 2018 Courtesy of Ted Archdeacon",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1414.jpg",
+      "credit": "15 July 2018 | Ted Archdeacon",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1414-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1415-thumb.jpg",
+      "credit": "12 June 2018 | Ted Archdeacon",
+      "type": "photograph",
+      "caption": "12 June 2018 Courtesy of Ted Archdeacon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1415.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1416-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1416.jpg",
+      "caption": "10 June 2018 Courtesy of Ted Archdeacon",
+      "credit": "10 June 2018 | Ted Archdeacon",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1417-thumb.jpg",
+      "type": "photograph",
+      "caption": "10 June 2018 Courtesy of Ted Archdeacon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1417.jpg",
+      "credit": "10 June 2018 | Ted Archdeacon"
+    },
+    {
+      "caption": "12 May 2018 Courtesy of Ted Archdeacon",
+      "type": "photograph",
+      "credit": "12 May 2018 | Ted Archdeacon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1418.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1418-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "12 May 2018 | Ted Archdeacon",
+      "caption": "12 May 2018 Courtesy of Ted Archdeacon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1419.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1419-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "18 April 2018 | Ted Archdeacon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1420-thumb.jpg",
+      "caption": "18 April 2018 Courtesy of Ted Archdeacon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1420.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "18 April 2018 | Ted Archdeacon",
+      "caption": "18 April 2018 Courtesy of Ted Archdeacon",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1421-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1421.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "15 April 2018 Courtesy of Ted Archdeacon",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1422-thumb.jpg",
+      "credit": "15 April 2018 | Ted Archdeacon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1422.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "28 January 2018 | Ted Archdeacon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1424.jpg",
+      "caption": "28 January 2018 Courtesy of Ted Archdeacon",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1424-thumb.jpg"
+    },
+    {
+      "credit": "28 December 2017 | Ted Archdeacon",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1425-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1425.jpg",
+      "caption": "28 December 2017 Courtesy of Ted Archdeacon"
+    },
+    {
+      "caption": "15 December 2017 Courtesy of Ted Archdeacon",
+      "credit": "15 December 2017 | Ted Archdeacon",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1426.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1426-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "9 December 2017 | Ted Archdeacon",
+      "caption": "9 December 2017 Courtesy of Ted Archdeacon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1427-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1427.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1428.jpg",
+      "type": "photograph",
+      "credit": "18 November 2017 | Ted Archdeacon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1428-thumb.jpg",
+      "caption": "18 November 2017 Courtesy of Ted Archdeacon"
+    },
+    {
+      "credit": "18 November 2017 | Ted Archdeacon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1429-thumb.jpg",
+      "type": "photograph",
+      "caption": "18 November 2017 Courtesy of Ted Archdeacon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1429.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "7 November 2017 Courtesy of Ted Archdeacon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1430-thumb.jpg",
+      "credit": "7 November 2017 | Ted Archdeacon",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1430.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "28 October 2017 Courtesy of Ted Archdeacon",
+      "credit": "28 October 2017 | Ted Archdeacon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1431.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1431-thumb.jpg"
+    },
+    {
+      "credit": "28 October 2017 | Ted Archdeacon",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1432.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1432-thumb.jpg",
+      "caption": "28 October 2017 Courtesy of Ted Archdeacon"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1434.jpg",
+      "subject": "construction",
+      "credit": "Late October 2017 | Ted Archdeacon",
+      "caption": "Late October 2017 Courtesy of Ted Archdeacon",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1434-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1435.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1435-thumb.jpg",
+      "credit": "Late October 2017 | Ted Archdeacon",
+      "type": "photograph",
+      "caption": "Late October 2017 Courtesy of Ted Archdeacon"
+    },
+    {
+      "type": "photograph",
+      "credit": "Late October 2017 | Ted Archdeacon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1436.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1436-thumb.jpg",
+      "caption": "Late October 2017 Courtesy of Ted Archdeacon",
+      "subject": "construction"
+    },
+    {
+      "credit": "Late October 2017 | Ted Archdeacon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1433.jpg",
+      "subject": "construction",
+      "caption": "Late October 2017 Courtesy of Ted Archdeacon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1433-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "Late October 2017 | Ted Archdeacon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1437.jpg",
+      "caption": "Late October 2017 Courtesy of Ted Archdeacon",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1437-thumb.jpg"
+    },
+    {
+      "caption": "Late October 2017 Courtesy of Ted Archdeacon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1438.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-1438-thumb.jpg",
+      "credit": "Late October 2017 | Ted Archdeacon"
+    },
+    {
+      "caption": null,
+      "type": "photograph",
+      "subject": "unofficial",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/memphis-tennessee-temple/memphis-tennessee-temple-36981-main.jpg",
+      "thumb": null,
+      "credit": "© Greg Farley. All rights reserved."
+    },
+    {
+      "type": "video",
+      "subject": "3d model",
+      "caption": "3D Model created by Brian Olson",
+      "youtubeID": "a7_3ymRfl4w"
+    },
+    {
+      "subject": "3d model",
+      "youtubeID": "zlpXjpZ9dKI",
+      "caption": "3D Model created by Brian Olson",
+      "type": "video"
+    }
+  ]
+}

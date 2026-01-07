@@ -1,0 +1,386 @@
+{
+  "id": "birmingham-england-temple",
+  "name": "Birmingham England Temple",
+  "description": "The Birmingham England Temple had its groundbreaking ceremony on March 22, 2025, led by Elder Scott D. Whiting, a member of the Seventy and president of the Europe North Area. The temple will serve as a symbol of faith and community, benefiting both its visitors and the surrounding area. The official exterior design was unveiled on February 26, 2024, and the temple will be located on a 2.7-acre site at 185-187 Penns Lane, which also houses the Wylde Green Ward meetinghouse and the England Birmingham Mission offices. Plans include a single-story structure of about 10,800 square feet, along with patron housing and arrival facilities. This temple will be the third in England, following the London England Temple and the Preston England Temple.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:01.502977Z",
+  "__createTime": "2025-10-17T01:24:01.502977Z",
+  "info": {
+    "totalfloorarea": "10,800 square feet",
+    "site": "2.7 acres",
+    "rooms": {
+      "instruction": 1,
+      "baptistry": 1,
+      "sealing": 1
+    },
+    "elevation": "314 feet"
+  },
+  "location": {
+    "country": "United Kingdom",
+    "postalCode": null,
+    "longitude": -1.8123859,
+    "officialLocation": "United Kingdom",
+    "address": "185-187 Penns Lane Royal Sutton Coldfield",
+    "state": null,
+    "phone": null,
+    "city": "Birmingham",
+    "latitude": 52.53551078
+  },
+  "dedicatoryPrayer": {},
+  "closures": {},
+  "services": {
+    "arrivalCenter": false,
+    "distributionCenter": false,
+    "templeHousing": false,
+    "cafeteria": false,
+    "templeClothing": false
+  },
+  "timeline": [
+    {
+      "date": "April 3, 2022",
+      "milestone": "Announced"
+    },
+    {
+      "by": "Scott D. Whiting",
+      "milestone": "Groundbreaking",
+      "date": "March 22, 2025"
+    }
+  ],
+  "links": {
+    "dedicatoryPrayer": null,
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/birmingham-england-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/birmingham-england-temple?lang=eng"
+  },
+  "more": {
+    "flag": null,
+    "FHECode": "UKBIR",
+    "nativeName": "Templo de Birmingham Inglaterra (English)"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "caption": "Birmingham England Temple",
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/b5ef433b13a611efab73eeeeac1ec75c89c8a64e/full/800%2C/0/default",
+      "full": "https://www.churchofjesuschrist.org/imgs/b5ef433b13a611efab73eeeeac1ec75c89c8a64e/full/1600%2C/0/default",
+      "type": "photograph"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc. Site plan",
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-57102.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-57102-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-45435.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-45435-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-64341-thumb.jpg",
+      "type": "photograph",
+      "credit": "13 September 2025 | Jonathan Kessel-Fell",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-64341.jpg",
+      "subject": "construction",
+      "caption": "13 September 2025 Courtesy of Jonathan Kessel-Fell Temple site fully cleared and ready for foundation"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-62952.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-62952-thumb.jpg",
+      "caption": "28 July 2025 Courtesy of Wylde Green News",
+      "credit": "28 July 2025 | Wylde Green News",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-62953.jpg",
+      "caption": "28 July 2025 Courtesy of Wylde Green News",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-62953-thumb.jpg",
+      "subject": "construction",
+      "credit": "28 July 2025 | Wylde Green News"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-62954-thumb.jpg",
+      "credit": "28 July 2025 | Wylde Green News",
+      "caption": "28 July 2025 Courtesy of Wylde Green News",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-62954.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-61630-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "26 June 2025 Courtesy of Andre Keith Robertson Demolishing the former mission office",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-61630.jpg",
+      "credit": "26 June 2025 | Andre Keith Robertson"
+    },
+    {
+      "credit": "26 June 2025 | Andre Keith Robertson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-61631.jpg",
+      "type": "photograph",
+      "caption": "26 June 2025 Courtesy of Andre Keith Robertson Demolishing the former mission office",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-61631-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-61834-thumb.jpg",
+      "type": "photograph",
+      "credit": "25 June 2025 | bham.eng.temple Instagram page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-61834.jpg",
+      "caption": "25 June 2025 Courtesy of bham.eng.temple Instagram page Demolition continues",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-61835.jpg",
+      "caption": "25 June 2025 Courtesy of Samuel Mawle",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-61835-thumb.jpg",
+      "credit": "25 June 2025 | Samuel Mawle"
+    },
+    {
+      "caption": "25 June 2025 Courtesy of Samuel Mawle",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-61836-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-61836.jpg",
+      "credit": "25 June 2025 | Samuel Mawle"
+    },
+    {
+      "credit": "22 March 2025 | Intellectual Reserve, Inc.",
+      "caption": "22 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-58480-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-58480.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-58481.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-58481-thumb.jpg",
+      "credit": "22 March 2025 | Intellectual Reserve, Inc.",
+      "caption": "22 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "credit": "22 March 2025 | Intellectual Reserve, Inc.",
+      "caption": "22 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-58482-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-58482.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-58483-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-58483.jpg",
+      "caption": "22 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "22 March 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "22 March 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-58484.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-58484-thumb.jpg",
+      "type": "photograph",
+      "caption": "22 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-58485-thumb.jpg",
+      "credit": "22 March 2025 | Intellectual Reserve, Inc.",
+      "caption": "22 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-58485.jpg"
+    },
+    {
+      "credit": "22 March 2025 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-58486-thumb.jpg",
+      "caption": "22 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-58486.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-58487-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-58487.jpg",
+      "subject": "construction",
+      "caption": "22 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "22 March 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "22 March 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-58488.jpg",
+      "caption": "22 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-58488-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-58489-thumb.jpg",
+      "subject": "construction",
+      "caption": "22 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-58489.jpg",
+      "credit": "22 March 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "credit": "22 March 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-58490.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-58490-thumb.jpg",
+      "caption": "22 March 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "caption": "26 January 2025 Courtesy of Samuel Mawle View of temple site on Wydle Green Ward moving day",
+      "type": "photograph",
+      "credit": "26 January 2025 | Samuel Mawle",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-57098.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-57098-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-57099-thumb.jpg",
+      "caption": "26 January 2025 Courtesy of Samuel Mawle View of temple site on Wydle Green Ward moving day",
+      "credit": "26 January 2025 | Samuel Mawle",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-57099.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-57100-thumb.jpg",
+      "credit": "26 January 2025 | Samuel Mawle",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-57100.jpg",
+      "subject": "construction",
+      "caption": "26 January 2025 Courtesy of Samuel Mawle View of temple site on Wydle Green Ward moving day"
+    },
+    {
+      "caption": "26 January 2025 Courtesy of Samuel Mawle View of temple site on Wydle Green Ward moving day",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-57101-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-57101.jpg",
+      "type": "photograph",
+      "credit": "26 January 2025 | Samuel Mawle"
+    },
+    {
+      "credit": "27 May 2024 | Aaron Nuffer",
+      "caption": "27 May 2024 Courtesy of Aaron Nuffer",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-49224-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-49224.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-49225-thumb.jpg",
+      "caption": "27 May 2024 Courtesy of Aaron Nuffer",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-49225.jpg",
+      "credit": "27 May 2024 | Aaron Nuffer"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-49226.jpg",
+      "caption": "27 May 2024 Courtesy of Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-49226-thumb.jpg",
+      "credit": "27 May 2024 | Aaron Nuffer"
+    },
+    {
+      "credit": "19 December 2023 | Jonathan Kessel-Fell",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-43756-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "19 December 2023 Courtesy of Jonathan Kessel-Fell Temple site in Royal Sutton Coldfield",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-43756.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-37893.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-37893-thumb.jpg",
+      "type": "photograph",
+      "caption": "November 2022 Courtesy of Google A meetinghouse in Birmingham",
+      "credit": "November 2022 | Google",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-43961.jpg",
+      "type": "photograph",
+      "caption": "10 July 2022 Courtesy of Corey Moreton Wylde Green Ward chapel in the sun",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-43961-thumb.jpg",
+      "credit": "10 July 2022 | Corey Moreton"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-43715-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "August 2017 Courtesy of Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-43715.jpg",
+      "credit": "August 2017 | Google"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-45440-thumb.jpg",
+      "caption": "Early 1970s Courtesy of Steven A. McKinley Central British/England Central Mission Home at Cotswold, 185 Penns Lane",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "Early 1970s | Steven A. McKinley",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-45440.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-45441-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "Early 1970s Courtesy of Steven A. McKinley Central British/England Central Mission Home at Cotswold, 185 Penns Lane",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-45441.jpg",
+      "credit": "Early 1970s | Steven A. McKinley"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-45442.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "Early 1970s | Steven A. McKinley",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-45442-thumb.jpg",
+      "caption": "Early 1970s Courtesy of Steven A. McKinley Central British/England Central Mission Home at Cotswold, 185 Penns Lane"
+    },
+    {
+      "subject": "unofficial",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/birmingham-england-temple/birmingham-england-temple-45435-main.jpg",
+      "thumb": null,
+      "caption": null,
+      "type": "photograph"
+    },
+    {
+      "caption": "3D Model created by Brian Olson",
+      "type": "video",
+      "youtubeID": "gCdgLSf16c8",
+      "subject": "3d model"
+    },
+    {
+      "caption": "Groundbreaking video created by The Church of Jesus Christ of Latter-day Saints - Europe",
+      "type": "video",
+      "subject": "other",
+      "youtubeID": "AmH3VOGdv34"
+    },
+    {
+      "subject": "other",
+      "type": "video",
+      "caption": "Groundbreaking highlights video created by The Church of Jesus Christ of Latter-day Saints - Europe",
+      "youtubeID": "cTgJjoAQyqo"
+    }
+  ]
+}

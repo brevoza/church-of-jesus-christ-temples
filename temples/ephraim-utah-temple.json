@@ -1,0 +1,746 @@
+{
+  "id": "ephraim-utah-temple",
+  "name": "Ephraim Utah Temple",
+  "description": "The Ephraim Utah Temple is being constructed under the direction of President Russell M. Nelson, who led the groundbreaking ceremony on August 27, 2022. He has personal ties to the area, with family roots in Ephraim and Manti. The temple will be a two-story structure covering approximately 39,000 square feet, featuring four endowment rooms, three sealing rooms, and one baptismal font. The site, located at the intersection of 200 North and 400 East, was announced on October 22, 2021. This temple will be the twenty-seventh in Utah and the second in Sanpete County, following the Manti Utah Temple.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:10.836530Z",
+  "__createTime": "2025-10-17T01:24:10.836530Z",
+  "info": {
+    "rooms": {
+      "sealing": 3,
+      "instruction": 4,
+      "baptistry": 1
+    },
+    "totalfloorarea": "39,000 square feet",
+    "elevation": "5,567 feet",
+    "site": "9.16 acres"
+  },
+  "location": {
+    "postalCode": null,
+    "country": "United States",
+    "officialLocation": "Utah, United States",
+    "city": "Ephraim",
+    "address": "200 North and 400 East",
+    "state": "Utah",
+    "longitude": -111.576,
+    "latitude": 39.36353987,
+    "phone": null
+  },
+  "dedicatoryPrayer": {},
+  "timeline": [
+    {
+      "date": "May 1, 2021",
+      "milestone": "Announced"
+    },
+    {
+      "date": "August 27, 2022",
+      "by": "Russell M. Nelson",
+      "milestone": "Groundbreaking"
+    }
+  ],
+  "more": {
+    "FHECode": "EPHRA",
+    "flag": "🇺🇸",
+    "nativeName": "Ephraim Utah Temple (English)"
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/ephraim-utah-temple?lang=eng",
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/ephraim-utah-temple/",
+    "dedicatoryPrayer": null
+  },
+  "closures": {},
+  "services": {
+    "distributionCenter": false,
+    "templeHousing": false,
+    "arrivalCenter": false,
+    "templeClothing": false,
+    "cafeteria": false
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschrist.org/imgs/87925fcc7d8611ed8dd7eeeeac1e164c7c3fadfe/full/800%2C/0/default",
+      "full": "https://churchofjesuschrist.org/imgs/87925fcc7d8611ed8dd7eeeeac1e164c7c3fadfe/full/1600%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "subject": "cover",
+      "caption": "Ephraim Utah Temple"
+    },
+    {
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "caption": "© 2022, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-25337.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-25337-thumb.jpg",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-64603.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-64603-thumb.jpg",
+      "credit": "25 September 2025 | Jacob Hall",
+      "caption": "25 September 2025 Courtesy of Jacob Hall"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-64608.jpg",
+      "caption": "25 September 2025 Courtesy of Jacob Hall",
+      "credit": "25 September 2025 | Jacob Hall",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-64608-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-64138.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-64138-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "10 September 2025 Courtesy of Bradly Maxwell Exterior lighting",
+      "credit": "10 September 2025 | Bradly Maxwell"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-64139.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-64139-thumb.jpg",
+      "caption": "10 September 2025 Courtesy of Bradly Maxwell Exterior lighting",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "10 September 2025 | Bradly Maxwell"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-64097-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-64097.jpg",
+      "caption": "7 September 2025 Courtesy of Reid Olson",
+      "credit": "7 September 2025 | Reid Olson"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-63958-thumb.jpg",
+      "type": "photograph",
+      "credit": "4 September 2025 | Susan Lee",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-63958.jpg",
+      "subject": "construction",
+      "caption": "4 September 2025 Courtesy of Susan Lee"
+    },
+    {
+      "caption": "26 August 2025 Courtesy of Camille Pollard",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "26 August 2025 | Camille Pollard",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-63551.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-63551-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-63552-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-63552.jpg",
+      "credit": "26 August 2025 | Camille Pollard",
+      "subject": "construction",
+      "caption": "26 August 2025 Courtesy of Camille Pollard"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-63553-thumb.jpg",
+      "caption": "26 August 2025 Courtesy of Camille Pollard",
+      "credit": "26 August 2025 | Camille Pollard",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-63553.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "26 August 2025 | Camille Pollard",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-63554.jpg",
+      "caption": "26 August 2025 Courtesy of Camille Pollard",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-63554-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-63588.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-63588-thumb.jpg",
+      "type": "photograph",
+      "caption": "24 August 2025 Courtesy of Judson",
+      "credit": "24 August 2025 | Judson"
+    },
+    {
+      "caption": "24 August 2025 Courtesy of Judson",
+      "subject": "construction",
+      "credit": "24 August 2025 | Judson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-63589.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-63589-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "24 August 2025 Courtesy of Judson",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-63590.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-63590-thumb.jpg",
+      "credit": "24 August 2025 | Judson",
+      "subject": "construction"
+    },
+    {
+      "caption": "7 August 2025 Courtesy of Linda Hill",
+      "type": "photograph",
+      "credit": "7 August 2025 | Linda Hill",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-62973.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-62973-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-63010.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-63010-thumb.jpg",
+      "caption": "6 August 2025 Courtesy of Rian B Anderson",
+      "credit": "6 August 2025 | Rian B Anderson"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-62736.jpg",
+      "caption": "29 July 2025 Courtesy of Jacob",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-62736-thumb.jpg",
+      "credit": "29 July 2025 | Jacob"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-62845.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-62845-thumb.jpg",
+      "credit": "29 July 2025 | Brad Maxwell",
+      "caption": "29 July 2025 Courtesy of Brad Maxwell",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "26 July 2025 | Michael Thompson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-62687.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-62687-thumb.jpg",
+      "caption": "26 July 2025 Courtesy of Michael Thompson Painting of the monument sign lettering underway",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-62579-thumb.jpg",
+      "credit": "23 July 2025 | Robert Henningson",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "23 July 2025 Courtesy of Robert Henningson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-62579.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "23 July 2025 Courtesy of Robert Henningson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-62580-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-62580.jpg",
+      "type": "photograph",
+      "credit": "23 July 2025 | Robert Henningson"
+    },
+    {
+      "subject": "construction",
+      "caption": "23 July 2025 Courtesy of Robert Henningson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-62581-thumb.jpg",
+      "credit": "23 July 2025 | Robert Henningson",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-62581.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-62582.jpg",
+      "credit": "23 July 2025 | Robert Henningson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-62582-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "23 July 2025 Courtesy of Robert Henningson"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-62583.jpg",
+      "caption": "23 July 2025 Courtesy of Robert Henningson",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-62583-thumb.jpg",
+      "credit": "23 July 2025 | Robert Henningson"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-62584.jpg",
+      "caption": "23 July 2025 Courtesy of Robert Henningson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-62584-thumb.jpg",
+      "credit": "23 July 2025 | Robert Henningson"
+    },
+    {
+      "credit": "23 July 2025 | Robert Henningson",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-62585-thumb.jpg",
+      "caption": "23 July 2025 Courtesy of Robert Henningson",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-62585.jpg"
+    },
+    {
+      "caption": "16 July 2025 Courtesy of Christi Babbitt Ephraim Utah Temple spire from outside the Snow College athletic stadium",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-62435.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-62435-thumb.jpg",
+      "type": "photograph",
+      "credit": "16 July 2025 | Christi Babbitt"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-62336.jpg",
+      "credit": "15 July 2025 | Scott C. Sorensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-62336-thumb.jpg",
+      "caption": "15 July 2025 Courtesy of Scott C. Sorensen"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-62337-thumb.jpg",
+      "subject": "construction",
+      "caption": "6 July 2025 Courtesy of Rian B Anderson",
+      "credit": "6 July 2025 | Rian B Anderson",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-62337.jpg"
+    },
+    {
+      "credit": "2 July 2025 | Quintin Adair",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-61972-thumb.jpg",
+      "subject": "construction",
+      "caption": "2 July 2025 Courtesy of Quintin Adair",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-61972.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-61973-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-61973.jpg",
+      "credit": "2 July 2025 | Quintin Adair",
+      "caption": "2 July 2025 Courtesy of Quintin Adair",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-61940-thumb.jpg",
+      "caption": "29 June 2025 Courtesy of Linda Hill",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-61940.jpg",
+      "credit": "29 June 2025 | Linda Hill"
+    },
+    {
+      "credit": "19 June 2025 | Robert Henningson",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-61372-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-61372.jpg",
+      "caption": "19 June 2025 Courtesy of Robert Henningson"
+    },
+    {
+      "type": "photograph",
+      "caption": "19 June 2025 Courtesy of Robert Henningson",
+      "credit": "19 June 2025 | Robert Henningson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-61373.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-61373-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-61374-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-61374.jpg",
+      "type": "photograph",
+      "caption": "19 June 2025 Courtesy of Robert Henningson",
+      "subject": "construction",
+      "credit": "19 June 2025 | Robert Henningson"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-61375.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "19 June 2025 | Robert Henningson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-61375-thumb.jpg",
+      "caption": "19 June 2025 Courtesy of Robert Henningson"
+    },
+    {
+      "credit": "19 June 2025 | Robert Henningson",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-61376-thumb.jpg",
+      "caption": "19 June 2025 Courtesy of Robert Henningson",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-61376.jpg"
+    },
+    {
+      "credit": "19 June 2025 | Robert Henningson",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-61377.jpg",
+      "subject": "construction",
+      "caption": "19 June 2025 Courtesy of Robert Henningson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-61377-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "17 June 2025 Courtesy of Kenny Larsen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-61404-thumb.jpg",
+      "credit": "17 June 2025 | Kenny Larsen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-61404.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "1 June 2025 Courtesy of Jacob Hall Monument sign installed",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60869.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60869-thumb.jpg",
+      "credit": "1 June 2025 | Jacob Hall",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "30 May 2025 | Rodger Hardy",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60829-thumb.jpg",
+      "caption": "30 May 2025 Courtesy of Rodger Hardy",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60829.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60719-thumb.jpg",
+      "credit": "25 May 2025 | Maurice West",
+      "subject": "construction",
+      "caption": "25 May 2025 Courtesy of Maurice West",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60719.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60567.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60567-thumb.jpg",
+      "credit": "22 May 2025 | Robert Henningson",
+      "caption": "22 May 2025 Courtesy of Robert Henningson",
+      "type": "photograph"
+    },
+    {
+      "caption": "22 May 2025 Courtesy of Robert Henningson",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60568-thumb.jpg",
+      "credit": "22 May 2025 | Robert Henningson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60568.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60569-thumb.jpg",
+      "type": "photograph",
+      "caption": "22 May 2025 Courtesy of Robert Henningson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60569.jpg",
+      "subject": "construction",
+      "credit": "22 May 2025 | Robert Henningson"
+    },
+    {
+      "type": "photograph",
+      "credit": "22 May 2025 | Robert Henningson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60570-thumb.jpg",
+      "caption": "22 May 2025 Courtesy of Robert Henningson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60570.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": "22 May 2025 Courtesy of Robert Henningson",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60571-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60571.jpg",
+      "credit": "22 May 2025 | Robert Henningson"
+    },
+    {
+      "caption": "22 May 2025 Courtesy of Robert Henningson",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60572-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60572.jpg",
+      "credit": "22 May 2025 | Robert Henningson"
+    },
+    {
+      "type": "photograph",
+      "caption": "22 May 2025 Courtesy of Robert Henningson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60573.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60573-thumb.jpg",
+      "credit": "22 May 2025 | Robert Henningson"
+    },
+    {
+      "credit": "22 May 2025 | Robert Henningson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60574.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60574-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "22 May 2025 Courtesy of Robert Henningson"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60575.jpg",
+      "subject": "construction",
+      "caption": "22 May 2025 Courtesy of Robert Henningson",
+      "type": "photograph",
+      "credit": "22 May 2025 | Robert Henningson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60575-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60278-thumb.jpg",
+      "subject": "construction",
+      "caption": "14 May 2025 Courtesy of Alix Wallingford",
+      "credit": "14 May 2025 | Alix Wallingford",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60278.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60234-thumb.jpg",
+      "caption": "12 May 2025 Courtesy of John Scott",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60234.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "12 May 2025 | John Scott"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60235.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60235-thumb.jpg",
+      "credit": "12 May 2025 | John Scott",
+      "subject": "construction",
+      "caption": "12 May 2025 Courtesy of John Scott"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60236-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "12 May 2025 | John Scott",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60236.jpg",
+      "caption": "12 May 2025 Courtesy of John Scott"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60237.jpg",
+      "caption": "12 May 2025 Courtesy of John Scott",
+      "subject": "construction",
+      "credit": "12 May 2025 | John Scott",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60237-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60238-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60238.jpg",
+      "caption": "12 May 2025 Courtesy of John Scott",
+      "credit": "12 May 2025 | John Scott",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60239-thumb.jpg",
+      "caption": "12 May 2025 Courtesy of John Scott",
+      "subject": "construction",
+      "credit": "12 May 2025 | John Scott",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60239.jpg"
+    },
+    {
+      "credit": "12 May 2025 | John Scott",
+      "caption": "12 May 2025 Courtesy of John Scott",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60240.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60240-thumb.jpg"
+    },
+    {
+      "credit": "12 May 2025 | John Scott",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60241.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60241-thumb.jpg",
+      "caption": "12 May 2025 Courtesy of John Scott",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60242-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60242.jpg",
+      "caption": "12 May 2025 Courtesy of John Scott",
+      "subject": "construction",
+      "credit": "12 May 2025 | John Scott"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60243-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60243.jpg",
+      "credit": "12 May 2025 | John Scott",
+      "caption": "12 May 2025 Courtesy of John Scott"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60244-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60244.jpg",
+      "caption": "12 May 2025 Courtesy of John Scott",
+      "type": "photograph",
+      "credit": "12 May 2025 | John Scott"
+    },
+    {
+      "subject": "construction",
+      "caption": "12 May 2025 Courtesy of John Scott",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60245.jpg",
+      "credit": "12 May 2025 | John Scott",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60245-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60246.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60246-thumb.jpg",
+      "subject": "construction",
+      "credit": "12 May 2025 | John Scott",
+      "type": "photograph",
+      "caption": "12 May 2025 Courtesy of John Scott"
+    },
+    {
+      "caption": "12 May 2025 Courtesy of John Scott",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60247-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60247.jpg",
+      "credit": "12 May 2025 | John Scott",
+      "subject": "construction"
+    },
+    {
+      "credit": "10 May 2025 | Maurice West",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60175-thumb.jpg",
+      "caption": "10 May 2025 Courtesy of Maurice West",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60175.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "8 May 2025 | Maryann Watrous",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60062.jpg",
+      "caption": "8 May 2025 Courtesy of Maryann Watrous",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60062-thumb.jpg"
+    },
+    {
+      "credit": "4 May 2025 | Maurice West",
+      "subject": "construction",
+      "caption": "4 May 2025 Courtesy of Maurice West",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60176.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60176-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60177.jpg",
+      "credit": "4 May 2025 | Maurice West",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-60177-thumb.jpg",
+      "caption": "4 May 2025 Courtesy of Maurice West"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-59910.jpg",
+      "caption": "1 May 2025 Courtesy of Debi Griffin Roberts",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-59910-thumb.jpg",
+      "credit": "1 May 2025 | Debi Griffin Roberts",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "1 May 2025 | Debi Griffin Roberts",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-59911.jpg",
+      "caption": "1 May 2025 Courtesy of Debi Griffin Roberts",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-59911-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-59912-thumb.jpg",
+      "subject": "construction",
+      "caption": "1 May 2025 Courtesy of Debi Griffin Roberts",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-59912.jpg",
+      "credit": "1 May 2025 | Debi Griffin Roberts",
+      "type": "photograph"
+    },
+    {
+      "caption": "1 May 2025 Courtesy of Debi Griffin Roberts",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-59913-thumb.jpg",
+      "credit": "1 May 2025 | Debi Griffin Roberts",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-59913.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-59238-thumb.jpg",
+      "credit": "14 April 2025 | Robert Henningson",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "14 April 2025 Courtesy of Robert Henningson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-59238.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-59239.jpg",
+      "credit": "14 April 2025 | Robert Henningson",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-59239-thumb.jpg",
+      "caption": "14 April 2025 Courtesy of Robert Henningson"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-59240.jpg",
+      "subject": "construction",
+      "credit": "14 April 2025 | Robert Henningson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-59240-thumb.jpg",
+      "type": "photograph",
+      "caption": "14 April 2025 Courtesy of Robert Henningson"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-59241.jpg",
+      "caption": "14 April 2025 Courtesy of Robert Henningson",
+      "credit": "14 April 2025 | Robert Henningson",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-59241-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "14 April 2025 | Robert Henningson",
+      "caption": "14 April 2025 Courtesy of Robert Henningson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-59242.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-59242-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "14 April 2025 | Robert Henningson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-59243-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-59243.jpg",
+      "caption": "14 April 2025 Courtesy of Robert Henningson",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "credit": "14 April 2025 | Robert Henningson",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "14 April 2025 Courtesy of Robert Henningson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-59244.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-59244-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "subject": "unofficial",
+      "thumb": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ephraim-utah-temple/ephraim-utah-temple-25337-main.jpg"
+    },
+    {
+      "caption": "3D Model created by Brian Olson",
+      "subject": "3d model",
+      "type": "video",
+      "youtubeID": "ZYlY2NWCw2I"
+    },
+    {
+      "youtubeID": "lLmX_GwSCLU",
+      "type": "video",
+      "caption": "Groundbreaking highlights video created by The Church of Jesus Christ of Latter-day Saints",
+      "subject": "other"
+    },
+    {
+      "subject": "other",
+      "caption": "Temple announcement video created by The Church of Jesus Christ of Latter-day Saints",
+      "type": "video",
+      "youtubeID": "YNS_YnnrbRs"
+    }
+  ]
+}

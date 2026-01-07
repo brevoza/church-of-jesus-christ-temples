@@ -1,0 +1,740 @@
+{
+  "id": "neiafu-tonga-temple",
+  "name": "Neiafu Tonga Temple",
+  "description": "The Neiafu Tonga Temple is being constructed on Tu’i Road in Neiafu, Tonga, at the site of the Church-owned Saineha High School. The groundbreaking ceremony took place on September 11, 2021, with King ʻAhoʻeitu Tupou VI and Queen Nanasipau'u in attendance. Elder Inoke Kupu, Area Seventy, emphasized the significance of having a temple on Vava’u Island. This temple, announced by President Russell M. Nelson on April 7, 2019, will be the second in Tonga, following the Nuku'alofa Tonga Temple built in 1983. The Neiafu Tonga Temple will feature a single-story design of nearly 17,000 square feet, along with an ancillary building for various support services.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:23.540918Z",
+  "__createTime": "2025-10-17T01:24:23.540918Z",
+  "info": {
+    "elevation": "101 feet",
+    "totalfloorarea": "17,000 square feet",
+    "rooms": {
+      "baptistry": 1,
+      "instruction": 2,
+      "sealing": 2
+    },
+    "site": "3.3 acres"
+  },
+  "location": {
+    "longitude": -173.9776,
+    "state": "Vava'u",
+    "address": "Tu?I Road",
+    "latitude": -18.64422855,
+    "phone": null,
+    "city": "Neiafu",
+    "postalCode": null,
+    "country": "Tonga",
+    "officialLocation": "Neiafu Vava’u, Tonga"
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 7, 2019"
+    },
+    {
+      "by": "‘Inoke F. Kupu",
+      "date": "September 11, 2021",
+      "milestone": "Groundbreaking"
+    }
+  ],
+  "links": {
+    "appointment": null,
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/neiafu-tonga-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/neiafu-tonga-temple/"
+  },
+  "services": {
+    "templeClothing": false,
+    "cafeteria": false,
+    "templeHousing": false,
+    "distributionCenter": false,
+    "arrivalCenter": false
+  },
+  "dedicatoryPrayer": {},
+  "more": {
+    "nativeName": "Templo de Neiafu (Tonga)",
+    "flag": "🇹🇴",
+    "FHECode": "NEIAF"
+  },
+  "closures": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "thumb": "https://www.churchofjesuschrist.org/imgs/7b794152e71e7c59d488ef2e84f911435417a4a2/full/800%2C/0/default",
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org",
+      "full": "https://www.churchofjesuschrist.org/imgs/7b794152e71e7c59d488ef2e84f911435417a4a2/full/1600%2C/0/default",
+      "subject": "cover",
+      "caption": "Neiafu Tonga Temple"
+    },
+    {
+      "caption": "© 2020, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "credit": "2020 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-11240-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-11240.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "16 September 2025 | Lia Malimali Vaea",
+      "caption": "16 September 2025 Courtesy of Lia Malimali Vaea",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-64665.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-64665-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-64277-thumb.jpg",
+      "type": "photograph",
+      "caption": "13 September 2025 Courtesy of Oscar Lawrence",
+      "credit": "13 September 2025 | Oscar Lawrence",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-64277.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "18 August 2025 Courtesy of Calvin Schumaker",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-63359-thumb.jpg",
+      "subject": "construction",
+      "credit": "18 August 2025 | Calvin Schumaker",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-63359.jpg"
+    },
+    {
+      "credit": "25 July 2025 | William Paea",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-62857-thumb.jpg",
+      "subject": "construction",
+      "caption": "25 July 2025 Courtesy of William Paea",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-62857.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-62858-thumb.jpg",
+      "subject": "construction",
+      "credit": "25 July 2025 | William Paea",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-62858.jpg",
+      "caption": "25 July 2025 Courtesy of William Paea"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-62859-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-62859.jpg",
+      "credit": "25 July 2025 | William Paea",
+      "caption": "25 July 2025 Courtesy of William Paea",
+      "subject": "construction"
+    },
+    {
+      "caption": "13 July 2025 Courtesy of Sylvester Tonga",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-62308-thumb.jpg",
+      "credit": "13 July 2025 | Sylvester Tonga",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-62308.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-62309.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-62309-thumb.jpg",
+      "caption": "13 July 2025 Courtesy of Sylvester Tonga",
+      "subject": "construction",
+      "credit": "13 July 2025 | Sylvester Tonga"
+    },
+    {
+      "caption": "21 June 2025 Courtesy of Tonga Nuku'alofa Mission",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-63358.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-63358-thumb.jpg",
+      "type": "photograph",
+      "credit": "21 June 2025 | Tonga Nuku'alofa Mission"
+    },
+    {
+      "credit": "8 June 2025 | Christine Elizabeth Turner",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-61124-thumb.jpg",
+      "caption": "8 June 2025 Courtesy of Christine Elizabeth Turner",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-61124.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "30 May 2025 Courtesy of Lome Strom",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-60838.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-60838-thumb.jpg",
+      "credit": "30 May 2025 | Lome Strom"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-60082-thumb.jpg",
+      "subject": "construction",
+      "caption": "4 May 2025 Courtesy of Mitch Vuki",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-60082.jpg",
+      "credit": "4 May 2025 | Mitch Vuki"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-58624.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-58624-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "26 March 2025 | William Paea",
+      "caption": "26 March 2025 Courtesy of William Paea"
+    },
+    {
+      "caption": "26 March 2025 Courtesy of William Paea",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-58625.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-58625-thumb.jpg",
+      "credit": "26 March 2025 | William Paea"
+    },
+    {
+      "subject": "construction",
+      "caption": "26 March 2025 Courtesy of William Paea",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-58623.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-58623-thumb.jpg",
+      "credit": "26 March 2025 | William Paea",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-58066-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-58066.jpg",
+      "subject": "construction",
+      "caption": "2 March 2025 Courtesy of Mataika Moana Faeamani",
+      "type": "photograph",
+      "credit": "2 March 2025 | Mataika Moana Faeamani"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-57097.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-57097-thumb.jpg",
+      "caption": "23 January 2025 Courtesy of Fane Fangufangu Fituafe",
+      "credit": "23 January 2025 | Fane Fangufangu Fituafe",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-56049.jpg",
+      "credit": "28 November 2024 | Manoa Media",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-56049-thumb.jpg",
+      "type": "photograph",
+      "caption": "28 November 2024 Courtesy of Manoa Media"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-56050.jpg",
+      "credit": "28 November 2024 | Manoa Media",
+      "caption": "28 November 2024 Courtesy of Manoa Media",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-56050-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "caption": "28 November 2024 Courtesy of Manoa Media",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-56051-thumb.jpg",
+      "type": "photograph",
+      "credit": "28 November 2024 | Manoa Media",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-56051.jpg"
+    },
+    {
+      "credit": "28 November 2024 | Manoa Media",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-56052-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-56052.jpg",
+      "type": "photograph",
+      "caption": "28 November 2024 Courtesy of Manoa Media"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-56053-thumb.jpg",
+      "credit": "28 November 2024 | Manoa Media",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-56053.jpg",
+      "type": "photograph",
+      "caption": "28 November 2024 Courtesy of Manoa Media"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-60815.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-60815-thumb.jpg",
+      "credit": "29 October 2024 | Valerie",
+      "type": "photograph",
+      "caption": "29 October 2024 Courtesy of Valerie"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-55065.jpg",
+      "type": "photograph",
+      "caption": "26 September 2024 Courtesy of Pacific Church Schools Facebook page",
+      "subject": "construction",
+      "credit": "26 September 2024 | Pacific Church Schools Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-55065-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "26 September 2024 Courtesy of Pacific Church Schools Facebook page",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-55066-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-55066.jpg",
+      "credit": "26 September 2024 | Pacific Church Schools Facebook page"
+    },
+    {
+      "caption": "26 September 2024 Courtesy of Pacific Church Schools Facebook page",
+      "subject": "construction",
+      "credit": "26 September 2024 | Pacific Church Schools Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-55067-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-55067.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "26 September 2024 | Pacific Church Schools Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-54446-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-54446.jpg",
+      "caption": "26 September 2024 Courtesy of Pacific Church Schools Facebook page"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-54447-thumb.jpg",
+      "credit": "26 September 2024 | Pacific Church Schools Facebook page",
+      "caption": "26 September 2024 Courtesy of Pacific Church Schools Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-54447.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "26 September 2024 | Pacific Church Schools Facebook page",
+      "caption": "26 September 2024 Courtesy of Pacific Church Schools Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-54448-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-54448.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "17 September 2024 | Henry Liutai",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-53712-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-53712.jpg",
+      "type": "photograph",
+      "caption": "17 September 2024 Courtesy of Henry Liutai"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-53713.jpg",
+      "subject": "construction",
+      "caption": "17 September 2024 Courtesy of Henry Liutai",
+      "credit": "17 September 2024 | Henry Liutai",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-53713-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-53714-thumb.jpg",
+      "credit": "17 September 2024 | Henry Liutai",
+      "caption": "17 September 2024 Courtesy of Henry Liutai",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-53714.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-53715.jpg",
+      "subject": "construction",
+      "credit": "17 September 2024 | Henry Liutai",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-53715-thumb.jpg",
+      "caption": "17 September 2024 Courtesy of Henry Liutai",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "17 September 2024 | Henry Liutai",
+      "caption": "17 September 2024 Courtesy of Henry Liutai",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-53716.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-53716-thumb.jpg"
+    },
+    {
+      "caption": "17 September 2024 Courtesy of Henry Liutai",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-53717-thumb.jpg",
+      "type": "photograph",
+      "credit": "17 September 2024 | Henry Liutai",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-53717.jpg"
+    },
+    {
+      "caption": "13 September 2024 Courtesy of Fane Fangufangu Fituafe",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-53120.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-53120-thumb.jpg",
+      "type": "photograph",
+      "credit": "13 September 2024 | Fane Fangufangu Fituafe"
+    },
+    {
+      "type": "photograph",
+      "credit": "12 September 2024 | Amanakilelei Funaki",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-53811-thumb.jpg",
+      "caption": "12 September 2024 Courtesy of Amanakilelei Funaki",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-53811.jpg"
+    },
+    {
+      "caption": "8 September 2024 Courtesy of LoNy King Uasilaa",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-52575-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-52575.jpg",
+      "type": "photograph",
+      "credit": "8 September 2024 | LoNy King Uasilaa",
+      "subject": "construction"
+    },
+    {
+      "caption": "3 September 2024 Courtesy of Kuuipo Langi Fakatava",
+      "credit": "3 September 2024 | Kuuipo Langi Fakatava",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-52443.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-52443-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-52444-thumb.jpg",
+      "caption": "3 September 2024 Courtesy of Kuuipo Langi Fakatava",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-52444.jpg",
+      "credit": "3 September 2024 | Kuuipo Langi Fakatava"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-51954.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-51954-thumb.jpg",
+      "type": "photograph",
+      "credit": "19 August 2024 | Keala Keanaaina",
+      "caption": "19 August 2024 Courtesy of Keala Keanaaina"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-51271.jpg",
+      "credit": "16 June 2024 | Kuuipo Langi Fakatava",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-51271-thumb.jpg",
+      "caption": "16 June 2024 Courtesy of Kuuipo Langi Fakatava",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-49691.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-49691-thumb.jpg",
+      "credit": "10 June 2024 | Ross Mackenzie",
+      "caption": "10 June 2024 Courtesy of Ross Mackenzie"
+    },
+    {
+      "subject": "construction",
+      "caption": "31 May 2024 Courtesy of Oscar Lawrence",
+      "credit": "31 May 2024 | Oscar Lawrence",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-49864-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-49864.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-51515-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-51515.jpg",
+      "type": "photograph",
+      "credit": "25 May 2024 | Kuuipo Langi Fakatava",
+      "subject": "construction",
+      "caption": "25 May 2024 Courtesy of Kuuipo Langi Fakatava"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-51516-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-51516.jpg",
+      "caption": "25 May 2024 Courtesy of Kuuipo Langi Fakatava",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "25 May 2024 | Kuuipo Langi Fakatava"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-49198-thumb.jpg",
+      "type": "photograph",
+      "credit": "20 May 2024 | Luke Lotoa Olive",
+      "subject": "construction",
+      "caption": "20 May 2024 Courtesy of Luke Lotoa Olive",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-49198.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "13 May 2024 | Tonga Nuku'alofa Mission",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-49061.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-49061-thumb.jpg",
+      "caption": "13 May 2024 Courtesy of Tonga Nuku'alofa Mission"
+    },
+    {
+      "caption": "6 May 2024 Courtesy of Wez Paea",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-49199.jpg",
+      "subject": "construction",
+      "credit": "6 May 2024 | Wez Paea",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-49199-thumb.jpg"
+    },
+    {
+      "credit": "6 May 2024 | Wez Paea",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-49200-thumb.jpg",
+      "type": "photograph",
+      "caption": "6 May 2024 Courtesy of Wez Paea",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-49200.jpg"
+    },
+    {
+      "credit": "23 April 2024 | VMaka Foliaki",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-55068.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-55068-thumb.jpg",
+      "type": "photograph",
+      "caption": "23 April 2024 Courtesy of VMaka Foliaki"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-47082-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-47082.jpg",
+      "caption": "11 April 2024 Courtesy of Nia Kioa",
+      "credit": "11 April 2024 | Nia Kioa"
+    },
+    {
+      "credit": "11 April 2024 | SeiloniMuhu Seiloni Fonua",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-47083.jpg",
+      "caption": "11 April 2024 Courtesy of SeiloniMuhu Seiloni Fonua",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-47083-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "caption": "1 March 2024 Courtesy of Aileen Vaka",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-45899.jpg",
+      "type": "photograph",
+      "credit": "1 March 2024 | Aileen Vaka",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-45899-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-45900.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-45900-thumb.jpg",
+      "caption": "1 March 2024 Courtesy of Aileen Vaka",
+      "type": "photograph",
+      "credit": "1 March 2024 | Aileen Vaka",
+      "subject": "construction"
+    },
+    {
+      "credit": "1 March 2024 | Aileen Vaka",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-45901.jpg",
+      "caption": "1 March 2024 Courtesy of Aileen Vaka",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-45901-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-45661-thumb.jpg",
+      "caption": "1 March 2024 Courtesy of Tonga Nuku'alofa Mission",
+      "credit": "1 March 2024 | Tonga Nuku'alofa Mission",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-45661.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "1 March 2024 | Vaha Ahonima",
+      "caption": "1 March 2024 Courtesy of Vaha Ahonima",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-46794.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-46794-thumb.jpg"
+    },
+    {
+      "caption": "1 March 2024 Courtesy of Vaha Ahonima",
+      "credit": "1 March 2024 | Vaha Ahonima",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-46795.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-46795-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-46796-thumb.jpg",
+      "caption": "1 March 2024 Courtesy of Vaha Ahonima",
+      "credit": "1 March 2024 | Vaha Ahonima",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-46796.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-46798-thumb.jpg",
+      "caption": "1 March 2024 Courtesy of Vaha Ahonima",
+      "credit": "1 March 2024 | Vaha Ahonima",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-46798.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-46799-thumb.jpg",
+      "credit": "1 March 2024 | Vaha Ahonima",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-46799.jpg",
+      "caption": "1 March 2024 Courtesy of Vaha Ahonima"
+    },
+    {
+      "subject": "construction",
+      "credit": "1 March 2024 | Vaha Ahonima",
+      "caption": "1 March 2024 Courtesy of Vaha Ahonima",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-46800-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-46800.jpg"
+    },
+    {
+      "credit": "1 March 2024 | Vaha Ahonima",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-46801.jpg",
+      "caption": "1 March 2024 Courtesy of Vaha Ahonima",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-46801-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-46803.jpg",
+      "credit": "1 March 2024 | Vaha Ahonima",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-46803-thumb.jpg",
+      "subject": "construction",
+      "caption": "1 March 2024 Courtesy of Vaha Ahonima",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-46805-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-46805.jpg",
+      "credit": "1 March 2024 | Vaha Ahonima",
+      "caption": "1 March 2024 Courtesy of Vaha Ahonima",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "credit": "1 March 2024 | Vaha Ahonima",
+      "caption": "1 March 2024 Courtesy of Vaha Ahonima",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-46806.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-46806-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-45523-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-45523.jpg",
+      "credit": "29 February 2024 | Ite Uasilaa",
+      "caption": "29 February 2024 Courtesy of Ite Uasilaa",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-45902.jpg",
+      "subject": "construction",
+      "credit": "22 February 2024 | Lome Strom",
+      "caption": "22 February 2024 Courtesy of Lome Strom",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-45902-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "29 January 2024 | Kuuipo Langi Fakatava",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-44833-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "29 January 2024 Courtesy of Kuuipo Langi Fakatava",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-44833.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-48767-thumb.jpg",
+      "credit": "January 2024 | Diane Hammer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-48767.jpg",
+      "type": "photograph",
+      "caption": "January 2024 Courtesy of Diane Hammer",
+      "subject": "construction"
+    },
+    {
+      "caption": "January 2024 Courtesy of Diane Hammer",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "January 2024 | Diane Hammer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-48768-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-48768.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-42740.jpg",
+      "type": "photograph",
+      "credit": "3 November 2023 | Sinitalela Londelius",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-42740-thumb.jpg",
+      "caption": "3 November 2023 Courtesy of Sinitalela Londelius"
+    },
+    {
+      "subject": "construction",
+      "caption": "3 November 2023 Courtesy of Sinitalela Londelius",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-42741-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-42741.jpg",
+      "credit": "3 November 2023 | Sinitalela Londelius"
+    },
+    {
+      "credit": "23 October 2023 | Ite Uasilaa",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-42205.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "23 October 2023 Courtesy of Ite Uasilaa",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-42205-thumb.jpg"
+    },
+    {
+      "credit": "10 October 2023 | Pila Va’enuku",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-42235-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-42235.jpg",
+      "caption": "10 October 2023 Courtesy of Pila Va’enuku A view of the temple from a seminary classroom at Saineha High School",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "credit": "8 September 2023 | Tonga Nuku'alofa Mission",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-41483-thumb.jpg",
+      "caption": "8 September 2023 Courtesy of Tonga Nuku'alofa Mission",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-41483.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "11 August 2023 Courtesy of Tonga Nuku'alofa Mission",
+      "type": "photograph",
+      "credit": "11 August 2023 | Tonga Nuku'alofa Mission",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-39660-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-39660.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "18 July 2023 | Freddie Va'enuku",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-41772-thumb.jpg",
+      "caption": "18 July 2023 Courtesy of Freddie Va'enuku",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-41772.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-38806.jpg",
+      "caption": "1 July 2023 Courtesy of Google",
+      "credit": "1 July 2023 | Google",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-38806-thumb.jpg"
+    },
+    {
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "thumb": null,
+      "caption": null,
+      "type": "photograph",
+      "subject": "unofficial",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/neiafu-tonga-temple/neiafu-tonga-temple-11240-main.jpg"
+    },
+    {
+      "youtubeID": "hG6l3OtAknw",
+      "subject": "3d model",
+      "caption": "3D Model created by Brian Olson",
+      "type": "video"
+    },
+    {
+      "type": "video",
+      "subject": "other",
+      "caption": "Groundbreaking highlights video created by The Church of Jesus Christ of Latter-day Saints",
+      "youtubeID": "UbRji5KXXM0"
+    }
+  ]
+}

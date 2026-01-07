@@ -1,0 +1,1110 @@
+{
+  "id": "auckland-new-zealand-temple",
+  "name": "Auckland New Zealand Temple",
+  "description": "The Auckland New Zealand Temple is a prominent structure located along the Auckland Southern Motorway, situated between a stake center and the New Zealand Missionary Training Center. This temple, announced on October 7, 2018, by President Russell M. Nelson, is the second temple in New Zealand, following the Hamilton New Zealand Temple. Groundbreaking for the temple took place on June 13, 2020, amidst the global COVID-19 pandemic, with Elder Ian S. Arden highlighting its significance as a beacon of hope. The temple is designed as a two-story building with a granite exterior and is set to be dedicated on April 13, 2025. The Church of Jesus Christ of Latter-day Saints has a rich history in Auckland, dating back to the arrival of missionaries in 1854, and continues to serve a diverse membership through various community initiatives.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:23:58.817226Z",
+  "__createTime": "2025-10-17T01:23:58.817226Z",
+  "info": {
+    "totalfloorarea": "45,456 square feet",
+    "site": "11.37 acres",
+    "elevation": "196 feet",
+    "height": "176 feet 9 inches",
+    "numberDedicated": 203,
+    "rooms": {
+      "instruction": 4,
+      "baptistry": 1,
+      "sealing": 3
+    }
+  },
+  "location": {
+    "officialLocation": "Auckland, New Zealand",
+    "longitude": 174.890191,
+    "latitude": -36.993227,
+    "state": null,
+    "city": "Auckland",
+    "postalCode": "2105",
+    "country": "New Zealand",
+    "address": "19 Redoubt Road Goodwood Heights",
+    "phone": "(+64) 09-610-7070"
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 11, 2025",
+      "Sunday, December 21, 2025 - Friday, January 2, 2026"
+    ],
+    "2026": [
+      "Friday, February 6, 2026",
+      "Monday, March 2, 2026 - Monday, March 16, 2026",
+      "Friday, April 3, 2026",
+      "Saturday, April 25, 2026",
+      "Friday, July 10, 2026",
+      "Monday, September 7, 2026 - Monday, September 21, 2026"
+    ]
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 13 April 2025 by Patrick Kearon",
+    "text": "Dear Father in Heaven, in the name of Jesus Christ, we thank Thee for our many blessings and this wonderful day as we gather to dedicate this, the Auckland New Zealand Temple of The Church of Jesus Christ of Latter-day Saints.\nWe express deep gratitude to assemble in this beautiful land amongst Thy daughters and sons of such deep faith. We are thankful for the devotion of those who have helped establish Thy church here, and so many others who have made this day possible.\nWe love Thee and want to express our thankfulness to Thee for Thy Son Jesus Christ who has atoned for our sins.\nWe are thankful that we are able to worship and gather freely.\nWe are assembled to dedicate this, Thy House, as an expression of our faith, love, and gratitude to Thee.\nInvoking the keys of the holy apostleship and by the authority of the holy Melchizedek Priesthood, I now dedicate to Thee and Thy Beloved Son the Auckland New Zealand Temple for its sacred purposes. We dedicate it from its spire and roof to its foundations. We dedicate the baptistry, the altars, and the sacred rooms where ordinances are performed and covenants are made.\nWe dedicate the structure of the temple and all the supporting systems and services that control the climate, electrical, audiovisual and other systems.\nWe dedicate the ground upon which the temple and associated buildings stand.\nWe thank Thee for this reminder of Thy love for Thy children and ask Thee to watch over and protect this sacred building from adverse forces of nature or other harm.\nWe pray that all who enter here will be blessed with a deeper understanding of Thy plan of happiness. We pray that workers and patrons will feel Thy love and compassion for them. We pray that their faith will be strengthened and that they will feel Thy peace and Thy joy.\nPlease bless the temple presidency, the matron and her assistants, and all of those who will serve in Thy holy house. We pray that they will be bestowed with the love, wisdom and stamina to fulfill their sacred roles.\nPlease grant those present today and all who enter here, a deeper understanding of Thy love, Thy plan of salvation and the sanctifying role of ordinances and covenants.\nWe pray that our young people will rejoice in coming here, serving and being blessed with light and spiritual fortitude. We pray for a deepening of their faith as they serve.\nPlease bless the lonely, those who mourn, the lost and those whose hope is fading. Please help them to more fully receive Thy love and come to experience the atoning blessings of Thy Son Jesus Christ. We pray that they will see themselves as Thy children.\nWe thank Thee for the restoration and for the Prophet Joseph. We give thanks for the line of prophets who have succeeded him and who continue to serve Thy children.\nWe give joyful thanks for Thy Son and His Atonement, and that through Him we have the potential to live with Thee and our loved ones eternally.\nThis, Thy house, stands as a sacred symbol of Thy love for Thy children and of their love for Thee. May it be a house of joy and a beacon of light to those who enter and to all who see it.\nWe thank Thee for these blessings and all others that will be extended by Thee.\nWe express our love and gratitude to Thee and to Thy Son, and offer this prayer of dedication in the sacred name of Thy Son, Jesus Christ, amen."
+  },
+  "links": {
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4114417",
+    "unofficial": "https://churchofjesuschristtemples.org/auckland-new-zealand-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/auckland-new-zealand-temple?lang=eng",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/auckland-new-zealand-temple/2025-04-13?lang=eng"
+  },
+  "timeline": [
+    {
+      "date": "October 7, 2018",
+      "milestone": "Announced"
+    },
+    {
+      "by": "Ian S. Ardern",
+      "date": "June 13, 2020",
+      "milestone": "Groundbreaking"
+    },
+    {
+      "milestone": "Dedicated",
+      "by": "Patrick Kearon",
+      "date": "April 13, 2025"
+    },
+    {
+      "milestone": "Open House",
+      "date": "27 February–22 March 2025"
+    }
+  ],
+  "more": {
+    "flag": "🇳🇿",
+    "nativeName": "Auckland New Zealand Temple (English)",
+    "FHECode": "AUCKL"
+  },
+  "services": {
+    "templeClothing": true,
+    "templeHousing": false,
+    "arrivalCenter": false,
+    "distributionCenter": true,
+    "visitorsCenter": false
+  },
+  "presidents": [
+    {
+      "matron": "Camellia Ligaliga Lavea",
+      "years": "2025–2025",
+      "president": "Selesi’utele Ti’asi’utele Lavea"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Auckland New Zealand Harbour Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Auckland New Zealand Henderson Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Auckland New Zealand Manukau Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Auckland New Zealand Manurewa Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Auckland New Zealand Mt Roskill Stake"
+    },
+    {
+      "name": "Auckland New Zealand Otara Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Auckland New Zealand Panmure Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Auckland New Zealand Papakura Stake"
+    },
+    {
+      "name": "Auckland New Zealand Papatoetoe Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Auckland New Zealand Penrose Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Auckland New Zealand Redoubt Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Auckland New Zealand Tamaki Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Auckland New Zealand Waterview Stake"
+    },
+    {
+      "name": "Kaikohe New Zealand Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Whangarei New Zealand Stake"
+    }
+  ],
+  "media": [
+    {
+      "caption": "Auckland New Zealand Temple",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/stf2cvl7ssqhkj3h0a8ldp1fo9nxy9vtw8au4ze2/full/800%2C/0/default",
+      "full": "https://www.churchofjesuschrist.org/imgs/stf2cvl7ssqhkj3h0a8ldp1fo9nxy9vtw8au4ze2/full/1600%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "subject": "cover"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57787-thumb.jpg",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57787.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Sealing Room",
+      "credit": "2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57788-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57788.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Celestial Room"
+    },
+    {
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57789.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57789-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Baptistry",
+      "credit": "2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2025, Intellectual Reserve, Inc. Sealing Room",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57790-thumb.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57790.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57791.jpg",
+      "type": "photograph",
+      "caption": "© 2025, Intellectual Reserve, Inc. Welcome Desk",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57791-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57792.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "caption": "© 2025, Intellectual Reserve, Inc. Instruction Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57792-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57793-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57793.jpg"
+    },
+    {
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57794.jpg",
+      "type": "photograph",
+      "caption": "© 2025, Intellectual Reserve, Inc. Celestial Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57794-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57795.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57795-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2025, Intellectual Reserve, Inc. Celestial Room"
+    },
+    {
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57796-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57796.jpg"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57797.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57797-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Grand Staircase",
+      "type": "photograph",
+      "credit": "2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57798.jpg",
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57798-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57799.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57799-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2025, Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57800.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57800-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57801-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Nonpatron Waiting Room",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57801.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57802.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2025, Intellectual Reserve, Inc. Foyer",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57802-thumb.jpg"
+    },
+    {
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57803.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57803-thumb.jpg",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57804.jpg",
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2025, Intellectual Reserve, Inc. Bride's Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57804-thumb.jpg"
+    },
+    {
+      "caption": "© 2025, Intellectual Reserve, Inc. Instruction Room Altar",
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57805-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57805.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57806.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Hallway",
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57806-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57807-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Baptistry",
+      "type": "photograph",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57807.jpg"
+    },
+    {
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57808.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57808-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57809.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57809-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Sealing Room",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57810-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57810.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57811.jpg",
+      "type": "photograph",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57811-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Chairs"
+    },
+    {
+      "caption": "© 2025, Intellectual Reserve, Inc. Chapel",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57812.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57812-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57813.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57813-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Art Glass Detail",
+      "credit": "2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-8610.jpg",
+      "caption": "© 2020, Intellectual Reserve, Inc.",
+      "credit": "2020 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-8610-thumb.jpg",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57993-thumb.jpg",
+      "credit": "28 February 2025 | Michael Neser",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57993.jpg",
+      "caption": "© 28 February 2025, Michael Neser."
+    },
+    {
+      "type": "photograph",
+      "credit": "13 February 2025 | Auckland New Zealand Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57565-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57565.jpg",
+      "caption": "© 13 February 2025, Auckland New Zealand Temple Facebook page."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57566-thumb.jpg",
+      "credit": "13 February 2025 | Auckland New Zealand Temple Facebook page",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57566.jpg",
+      "caption": "© 13 February 2025, Auckland New Zealand Temple Facebook page.",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 13 February 2025, Auckland New Zealand Temple Facebook page.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57567-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57567.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "13 February 2025 | Auckland New Zealand Temple Facebook page"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-56276-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-56276.jpg",
+      "caption": "© 7 December 2024, Auckland New Zealand Temple Facebook page.",
+      "type": "photograph",
+      "credit": "7 December 2024 | Auckland New Zealand Temple Facebook page"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 7 December 2024, Auckland New Zealand Temple Facebook page.",
+      "credit": "7 December 2024 | Auckland New Zealand Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-56277.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-56277-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "caption": "13 April 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "credit": "13 April 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-59211-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-59211.jpg"
+    },
+    {
+      "credit": "13 April 2025 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "caption": "13 April 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-59212.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-59212-thumb.jpg"
+    },
+    {
+      "credit": "13 April 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-59213.jpg",
+      "subject": "construction",
+      "caption": "13 April 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-59213-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "caption": "13 April 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph",
+      "credit": "13 April 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-59214-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-59214.jpg"
+    },
+    {
+      "credit": "13 April 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-59215-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-59215.jpg",
+      "caption": "13 April 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-59216.jpg",
+      "credit": "13 April 2025 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-59216-thumb.jpg",
+      "caption": "13 April 2025 Courtesy of Intellectual Reserve, Inc. Dedication day"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-59217.jpg",
+      "caption": "13 April 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-59217-thumb.jpg",
+      "credit": "13 April 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-59218-thumb.jpg",
+      "credit": "13 April 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-59218.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "13 April 2025 Courtesy of Intellectual Reserve, Inc. Dedication day"
+    },
+    {
+      "credit": "18 March 2025 | Gopala Lucken",
+      "caption": "18 March 2025 Courtesy of Gopala Lucken",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-58405.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-58405-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-58271.jpg",
+      "caption": "13 March 2025 Courtesy of Parker Rupe",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-58271-thumb.jpg",
+      "credit": "13 March 2025 | Parker Rupe",
+      "type": "photograph"
+    },
+    {
+      "credit": "28 February 2025 | Michael Neser",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57991-thumb.jpg",
+      "subject": "construction",
+      "caption": "28 February 2025 Courtesy of Michael Neser",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57991.jpg"
+    },
+    {
+      "caption": "28 February 2025 Courtesy of Michael Neser",
+      "subject": "construction",
+      "credit": "28 February 2025 | Michael Neser",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57992.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-57992-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-56834.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-56834-thumb.jpg",
+      "type": "photograph",
+      "caption": "19 January 2025",
+      "subject": "construction",
+      "credit": "19 January 2025"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-56835-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "19 January 2025",
+      "caption": "19 January 2025",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-56835.jpg"
+    },
+    {
+      "credit": "19 January 2025",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-56836.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "19 January 2025",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-56836-thumb.jpg"
+    },
+    {
+      "caption": "19 January 2025",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-56837.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-56837-thumb.jpg",
+      "credit": "19 January 2025",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-56838.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-56838-thumb.jpg",
+      "subject": "construction",
+      "caption": "19 January 2025",
+      "credit": "19 January 2025",
+      "type": "photograph"
+    },
+    {
+      "caption": "19 January 2025",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-56839.jpg",
+      "credit": "19 January 2025",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-56839-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-56840-thumb.jpg",
+      "caption": "19 January 2025",
+      "credit": "19 January 2025",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-56840.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "19 January 2025",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-56841-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-56841.jpg",
+      "credit": "19 January 2025"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-56274.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-56274-thumb.jpg",
+      "caption": "28 December 2024 Courtesy of Auckland New Zealand Temple Facebook page",
+      "credit": "28 December 2024 | Auckland New Zealand Temple Facebook page"
+    },
+    {
+      "caption": "10 December 2024 Courtesy of Camilla Tofa",
+      "credit": "10 December 2024 | Camilla Tofa",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-56076.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-56076-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-56077.jpg",
+      "caption": "10 December 2024 Courtesy of Camilla Tofa",
+      "credit": "10 December 2024 | Camilla Tofa",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-56077-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-56078-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-56078.jpg",
+      "credit": "10 December 2024 | Camilla Tofa",
+      "caption": "10 December 2024 Courtesy of Camilla Tofa",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-56074.jpg",
+      "type": "photograph",
+      "credit": "28 November 2024 | Camilla Tofa",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-56074-thumb.jpg",
+      "caption": "28 November 2024 Courtesy of Camilla Tofa",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-56275.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-56275-thumb.jpg",
+      "credit": "16 November 2024 | Auckland New Zealand Temple Facebook page",
+      "caption": "16 November 2024 Courtesy of Auckland New Zealand Temple Facebook page",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-54016-thumb.jpg",
+      "subject": "construction",
+      "credit": "13 October 2024 | James Faamoe",
+      "caption": "13 October 2024 Courtesy of James Faamoe",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-54016.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-54017-thumb.jpg",
+      "subject": "construction",
+      "credit": "13 October 2024 | James Faamoe",
+      "type": "photograph",
+      "caption": "13 October 2024 Courtesy of James Faamoe",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-54017.jpg"
+    },
+    {
+      "caption": "13 October 2024 Courtesy of James Faamoe",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-54018.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-54018-thumb.jpg",
+      "credit": "13 October 2024 | James Faamoe"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-54009-thumb.jpg",
+      "subject": "construction",
+      "caption": "13 October 2024 Courtesy of James Faamoe",
+      "credit": "13 October 2024 | James Faamoe",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-54009.jpg"
+    },
+    {
+      "caption": "13 October 2024 Courtesy of James Faamoe",
+      "credit": "13 October 2024 | James Faamoe",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-54010.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-54010-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-54011.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-54011-thumb.jpg",
+      "credit": "13 October 2024 | James Faamoe",
+      "caption": "13 October 2024 Courtesy of James Faamoe",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-54012-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-54012.jpg",
+      "credit": "13 October 2024 | James Faamoe",
+      "caption": "13 October 2024 Courtesy of James Faamoe"
+    },
+    {
+      "caption": "13 October 2024 Courtesy of James Faamoe",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-54013-thumb.jpg",
+      "credit": "13 October 2024 | James Faamoe",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-54013.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "13 October 2024 Courtesy of James Faamoe",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-54014.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "13 October 2024 | James Faamoe",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-54014-thumb.jpg"
+    },
+    {
+      "caption": "13 October 2024 Courtesy of James Faamoe",
+      "credit": "13 October 2024 | James Faamoe",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-54015-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-54015.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-53799-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-53799.jpg",
+      "caption": "5 October 2024 Courtesy of Auckland New Zealand Temple Facebook page",
+      "type": "photograph",
+      "credit": "5 October 2024 | Auckland New Zealand Temple Facebook page"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-53389.jpg",
+      "subject": "construction",
+      "caption": "30 September 2024 Courtesy of Noa Leka Jr.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-53389-thumb.jpg",
+      "credit": "30 September 2024 | Noa Leka Jr."
+    },
+    {
+      "subject": "construction",
+      "credit": "9 September 2024 | Auckland New Zealand Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-52669.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-52669-thumb.jpg",
+      "caption": "9 September 2024 Courtesy of Auckland New Zealand Temple Facebook page"
+    },
+    {
+      "credit": "6 September 2024 | Samantha Fernandez",
+      "subject": "construction",
+      "caption": "6 September 2024 Courtesy of Samantha Fernandez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-52670-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-52670.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-52094.jpg",
+      "subject": "construction",
+      "caption": "30 August 2024 Courtesy of Anthony Hills Taken in the early twilight from across the motorway; the temple is a true city landmark and a remarkable sight as you travel into Auckland city",
+      "credit": "30 August 2024 | Anthony Hills",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-52094-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-52124.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-52124-thumb.jpg",
+      "caption": "29 August 2024 Courtesy of Auckland New Zealand Temple Facebook page",
+      "type": "photograph",
+      "credit": "29 August 2024 | Auckland New Zealand Temple Facebook page"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-52125-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-52125.jpg",
+      "credit": "29 August 2024 | Auckland New Zealand Temple Facebook page",
+      "caption": "29 August 2024 Courtesy of Auckland New Zealand Temple Facebook page"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-52044-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-52044.jpg",
+      "subject": "construction",
+      "credit": "27 August 2024 | Oscar Lawrence",
+      "caption": "27 August 2024 Courtesy of Oscar Lawrence"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-52045.jpg",
+      "credit": "27 August 2024 | Oscar Lawrence",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-52045-thumb.jpg",
+      "caption": "27 August 2024 Courtesy of Oscar Lawrence",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-52046-thumb.jpg",
+      "subject": "construction",
+      "caption": "27 August 2024 Courtesy of Aron Julian",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-52046.jpg",
+      "type": "photograph",
+      "credit": "27 August 2024 | Aron Julian"
+    },
+    {
+      "credit": "27 August 2024 | Aron Julian",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-52047.jpg",
+      "caption": "27 August 2024 Courtesy of Aron Julian",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-52047-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "credit": "14 August 2024 | Auckland New Zealand Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-51504.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-51504-thumb.jpg",
+      "caption": "14 August 2024 Courtesy of Auckland New Zealand Temple Facebook page"
+    },
+    {
+      "caption": "14 August 2024 Courtesy of Auckland New Zealand Temple Facebook page",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-51505.jpg",
+      "credit": "14 August 2024 | Auckland New Zealand Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-51505-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-52671-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-52671.jpg",
+      "credit": "13 August 2024 | Charlotte.Photography",
+      "caption": "13 August 2024 Courtesy of Charlotte.Photography",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "27 July 2024 Courtesy of Christopher Jeff Sime",
+      "credit": "27 July 2024 | Christopher Jeff Sime",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-50969-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-50969.jpg"
+    },
+    {
+      "credit": "26 July 2024 | Emma Peters",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-50885-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-50885.jpg",
+      "caption": "26 July 2024 Courtesy of Emma Peters"
+    },
+    {
+      "caption": "26 July 2024 Courtesy of Emma Peters",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-50886-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-50886.jpg",
+      "credit": "26 July 2024 | Emma Peters"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-50772.jpg",
+      "caption": "21 July 2024 Courtesy of Auckland New Zealand Temple Facebook page",
+      "credit": "21 July 2024 | Auckland New Zealand Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-50772-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-50773-thumb.jpg",
+      "credit": "21 July 2024 | Auckland New Zealand Temple Facebook page",
+      "caption": "21 July 2024 Courtesy of Auckland New Zealand Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-50773.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-50776.jpg",
+      "credit": "21 July 2024 | Hariata Tukiri",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-50776-thumb.jpg",
+      "caption": "21 July 2024 Courtesy of Hariata Tukiri View from the Denny's carpark",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-50777-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-50777.jpg",
+      "caption": "21 July 2024 Courtesy of Hariata Tukiri View from the Denny's carpark",
+      "type": "photograph",
+      "credit": "21 July 2024 | Hariata Tukiri"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-50778.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "21 July 2024 Courtesy of Hariata Tukiri View from the Denny's carpark",
+      "credit": "21 July 2024 | Hariata Tukiri",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-50778-thumb.jpg"
+    },
+    {
+      "credit": "18 July 2024 | Trina Wi Hongi Reti",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "18 July 2024 Courtesy of Trina Wi Hongi Reti",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-50793.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-50793-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "18 July 2024 | Trina Wi Hongi Reti",
+      "caption": "18 July 2024 Courtesy of Trina Wi Hongi Reti",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-50794.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-50794-thumb.jpg"
+    },
+    {
+      "credit": "5 June 2024 | Auckland New Zealand Temple Facebook page",
+      "caption": "5 June 2024 Courtesy of Auckland New Zealand Temple Facebook page Motifs on the south end of the temple reflect the rich culture and heritage of Aotearoa (Māori name for New Zealand)",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-49476-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-49476.jpg"
+    },
+    {
+      "caption": "8 May 2024 Courtesy of F Marshall Thompson",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "8 May 2024 | F Marshall Thompson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-49296-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-49296.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-48520.jpg",
+      "subject": "construction",
+      "credit": "1 May 2024 | Sisi Loi On Spitzenberg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-48520-thumb.jpg",
+      "caption": "1 May 2024 Courtesy of Sisi Loi On Spitzenberg"
+    },
+    {
+      "credit": "29 April 2024 | Tuaine Ine Moeroa Ngatae",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-48419-thumb.jpg",
+      "caption": "29 April 2024 Courtesy of Tuaine Ine Moeroa Ngatae",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-48419.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-48420-thumb.jpg",
+      "subject": "construction",
+      "caption": "29 April 2024 Courtesy of Tuaine Ine Moeroa Ngatae",
+      "type": "photograph",
+      "credit": "29 April 2024 | Tuaine Ine Moeroa Ngatae",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-48420.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "19 April 2024 | Jeff Marble",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-47269-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-47269.jpg",
+      "caption": "19 April 2024 Courtesy of Jeff Marble"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-46764-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-46764.jpg",
+      "credit": "5 April 2024 | Tama Au",
+      "caption": "5 April 2024 Courtesy of Tama Au",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-46461-thumb.jpg",
+      "type": "photograph",
+      "credit": "26 March 2024 | Pule Fakavahe Vahenga Lapaha",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-46461.jpg",
+      "caption": "26 March 2024 Courtesy of Pule Fakavahe Vahenga Lapaha"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-46462.jpg",
+      "caption": "26 March 2024 Courtesy of Pule Fakavahe Vahenga Lapaha",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-46462-thumb.jpg",
+      "credit": "26 March 2024 | Pule Fakavahe Vahenga Lapaha",
+      "type": "photograph"
+    },
+    {
+      "credit": "26 March 2024 | Pule Fakavahe Vahenga Lapaha",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-46463-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-46463.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "26 March 2024 Courtesy of Pule Fakavahe Vahenga Lapaha"
+    },
+    {
+      "credit": "28 February 2024 | Aleshia Beck Garland",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-45732-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-45732.jpg",
+      "type": "photograph",
+      "caption": "28 February 2024 Courtesy of Aleshia Beck Garland"
+    },
+    {
+      "credit": "17 February 2024 | Chris Kivalu",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-46246-thumb.jpg",
+      "caption": "17 February 2024 Courtesy of Chris Kivalu",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-46246.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "16 February 2024 | Xela Makanani Burke",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-45366-thumb.jpg",
+      "caption": "16 February 2024 Courtesy of Xela Makanani Burke",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-45366.jpg"
+    },
+    {
+      "credit": "14 February 2024 | Mark Stoddard",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-46247-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-46247.jpg",
+      "subject": "construction",
+      "caption": "14 February 2024 Courtesy of Mark Stoddard"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-44859-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-44859.jpg",
+      "caption": "27 January 2024 Courtesy of Amy Camp",
+      "subject": "construction",
+      "credit": "27 January 2024 | Amy Camp"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-44831.jpg",
+      "subject": "construction",
+      "credit": "13 January 2024 | Paul Volk",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-44831-thumb.jpg",
+      "caption": "13 January 2024 Courtesy of Paul Volk",
+      "type": "photograph"
+    },
+    {
+      "caption": "13 January 2024 Courtesy of Paul Volk",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-44832-thumb.jpg",
+      "credit": "13 January 2024 | Paul Volk",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-44832.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-44755-thumb.jpg",
+      "credit": "6 December 2023 | Gladys Nautu-Apelu",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-44755.jpg",
+      "caption": "6 December 2023 Courtesy of Gladys Nautu-Apelu",
+      "subject": "construction"
+    },
+    {
+      "credit": "6 December 2023 | Gladys Nautu-Apelu",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-44756-thumb.jpg",
+      "caption": "6 December 2023 Courtesy of Gladys Nautu-Apelu",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-44756.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "6 December 2023 Courtesy of Gladys Nautu-Apelu",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-44757.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-44757-thumb.jpg",
+      "credit": "6 December 2023 | Gladys Nautu-Apelu",
+      "type": "photograph"
+    },
+    {
+      "thumb": null,
+      "caption": null,
+      "credit": "© Auckland New Zealand Temple Facebook page. All rights reserved.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/auckland-new-zealand-temple/auckland-new-zealand-temple-56277-main.jpg",
+      "subject": "unofficial"
+    },
+    {
+      "youtubeID": "oYDiCWDZzZQ",
+      "type": "video",
+      "subject": "3d model",
+      "caption": "3D Model created by Brian Olson"
+    },
+    {
+      "type": "video",
+      "caption": "Virtual Tour created by The Church of Jesus Christ of Latter-day Saints",
+      "subject": "virtual tour",
+      "youtubeID": "ZG0Nr404oSs"
+    },
+    {
+      "youtubeID": "c33i_95GNhQ",
+      "caption": "Church in New Zealand video created by The Church of Jesus Christ of Latter-day Saints - Pacific Area",
+      "type": "video",
+      "subject": "other"
+    },
+    {
+      "caption": "Video Presentation created by The Church of Jesus Christ of Latter-day Saints",
+      "youtubeID": "kqsxqdyHjKk",
+      "type": "video",
+      "subject": "other"
+    }
+  ]
+}

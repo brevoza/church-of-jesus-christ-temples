@@ -1,0 +1,626 @@
+{
+  "id": "londrina-brazil-temple",
+  "name": "Londrina Brazil Temple",
+  "description": "The Londrina Brazil Temple's groundbreaking ceremony took place on Saturday, August 17, with Elder Ciro Schmeil, First Counselor in the Brazil Area Presidency, presiding. He offered a dedicatory prayer, expressing hope that all individuals in the temple district would feel divine love and desire to draw closer through temple covenants. The temple will be a single-story structure covering approximately 32,000 square feet, located on Avenida Harry Prochet in the Jardim São Jorge neighborhood of Londrina. The temple was announced by President Russell M. Nelson during the October 2022 General Conference, and its exterior rendering was released on January 8, 2024. This temple will be the second in Paraná, joining the existing temple in Curitiba, and is part of a broader expansion of Latter-day Saint temples in Brazil.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:18.761236Z",
+  "__createTime": "2025-10-17T01:24:18.761236Z",
+  "info": {
+    "totalfloorarea": "32,000 square feet",
+    "elevation": "1,813 feet"
+  },
+  "location": {
+    "longitude": -51.160186,
+    "phone": null,
+    "address": "Avenida Harry Prochet Jardim São Jorge",
+    "postalCode": null,
+    "city": "Londrina",
+    "latitude": -23.34460281,
+    "state": "Paraná",
+    "country": "Brazil",
+    "officialLocation": "Brazil"
+  },
+  "links": {
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/londrina-brazil-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/londrina-brazil-temple/",
+    "appointment": null
+  },
+  "timeline": [
+    {
+      "date": "October 2, 2022",
+      "milestone": "Announced"
+    },
+    {
+      "date": "August 17, 2024",
+      "milestone": "Groundbreaking",
+      "by": "Ciro Schmeil"
+    }
+  ],
+  "dedicatoryPrayer": {},
+  "more": {
+    "nativeName": "Templo de Londrina (Portuguese)",
+    "flag": "🇧🇷",
+    "FHECode": "LONDR"
+  },
+  "closures": {},
+  "services": {
+    "distributionCenter": false,
+    "templeClothing": false,
+    "templeHousing": false,
+    "cafeteria": false,
+    "arrivalCenter": false
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "caption": "Londrina Brazil Temple",
+      "full": "https://www.churchofjesuschrist.org/imgs/d0aea4eb13a611ef895deeeeac1ef6020bc1b3d4/full/1600%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "subject": "cover",
+      "type": "photograph",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/d0aea4eb13a611ef895deeeeac1ef6020bc1b3d4/full/800%2C/0/default"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-44185-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-44185.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "14 September 2025 | Londrina Brazil Stake",
+      "subject": "construction",
+      "caption": "14 September 2025 Courtesy of Londrina Brazil Stake",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-64348.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-64348-thumb.jpg"
+    },
+    {
+      "credit": "14 September 2025 | Londrina Brazil Stake",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-64350.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-64350-thumb.jpg",
+      "type": "photograph",
+      "caption": "14 September 2025 Courtesy of Londrina Brazil Stake"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-64351.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-64351-thumb.jpg",
+      "credit": "14 September 2025 | Londrina Brazil Stake",
+      "caption": "14 September 2025 Courtesy of Londrina Brazil Stake",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-64278-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-64278.jpg",
+      "type": "photograph",
+      "credit": "8 September 2025 | Templo de Londrina Brazil Instagram page",
+      "caption": "8 September 2025 Courtesy of Templo de Londrina Brazil Instagram page"
+    },
+    {
+      "credit": "26 August 2025 | Londrina Brazil Stake",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-63533.jpg",
+      "caption": "26 August 2025 Courtesy of Londrina Brazil Stake",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-63533-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-63534.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-63534-thumb.jpg",
+      "credit": "26 August 2025 | Londrina Brazil Stake",
+      "type": "photograph",
+      "caption": "26 August 2025 Courtesy of Londrina Brazil Stake"
+    },
+    {
+      "type": "photograph",
+      "caption": "26 August 2025 Courtesy of Londrina Brazil Stake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-63535.jpg",
+      "credit": "26 August 2025 | Londrina Brazil Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-63535-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-63536.jpg",
+      "caption": "26 August 2025 Courtesy of Londrina Brazil Stake",
+      "type": "photograph",
+      "credit": "26 August 2025 | Londrina Brazil Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-63536-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "26 August 2025 | Londrina Brazil Stake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-63537.jpg",
+      "caption": "26 August 2025 Courtesy of Londrina Brazil Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-63537-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-63538.jpg",
+      "type": "photograph",
+      "caption": "26 August 2025 Courtesy of Londrina Brazil Stake",
+      "subject": "construction",
+      "credit": "26 August 2025 | Londrina Brazil Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-63538-thumb.jpg"
+    },
+    {
+      "credit": "17 August 2025 | Raul Henrique Silva",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-63432-thumb.jpg",
+      "caption": "17 August 2025 Courtesy of Raul Henrique Silva",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-63432.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-62786.jpg",
+      "caption": "5 July 2025 Courtesy of João Couto",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "5 July 2025 | João Couto",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-62786-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-62787-thumb.jpg",
+      "caption": "5 July 2025 Courtesy of João Couto",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "5 July 2025 | João Couto",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-62787.jpg"
+    },
+    {
+      "credit": "10 June 2025 | Londrina Brazil Stake",
+      "caption": "10 June 2025 Courtesy of Londrina Brazil Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-61117-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-61117.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "caption": "7 June 2025 Courtesy of Marília Brazil Stake",
+      "credit": "7 June 2025 | Marília Brazil Stake",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-62782.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-62782-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-62783.jpg",
+      "caption": "7 June 2025 Courtesy of Marília Brazil Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-62783-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "7 June 2025 | Marília Brazil Stake"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-62784-thumb.jpg",
+      "caption": "7 June 2025 Courtesy of Marília Brazil Stake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-62784.jpg",
+      "credit": "7 June 2025 | Marília Brazil Stake",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "credit": "7 June 2025 | Marília Brazil Stake",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "7 June 2025 Courtesy of Marília Brazil Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-62785-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-62785.jpg"
+    },
+    {
+      "credit": "7 June 2025 | Londrina Brazil Stake",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-61126.jpg",
+      "type": "photograph",
+      "caption": "7 June 2025 Courtesy of Londrina Brazil Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-61126-thumb.jpg"
+    },
+    {
+      "caption": "7 June 2025 Courtesy of Londrina Brazil Stake",
+      "credit": "7 June 2025 | Londrina Brazil Stake",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-61128-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-61128.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-61129-thumb.jpg",
+      "caption": "7 June 2025 Courtesy of Londrina Brazil Stake",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-61129.jpg",
+      "credit": "7 June 2025 | Londrina Brazil Stake",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-61130.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-61130-thumb.jpg",
+      "credit": "7 June 2025 | Londrina Brazil Stake",
+      "subject": "construction",
+      "caption": "7 June 2025 Courtesy of Londrina Brazil Stake",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-61131.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-61131-thumb.jpg",
+      "type": "photograph",
+      "credit": "7 June 2025 | Londrina Brazil Stake",
+      "caption": "7 June 2025 Courtesy of Londrina Brazil Stake"
+    },
+    {
+      "credit": "7 June 2025 | Londrina Brazil Stake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-61132.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-61132-thumb.jpg",
+      "caption": "7 June 2025 Courtesy of Londrina Brazil Stake",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-61133.jpg",
+      "caption": "7 June 2025 Courtesy of Londrina Brazil Stake",
+      "credit": "7 June 2025 | Londrina Brazil Stake",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-61133-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-59881.jpg",
+      "caption": "28 April 2025 Courtesy of Londrina Brazil Stake",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-59881-thumb.jpg",
+      "credit": "28 April 2025 | Londrina Brazil Stake"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-59500-thumb.jpg",
+      "credit": "19 April 2025 | Londrina Brazil Stake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-59500.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "19 April 2025 Courtesy of Londrina Brazil Stake"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-59501-thumb.jpg",
+      "credit": "19 April 2025 | Londrina Brazil Stake",
+      "caption": "19 April 2025 Courtesy of Londrina Brazil Stake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-59501.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-59502-thumb.jpg",
+      "credit": "19 April 2025 | Londrina Brazil Stake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-59502.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "19 April 2025 Courtesy of Londrina Brazil Stake"
+    },
+    {
+      "caption": "19 April 2025 Courtesy of Londrina Brazil Stake",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "19 April 2025 | Londrina Brazil Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-59504-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-59504.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "19 April 2025 Courtesy of Londrina Brazil Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-59505-thumb.jpg",
+      "type": "photograph",
+      "credit": "19 April 2025 | Londrina Brazil Stake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-59505.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-59508-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-59508.jpg",
+      "credit": "19 April 2025 | Londrina Brazil Stake",
+      "caption": "19 April 2025 Courtesy of Londrina Brazil Stake"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-58305-thumb.jpg",
+      "caption": "14 March 2025 Courtesy of Londrina Brazil Stake",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-58305.jpg",
+      "credit": "14 March 2025 | Londrina Brazil Stake",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "14 March 2025 | Londrina Brazil Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-58306-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-58306.jpg",
+      "caption": "14 March 2025 Courtesy of Londrina Brazil Stake",
+      "subject": "construction"
+    },
+    {
+      "credit": "9 March 2025 | Londrina Brazil Stake",
+      "caption": "9 March 2025 Courtesy of Londrina Brazil Stake",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-58248-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-58248.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-58783.jpg",
+      "credit": "3 March 2025 | Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-58783-thumb.jpg",
+      "caption": "3 March 2025 Courtesy of Google"
+    },
+    {
+      "caption": "3 March 2025 Courtesy of Joaldo Silva",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-58074.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-58074-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "3 March 2025 | Joaldo Silva"
+    },
+    {
+      "subject": "construction",
+      "credit": "23 February 2025 | Londrina Brazil Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-58290-thumb.jpg",
+      "caption": "23 February 2025 Courtesy of Londrina Brazil Stake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-58290.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "23 February 2025 Courtesy of Londrina Brazil Stake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-58291.jpg",
+      "type": "photograph",
+      "credit": "23 February 2025 | Londrina Brazil Stake",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-58291-thumb.jpg"
+    },
+    {
+      "caption": "23 February 2025 Courtesy of Londrina Brazil Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-58292-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-58292.jpg",
+      "credit": "23 February 2025 | Londrina Brazil Stake",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-58246-thumb.jpg",
+      "credit": "22 February 2025 | Isabela Do Prado",
+      "caption": "22 February 2025 Courtesy of Isabela Do Prado",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-58246.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "22 February 2025 Courtesy of Aline Carina Lima Macedo da Silva",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-58247-thumb.jpg",
+      "credit": "22 February 2025 | Aline Carina Lima Macedo da Silva",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-58247.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "4 February 2025 | Marília Brazil Stake",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-58245.jpg",
+      "caption": "4 February 2025 Courtesy of Marília Brazil Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-58245-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "27 January 2025 Courtesy of Londrina Brazil Stake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-57092.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-57092-thumb.jpg",
+      "subject": "construction",
+      "credit": "27 January 2025 | Londrina Brazil Stake"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-56982.jpg",
+      "subject": "construction",
+      "credit": "20 January 2025 | templodelondrinabrasil Instagram page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-56982-thumb.jpg",
+      "type": "photograph",
+      "caption": "20 January 2025 Courtesy of templodelondrinabrasil Instagram page"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-56498.jpg",
+      "credit": "17 December 2024 | Rodrigo Coelho De Brito Cardoso",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "17 December 2024 Courtesy of Rodrigo Coelho De Brito Cardoso",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-56498-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "16 November 2024 Courtesy of Juliana Macri Martel",
+      "credit": "16 November 2024 | Juliana Macri Martel",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-55807.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-55807-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "17 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "17 August 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51712-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51712.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51713.jpg",
+      "subject": "construction",
+      "caption": "17 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "17 August 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51713-thumb.jpg"
+    },
+    {
+      "caption": "17 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "17 August 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51714.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51714-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51715.jpg",
+      "credit": "17 August 2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51715-thumb.jpg",
+      "caption": "17 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51716.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51716-thumb.jpg",
+      "type": "photograph",
+      "caption": "17 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "17 August 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51717.jpg",
+      "caption": "17 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "17 August 2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51717-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "17 August 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51542-thumb.jpg",
+      "caption": "17 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51542.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51543-thumb.jpg",
+      "subject": "construction",
+      "credit": "17 August 2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51543.jpg",
+      "caption": "17 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51544-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51544.jpg",
+      "subject": "construction",
+      "credit": "17 August 2024 | Intellectual Reserve, Inc.",
+      "caption": "17 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51545-thumb.jpg",
+      "caption": "17 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph",
+      "credit": "17 August 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51545.jpg"
+    },
+    {
+      "credit": "17 August 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "17 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51546-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51546.jpg"
+    },
+    {
+      "credit": "17 August 2024 | Intellectual Reserve, Inc.",
+      "caption": "17 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51547.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51547-thumb.jpg"
+    },
+    {
+      "caption": "17 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51548.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51548-thumb.jpg",
+      "credit": "17 August 2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51705.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51705-thumb.jpg",
+      "caption": "17 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "17 August 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "17 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51706.jpg",
+      "credit": "17 August 2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51706-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51707.jpg",
+      "caption": "17 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "17 August 2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51707-thumb.jpg"
+    },
+    {
+      "caption": "17 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51708.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51708-thumb.jpg",
+      "subject": "construction",
+      "credit": "17 August 2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "construction",
+      "credit": "17 August 2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51709.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51709-thumb.jpg",
+      "type": "photograph",
+      "caption": "17 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "credit": "17 August 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51710-thumb.jpg",
+      "caption": "17 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51710.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51711-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-51711.jpg",
+      "caption": "17 August 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "17 August 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-32397-thumb.jpg",
+      "type": "photograph",
+      "credit": "May 2022 | Google",
+      "caption": "May 2022 Courtesy of Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-32397.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "unofficial",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/londrina-brazil-temple/londrina-brazil-temple-44185-main.jpg",
+      "type": "photograph",
+      "caption": null,
+      "thumb": null
+    }
+  ]
+}

@@ -1,0 +1,1246 @@
+{
+  "id": "kona-hawaii-temple",
+  "name": "Kona Hawaii Temple",
+  "description": "The Kona Hawaii Temple is undergoing a significant renovation that began in October 2023, which will expand its size from 9,500 to approximately 12,000 square feet and update its exterior. During this period, members of the temple district are invited to attend the Laie Hawaii Temple. Located in Kailua-Kona on the Big Island, the temple is a notable landmark along Queen Ka'ahumanu Highway, characterized by its bright white marble and surrounding palm trees. It was the sixth temple established in Polynesia and the second in Hawaii, following the Laie Hawaii Temple, which was dedicated in 1919. The groundbreaking for the Kona Hawaii Temple coincided with that of the Nashville Tennessee Temple and Oaxaca Mexico Temple.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:16.889050Z",
+  "__createTime": "2025-10-17T01:24:16.889050Z",
+  "info": {
+    "elevation": "198 feet",
+    "numberDedicated": 70,
+    "height": "73 feet",
+    "totalfloorarea": "12,325 square feet",
+    "site": "7.02 acres",
+    "rooms": {
+      "sealing": 2,
+      "baptistry": 1,
+      "instruction": 2
+    }
+  },
+  "location": {
+    "address": "75-230 Kalani St",
+    "latitude": 19.641614,
+    "city": "Kailua Kona",
+    "state": "Hawaii",
+    "phone": "(+1) 808-331-8504",
+    "postalCode": "96740-1833",
+    "longitude": -155.985524,
+    "country": "United States",
+    "officialLocation": "Kailua-Kona, Hawaii, United States"
+  },
+  "services": {
+    "templeHousing": false,
+    "cafeteria": false,
+    "arrivalCenter": false,
+    "distributionCenter": false,
+    "templeClothing": false
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 23–24 January 2000 by Gordon B. Hinckley",
+    "text": "Great God, our Eternal Father, we bow before Thee in reverence at this time of dedication. We are gathered to consecrate unto Thee and unto Thy Beloved Son this sacred temple.\nActing in the authority of the divine priesthood, that priesthood which comes from Thee, and in the name of our Redeemer, the Lord Jesus Christ, we dedicate unto Thee and unto Him this the Kona Hawaii Temple of The Church of Jesus Christ of Latter-day Saints.\nWe dedicate these beautiful grounds with the vegetation growing thereon. We dedicate the entire structure from the footings to the figure of Moroni atop the spire. We dedicate all of the facilities and the rooms and all appurtenances thereto, including the baptistry, the facilities for the initiatory ordinances, the endowment rooms, the celestial room, and the beautiful sealing rooms. We dedicate the offices, and every fixture and furnishing which is a part of this Thy house.\nWe ask that Thou wilt accept it as our offering unto Thee, given with gladness and with love for Thee and Thy Son.\nWe pray that it may truly be the House of the Lord, respected and reverenced by those not only of our faith, but by all who shall look upon it. May it be sanctified by the presence of Thy Holy Spirit. May all who enter its portals be worthy in every respect. May they be clean of body and mind, with hearts open to the inspiration of Thy Spirit.\nMay the Holy Ghost rest upon this sacred structure and endow it with Thy power that it may be felt by all who serve here.\nMay Thy blessings rest upon the temple presidency and the matron and her assistants. May Thy blessings attend all who labor within these walls, both those who will administer the ordinances and those who will receive them. May they long to feel the benign influence that will find expression here. May the loftiest ideals of their faith be realized. May a spirit of love and peace, a spirit in harmony with Thee, be felt by all who serve here in whatever capacity.\nWe pray that Thou wilt withhold by Thy power the destructive hand of any who might be inclined to deface or injure this house in any way. May there radiate from this sacred structure a feeling of respect and appreciation for its presence.\nWe pray for the well being of the faithful Saints in these beautiful isles of the Pacific. For many years now a sacred House of the Lord has stood in Laie on the island of Oahu. Saints from all over Hawaii have traveled to that house to receive those blessings which are granted only in temples of the Lord. Now we have this second temple, here on the big island. May the work increase. May there come into the hearts of the people a growing desire to come to the House of the Lord, here to taste the sweet refreshment of the Holy Spirit. May the influence of this Thy house be felt among Thy people, and may it find expression in their lives and in their homes.\nWe pray that the youth of the Church may have a desire to serve the needs of those beyond the veil of death through vicarious baptisms in their behalf. As they do so, may there grow in their hearts a compelling desire to walk as Thou wouldst have them walk, and not after the ways of the world.\nWe ask that Thou wilt open the windows of heaven and shower down blessings upon the faithful tithe payers of the Church wherever they may be found. It is they who have made possible this sacred structure. Prosper them in their affairs. Give them peace and joy in their hearts as they walk in faithfulness before Thee. Smile down upon them and favor them with Thine encompassing love.\nWe pray that Thy work may strengthen throughout these islands. Bless those who serve here as missionaries and those who go from here throughout the earth as representatives of Thee and of Thy work. Endow them with a special power, that they may stand before the world and bear testimony of the divinity of Thy Beloved Son and of Thy great plan of happiness for Thy children of all generations.\nHear our prayer, O Lord, and grant our petitions. With love we look to Thee as our Father and our God and to Thy Beloved Son as our Lord and Redeemer, and invoke Thy blessings upon us in His holy name, even the name of Jesus Christ, amen."
+  },
+  "timeline": [
+    {
+      "date": "May 7, 1998",
+      "milestone": "Announced"
+    },
+    {
+      "date": "March 13, 1999",
+      "milestone": "Groundbreaking",
+      "by": "John B. Dickson"
+    },
+    {
+      "milestone": "Dedicated",
+      "by": "Gordon B. Hinckley",
+      "date": "January 23, 2000"
+    },
+    {
+      "milestone": "Open House",
+      "date": "12–15 January 2000"
+    }
+  ],
+  "more": {
+    "nativeName": "Kona Hawaii Temple (English)",
+    "FHECode": "KONA",
+    "flag": "🇺🇸"
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/kona-hawaii-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/kona-hawaii-temple/",
+    "appointment": null,
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/kona-hawaii-temple/2000-01-23?lang=eng"
+  },
+  "closures": {},
+  "presidents": [
+    {
+      "matron": "Gail Tsurue Minami Reinhardt",
+      "president": "Edward Lincoln Reinhardt",
+      "years": "2020–2020"
+    },
+    {
+      "years": "2017–2020",
+      "president": "Sanford Katsuji Okura",
+      "matron": "Nancy Lee Ilg Okura"
+    },
+    {
+      "matron": "Olivia Frieda Ah Mu Harris",
+      "years": "2014–2017",
+      "president": "Philip Alfred Harris"
+    },
+    {
+      "president": "Boyd Poki Mossman",
+      "matron": "Marvalee Maile Kaiaokamalie Mossman",
+      "years": "2011–2014"
+    },
+    {
+      "years": "2008–2011",
+      "president": "Opurainonarii Halley Mo'o",
+      "matron": "Victoria Mamette Kealohi Mo’o"
+    },
+    {
+      "years": "2005–2008",
+      "president": "Earl Esteban Veloria",
+      "matron": "Audrey Leilani Davenport Veloria"
+    },
+    {
+      "matron": "Donna Mae Hall McArthur",
+      "president": "Donald Rex McArthur",
+      "years": "2002–2005"
+    },
+    {
+      "years": "2000–2002",
+      "president": "Larry Ramon Oler",
+      "matron": "Midge Jonnita Lanihuliokauaha’ro Oler"
+    }
+  ],
+  "districts": [
+    {
+      "type": "stake",
+      "name": "Hilo Hawaii Stake"
+    },
+    {
+      "name": "Kona Hawaii Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Puna Hawaii Stake",
+      "type": "stake"
+    }
+  ],
+  "media": [
+    {
+      "full": "https://www.churchofjesuschrist.org/imgs/1dce0cee04a14b2ee221b5380355bb9fe8110a0c/full/1600%2C/0/default",
+      "caption": "Kona Hawaii Temple",
+      "type": "photograph",
+      "subject": "cover",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/1dce0cee04a14b2ee221b5380355bb9fe8110a0c/full/800%2C/0/default",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2023, Intellectual Reserve, Inc. Exterior rendering",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-40578-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-40578.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-29946-thumb.jpg",
+      "subject": "official",
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-29946.jpg",
+      "caption": "© 2022, Intellectual Reserve, Inc. Original exterior rendering for renovated temple"
+    },
+    {
+      "credit": "12 March 2023 | Kaylee Dalton",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-40645-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-40645.jpg",
+      "type": "photograph",
+      "caption": "© 12 March 2023, Kaylee Dalton.",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-40646.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-40646-thumb.jpg",
+      "caption": "© 12 March 2023, Kaylee Dalton.",
+      "subject": "gallery",
+      "credit": "12 March 2023 | Kaylee Dalton"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-40647.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-40647-thumb.jpg",
+      "caption": "© 12 March 2023, Kaylee Dalton.",
+      "credit": "12 March 2023 | Kaylee Dalton",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-40648.jpg",
+      "credit": "12 March 2023 | Kaylee Dalton",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-40648-thumb.jpg",
+      "caption": "© 12 March 2023, Kaylee Dalton.",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-40649.jpg",
+      "type": "photograph",
+      "credit": "12 March 2023 | Kaylee Dalton",
+      "caption": "© 12 March 2023, Kaylee Dalton.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-40649-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 12 March 2023, Kaylee Dalton.",
+      "credit": "12 March 2023 | Kaylee Dalton",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-40650-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-40650.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-40651-thumb.jpg",
+      "caption": "© 12 March 2023, Kaylee Dalton.",
+      "credit": "12 March 2023 | Kaylee Dalton",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-40651.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 8 March 2023, Melissa Moon.",
+      "type": "photograph",
+      "credit": "8 March 2023 | Melissa Moon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-47967-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-47967.jpg",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 8 March 2023, Melissa Moon.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-47970-thumb.jpg",
+      "credit": "8 March 2023 | Melissa Moon",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-47970.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-47971-thumb.jpg",
+      "caption": "© 8 March 2023, Melissa Moon.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-47971.jpg",
+      "credit": "8 March 2023 | Melissa Moon"
+    },
+    {
+      "caption": "© 8 March 2023, Melissa Moon.",
+      "type": "photograph",
+      "credit": "8 March 2023 | Melissa Moon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-47972.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-47972-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-47973-thumb.jpg",
+      "caption": "© 8 March 2023, Melissa Moon.",
+      "credit": "8 March 2023 | Melissa Moon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-47973.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-47974.jpg",
+      "credit": "8 March 2023 | Melissa Moon",
+      "caption": "© 8 March 2023, Melissa Moon.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-47974-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-31695-thumb.jpg",
+      "credit": "25 October 2022 | Debralee Mifflin",
+      "caption": "© 25 October 2022, Debralee Mifflin.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-31695.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-36273.jpg",
+      "subject": "gallery",
+      "caption": "© 9 October 2022, Haili Malone.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-36273-thumb.jpg",
+      "type": "photograph",
+      "credit": "9 October 2022 | Haili Malone"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-36274-thumb.jpg",
+      "credit": "9 October 2022 | Haili Malone",
+      "type": "photograph",
+      "caption": "© 9 October 2022, Haili Malone.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-36274.jpg",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-36275-thumb.jpg",
+      "credit": "9 October 2022 | Haili Malone",
+      "subject": "gallery",
+      "caption": "© 9 October 2022, Haili Malone.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-36275.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-36276.jpg",
+      "caption": "© 9 October 2022, Haili Malone.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-36276-thumb.jpg",
+      "credit": "9 October 2022 | Haili Malone",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-36277.jpg",
+      "type": "photograph",
+      "credit": "9 October 2022 | Haili Malone",
+      "caption": "© 9 October 2022, Haili Malone.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-36277-thumb.jpg"
+    },
+    {
+      "credit": "15 August 2022 | William K. Bucasas",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-29980-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-29980.jpg",
+      "caption": "© 15 August 2022, William K. Bucasas.",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© February 2020, Pam Burt.",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8327-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8327.jpg",
+      "credit": "February 2020 | Pam Burt"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8328.jpg",
+      "caption": "© February 2020, Pam Burt.",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8328-thumb.jpg",
+      "credit": "February 2020 | Pam Burt"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8330-thumb.jpg",
+      "credit": "February 2020 | Pam Burt",
+      "type": "photograph",
+      "caption": "© February 2020, Pam Burt.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8330.jpg"
+    },
+    {
+      "credit": "February 2020 | Pam Burt",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8332-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8332.jpg",
+      "subject": "gallery",
+      "caption": "© February 2020, Pam Burt."
+    },
+    {
+      "caption": "© February 2020, Pam Burt.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8333.jpg",
+      "type": "photograph",
+      "credit": "February 2020 | Pam Burt",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8333-thumb.jpg"
+    },
+    {
+      "credit": "February 2020 | Pam Burt",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8334-thumb.jpg",
+      "caption": "© February 2020, Pam Burt.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8334.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-34651.jpg",
+      "credit": "19 November 2019 | Linda Skaggs",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-34651-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 19 November 2019, Linda Skaggs."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-34652.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-34652-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 19 November 2019, Linda Skaggs.",
+      "credit": "19 November 2019 | Linda Skaggs"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-6388.jpg",
+      "caption": "© 13 March 2019, Aleta Warren.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-6388-thumb.jpg",
+      "subject": "gallery",
+      "credit": "13 March 2019 | Aleta Warren",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8360-thumb.jpg",
+      "credit": "2015 | Noah Bath",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8360.jpg",
+      "subject": "gallery",
+      "caption": "© 2015, Noah Bath."
+    },
+    {
+      "caption": "© 13 August 2011, Noah Bath.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8358.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8358-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "13 August 2011 | Noah Bath"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8359.jpg",
+      "caption": "© 13 August 2011, Noah Bath.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8359-thumb.jpg",
+      "subject": "gallery",
+      "credit": "13 August 2011 | Noah Bath"
+    },
+    {
+      "type": "photograph",
+      "credit": "29 March 2011 | Neal Hendricks",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-33770.jpg",
+      "subject": "gallery",
+      "caption": "© 29 March 2011, Neal Hendricks.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-33770-thumb.jpg"
+    },
+    {
+      "credit": "29 March 2011 | Neal Hendricks",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-33771.jpg",
+      "caption": "© 29 March 2011, Neal Hendricks.",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-33771-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8361.jpg",
+      "type": "photograph",
+      "credit": "19 October 2010 | Jimmy Kaholoaa",
+      "caption": "© 19 October 2010, Jimmy Kaholoaa.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8361-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8362.jpg",
+      "credit": "19 October 2010 | Jimmy Kaholoaa",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8362-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 19 October 2010, Jimmy Kaholoaa."
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8363-thumb.jpg",
+      "type": "photograph",
+      "credit": "19 October 2010 | Jimmy Kaholoaa",
+      "caption": "© 19 October 2010, Jimmy Kaholoaa.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8363.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8357.jpg",
+      "caption": "© 4 June 2010, Noah Bath.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8357-thumb.jpg",
+      "credit": "4 June 2010 | Noah Bath"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8356-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8356.jpg",
+      "caption": "© 4 April 2010, Rod Tamanaha.",
+      "type": "photograph",
+      "credit": "4 April 2010 | Rod Tamanaha"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8355.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8355-thumb.jpg",
+      "caption": "© 20 August 2008, Scott Bosshardt.",
+      "type": "photograph",
+      "credit": "20 August 2008 | Scott Bosshardt"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8335-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8335.jpg",
+      "caption": "© 14 February 2007, Aaron Nuffer.",
+      "subject": "gallery",
+      "credit": "14 February 2007 | Aaron Nuffer",
+      "type": "photograph"
+    },
+    {
+      "credit": "14 February 2007 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8336-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 14 February 2007, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8336.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8338.jpg",
+      "caption": "© 14 February 2007, Aaron Nuffer.",
+      "credit": "14 February 2007 | Aaron Nuffer",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8338-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8339.jpg",
+      "caption": "© 14 February 2007, Aaron Nuffer.",
+      "credit": "14 February 2007 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8339-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8340.jpg",
+      "caption": "© 14 February 2007, Aaron Nuffer.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8340-thumb.jpg",
+      "credit": "14 February 2007 | Aaron Nuffer",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8342-thumb.jpg",
+      "subject": "gallery",
+      "credit": "14 February 2007 | Aaron Nuffer",
+      "type": "photograph",
+      "caption": "© 14 February 2007, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8342.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8343.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8343-thumb.jpg",
+      "subject": "gallery",
+      "credit": "14 February 2007 | Aaron Nuffer",
+      "caption": "© 14 February 2007, Aaron Nuffer.",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8344-thumb.jpg",
+      "credit": "14 February 2007 | Aaron Nuffer",
+      "type": "photograph",
+      "caption": "© 14 February 2007, Aaron Nuffer.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8344.jpg"
+    },
+    {
+      "caption": "© 14 February 2007, Aaron Nuffer.",
+      "credit": "14 February 2007 | Aaron Nuffer",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8347-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8347.jpg"
+    },
+    {
+      "credit": "14 February 2007 | Aaron Nuffer",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8348-thumb.jpg",
+      "caption": "© 14 February 2007, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8348.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8350-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8350.jpg",
+      "credit": "14 February 2007 | Aaron Nuffer",
+      "subject": "gallery",
+      "caption": "© 14 February 2007, Aaron Nuffer."
+    },
+    {
+      "type": "photograph",
+      "caption": "© 14 February 2007, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8352.jpg",
+      "credit": "14 February 2007 | Aaron Nuffer",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8352-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "14 February 2007 | Aaron Nuffer",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8353-thumb.jpg",
+      "caption": "© 14 February 2007, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-8353.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-63738.jpg",
+      "type": "photograph",
+      "credit": "26 August 2025 | Evie Malea",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-63738-thumb.jpg",
+      "caption": "26 August 2025 Courtesy of Evie Malea"
+    },
+    {
+      "credit": "24 August 2025 | Kona Hawaii Temple Facebook page",
+      "type": "photograph",
+      "caption": "24 August 2025 Courtesy of Kona Hawaii Temple Facebook page",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-64019-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-64019.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-64020-thumb.jpg",
+      "credit": "24 August 2025 | Kona Hawaii Temple Facebook page",
+      "caption": "24 August 2025 Courtesy of Kona Hawaii Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-64020.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "20 August 2025 | Denise Bird",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-63739-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-63739.jpg",
+      "caption": "20 August 2025 Courtesy of Denise Bird",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-63740.jpg",
+      "credit": "20 August 2025 | Denise Bird",
+      "caption": "20 August 2025 Courtesy of Denise Bird",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-63740-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-64568.jpg",
+      "caption": "18 August 2025 Courtesy of Lila Shipman",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-64568-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "18 August 2025 | Lila Shipman"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-64570-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-64570.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "18 August 2025 Courtesy of Lila Shipman",
+      "credit": "18 August 2025 | Lila Shipman"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-64571-thumb.jpg",
+      "credit": "18 August 2025 | Lila Shipman",
+      "caption": "18 August 2025 Courtesy of Lila Shipman",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-64571.jpg"
+    },
+    {
+      "caption": "18 August 2025 Courtesy of Lila Shipman",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-64572-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-64572.jpg",
+      "credit": "18 August 2025 | Lila Shipman",
+      "type": "photograph"
+    },
+    {
+      "caption": "18 August 2025 Courtesy of Lila Shipman",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-64573-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-64573.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "18 August 2025 | Lila Shipman"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-64574-thumb.jpg",
+      "caption": "18 August 2025 Courtesy of Lila Shipman",
+      "type": "photograph",
+      "credit": "18 August 2025 | Lila Shipman",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-64574.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "18 August 2025 Courtesy of Lila Shipman",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-64575-thumb.jpg",
+      "credit": "18 August 2025 | Lila Shipman",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-64575.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-64576.jpg",
+      "credit": "18 August 2025 | Lila Shipman",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-64576-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "18 August 2025 Courtesy of Lila Shipman"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-62916.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-62916-thumb.jpg",
+      "credit": "27 July 2025 | Karen Marie Heinzen",
+      "type": "photograph",
+      "caption": "27 July 2025 Courtesy of Karen Marie Heinzen"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-62476.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-62476-thumb.jpg",
+      "subject": "construction",
+      "caption": "20 July 2025 Courtesy of Timothy Stewart",
+      "credit": "20 July 2025 | Timothy Stewart",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-62955.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-62955-thumb.jpg",
+      "caption": "14 July 2025 Courtesy of Brian Bordier",
+      "credit": "14 July 2025 | Brian Bordier",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-62956.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-62956-thumb.jpg",
+      "credit": "14 July 2025 | Brian Bordier",
+      "caption": "14 July 2025 Courtesy of Brian Bordier"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-62108-thumb.jpg",
+      "credit": "6 July 2025 | Denise Bird",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-62108.jpg",
+      "subject": "construction",
+      "caption": "6 July 2025 Courtesy of Denise Bird",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-62060-thumb.jpg",
+      "credit": "2 July 2025 | Denise Bird",
+      "caption": "2 July 2025 Courtesy of Denise Bird",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-62060.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-61561.jpg",
+      "credit": "9 June 2025 | Denise Bird",
+      "caption": "9 June 2025 Courtesy of Denise Bird",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-61561-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-60576.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-60576-thumb.jpg",
+      "caption": "19 May 2025 Courtesy of Uriel Levin Newly cured concrete walls",
+      "credit": "19 May 2025 | Uriel Levin",
+      "subject": "construction"
+    },
+    {
+      "caption": "2 May 2025 Courtesy of Uriel Levin Cloud formations above the temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-59914.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-59914-thumb.jpg",
+      "credit": "2 May 2025 | Uriel Levin",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-61582.jpg",
+      "subject": "construction",
+      "credit": "21 April 2025 | Denise Bird",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-61582-thumb.jpg",
+      "caption": "21 April 2025 Courtesy of Denise Bird"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "21 April 2025 Courtesy of Denise Bird",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-61583.jpg",
+      "credit": "21 April 2025 | Denise Bird",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-61583-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-61584-thumb.jpg",
+      "credit": "21 April 2025 | Denise Bird",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-61584.jpg",
+      "caption": "21 April 2025 Courtesy of Denise Bird"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-61585.jpg",
+      "caption": "21 April 2025 Courtesy of Denise Bird",
+      "subject": "construction",
+      "credit": "21 April 2025 | Denise Bird",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-61585-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "21 April 2025 | Denise Bird",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-61586-thumb.jpg",
+      "caption": "21 April 2025 Courtesy of Denise Bird",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-61586.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-58365.jpg",
+      "credit": "13 March 2025 | Sandy Musselman",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-58365-thumb.jpg",
+      "caption": "13 March 2025 Courtesy of Sandy Musselman"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-58366.jpg",
+      "caption": "5 March 2025 Courtesy of Denise Bird",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-58366-thumb.jpg",
+      "credit": "5 March 2025 | Denise Bird"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-58367-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-58367.jpg",
+      "credit": "5 March 2025 | Denise Bird",
+      "type": "photograph",
+      "caption": "5 March 2025 Courtesy of Denise Bird"
+    },
+    {
+      "subject": "construction",
+      "caption": "26 January 2025 Courtesy of Nofomuli Tiueti Tangi",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-57156-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-57156.jpg",
+      "credit": "26 January 2025 | Nofomuli Tiueti Tangi",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "caption": "1 December 2024 Courtesy of Denise Bird",
+      "credit": "1 December 2024 | Denise Bird",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-56098-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-56098.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-55367-thumb.jpg",
+      "caption": "22 November 2024 Courtesy of Denise Bird",
+      "credit": "22 November 2024 | Denise Bird",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-55367.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "22 November 2024 Courtesy of Denise Bird",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-55368-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-55368.jpg",
+      "credit": "22 November 2024 | Denise Bird"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-55114.jpg",
+      "credit": "3 November 2024 | Janna Conder Richens",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-55114-thumb.jpg",
+      "type": "photograph",
+      "caption": "3 November 2024 Courtesy of Janna Conder Richens",
+      "subject": "construction"
+    },
+    {
+      "caption": "20 October 2024 Courtesy of Denise Bird",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-54553.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-54553-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "20 October 2024 | Denise Bird"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-54554.jpg",
+      "credit": "20 October 2024 | Denise Bird",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "20 October 2024 Courtesy of Denise Bird",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-54554-thumb.jpg"
+    },
+    {
+      "credit": "10 October 2024 | Craig Bird",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-54211-thumb.jpg",
+      "caption": "10 October 2024 Courtesy of Craig Bird",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-54211.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "6 October 2024 Courtesy of Charles Cheeld",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-54206-thumb.jpg",
+      "credit": "6 October 2024 | Charles Cheeld",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-54206.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "6 October 2024 Courtesy of Charles Cheeld",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-54207.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-54207-thumb.jpg",
+      "credit": "6 October 2024 | Charles Cheeld"
+    },
+    {
+      "type": "photograph",
+      "credit": "6 October 2024 | Charles Cheeld",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-54208-thumb.jpg",
+      "caption": "6 October 2024 Courtesy of Charles Cheeld",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-54208.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-54209.jpg",
+      "type": "photograph",
+      "caption": "6 October 2024 Courtesy of Charles Cheeld",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-54209-thumb.jpg",
+      "credit": "6 October 2024 | Charles Cheeld"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-54210.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-54210-thumb.jpg",
+      "credit": "6 October 2024 | Charles Cheeld",
+      "caption": "6 October 2024 Courtesy of Charles Cheeld",
+      "type": "photograph"
+    },
+    {
+      "credit": "28 September 2024 | Samantha Strader",
+      "caption": "28 September 2024 Courtesy of Samantha Strader Demolition nearly finished",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-53676-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-53676.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-53677.jpg",
+      "caption": "28 September 2024 Courtesy of Samantha Strader Demolition nearly finished",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-53677-thumb.jpg",
+      "subject": "construction",
+      "credit": "28 September 2024 | Samantha Strader"
+    },
+    {
+      "subject": "construction",
+      "credit": "28 September 2024 | Arlene Beck",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-53363-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-53363.jpg",
+      "type": "photograph",
+      "caption": "28 September 2024 Courtesy of Arlene Beck"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-53364.jpg",
+      "credit": "28 September 2024 | Arlene Beck",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-53364-thumb.jpg",
+      "type": "photograph",
+      "caption": "28 September 2024 Courtesy of Arlene Beck"
+    },
+    {
+      "credit": "25 September 2024 | Craig Bird",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-53581.jpg",
+      "caption": "25 September 2024 Courtesy of Craig Bird",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-53581-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-53582-thumb.jpg",
+      "credit": "25 September 2024 | Craig Bird",
+      "caption": "25 September 2024 Courtesy of Craig Bird",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-53582.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-53583-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-53583.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "25 September 2024 | Craig Bird",
+      "caption": "25 September 2024 Courtesy of Craig Bird"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-53634.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "22 September 2024 Courtesy of U'ilani Pualoa",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-53634-thumb.jpg",
+      "credit": "22 September 2024 | U'ilani Pualoa"
+    },
+    {
+      "credit": "22 September 2024 | U'ilani Pualoa",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-53635.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-53635-thumb.jpg",
+      "caption": "22 September 2024 Courtesy of U'ilani Pualoa",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-53115-thumb.jpg",
+      "subject": "construction",
+      "credit": "21 September 2024 | Sandy Musselman",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-53115.jpg",
+      "caption": "21 September 2024 Courtesy of Sandy Musselman"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-53112.jpg",
+      "caption": "15 September 2024 Courtesy of Scott",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-53112-thumb.jpg",
+      "credit": "15 September 2024 | Scott"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-53113.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-53113-thumb.jpg",
+      "caption": "15 September 2024 Courtesy of Scott",
+      "credit": "15 September 2024 | Scott"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-53114-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-53114.jpg",
+      "credit": "15 September 2024 | Scott",
+      "type": "photograph",
+      "caption": "15 September 2024 Courtesy of Scott"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-53116-thumb.jpg",
+      "type": "photograph",
+      "credit": "13 September 2024 | Sandy Musselman",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-53116.jpg",
+      "caption": "13 September 2024 Courtesy of Sandy Musselman"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-53117.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "13 September 2024 Courtesy of Sandy Musselman",
+      "credit": "13 September 2024 | Sandy Musselman",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-53117-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "10 September 2024 | Renee Ahuna Cabrinha",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-53636-thumb.jpg",
+      "caption": "10 September 2024 Courtesy of Renee Ahuna Cabrinha",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-53636.jpg"
+    },
+    {
+      "credit": "1 September 2024 | Denise Bird",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-52312.jpg",
+      "caption": "1 September 2024 Courtesy of Denise Bird",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-52312-thumb.jpg"
+    },
+    {
+      "credit": "30 August 2024 | Denise Bird",
+      "caption": "30 August 2024 Courtesy of Denise Bird",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-52313.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-52313-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "30 August 2024 Courtesy of Denise Bird",
+      "credit": "30 August 2024 | Denise Bird",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-52314-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-52314.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-52315.jpg",
+      "subject": "construction",
+      "credit": "28 August 2024 | Denise Bird",
+      "type": "photograph",
+      "caption": "28 August 2024 Courtesy of Denise Bird",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-52315-thumb.jpg"
+    },
+    {
+      "credit": "28 August 2024 | Denise Bird",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-52316.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-52316-thumb.jpg",
+      "type": "photograph",
+      "caption": "28 August 2024 Courtesy of Denise Bird"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-52309-thumb.jpg",
+      "credit": "25 August 2024 | Denise Bird",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-52309.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "25 August 2024 Courtesy of Denise Bird"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-52310.jpg",
+      "type": "photograph",
+      "caption": "25 August 2024 Courtesy of Denise Bird",
+      "credit": "25 August 2024 | Denise Bird",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-52310-thumb.jpg"
+    },
+    {
+      "credit": "25 August 2024 | Denise Bird",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-52311-thumb.jpg",
+      "caption": "25 August 2024 Courtesy of Denise Bird",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-52311.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-52317-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "23 August 2024 | Denise Bird",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-52317.jpg",
+      "caption": "23 August 2024 Courtesy of Denise Bird"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-52318.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-52318-thumb.jpg",
+      "caption": "23 August 2024 Courtesy of Denise Bird",
+      "credit": "23 August 2024 | Denise Bird"
+    },
+    {
+      "subject": "construction",
+      "credit": "18 August 2024 | Denise Bird",
+      "caption": "18 August 2024 Courtesy of Denise Bird",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-52319.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-52319-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-51809.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "18 August 2024 Courtesy of Val Belanio Lamp posts taken down",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-51809-thumb.jpg",
+      "credit": "18 August 2024 | Val Belanio"
+    },
+    {
+      "credit": "15 August 2024 | Nani Adachi",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-51590-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-51590.jpg",
+      "caption": "15 August 2024 Courtesy of Nani Adachi",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-51591-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-51591.jpg",
+      "credit": "15 August 2024 | Nani Adachi",
+      "subject": "construction",
+      "caption": "15 August 2024 Courtesy of Nani Adachi"
+    },
+    {
+      "caption": "11 August 2024 Courtesy of Florencia Erwin",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-51489-thumb.jpg",
+      "credit": "11 August 2024 | Florencia Erwin",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-51489.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-50922.jpg",
+      "caption": "26 July 2024 Courtesy of Timothy Stewart Construction fence erected",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-50922-thumb.jpg",
+      "subject": "construction",
+      "credit": "26 July 2024 | Timothy Stewart"
+    },
+    {
+      "caption": "25 June 2024 Courtesy of Bentot Valdez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-50148-thumb.jpg",
+      "credit": "25 June 2024 | Bentot Valdez",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-50148.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-47975-thumb.jpg",
+      "subject": "construction",
+      "credit": "22 April 2024 | Arnel Ubas Oro",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-47975.jpg",
+      "caption": "22 April 2024 Courtesy of Arnel Ubas Oro"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-47976-thumb.jpg",
+      "subject": "construction",
+      "caption": "22 April 2024 Courtesy of Arnel Ubas Oro",
+      "credit": "22 April 2024 | Arnel Ubas Oro",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-47976.jpg"
+    },
+    {
+      "caption": "22 April 2024 Courtesy of Arnel Ubas Oro",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-47977.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-47977-thumb.jpg",
+      "credit": "22 April 2024 | Arnel Ubas Oro",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": "11 April 2024 Courtesy of Barbara Penington",
+      "subject": "construction",
+      "credit": "11 April 2024 | Barbara Penington",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-47081.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-47081-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "unofficial",
+      "caption": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kona-hawaii-temple/kona-hawaii-temple-40578-main.jpg",
+      "thumb": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved."
+    },
+    {
+      "subject": "3d model",
+      "caption": "3D Model created by Brian Olson",
+      "youtubeID": "aXHYllok_V0",
+      "type": "video"
+    },
+    {
+      "youtubeID": "u18S9DlDcjw",
+      "type": "video",
+      "subject": "3d model",
+      "caption": "3D Model created by Brian Olson"
+    },
+    {
+      "caption": "Video Presentation created by Temple Aerials",
+      "type": "video",
+      "youtubeID": "IdLTAbJWCVg",
+      "subject": "other"
+    }
+  ]
+}

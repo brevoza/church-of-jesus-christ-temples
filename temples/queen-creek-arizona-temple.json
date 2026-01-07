@@ -1,0 +1,73 @@
+{
+  "id": "queen-creek-arizona-temple",
+  "name": "Queen Creek Arizona Temple",
+  "description": "The Queen Creek Arizona Temple is in the planning phase, with no groundbreaking date or official site location announced yet. President Russell M. Nelson revealed plans for the temple during the 194th Semiannual General Conference on October 6, 2024. This temple will be the eighth in Arizona, which has nearly 443,000 Latter-day Saints across about 925 congregations. Queen Creek, originally known as \"Rittenhouse,\" was settled by early homesteaders and incorporated in 1989. The area has a population exceeding 80,000 and is located in the southeastern part of the Phoenix Metropolitan Area.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:28.412220Z",
+  "__createTime": "2025-10-17T01:24:28.412220Z",
+  "location": {
+    "phone": null,
+    "longitude": null,
+    "postalCode": null,
+    "country": "United States",
+    "address": null,
+    "city": "Queen Creek",
+    "state": "Arizona",
+    "officialLocation": "Arizona, United States",
+    "latitude": null
+  },
+  "closures": {},
+  "services": {
+    "distributionCenter": false,
+    "arrivalCenter": false,
+    "templeClothing": false,
+    "cafeteria": false,
+    "templeHousing": false
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "October 6, 2024"
+    }
+  ],
+  "dedicatoryPrayer": {},
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/queen-creek-arizona-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/queen-creek-arizona-temple/",
+    "dedicatoryPrayer": null,
+    "appointment": null
+  },
+  "more": {
+    "nativeName": "Queen Creek Arizona Temple (English)",
+    "FHECode": "QUEEN",
+    "flag": "🇺🇸"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "caption": "Queen Creek Arizona Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queen-creek-arizona-temple/queen-creek-arizona-temple-58402.jpg",
+      "type": "photograph",
+      "subject": "cover",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queen-creek-arizona-temple/queen-creek-arizona-temple-58402.jpg"
+    },
+    {
+      "caption": "8 March 2025 Courtesy of Cori Lynch (edited by Ryan Keim) A Church-owned parcel in Pinal County",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queen-creek-arizona-temple/queen-creek-arizona-temple-58402.jpg",
+      "credit": "8 March 2025 | Cori Lynch (edited by Ryan Keim)",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queen-creek-arizona-temple/queen-creek-arizona-temple-58402-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/queen-creek-arizona-temple/queen-creek-arizona-temple-53838-thumb.jpg",
+      "caption": "28 August 2024 Courtesy of Google",
+      "credit": "28 August 2024 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/queen-creek-arizona-temple/queen-creek-arizona-temple-53838.jpg"
+    }
+  ]
+}

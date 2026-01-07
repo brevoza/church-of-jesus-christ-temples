@@ -1,0 +1,596 @@
+{
+  "id": "spokane-washington-temple",
+  "name": "Spokane Washington Temple",
+  "description": "The Spokane Washington Temple is the second temple established in Washington, following the Seattle Washington Temple, which was completed in 1980. The groundbreaking for the Spokane Washington Temple took place on the same day as the Detroit Michigan Temple, marking a historic event. In April 1999, Brother Rush Hashid transported the angel Moroni statue and other items to the temple site, unaware of their significance until arrival. In March 2009, a new angel Moroni statue was installed, facing west, in contrast to the original statue's eastward orientation. On August 22, 2009, to celebrate the temple's 10th anniversary, members of the Spokane Washington East Stake filled every seat for the entire day.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:33.726138Z",
+  "__createTime": "2025-10-17T01:24:33.726138Z",
+  "info": {
+    "totalfloorarea": "10,700 square feet",
+    "elevation": "2,023 feet",
+    "rooms": {
+      "instruction": 2,
+      "sealing": 2,
+      "baptistry": 1
+    },
+    "numberDedicated": 59,
+    "site": "2 acres"
+  },
+  "location": {
+    "postalCode": "99206",
+    "country": "United States",
+    "state": "Washington",
+    "address": "13710 E 40th Ave",
+    "officialLocation": "Spokane, Washington, United States",
+    "longitude": -117.22069,
+    "latitude": 47.620163,
+    "city": "Spokane",
+    "phone": "(+1) 509-926-2824"
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "August 13, 1998"
+    },
+    {
+      "by": "F. Melvin Hammond",
+      "milestone": "Groundbreaking",
+      "date": "October 10, 1998"
+    },
+    {
+      "milestone": "Dedicated",
+      "by": "Gordon B. Hinckley",
+      "date": "August 21, 1999"
+    },
+    {
+      "date": "6–14 August 1999",
+      "milestone": "Open House"
+    }
+  ],
+  "more": {
+    "nativeName": "Spokane Washington Temple (English)",
+    "flag": "🇺🇸",
+    "FHECode": "SPOKA"
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 21–23 August 1999 by Gordon B. Hinckley",
+    "text": "Our beloved Father in heaven, in reverent prayer we bow before Thee. Thou art our Father and our God, the great Elohim, than whom there is none greater. We are met today in this beautiful new temple to dedicate it to Thee as Thy Holy House.\nIn the authority of the everlasting priesthood, Thy divine power delegated to us Thy servants, we dedicate and consecrate this the Spokane Washington Temple of The Church of Jesus Christ of Latter-day Saints. We dedicate it unto Thee and unto Thy Beloved Son as Thy Holy House and pray that Thy Spirit may dwell here. We ask that Thou will accept it as the offering of Thy favored children.\nWe dedicate the ground on which it stands with the beautiful vegetation growing thereon. We dedicate the structure from the footings and foundation to the figure of Moroni which crowns its steeple.\nWe dedicate the baptistry, the facilities for the initiatory ordinances, the endowment rooms, the beautiful celestial room, the sealing rooms with their sacred altars, and all other areas and features of this hallowed edifice.\nWe bow in reverent wonder before Thee at the great and eternal plan Thou hast provided for Thy sons and daughters of all generations, that Thy children may go forward throughout eternity on the way that leads to immortality and eternal life.\nWe thank Thee for the Prophet Joseph Smith through whom this knowledge and its necessary authority have come. We thank Thee for faithful tithe payers throughout the Church whose consecrated contributions have made this possible. Bless them for their faith and faithfulness. Open the windows of heaven and shower down blessings upon them.\nTouch the hearts of the people in this temple district that the spirit of Elijah may rest upon them, that their hearts may turn to their fathers, and that they may be motivated to search out their forebears and do a great vicarious work in their behalf. May they experience the joy of totally unselfish service as they so labor, emulating the great vicarious sacrifice of our Redeemer.\nMay those who go forth as missionaries to the nations here be empowered from on high to bear witness that Thou hast moved for the last time to bless all who come unto Thee and keep Thy commandments, thereby becoming worthy to receive those ordinances which will save and bless them in both time and all eternity.\nPreserve this Thy Holy House from defilement of any kind, and may all who enter here be worthy in every way. May their thoughts be lifted to things of everlasting worth, and may this be a place of holiness to all who cross the threshold of its portals.\nPreserve this sacred structure from the destructive forces of nature, from storms and earthquakes and all such destructive elements.\nNow, dear Father, bless all who shall serve in this Thy sanctuary that Thy watchcare shall be over them and that their hearts may be filled with gladness. We pray for the temple presidency and for those who labor with them. We pray for all who have been called to serve in Thy kingdom, and in a particular way for those who labor, under Thy direction, at the head of this work in all the world. Strengthen them and stay the hand of the destroyer against them.\nFor these blessings we plead as we dedicate this Thy temple and invoke Thy blessing upon it and upon all who serve herein. We do so in the name of Him whom we love and worship as our Redeemer, even the Lord Jesus Christ, amen."
+  },
+  "closures": {
+    "2025": [
+      "Monday, September 15, 2025 - Monday, October 13, 2025",
+      "Wednesday, November 26, 2025",
+      "Thursday, November 27, 2025",
+      "Wednesday, December 24, 2025",
+      "Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025"
+    ],
+    "2026": [
+      "Thursday, January 1, 2026",
+      "Monday, April 6, 2026 - Monday, April 20, 2026",
+      "Saturday, July 4, 2026",
+      "Monday, October 5, 2026 - Monday, October 19, 2026",
+      "Wednesday, November 25, 2026",
+      "Thursday, November 26, 2026",
+      "Thursday, December 24, 2026",
+      "Friday, December 25, 2026",
+      "Thursday, December 31, 2026"
+    ],
+    "2027": [
+      "Friday, January 1, 2027"
+    ]
+  },
+  "services": {
+    "arrivalCenter": false,
+    "visitorsCenter": false,
+    "distributionCenter": false,
+    "templeHousing": false,
+    "templeClothing": false
+  },
+  "links": {
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=36582",
+    "unofficial": "https://churchofjesuschristtemples.org/spokane-washington-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/spokane-washington-temple?lang=eng",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/spokane-washington-temple/1999-08-21?lang=eng"
+  },
+  "presidents": [
+    {
+      "president": "Jeffrey Charles Elmer",
+      "years": "2022–2022",
+      "matron": "Margaret Susan Wilder Elmer"
+    },
+    {
+      "matron": "Corla Howard McFarlane",
+      "president": "Charles Patrick McFarlane",
+      "years": "2019–2022"
+    },
+    {
+      "matron": "Julia Ann Anglesey Bates",
+      "years": "2016–2019",
+      "president": "Steven Lynn Bates"
+    },
+    {
+      "matron": "Phyllis Melott Smith Ely",
+      "years": "2013–2016",
+      "president": "Gary Gail Ely"
+    },
+    {
+      "president": "Charles Howard Recht",
+      "years": "2010–2013",
+      "matron": "Elizabeth Maud McCracken Recht"
+    },
+    {
+      "president": "Thomas Harrison Green",
+      "years": "2007–2010",
+      "matron": "Norene McClellan Green"
+    },
+    {
+      "president": "Farrell Newren Binns",
+      "matron": "Joyce Enid Leishman Binns",
+      "years": "2004–2007"
+    },
+    {
+      "president": "Frank Everton Wagstaff",
+      "years": "1999–2004",
+      "matron": "Jane Devey Wagstaff"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Colville Washington Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Pullman Washington Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Spokane Washington East Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Spokane Washington Mount Spokane Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Spokane Washington North Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Spokane Washington Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Spokane Washington Valley Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Spokane Washington West Stake",
+      "type": "stake"
+    }
+  ],
+  "media": [
+    {
+      "thumb": "https://www.churchofjesuschrist.org/imgs/0aac4d049a074897419ec63f41171d50ca0e3993/full/800%2C/0/default",
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "full": "https://www.churchofjesuschrist.org/imgs/0aac4d049a074897419ec63f41171d50ca0e3993/full/1600%2C/0/default",
+      "caption": "Spokane Washington Temple"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-56180-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 11 December 2024, Jan Barron. Angel Moroni “Bat-Signal”",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-56180.jpg",
+      "subject": "gallery",
+      "credit": "11 December 2024 | Jan Barron"
+    },
+    {
+      "caption": "© 24 April 2023, Tiffani Adamson.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-54943.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-54943-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "24 April 2023 | Tiffani Adamson"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-35505-thumb.jpg",
+      "credit": "17 March 2023 | Don Savage",
+      "subject": "gallery",
+      "caption": "© 17 March 2023, Don Savage.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-35505.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-35506-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 17 March 2023, Don Savage.",
+      "credit": "17 March 2023 | Don Savage",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-35506.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-35507-thumb.jpg",
+      "caption": "© 17 March 2023, Don Savage.",
+      "credit": "17 March 2023 | Don Savage",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-35507.jpg"
+    },
+    {
+      "caption": "© 17 March 2023, Don Savage.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-35508.jpg",
+      "subject": "gallery",
+      "credit": "17 March 2023 | Don Savage",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-35508-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-30258-thumb.jpg",
+      "type": "photograph",
+      "credit": "27 August 2022 | Tanner Bennett",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-30258.jpg",
+      "subject": "gallery",
+      "caption": "© 27 August 2022, Tanner Bennett."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-30259-thumb.jpg",
+      "credit": "27 August 2022 | Tanner Bennett",
+      "type": "photograph",
+      "caption": "© 27 August 2022, Tanner Bennett.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-30259.jpg",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-30260-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-30260.jpg",
+      "credit": "27 August 2022 | Tanner Bennett",
+      "caption": "© 27 August 2022, Tanner Bennett.",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-47902-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 6 October 2019, Melissa Moon.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-47902.jpg",
+      "credit": "6 October 2019 | Melissa Moon"
+    },
+    {
+      "type": "photograph",
+      "credit": "6 October 2019 | Melissa Moon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-47903-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 6 October 2019, Melissa Moon.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-47903.jpg"
+    },
+    {
+      "caption": "© 6 October 2019, Melissa Moon.",
+      "credit": "6 October 2019 | Melissa Moon",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-47904-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-47904.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19439-thumb.jpg",
+      "credit": "30 June 2017 | Aaron Nuffer",
+      "subject": "gallery",
+      "caption": "© 30 June 2017, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19439.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19440.jpg",
+      "credit": "30 June 2017 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19440-thumb.jpg",
+      "caption": "© 30 June 2017, Aaron Nuffer."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19441.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19441-thumb.jpg",
+      "subject": "gallery",
+      "credit": "30 June 2017 | Aaron Nuffer",
+      "caption": "© 30 June 2017, Aaron Nuffer."
+    },
+    {
+      "credit": "30 June 2017 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19442-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 30 June 2017, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19442.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19443.jpg",
+      "caption": "© 30 June 2017, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19443-thumb.jpg",
+      "type": "photograph",
+      "credit": "30 June 2017 | Aaron Nuffer",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19444.jpg",
+      "caption": "© 30 June 2017, Aaron Nuffer.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19444-thumb.jpg",
+      "subject": "gallery",
+      "credit": "30 June 2017 | Aaron Nuffer"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 3 April 2016, Wes Noble.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19445.jpg",
+      "credit": "3 April 2016 | Wes Noble",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19445-thumb.jpg"
+    },
+    {
+      "caption": "© 9 October 2012, John R. Lewis.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19437-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "9 October 2012 | John R. Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19437.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19438-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19438.jpg",
+      "credit": "9 October 2012 | John R. Lewis",
+      "caption": "© 9 October 2012, John R. Lewis."
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19436.jpg",
+      "credit": "2012 | Jesse Croskrey",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19436-thumb.jpg",
+      "caption": "© 2012, Jesse Croskrey.",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19434.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19434-thumb.jpg",
+      "credit": "25 May 2010 | Diane Ottosen",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 25 May 2010, Diane Ottosen."
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-4198.jpg",
+      "caption": "© 2009, Maryann Watrous.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-4198-thumb.jpg",
+      "credit": "2009 | Maryann Watrous",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19430.jpg",
+      "subject": "gallery",
+      "credit": "2009 | Dennis West",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19430-thumb.jpg",
+      "caption": "© 2009, Dennis West."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19431.jpg",
+      "caption": "© 2009, Dennis West.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19431-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "2009 | Dennis West"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2009, Dennis West.",
+      "subject": "gallery",
+      "credit": "2009 | Dennis West",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19432.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19432-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19435-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 11 August 2008, Patrick N. Kimball.",
+      "credit": "11 August 2008 | Patrick N. Kimball",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19435.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19467.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19467-thumb.jpg",
+      "subject": "gallery",
+      "credit": "29 December 2004 | Rick Satterfield",
+      "caption": "© 29 December 2004, Rick Satterfield.",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19468.jpg",
+      "caption": "© 29 December 2004, Rick Satterfield.",
+      "subject": "gallery",
+      "credit": "29 December 2004 | Rick Satterfield",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19468-thumb.jpg"
+    },
+    {
+      "caption": "© 29 December 2004, Rick Satterfield.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19470-thumb.jpg",
+      "type": "photograph",
+      "credit": "29 December 2004 | Rick Satterfield",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19470.jpg"
+    },
+    {
+      "caption": "© 29 December 2004, Rick Satterfield.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19471.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19471-thumb.jpg",
+      "credit": "29 December 2004 | Rick Satterfield"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19472.jpg",
+      "caption": "© 29 December 2004, Rick Satterfield.",
+      "subject": "gallery",
+      "credit": "29 December 2004 | Rick Satterfield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19472-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19456.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19456-thumb.jpg",
+      "caption": "© 29 April 2004, Rick Satterfield.",
+      "type": "photograph",
+      "credit": "29 April 2004 | Rick Satterfield"
+    },
+    {
+      "type": "photograph",
+      "credit": "29 April 2004 | Rick Satterfield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19457-thumb.jpg",
+      "caption": "© 29 April 2004, Rick Satterfield.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19457.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "credit": "29 April 2004 | Rick Satterfield",
+      "caption": "© 29 April 2004, Rick Satterfield.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19458.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19458-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19461.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19461-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "29 April 2004 | Rick Satterfield",
+      "caption": "© 29 April 2004, Rick Satterfield."
+    },
+    {
+      "caption": "© 29 April 2004, Rick Satterfield.",
+      "credit": "29 April 2004 | Rick Satterfield",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19462-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19462.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19463-thumb.jpg",
+      "credit": "29 April 2004 | Rick Satterfield",
+      "caption": "© 29 April 2004, Rick Satterfield.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19463.jpg",
+      "subject": "gallery"
+    },
+    {
+      "credit": "29 April 2004 | Rick Satterfield",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19464.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19464-thumb.jpg",
+      "caption": "© 29 April 2004, Rick Satterfield.",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19465-thumb.jpg",
+      "caption": "© 29 April 2004, Rick Satterfield.",
+      "subject": "gallery",
+      "credit": "29 April 2004 | Rick Satterfield",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19465.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19446-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19446.jpg",
+      "caption": "© 28 April 2004, Rick Satterfield.",
+      "credit": "28 April 2004 | Rick Satterfield",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19447.jpg",
+      "caption": "© 28 April 2004, Rick Satterfield.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19447-thumb.jpg",
+      "credit": "28 April 2004 | Rick Satterfield",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 28 April 2004, Rick Satterfield.",
+      "credit": "28 April 2004 | Rick Satterfield",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19448.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19448-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "28 April 2004 | Rick Satterfield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19449-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19449.jpg",
+      "caption": "© 28 April 2004, Rick Satterfield.",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19450-thumb.jpg",
+      "type": "photograph",
+      "credit": "28 April 2004 | Rick Satterfield",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19450.jpg",
+      "subject": "gallery",
+      "caption": "© 28 April 2004, Rick Satterfield."
+    },
+    {
+      "caption": "© 28 April 2004, Rick Satterfield.",
+      "credit": "28 April 2004 | Rick Satterfield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19451-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19451.jpg",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19452-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 28 April 2004, Rick Satterfield.",
+      "type": "photograph",
+      "credit": "28 April 2004 | Rick Satterfield",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19452.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19453-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 28 April 2004, Rick Satterfield.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19453.jpg",
+      "credit": "28 April 2004 | Rick Satterfield"
+    },
+    {
+      "caption": "© 2003, Aaron Nuffer.",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19433-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-19433.jpg",
+      "credit": "2003 | Aaron Nuffer"
+    },
+    {
+      "thumb": null,
+      "type": "photograph",
+      "credit": "© Tanner Bennett. All rights reserved.",
+      "subject": "unofficial",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/spokane-washington-temple/spokane-washington-temple-30260-main.jpg",
+      "caption": null
+    },
+    {
+      "type": "video",
+      "subject": "3d model",
+      "caption": "3D Model created by Brian Olson",
+      "youtubeID": "yvfCY_KxKyU"
+    }
+  ]
+}

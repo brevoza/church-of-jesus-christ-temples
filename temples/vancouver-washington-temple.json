@@ -1,0 +1,737 @@
+{
+  "id": "vancouver-washington-temple",
+  "name": "Vancouver Washington Temple",
+  "description": "The Vancouver Washington Temple will be constructed following a groundbreaking ceremony led by Elder Mark A. Bragg, General Authority Seventy, on August 23, 2025. The temple will be situated on a 15.11-acre site in Camas, northwest of SE 20th Street and SE Bybee Road, and will feature a multistory design of approximately 43,000 square feet. The official exterior rendering was made public on September 3, 2024. President Russell M. Nelson announced the temple's construction during the October 2023 General Conference, marking it as the sixth temple in Washington state and the second in the Portland metropolitan area. Washington is home to over 280,000 Latter-day Saints across 489 congregations.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:37.656234Z",
+  "__createTime": "2025-10-17T01:24:37.656234Z",
+  "info": {
+    "height": "167 feet 3 inches",
+    "site": "15.11 acres",
+    "elevation": "267 feet",
+    "rooms": {
+      "instruction": 4,
+      "baptistry": 1,
+      "sealing": 3
+    },
+    "totalfloorarea": "43,000 square feet"
+  },
+  "location": {
+    "city": "Camas",
+    "state": "Washington",
+    "postalCode": null,
+    "longitude": -122.46934,
+    "address": "SE 20th Street and SE Bybee Road",
+    "officialLocation": "Washington, United States",
+    "phone": null,
+    "country": "United States",
+    "latitude": 45.60772261
+  },
+  "closures": {},
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "October 1, 2023"
+    },
+    {
+      "date": "August 23, 2025",
+      "milestone": "Groundbreaking",
+      "by": "Mark A. Bragg"
+    }
+  ],
+  "dedicatoryPrayer": {},
+  "services": {
+    "cafeteria": false,
+    "templeHousing": false,
+    "distributionCenter": false,
+    "templeClothing": false,
+    "arrivalCenter": false
+  },
+  "more": {
+    "flag": "🇺🇸",
+    "FHECode": "VANWA",
+    "nativeName": "Vancouver Washington Temple (English)"
+  },
+  "links": {
+    "dedicatoryPrayer": null,
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/vancouver-washington-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/vancouver-washington-temple/"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-58198.jpg",
+      "caption": "Vancouver Washington Temple",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-58198.jpg",
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "caption": "© 2025, Intellectual Reserve, Inc. Concept site plan",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-58198-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-58198.jpg",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-52259.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-52259-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "1 October 2025 Courtesy of Patrick McEuen New segment of Bybee Road opens today",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64815.jpg",
+      "credit": "1 October 2025 | Patrick McEuen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64815-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "1 October 2025 Courtesy of Patrick McEuen New segment of Bybee Road opens today",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "1 October 2025 | Patrick McEuen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64816.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64816-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64756-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64756.jpg",
+      "caption": "29 September 2025 Courtesy of Patrick McEuen Curbside landscaping along re-aligned segment of Bybee Road",
+      "type": "photograph",
+      "credit": "29 September 2025 | Patrick McEuen",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64757.jpg",
+      "subject": "construction",
+      "credit": "29 September 2025 | Patrick McEuen",
+      "caption": "29 September 2025 Courtesy of Patrick McEuen Curbside landscaping along re-aligned segment of Bybee Road",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64757-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "25 September 2025 Courtesy of Scott Ririe Retaining wall construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64592-thumb.jpg",
+      "credit": "25 September 2025 | Scott Ririe",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64592.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64594.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64594-thumb.jpg",
+      "type": "photograph",
+      "credit": "25 September 2025 | Scott Ririe",
+      "subject": "construction",
+      "caption": "25 September 2025 Courtesy of Scott Ririe Site preparation and utility connection work continues at the temple site"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64595.jpg",
+      "caption": "25 September 2025 Courtesy of Scott Ririe Site preparation and utility connection work continues at the temple site",
+      "credit": "25 September 2025 | Scott Ririe",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64595-thumb.jpg"
+    },
+    {
+      "credit": "25 September 2025 | Scott Ririe",
+      "subject": "construction",
+      "caption": "25 September 2025 Courtesy of Scott Ririe Site preparation and utility connection work continues at the temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64597-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64597.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "credit": "25 September 2025 | Scott Ririe",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64598-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64598.jpg",
+      "caption": "25 September 2025 Courtesy of Scott Ririe Site preparation and utility connection work continues at the temple site",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "25 September 2025 | Scott Ririe",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64599.jpg",
+      "caption": "25 September 2025 Courtesy of Scott Ririe Street lights installed and trees planted along the new re-aligned segment of Bybee Road",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64599-thumb.jpg"
+    },
+    {
+      "caption": "25 September 2025 Courtesy of Scott Ririe Street lights installed and trees planted along the new re-aligned segment of Bybee Road",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64601-thumb.jpg",
+      "subject": "construction",
+      "credit": "25 September 2025 | Scott Ririe",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64601.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64666-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64666.jpg",
+      "credit": "13 September 2025 | Patrick McEuen",
+      "type": "photograph",
+      "caption": "13 September 2025 Courtesy of Patrick McEuen Temporary visitors' center trailer"
+    },
+    {
+      "caption": "13 September 2025 Courtesy of Patrick McEuen Area to be landscaped",
+      "subject": "construction",
+      "credit": "13 September 2025 | Patrick McEuen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64667-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64667.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "13 September 2025 | Patrick McEuen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64668-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64668.jpg",
+      "caption": "13 September 2025 Courtesy of Patrick McEuen Curbside sprinklers",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "caption": "12 September 2025 Courtesy of Scott Ririe Site preparations continue at the temple site",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64246-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64246.jpg",
+      "credit": "12 September 2025 | Scott Ririe"
+    },
+    {
+      "type": "photograph",
+      "credit": "12 September 2025 | Scott Ririe",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64247.jpg",
+      "caption": "12 September 2025 Courtesy of Scott Ririe Site preparations continue at the temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64247-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "12 September 2025 | Scott Ririe",
+      "caption": "12 September 2025 Courtesy of Scott Ririe Site preparations continue at the temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64248.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64248-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64249-thumb.jpg",
+      "caption": "12 September 2025 Courtesy of Scott Ririe Site preparations continue at the temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64249.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "12 September 2025 | Scott Ririe"
+    },
+    {
+      "type": "photograph",
+      "credit": "12 September 2025 | Scott Ririe",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64250-thumb.jpg",
+      "subject": "construction",
+      "caption": "12 September 2025 Courtesy of Scott Ririe Site preparations continue at the temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64250.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "12 September 2025 | Scott Ririe",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64251-thumb.jpg",
+      "caption": "12 September 2025 Courtesy of Scott Ririe Site preparations continue at the temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64251.jpg"
+    },
+    {
+      "caption": "12 September 2025 Courtesy of Scott Ririe Site preparations continue at the temple site",
+      "credit": "12 September 2025 | Scott Ririe",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64252-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64252.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64253.jpg",
+      "credit": "12 September 2025 | Scott Ririe",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64253-thumb.jpg",
+      "caption": "12 September 2025 Courtesy of Scott Ririe Site preparations continue at the temple site",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "12 September 2025 Courtesy of Scott Ririe Site preparations continue at the temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64254.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-64254-thumb.jpg",
+      "subject": "construction",
+      "credit": "12 September 2025 | Scott Ririe"
+    },
+    {
+      "type": "photograph",
+      "caption": "23 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63464.jpg",
+      "credit": "23 August 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63464-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63465.jpg",
+      "caption": "23 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "23 August 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63465-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63466-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63466.jpg",
+      "credit": "23 August 2025 | Intellectual Reserve, Inc.",
+      "caption": "23 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63467-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63467.jpg",
+      "caption": "23 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "23 August 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "caption": "23 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63468.jpg",
+      "credit": "23 August 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63468-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "23 August 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63469-thumb.jpg",
+      "caption": "23 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63469.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "23 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph",
+      "credit": "23 August 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63470-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63470.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "23 August 2025 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63471-thumb.jpg",
+      "caption": "23 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63471.jpg"
+    },
+    {
+      "caption": "23 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63472.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63472-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "23 August 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63473-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "23 August 2025 | Intellectual Reserve, Inc.",
+      "caption": "23 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63473.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63474.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63474-thumb.jpg",
+      "credit": "23 August 2025 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "caption": "23 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63475.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63475-thumb.jpg",
+      "caption": "23 August 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph",
+      "credit": "23 August 2025 | Intellectual Reserve, Inc.",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63406-thumb.jpg",
+      "type": "photograph",
+      "caption": "23 August 2025 Courtesy of Scott Ririe View of the temple site two hours before the groundbreaking ceremony",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63406.jpg",
+      "credit": "23 August 2025 | Scott Ririe",
+      "subject": "construction"
+    },
+    {
+      "caption": "23 August 2025 Courtesy of Scott Ririe View of the temple site two hours before the groundbreaking ceremony",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63407.jpg",
+      "type": "photograph",
+      "credit": "23 August 2025 | Scott Ririe",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63407-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "23 August 2025 Courtesy of Scott Ririe View of the temple site two hours before the groundbreaking ceremony",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63408-thumb.jpg",
+      "type": "photograph",
+      "credit": "23 August 2025 | Scott Ririe",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63408.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63409.jpg",
+      "credit": "23 August 2025 | Scott Ririe",
+      "caption": "23 August 2025 Courtesy of Scott Ririe View of the temple site two hours before the groundbreaking ceremony",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63409-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63410-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63410.jpg",
+      "subject": "construction",
+      "caption": "23 August 2025 Courtesy of Scott Ririe View of the temple site two hours before the groundbreaking ceremony",
+      "credit": "23 August 2025 | Scott Ririe",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63411.jpg",
+      "caption": "23 August 2025 Courtesy of Scott Ririe View of the temple site two hours before the groundbreaking ceremony",
+      "subject": "construction",
+      "credit": "23 August 2025 | Scott Ririe",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63411-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63443.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63443-thumb.jpg",
+      "caption": "23 August 2025 Courtesy of Dion L Groundbreaking day",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "23 August 2025 | Dion L"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63444.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63444-thumb.jpg",
+      "credit": "23 August 2025 | Dion L",
+      "caption": "23 August 2025 Courtesy of Dion L Groundbreaking day"
+    },
+    {
+      "type": "photograph",
+      "caption": "23 August 2025 Courtesy of Dion L Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63445.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63445-thumb.jpg",
+      "credit": "23 August 2025 | Dion L",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63386.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63386-thumb.jpg",
+      "caption": "18 August 2025 Courtesy of Patrick McEuen Construction signage posted",
+      "credit": "18 August 2025 | Patrick McEuen"
+    },
+    {
+      "caption": "18 August 2025 Courtesy of Patrick McEuen Construction fence erected",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63387.jpg",
+      "credit": "18 August 2025 | Patrick McEuen",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63387-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63388-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63388.jpg",
+      "credit": "18 August 2025 | Patrick McEuen",
+      "caption": "18 August 2025 Courtesy of Patrick McEuen Construction fence erected",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "credit": "18 August 2025 | Patrick McEuen",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "18 August 2025 Courtesy of Patrick McEuen Construction trailers on site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63389.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63389-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63237.jpg",
+      "subject": "construction",
+      "caption": "14 August 2025 Courtesy of Scott Ririe Bybee Road realignment paved and striped; pouring sidewalks",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63237-thumb.jpg",
+      "type": "photograph",
+      "credit": "14 August 2025 | Scott Ririe"
+    },
+    {
+      "type": "photograph",
+      "caption": "14 August 2025 Courtesy of Scott Ririe Bybee Road realignment paved and striped; pouring sidewalks",
+      "credit": "14 August 2025 | Scott Ririe",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63238.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63238-thumb.jpg"
+    },
+    {
+      "caption": "14 August 2025 Courtesy of Scott Ririe Bybee Road realignment paved and striped; pouring sidewalks",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63239.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "14 August 2025 | Scott Ririe",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63239-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63240.jpg",
+      "credit": "14 August 2025 | Scott Ririe",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63240-thumb.jpg",
+      "caption": "14 August 2025 Courtesy of Scott Ririe Bybee Road realignment paved and striped; pouring sidewalks"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63241.jpg",
+      "caption": "14 August 2025 Courtesy of Scott Ririe Bybee Road realignment paved and striped; pouring sidewalks",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "14 August 2025 | Scott Ririe",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63241-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63242-thumb.jpg",
+      "caption": "14 August 2025 Courtesy of Scott Ririe Bybee Road realignment paved and striped; pouring sidewalks",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63242.jpg",
+      "credit": "14 August 2025 | Scott Ririe"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63243.jpg",
+      "credit": "14 August 2025 | Scott Ririe",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-63243-thumb.jpg",
+      "type": "photograph",
+      "caption": "14 August 2025 Courtesy of Scott Ririe Bybee Road realignment paved and striped; pouring sidewalks"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62958.jpg",
+      "subject": "construction",
+      "caption": "7 August 2025 Courtesy of Scott Ririe Temple site overview",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62958-thumb.jpg",
+      "credit": "7 August 2025 | Scott Ririe",
+      "type": "photograph"
+    },
+    {
+      "credit": "7 August 2025 | Scott Ririe",
+      "subject": "construction",
+      "caption": "7 August 2025 Courtesy of Scott Ririe Excavation for the temple foundation started",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62959-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62959.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "7 August 2025 | Scott Ririe",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62961-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62961.jpg",
+      "subject": "construction",
+      "caption": "7 August 2025 Courtesy of Scott Ririe Paving Bybee Road realignment"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62962-thumb.jpg",
+      "caption": "7 August 2025 Courtesy of Scott Ririe Detention pond",
+      "subject": "construction",
+      "credit": "7 August 2025 | Scott Ririe",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62962.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "7 August 2025 Courtesy of Scott Ririe Heavy equipment at work",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62963.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62963-thumb.jpg",
+      "credit": "7 August 2025 | Scott Ririe"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62964-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62964.jpg",
+      "caption": "7 August 2025 Courtesy of Scott Ririe Paving Bybee Road realignment",
+      "credit": "7 August 2025 | Scott Ririe",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62965-thumb.jpg",
+      "caption": "7 August 2025 Courtesy of Scott Ririe Excavation for the temple foundation started",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62965.jpg",
+      "credit": "7 August 2025 | Scott Ririe",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "7 August 2025 Courtesy of Scott Ririe Detention pond",
+      "credit": "7 August 2025 | Scott Ririe",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62966.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62966-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62654.jpg",
+      "caption": "24 July 2025 Courtesy of Scott Ririe Trees have been removed where the temple will be located; curbing of new road almost completed; paving will follow",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62654-thumb.jpg",
+      "subject": "construction",
+      "credit": "24 July 2025 | Scott Ririe",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62655.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62655-thumb.jpg",
+      "caption": "24 July 2025 Courtesy of Scott Ririe Trees have been removed where the temple will be located; curbing of new road almost completed; paving will follow",
+      "subject": "construction",
+      "credit": "24 July 2025 | Scott Ririe"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62656-thumb.jpg",
+      "subject": "construction",
+      "caption": "24 July 2025 Courtesy of Scott Ririe Trees have been removed where the temple will be located; curbing of new road almost completed; paving will follow",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62656.jpg",
+      "credit": "24 July 2025 | Scott Ririe",
+      "type": "photograph"
+    },
+    {
+      "caption": "24 July 2025 Courtesy of Scott Ririe Trees have been removed where the temple will be located; curbing of new road almost completed; paving will follow",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62657-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62657.jpg",
+      "type": "photograph",
+      "credit": "24 July 2025 | Scott Ririe"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62658-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62658.jpg",
+      "caption": "24 July 2025 Courtesy of Scott Ririe Trees have been removed where the temple will be located; curbing of new road almost completed; paving will follow",
+      "type": "photograph",
+      "credit": "24 July 2025 | Scott Ririe"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62659-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62659.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "24 July 2025 | Scott Ririe",
+      "caption": "24 July 2025 Courtesy of Scott Ririe Trees have been removed where the temple will be located; curbing of new road almost completed; paving will follow"
+    },
+    {
+      "subject": "construction",
+      "caption": "24 July 2025 Courtesy of Scott Ririe Trees have been removed where the temple will be located; curbing of new road almost completed; paving will follow",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62660.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62660-thumb.jpg",
+      "credit": "24 July 2025 | Scott Ririe"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62536-thumb.jpg",
+      "caption": "21 July 2025 Courtesy of Jacob Hill Last of the trees have been felled",
+      "type": "photograph",
+      "credit": "21 July 2025 | Jacob Hill",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62536.jpg"
+    },
+    {
+      "credit": "17 July 2025 | Jacob Hill",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62403-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "17 July 2025 Courtesy of Jacob Hill Vast majority of trees on the property have been removed",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62403.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62181.jpg",
+      "caption": "10 July 2025 Courtesy of Scott Ririe Progress of the Bybee Road realignment at the Vancouver Washington Temple site",
+      "credit": "10 July 2025 | Scott Ririe",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62181-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "caption": "10 July 2025 Courtesy of Scott Ririe Progress of the Bybee Road realignment at the Vancouver Washington Temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62182-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62182.jpg",
+      "credit": "10 July 2025 | Scott Ririe"
+    },
+    {
+      "type": "photograph",
+      "caption": "10 July 2025 Courtesy of Scott Ririe Progress of the Bybee Road realignment at the Vancouver Washington Temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62183-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62183.jpg",
+      "credit": "10 July 2025 | Scott Ririe",
+      "subject": "construction"
+    },
+    {
+      "credit": "10 July 2025 | Scott Ririe",
+      "subject": "construction",
+      "caption": "10 July 2025 Courtesy of Scott Ririe Progress of the Bybee Road realignment at the Vancouver Washington Temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62185-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62185.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62186-thumb.jpg",
+      "credit": "10 July 2025 | Scott Ririe",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-62186.jpg",
+      "caption": "10 July 2025 Courtesy of Scott Ririe Progress of the Bybee Road realignment at the Vancouver Washington Temple site",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-61394.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-61394-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "19 June 2025 Courtesy of Scott Ririe",
+      "credit": "19 June 2025 | Scott Ririe"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-61395-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-61395.jpg",
+      "type": "photograph",
+      "caption": "19 June 2025 Courtesy of Scott Ririe",
+      "credit": "19 June 2025 | Scott Ririe",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "19 June 2025 | Scott Ririe",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-61396.jpg",
+      "caption": "19 June 2025 Courtesy of Scott Ririe",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-61396-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": null,
+      "type": "photograph",
+      "thumb": null,
+      "subject": "unofficial",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vancouver-washington-temple/vancouver-washington-temple-52259-main.jpg"
+    }
+  ]
+}

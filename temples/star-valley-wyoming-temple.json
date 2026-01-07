@@ -1,0 +1,1078 @@
+{
+  "id": "star-valley-wyoming-temple",
+  "name": "Star Valley Wyoming Temple",
+  "description": "The Star Valley Wyoming Temple is situated on a rise overlooking Highway 89, near Afton and Hale Canyon. A notable aspect of the temple's foyer is a stained-glass representation of Jesus Christ, originally made for a Presbyterian Church in New York City. This temple, the first in Wyoming, reflects classical architectural styles similar to those of the historic Star Valley Tabernacle located nearby. Plans for the temple were announced by President Thomas S. Monson during the October 2011 General Conference, generating excitement within the community. The temple was dedicated on October 30, 2016, by Elder David A. Bednar, marking a significant milestone for the Latter-day Saint community in the region.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:34.350362Z",
+  "__createTime": "2025-10-17T01:24:34.350362Z",
+  "info": {
+    "height": "123 feet",
+    "numberDedicated": 154,
+    "rooms": {
+      "sealing": 1,
+      "instruction": 1,
+      "baptistry": 1
+    },
+    "site": "43.6 acres",
+    "elevation": "6,218 feet",
+    "totalfloorarea": "18,609 square feet"
+  },
+  "location": {
+    "city": "Afton",
+    "postalCode": "83110",
+    "state": "Wyoming",
+    "country": "United States",
+    "address": "885 S Washington St",
+    "longitude": -110.932532,
+    "officialLocation": "Afton, Wyoming, United States",
+    "latitude": 42.712073,
+    "phone": "(+1) 307-886-6820"
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 30 October 2016 by David A. Bednar",
+    "text": "O God, our Eternal Father, we come unto Thee in solemn prayer in the name of Thy Beloved Son, even the Lord Jesus Christ. We are assembled in this beautiful temple and in other locations throughout the temple district to dedicate this Thy house. Our hearts are filled with joy and thanksgiving for this holy occasion and historic day.\nWe love Thee as our Father and Almighty God. We thank Thee for Thy plan of happiness, established to bring to pass the eternal life of Thy sons and daughters. We are grateful Thou knowest and art mindful of each of us individually.\nWe thank Thee for Thine Only Begotten Son, the Lord Jesus Christ, and for His infinite and eternal atoning sacrifice. We acknowledge and love Him as our Savior, our Redeemer, and our Lord.\nWe thank Thee for the Restoration of the gospel in these latter days. We thank Thee that heavenly messengers returned to the earth and conferred upon the Prophet Joseph Smith and his associates the priesthood authority and keys by which sacred ordinances can be binding both on earth and in heaven — and through which we can receive the power of Godliness in our lives.\nWe thank Thee for the faith of the pioneers who helped to establish Thy Son’s Church in the areas included in this temple district. Their sacrifices continue to bless us today. We pray that we, like so many of them, may be true to Thee in both life and death.\nWe thank Thee for this beautiful building and for all who have labored to build it. We especially are grateful for the faithfulness of Thy Saints and for their tithes and offerings that have made this temple possible. Please bless them, Father, and open the windows of heaven and shower down upon them every needful gift.\nAnd now, dear Father, in the name of Thy Son, Jesus Christ, and acting in the authority of the holy priesthood and under the direction of President Thomas S. Monson who holds and is authorized to exercise all of the priesthood keys on the earth at this time, we dedicate and consecrate unto Thee and unto Thy Son this the Star Valley Wyoming Temple of The Church of Jesus Christ of Latter-day Saints. We humbly pray Thou wilt accept and visit it as Thy Holy House. We ask Thee to permit Thy Holy Spirit to be here in rich abundance at all times. Please strengthen and sanctify all who enter this sacred and set apart place.\nWe dedicate the ground on which the temple stands, every space and feature of the structure from the footings to the top of the steeple with its crowning figure of Moroni, and the surrounding landscape on the temple grounds. We dedicate the baptismal font, the initiatory, endowment, sealing, and celestial rooms for Thy eternal purposes and to bless individuals and families on both sides of the veil.\nFather, we ask Thee to safeguard and protect this holy temple from destructive events and desecration by evil influences. We pray Thy eternal work may proceed in this temple without interruption or disturbance.\nWe pray that all who enter this holy temple will do so worthily. May a mantle of holiness rest upon and endure over this sacred edifice. And may understanding, perspective, and peace distill upon all who come into the temple seeking inspired guidance to press forward in the challenges of life. We pray that Thy Holy Spirit will shine forth from this temple and bless all individuals, families, and communities in the entire temple district.\nWe ask Thee to bless all who serve in this temple as patrons, ordinance workers, presidents, matrons, or in any other capacity. May Thy sacred ordinances and covenants be written in their minds and planted deep in their hearts. Please bless these valiant servants with spiritual strength beyond their own. May the fire of the covenant burn in the soul of every faithful member of this Church who shall worship and honorably hold a name and standing in this Thy house, to all generations and for eternity.\nWe pray in particular that the children and youth of the rising generation will be drawn to this temple and the holy work performed here. As these young people learn about and experience the Spirit of Elijah, we pray Thou wilt protect them throughout their lives against the intensifying influence of the adversary.\nFather, our words cannot express the smallest part of the love we have for Thee and Thy Beloved Son. Our strong desires are for righteousness and purity. We yearn to return to Thee with our families, sealed together for time and for all of eternity. This day our devotion is deepened, and our commitment to Thy eternal purposes is strengthened.\nWe love Thee. We thank Thee for Thy love, for Thy Beloved Son, and for Thy tender mercies. On this day of dedication we pledge our hands, our hearts, and our whole souls to Thee and to Thy work. Please hear our prayer and accept our offering we sincerely ask, in the sacred name of Thy Son, even the Lord Jesus Christ, amen."
+  },
+  "services": {
+    "arrivalCenter": false,
+    "templeClothing": false,
+    "visitorsCenter": false,
+    "templeHousing": false,
+    "distributionCenter": false
+  },
+  "more": {
+    "nativeName": "Star Valley Wyoming Temple (English)",
+    "flag": "🇺🇸",
+    "FHECode": "STARV"
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/star-valley-wyoming-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/star-valley-wyoming-temple/",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/star-valley-wyoming-temple/2016-10-30?lang=eng",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4012421"
+  },
+  "timeline": [
+    {
+      "date": "October 1, 2011",
+      "milestone": "Announced"
+    },
+    {
+      "milestone": "Groundbreaking",
+      "date": "April 25, 2015",
+      "by": "Craig C. Christensen"
+    },
+    {
+      "milestone": "Dedicated",
+      "date": "October 30, 2016",
+      "by": "David A. Bednar"
+    },
+    {
+      "milestone": "Open House",
+      "date": "23 September–8 October 2016"
+    }
+  ],
+  "closures": {
+    "2025": [
+      "Monday, August 4, 2025 - Monday, October 27, 2025",
+      "Wednesday, November 26, 2025 - Thursday, November 27, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025"
+    ],
+    "2026": [
+      "Thursday, January 1, 2026",
+      "Monday, March 23, 2026 - Monday, April 6, 2026",
+      "Saturday, July 4, 2026",
+      "Monday, September 28, 2026 - Monday, October 12, 2026",
+      "Wednesday, November 25, 2026 - Thursday, November 26, 2026",
+      "Thursday, December 24, 2026 - Friday, December 25, 2026",
+      "Thursday, December 31, 2026"
+    ]
+  },
+  "presidents": [
+    {
+      "matron": "Patricia Micheli Taylor",
+      "president": "Mark Wilson Taylor",
+      "years": "2025–2025"
+    },
+    {
+      "matron": "Sheree Darlene Streeter Hathaway",
+      "years": "2022–2025",
+      "president": "Kirk Elmo Hathaway"
+    },
+    {
+      "president": "James Edward Moser",
+      "years": "2019–2022",
+      "matron": "Amy Louise Harris Moser"
+    },
+    {
+      "matron": "Glenae Draney Allred",
+      "years": "2016–2019",
+      "president": "McKell W Allred"
+    }
+  ],
+  "districts": [
+    {
+      "type": "stake",
+      "name": "Afton Wyoming Stake"
+    },
+    {
+      "name": "Kemmerer Wyoming Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Thayne Wyoming Stake",
+      "type": "stake"
+    }
+  ],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/b6e3d29eb9947ea11a6c777b53d556ed1b282235/full/800%2C/0/default",
+      "caption": "Star Valley Wyoming Temple",
+      "type": "photograph",
+      "subject": "cover",
+      "full": "https://www.churchofjesuschrist.org/imgs/b6e3d29eb9947ea11a6c777b53d556ed1b282235/full/1600%2C/0/default"
+    },
+    {
+      "subject": "official",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2312.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2312-thumb.jpg",
+      "caption": "© 2016, Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2313.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2313-thumb.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2016, Intellectual Reserve, Inc.",
+      "credit": "2016 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2314-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2314.jpg",
+      "caption": "© 2016, Intellectual Reserve, Inc.",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2315.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2315-thumb.jpg",
+      "subject": "official",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2016, Intellectual Reserve, Inc. Celestial Room"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2016, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2316.jpg",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2316-thumb.jpg"
+    },
+    {
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2317-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2016, Intellectual Reserve, Inc. Foyer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2317.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2016, Intellectual Reserve, Inc. Baptistry",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2318.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2318-thumb.jpg"
+    },
+    {
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2319.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2319-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2016, Intellectual Reserve, Inc. Instruction Room",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2320-thumb.jpg",
+      "caption": "© 2016, Intellectual Reserve, Inc. Sealing Room",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2320.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2321-thumb.jpg",
+      "caption": "© 2016, Intellectual Reserve, Inc. Celestial Room",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2321.jpg",
+      "credit": "2016 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "caption": "© 20 September 2016, Intellectual Reserve, Inc. Bride's Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2322.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2322-thumb.jpg",
+      "credit": "20 September 2016 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2323.jpg",
+      "subject": "official",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "caption": "© 2016, Intellectual Reserve, Inc. Decor",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2323-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "caption": "© 2016, Intellectual Reserve, Inc. Waiting Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2324.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2324-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2325.jpg",
+      "subject": "official",
+      "caption": "© 2016, Intellectual Reserve, Inc. Celestial Room chandelier",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2325-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2326.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2326-thumb.jpg",
+      "subject": "official",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "caption": "© 2016, Intellectual Reserve, Inc. Door handle detail"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2327.jpg",
+      "subject": "official",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2327-thumb.jpg",
+      "caption": "© 2016, Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2016, Intellectual Reserve, Inc. Stained Glass",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2328.jpg",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2328-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2329-thumb.jpg",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "caption": "© 2016, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2329.jpg",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2330-thumb.jpg",
+      "caption": "© 2016, Intellectual Reserve, Inc. Baptistry",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2330.jpg"
+    },
+    {
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-11053.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-11053-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2016, Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-11054-thumb.jpg",
+      "caption": "© 2016, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-11054.jpg"
+    },
+    {
+      "caption": "© 2016, Intellectual Reserve, Inc. Bride's Room",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-11055.jpg",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-11055-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-11056.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-11056-thumb.jpg",
+      "caption": "© 2016, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-11057.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-11057-thumb.jpg",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2016, Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14940.jpg",
+      "caption": "© 25 April 2015, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "credit": "25 April 2015 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14940-thumb.jpg"
+    },
+    {
+      "caption": "© 15 June 2025, Brian Olson.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-61483.jpg",
+      "credit": "15 June 2025 | Brian Olson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-61483-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "credit": "15 June 2025 | Brian Olson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-61484-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-61484.jpg",
+      "subject": "gallery",
+      "caption": "© 15 June 2025, Brian Olson."
+    },
+    {
+      "credit": "15 June 2025 | Brian Olson",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-61485.jpg",
+      "caption": "© 15 June 2025, Brian Olson.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-61485-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-61486-thumb.jpg",
+      "credit": "15 June 2025 | Brian Olson",
+      "caption": "© 15 June 2025, Brian Olson.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-61486.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "credit": "28 January 2025 | Wes Cindy Collins",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-57111.jpg",
+      "caption": "© 28 January 2025, Wes Cindy Collins.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-57111-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 28 January 2025, Wes Cindy Collins.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-57112.jpg",
+      "credit": "28 January 2025 | Wes Cindy Collins",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-57112-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-55325-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-55325.jpg",
+      "caption": "© 24 October 2024, Mike Petersen.",
+      "credit": "24 October 2024 | Mike Petersen"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-54827.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-54827-thumb.jpg",
+      "caption": "© 24 October 2024, Mike Petersen.",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "24 October 2024 | Mike Petersen"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-50076-thumb.jpg",
+      "caption": "© 25 June 2024, Neil L. Hoopes.",
+      "type": "photograph",
+      "credit": "25 June 2024 | Neil L. Hoopes",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-50076.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-48988-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-48988.jpg",
+      "subject": "gallery",
+      "caption": "© 17 May 2024, LaVell Gardner Miller.",
+      "type": "photograph",
+      "credit": "17 May 2024 | LaVell Gardner Miller"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-48989.jpg",
+      "caption": "© 17 May 2024, LaVell Gardner Miller.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-48989-thumb.jpg",
+      "credit": "17 May 2024 | LaVell Gardner Miller",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-48990-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 17 May 2024, LaVell Gardner Miller.",
+      "credit": "17 May 2024 | LaVell Gardner Miller",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-48990.jpg"
+    },
+    {
+      "credit": "20 January 2023 | Scott Thompson",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-35138.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-35138-thumb.jpg",
+      "caption": "© 20 January 2023, Scott Thompson."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-25314-thumb.jpg",
+      "credit": "14 February 2022 | Scott Thompson",
+      "caption": "© 14 February 2022, Scott Thompson.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-25314.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-28098-thumb.jpg",
+      "caption": "© 23 October 2021, Annetta Weber.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-28098.jpg",
+      "subject": "gallery",
+      "credit": "23 October 2021 | Annetta Weber"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-28099.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-28099-thumb.jpg",
+      "caption": "© 23 October 2021, Annetta Weber.",
+      "subject": "gallery",
+      "credit": "23 October 2021 | Annetta Weber"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-28100-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 23 October 2021, Annetta Weber.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-28100.jpg",
+      "credit": "23 October 2021 | Annetta Weber"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14937-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 26 November 2020, R. Taylor Abegg.",
+      "type": "photograph",
+      "credit": "26 November 2020 | R. Taylor Abegg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14937.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14938-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14938.jpg",
+      "caption": "© 26 November 2020, R. Taylor Abegg.",
+      "credit": "26 November 2020 | R. Taylor Abegg",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 3 August 2020, Scott Thompson.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-25310.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-25310-thumb.jpg",
+      "type": "photograph",
+      "credit": "3 August 2020 | Scott Thompson"
+    },
+    {
+      "caption": "© 3 September 2019, Melissa Moon.",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-47796.jpg",
+      "credit": "3 September 2019 | Melissa Moon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-47796-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 3 September 2019, Melissa Moon.",
+      "subject": "gallery",
+      "credit": "3 September 2019 | Melissa Moon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-47797.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-47797-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "3 September 2019 | Melissa Moon",
+      "subject": "gallery",
+      "caption": "© 3 September 2019, Melissa Moon.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-47798.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-47798-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-47799.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-47799-thumb.jpg",
+      "type": "photograph",
+      "credit": "3 September 2019 | Melissa Moon",
+      "subject": "gallery",
+      "caption": "© 3 September 2019, Melissa Moon."
+    },
+    {
+      "credit": "14 March 2019 | Scott Thompson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-25313.jpg",
+      "caption": "© 14 March 2019, Scott Thompson.",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-25313-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-352.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-352-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 12 April 2018, Bryon Barney.",
+      "credit": "12 April 2018 | Bryon Barney",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-353.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-353-thumb.jpg",
+      "caption": "© 12 April 2018, Bryon Barney.",
+      "subject": "gallery",
+      "credit": "12 April 2018 | Bryon Barney"
+    },
+    {
+      "credit": "6 March 2018 | Scott Thompson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-25312.jpg",
+      "caption": "© 6 March 2018, Scott Thompson.",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-25312-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-1358.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-1358-thumb.jpg",
+      "credit": "2018 | Maryann Watrous",
+      "subject": "gallery",
+      "caption": "© 2018, Maryann Watrous.",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14942.jpg",
+      "subject": "gallery",
+      "caption": "© 27 September 2017, Scott Thompson.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14942-thumb.jpg",
+      "type": "photograph",
+      "credit": "27 September 2017 | Scott Thompson"
+    },
+    {
+      "credit": "August 2017 | Kyle Becker",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2897.jpg",
+      "caption": "© August 2017, Kyle Becker.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2897-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2898.jpg",
+      "type": "photograph",
+      "credit": "August 2017 | Kyle Becker",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-2898-thumb.jpg",
+      "caption": "© August 2017, Kyle Becker."
+    },
+    {
+      "subject": "gallery",
+      "credit": "8 July 2017 | Anthony Swanson",
+      "caption": "© 8 July 2017, Anthony Swanson.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14957.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14957-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14954.jpg",
+      "caption": "© 4 July 2017, David C Moore.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14954-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "4 July 2017 | David C Moore"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14955.jpg",
+      "type": "photograph",
+      "credit": "4 July 2017 | David C Moore",
+      "caption": "© 4 July 2017, David C Moore.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14955-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "credit": "4 July 2017 | David C Moore",
+      "caption": "© 4 July 2017, David C Moore.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14956.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14956-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14941.jpg",
+      "credit": "29 June 2017 | Scott Thompson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14941-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 29 June 2017, Scott Thompson.",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14939-thumb.jpg",
+      "caption": "© 22 May 2017, Sean Knighton.",
+      "credit": "22 May 2017 | Sean Knighton",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14939.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-25311.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-25311-thumb.jpg",
+      "type": "photograph",
+      "credit": "6 January 2017 | Scott Thompson",
+      "subject": "gallery",
+      "caption": "© 6 January 2017, Scott Thompson."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14945.jpg",
+      "credit": "1 October 2016 | Michael Provard",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14945-thumb.jpg",
+      "caption": "© 1 October 2016, Michael Provard.",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14947-thumb.jpg",
+      "type": "photograph",
+      "credit": "1 October 2016 | Michael Provard",
+      "caption": "© 1 October 2016, Michael Provard.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14947.jpg",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14950-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14950.jpg",
+      "caption": "© 1 October 2016, Michael Provard.",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "1 October 2016 | Michael Provard"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14943.jpg",
+      "credit": "30 September 2016 | Michael Provard",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14943-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 30 September 2016, Michael Provard."
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14948.jpg",
+      "caption": "© 30 September 2016, Michael Provard.",
+      "type": "photograph",
+      "credit": "30 September 2016 | Michael Provard",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14948-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "19 September 2016 | Neil L Hoopes",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14966.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14966-thumb.jpg",
+      "caption": "© 19 September 2016, Neil L Hoopes."
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14967.jpg",
+      "credit": "19 September 2016 | Neil L Hoopes",
+      "caption": "© 19 September 2016, Neil L Hoopes.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14967-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 18 September 2016, Neil L Hoopes.",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14964.jpg",
+      "credit": "18 September 2016 | Neil L Hoopes",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14964-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14965.jpg",
+      "caption": "© 18 September 2016, Neil L Hoopes.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14965-thumb.jpg",
+      "credit": "18 September 2016 | Neil L Hoopes",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14974.jpg",
+      "type": "photograph",
+      "caption": "© 18 September 2016, Kendell Call.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14974-thumb.jpg",
+      "credit": "18 September 2016 | Kendell Call"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14976-thumb.jpg",
+      "subject": "gallery",
+      "credit": "18 September 2016 | Kendell Call",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14976.jpg",
+      "type": "photograph",
+      "caption": "© 18 September 2016, Kendell Call."
+    },
+    {
+      "caption": "© 18 September 2016, Kendell Call.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14977-thumb.jpg",
+      "subject": "gallery",
+      "credit": "18 September 2016 | Kendell Call",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14977.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14963.jpg",
+      "credit": "11 September 2016 | Neil L Hoopes",
+      "caption": "© 11 September 2016, Neil L Hoopes.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14963-thumb.jpg"
+    },
+    {
+      "credit": "11 September 2016 | Kendell Call",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14979.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14979-thumb.jpg",
+      "caption": "© 11 September 2016, Kendell Call."
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14980-thumb.jpg",
+      "type": "photograph",
+      "credit": "11 September 2016 | Kendell Call",
+      "caption": "© 11 September 2016, Kendell Call.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14980.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14981.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14981-thumb.jpg",
+      "type": "photograph",
+      "credit": "11 September 2016 | Kendell Call",
+      "subject": "gallery",
+      "caption": "© 11 September 2016, Kendell Call."
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14985-thumb.jpg",
+      "credit": "11 September 2016 | Kendell Call",
+      "type": "photograph",
+      "caption": "© 11 September 2016, Kendell Call.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14985.jpg"
+    },
+    {
+      "credit": "11 September 2016 | Kendell Call",
+      "caption": "© 11 September 2016, Kendell Call.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14986.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14986-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 11 September 2016, Kendell Call.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14987.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14987-thumb.jpg",
+      "credit": "11 September 2016 | Kendell Call",
+      "type": "photograph"
+    },
+    {
+      "credit": "8 September 2016 | Neil L Hoopes",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14962-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14962.jpg",
+      "caption": "© 8 September 2016, Neil L Hoopes."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14961-thumb.jpg",
+      "credit": "5 September 2016 | Neil L Hoopes",
+      "caption": "© 5 September 2016, Neil L Hoopes.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14961.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2 September 2016, Neil L Hoopes.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14959-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14959.jpg",
+      "credit": "2 September 2016 | Neil L Hoopes",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "credit": "2 September 2016 | Neil L Hoopes",
+      "caption": "© 2 September 2016, Neil L Hoopes.",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14960.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14960-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 2 September 2016, Kendell Call.",
+      "type": "photograph",
+      "credit": "2 September 2016 | Kendell Call",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14973.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14973-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14989.jpg",
+      "credit": "2 September 2016 | Kendell Call",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14989-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 2 September 2016, Kendell Call.",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14971-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14971.jpg",
+      "caption": "© 17 August 2016, Sean Knighton.",
+      "credit": "17 August 2016 | Sean Knighton"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 11 August 2016, Kendell Call.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14990.jpg",
+      "credit": "11 August 2016 | Kendell Call",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14990-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14958-thumb.jpg",
+      "credit": "9 August 2016 | Neil L Hoopes",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14958.jpg",
+      "subject": "gallery",
+      "caption": "© 9 August 2016, Neil L Hoopes."
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14968-thumb.jpg",
+      "credit": "6 August 2016 | Patricia Thorpe Gomm",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14968.jpg",
+      "caption": "© 6 August 2016, Patricia Thorpe Gomm."
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14969-thumb.jpg",
+      "credit": "6 August 2016 | Patricia Thorpe Gomm",
+      "caption": "© 6 August 2016, Patricia Thorpe Gomm.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14969.jpg"
+    },
+    {
+      "caption": "© 6 August 2016, Patricia Thorpe Gomm.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14970.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14970-thumb.jpg",
+      "credit": "6 August 2016 | Patricia Thorpe Gomm"
+    },
+    {
+      "caption": "6 August 2024 Courtesy of Janet Erickson | Star Valley Independent Lightning-damaged angel Moroni is replaced",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51174-thumb.jpg",
+      "type": "photograph",
+      "credit": "6 August 2024 | Janet Erickson | Star Valley Independent",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51174.jpg"
+    },
+    {
+      "caption": "6 August 2024 Courtesy of Janet Erickson | Star Valley Independent Lightning-damaged angel Moroni is replaced",
+      "credit": "6 August 2024 | Janet Erickson | Star Valley Independent",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51175.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51175-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51176-thumb.jpg",
+      "caption": "6 August 2024 Courtesy of Janet Erickson | Star Valley Independent Lightning-damaged angel Moroni is replaced",
+      "credit": "6 August 2024 | Janet Erickson | Star Valley Independent",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51176.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51177.jpg",
+      "caption": "6 August 2024 Courtesy of Janet Erickson | Star Valley Independent Lightning-damaged angel Moroni is replaced",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51177-thumb.jpg",
+      "subject": "construction",
+      "credit": "6 August 2024 | Janet Erickson | Star Valley Independent",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51178.jpg",
+      "type": "photograph",
+      "caption": "6 August 2024 Courtesy of Janet Erickson | Star Valley Independent Lightning-damaged angel Moroni is replaced",
+      "subject": "construction",
+      "credit": "6 August 2024 | Janet Erickson | Star Valley Independent",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51178-thumb.jpg"
+    },
+    {
+      "caption": "6 August 2024 Courtesy of Janet Erickson | Star Valley Independent Lightning-damaged angel Moroni is replaced",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51179.jpg",
+      "credit": "6 August 2024 | Janet Erickson | Star Valley Independent",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51179-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51180-thumb.jpg",
+      "type": "photograph",
+      "caption": "6 August 2024 Courtesy of Janet Erickson | Star Valley Independent Lightning-damaged angel Moroni is replaced",
+      "subject": "construction",
+      "credit": "6 August 2024 | Janet Erickson | Star Valley Independent",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51180.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51181-thumb.jpg",
+      "credit": "6 August 2024 | Janet Erickson | Star Valley Independent",
+      "caption": "6 August 2024 Courtesy of Janet Erickson | Star Valley Independent Lightning-damaged angel Moroni is replaced",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51181.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51182.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51182-thumb.jpg",
+      "caption": "6 August 2024 Courtesy of Janet Erickson | Star Valley Independent Lightning-damaged angel Moroni is replaced",
+      "subject": "construction",
+      "credit": "6 August 2024 | Janet Erickson | Star Valley Independent"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51183-thumb.jpg",
+      "credit": "6 August 2024 | Janet Erickson | Star Valley Independent",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51183.jpg",
+      "caption": "6 August 2024 Courtesy of Janet Erickson | Star Valley Independent Lightning-damaged angel Moroni is replaced",
+      "type": "photograph"
+    },
+    {
+      "caption": "6 August 2024 Courtesy of Janet Erickson | Star Valley Independent Lightning-damaged angel Moroni is replaced",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51184.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51184-thumb.jpg",
+      "credit": "6 August 2024 | Janet Erickson | Star Valley Independent"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51185.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51185-thumb.jpg",
+      "credit": "6 August 2024 | Janet Erickson | Star Valley Independent",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "6 August 2024 Courtesy of Janet Erickson | Star Valley Independent Lightning-damaged angel Moroni is replaced"
+    },
+    {
+      "type": "photograph",
+      "credit": "6 August 2024 | Janet Erickson | Star Valley Independent",
+      "subject": "construction",
+      "caption": "6 August 2024 Courtesy of Janet Erickson | Star Valley Independent Lightning-damaged angel Moroni is replaced",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51186.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51186-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51187.jpg",
+      "caption": "6 August 2024 Courtesy of Janet Erickson | Star Valley Independent Lightning-damaged angel Moroni is replaced",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51187-thumb.jpg",
+      "credit": "6 August 2024 | Janet Erickson | Star Valley Independent"
+    },
+    {
+      "credit": "6 August 2024 | Janet Erickson | Star Valley Independent",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51188-thumb.jpg",
+      "type": "photograph",
+      "caption": "6 August 2024 Courtesy of Janet Erickson | Star Valley Independent Lightning-damaged angel Moroni is replaced",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51188.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51189.jpg",
+      "subject": "construction",
+      "caption": "6 August 2024 Courtesy of Janet Erickson | Star Valley Independent Lightning-damaged angel Moroni is replaced",
+      "type": "photograph",
+      "credit": "6 August 2024 | Janet Erickson | Star Valley Independent",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51189-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51190-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51190.jpg",
+      "credit": "6 August 2024 | Janet Erickson | Star Valley Independent",
+      "subject": "construction",
+      "caption": "6 August 2024 Courtesy of Janet Erickson | Star Valley Independent Lightning-damaged angel Moroni is replaced"
+    },
+    {
+      "caption": "6 August 2024 Courtesy of Janet Erickson | Star Valley Independent Lightning-damaged angel Moroni is replaced",
+      "credit": "6 August 2024 | Janet Erickson | Star Valley Independent",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51191-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-51191.jpg"
+    },
+    {
+      "credit": "© Kendell Call. All rights reserved.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/star-valley-wyoming-temple/star-valley-wyoming-temple-14973-main.jpg",
+      "thumb": null,
+      "type": "photograph",
+      "caption": null,
+      "subject": "unofficial"
+    },
+    {
+      "caption": "3D Model created by Brian Olson",
+      "youtubeID": "39a04H-LvPQ",
+      "type": "video",
+      "subject": "3d model"
+    },
+    {
+      "subject": "virtual tour",
+      "type": "video",
+      "youtubeID": "J3uFBUaMYuM",
+      "caption": "Virtual Tour created by Daniel Smith"
+    },
+    {
+      "type": "video",
+      "subject": "other",
+      "caption": "Cornerstone ceremony video created by The Church of Jesus Christ of Latter-day Saints",
+      "youtubeID": "8LhVOLgowB0"
+    },
+    {
+      "subject": "other",
+      "youtubeID": "VoU6vmVPAdQ",
+      "caption": "Youth Cultural Celebration video created by The Church of Jesus Christ of Latter-day Saints",
+      "type": "video"
+    },
+    {
+      "type": "video",
+      "youtubeID": "GKym1h5jM00",
+      "subject": "other",
+      "caption": "Documentary video created by Deseret News"
+    }
+  ]
+}

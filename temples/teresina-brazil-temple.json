@@ -1,0 +1,86 @@
+{
+  "id": "teresina-brazil-temple",
+  "name": "Teresina Brazil Temple",
+  "description": "The Teresina Brazil Temple is in the planning phase, with no groundbreaking date set yet. An official exterior rendering was made public on February 12, 2024. The temple will be situated on a 3.6-acre site at the intersection of Av. Raul Lopes and Rua Des. Pedro Conde in the Noivos neighborhood of Teresina. Announced by President Russell M. Nelson during the April 2023 General Conference, the temple will cover approximately 25,420 square feet. Teresina is the capital of Piauí and is part of a metropolitan area with nearly one million residents.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:35.672846Z",
+  "__createTime": "2025-10-17T01:24:35.672846Z",
+  "info": {
+    "elevation": "213 feet",
+    "totalfloorarea": "25,420 square feet",
+    "site": "3.6 acres"
+  },
+  "location": {
+    "city": "Teresina",
+    "latitude": -5.08842094,
+    "officialLocation": "Brazil",
+    "country": "Brazil",
+    "longitude": -42.779871,
+    "postalCode": null,
+    "state": "Piauí",
+    "address": "Av. Raul Lopes and Rua Des. Pedro Conde Noivos",
+    "phone": null
+  },
+  "closures": {},
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/teresina-brazil-temple?lang=eng",
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/teresina-brazil-temple/",
+    "dedicatoryPrayer": null
+  },
+  "more": {
+    "nativeName": "Templo de Teresina, Brasil (Portuguese)",
+    "FHECode": "TERES",
+    "flag": "🇧🇷"
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 2, 2023"
+    }
+  ],
+  "services": {
+    "distributionCenter": false,
+    "cafeteria": false,
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "templeClothing": false
+  },
+  "dedicatoryPrayer": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "full": "https://www.churchofjesuschrist.org/imgs/c789a40513a611ef914deeeeac1ef90661da137c/full/1600%2C/0/default",
+      "subject": "cover",
+      "caption": "Teresina Brazil Temple",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/c789a40513a611ef914deeeeac1ef90661da137c/full/800%2C/0/default"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teresina-brazil-temple/teresina-brazil-temple-45009.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teresina-brazil-temple/teresina-brazil-temple-45009-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc. Exterior rendering",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teresina-brazil-temple/teresina-brazil-temple-40082.jpg",
+      "credit": "May 2019 | Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/teresina-brazil-temple/teresina-brazil-temple-40082-thumb.jpg",
+      "type": "photograph",
+      "caption": "May 2019 Courtesy of Google"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/teresina-brazil-temple/teresina-brazil-temple-45009-main.jpg",
+      "subject": "unofficial",
+      "caption": null,
+      "thumb": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "type": "photograph"
+    }
+  ]
+}

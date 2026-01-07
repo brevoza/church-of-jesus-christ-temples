@@ -1,0 +1,301 @@
+{
+  "id": "lubumbashi-democratic-republic-of-the-congo-temple",
+  "name": "Lubumbashi Democratic Republic of the Congo Temple",
+  "description": "The Lubumbashi Democratic Republic of the Congo Temple is set to be constructed on Av. Kashobwe, opposite the École Privée Belge de Lubumbashi and near Lac Kipopo. The groundbreaking ceremony took place on August 20, 2022, led by Elder Matthew L. Carpenter, president of the Africa Central Area. This temple will be the second in the country, following the Kinshasa Democratic Republic of the Congo Temple, which was dedicated in 2019. The single-story temple will cover approximately 16,700 square feet and feature a steeple at the entrance, along with additional facilities for patrons, missionaries, and support services. The establishment of this temple will significantly benefit the nearly 63,000 Church members in the region, who currently travel nearly 1,500 miles to the Kinshasa temple.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:19.391899Z",
+  "__createTime": "2025-10-17T01:24:19.391899Z",
+  "info": {
+    "site": "2.57 acres",
+    "rooms": {
+      "instruction": 2,
+      "sealing": 2,
+      "baptistry": 1
+    },
+    "totalfloorarea": "16,700 square feet",
+    "elevation": "4,074 feet"
+  },
+  "location": {
+    "state": null,
+    "officialLocation": "Democratic Republic of the Congo",
+    "postalCode": null,
+    "city": "Lubumbashi",
+    "longitude": 27.468461,
+    "phone": null,
+    "address": "Av. Kashobwe",
+    "country": "Democratic Republic of the Congo",
+    "latitude": -11.64889247
+  },
+  "dedicatoryPrayer": {},
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 5, 2020"
+    },
+    {
+      "date": "August 20, 2022",
+      "milestone": "Groundbreaking",
+      "by": "Matthew L. Carpenter"
+    }
+  ],
+  "links": {
+    "dedicatoryPrayer": null,
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/lubumbashi-democratic-republic-of-the-congo-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/lubumbashi-democratic-republic-of-the-congo-temple/"
+  },
+  "services": {
+    "distributionCenter": false,
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "templeClothing": false,
+    "cafeteria": false
+  },
+  "closures": {},
+  "more": {
+    "nativeName": "Templo de Lubumbashi (French)",
+    "flag": null
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-27236-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2022, Intellectual Reserve, Inc. Concept site plan",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-27236.jpg",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2022, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-26994-thumb.jpg",
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-26994.jpg"
+    },
+    {
+      "caption": "11 May 2025 Courtesy of Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-61203-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-61203.jpg",
+      "credit": "11 May 2025 | Google"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-49526-thumb.jpg",
+      "credit": "4 June 2024 | Chris Miasnik",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-49526.jpg",
+      "caption": "4 June 2024 Courtesy of Chris Miasnik"
+    },
+    {
+      "credit": "4 June 2024 | Chris Miasnik",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-49527-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-49527.jpg",
+      "type": "photograph",
+      "caption": "4 June 2024 Courtesy of Chris Miasnik",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-49528-thumb.jpg",
+      "caption": "4 June 2024 Courtesy of Chris Miasnik",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-49528.jpg",
+      "type": "photograph",
+      "credit": "4 June 2024 | Chris Miasnik",
+      "subject": "construction"
+    },
+    {
+      "caption": "4 June 2024 Courtesy of Chris Miasnik",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-49529-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-49529.jpg",
+      "credit": "4 June 2024 | Chris Miasnik",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "4 June 2024 Courtesy of Chris Miasnik",
+      "subject": "construction",
+      "credit": "4 June 2024 | Chris Miasnik",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-49530-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-49530.jpg"
+    },
+    {
+      "caption": "4 June 2024 Courtesy of Chris Miasnik",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-49531-thumb.jpg",
+      "credit": "4 June 2024 | Chris Miasnik",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-49531.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "10 May 2024 Courtesy of Google",
+      "subject": "construction",
+      "credit": "10 May 2024 | Google",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-49315-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-49315.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-57503-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-57503.jpg",
+      "caption": "2023 Courtesy of Apple Maps",
+      "type": "photograph",
+      "credit": "2023 | Apple Maps"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-37651.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-37651-thumb.jpg",
+      "subject": "construction",
+      "caption": "27 April 2023 Courtesy of Google",
+      "type": "photograph",
+      "credit": "27 April 2023 | Google"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-31601.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-31601-thumb.jpg",
+      "credit": "27 October 2022 | Paton Taylor Architects",
+      "caption": "27 October 2022 Courtesy of Paton Taylor Architects Preparing for construction to begin",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "caption": "20 August 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking Ceremony",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-29675.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-29675-thumb.jpg",
+      "credit": "20 August 2022 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "20 August 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking Ceremony",
+      "credit": "20 August 2022 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-29676.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-29676-thumb.jpg"
+    },
+    {
+      "caption": "20 August 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking Ceremony",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-29677.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-29677-thumb.jpg",
+      "credit": "20 August 2022 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-29678.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-29678-thumb.jpg",
+      "type": "photograph",
+      "caption": "20 August 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking Ceremony",
+      "subject": "construction",
+      "credit": "20 August 2022 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-29679-thumb.jpg",
+      "credit": "20 August 2022 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "20 August 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking Ceremony",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-29679.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "20 August 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking Ceremony",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-29680-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-29680.jpg",
+      "credit": "20 August 2022 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "20 August 2022 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-29681.jpg",
+      "subject": "construction",
+      "caption": "20 August 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking Ceremony",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-29681-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-29682-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-29682.jpg",
+      "credit": "20 August 2022 | Intellectual Reserve, Inc.",
+      "caption": "20 August 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking Ceremony",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-29683.jpg",
+      "type": "photograph",
+      "credit": "20 August 2022 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-29683-thumb.jpg",
+      "caption": "20 August 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking Ceremony"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-29684-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-29684.jpg",
+      "subject": "construction",
+      "credit": "20 August 2022 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "20 August 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking Ceremony"
+    },
+    {
+      "credit": "20 August 2022 | Intellectual Reserve, Inc.",
+      "caption": "20 August 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking Ceremony",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-29685-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-29685.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-29686-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-29686.jpg",
+      "type": "photograph",
+      "credit": "20 August 2022 | Intellectual Reserve, Inc.",
+      "caption": "20 August 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking Ceremony"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "20 August 2022 Courtesy of Anton Fourie Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-29667.jpg",
+      "credit": "20 August 2022 | Anton Fourie",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-29667-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "20 August 2022 Courtesy of Jaron Mutombo Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-29665.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-29665-thumb.jpg",
+      "credit": "20 August 2022 | Jaron Mutombo"
+    },
+    {
+      "credit": "May 2022 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-29181.jpg",
+      "caption": "May 2022 Courtesy of Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-29181-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "thumb": null,
+      "subject": "unofficial",
+      "type": "photograph",
+      "caption": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lubumbashi-democratic-republic-of-the-congo-temple/lubumbashi-democratic-republic-of-the-congo-temple-26994-main.jpg",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved."
+    },
+    {
+      "caption": "3D Model created by Brian Olson",
+      "type": "video",
+      "youtubeID": "tbzDgym5rss",
+      "subject": "3d model"
+    }
+  ]
+}

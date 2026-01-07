@@ -1,0 +1,195 @@
+{
+  "id": "springfield-missouri-temple",
+  "name": "Springfield Missouri Temple",
+  "description": "The Springfield Missouri Temple is in the planning phase, with no groundbreaking date set yet. The temple's location was announced on June 24, 2024, on a 38-acre site at 2720 East Farm Road #188 in Springfield. An exterior rendering was made public on December 16, 2024. The temple will be a single-story structure, approximately 29,000 square feet in size. President Russell M. Nelson announced the construction plans during the April 2023 General Conference, marking it as the third temple for Missouri.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:33.790907Z",
+  "__createTime": "2025-10-17T01:24:33.790907Z",
+  "info": {
+    "totalfloorarea": "29,000 square feet",
+    "rooms": {
+      "baptistry": 1,
+      "instruction": 2,
+      "sealing": 2
+    },
+    "site": "38 acres",
+    "elevation": "1,275 feet"
+  },
+  "location": {
+    "address": "2720 East Farm Road #188",
+    "city": "Springfield",
+    "phone": null,
+    "latitude": 37.10238963,
+    "officialLocation": "Missouri, United States",
+    "postalCode": null,
+    "country": "United States",
+    "state": "Missouri",
+    "longitude": -93.243289
+  },
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/springfield-missouri-temple/",
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/springfield-missouri-temple?lang=eng",
+    "dedicatoryPrayer": null
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 2, 2023"
+    }
+  ],
+  "closures": {},
+  "services": {
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "cafeteria": false,
+    "templeClothing": false,
+    "distributionCenter": false
+  },
+  "more": {
+    "FHECode": "SPRIN",
+    "nativeName": "Springfield Missouri Temple (English)",
+    "flag": "🇺🇸"
+  },
+  "dedicatoryPrayer": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "type": "photograph",
+      "caption": "Springfield Missouri Temple",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/bd0mpvh1bf5dzk3d7u39djjc1nswhs5ol3srhy9v/full/800%2C/0/default",
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org",
+      "full": "https://www.churchofjesuschrist.org/imgs/bd0mpvh1bf5dzk3d7u39djjc1nswhs5ol3srhy9v/full/1600%2C/0/default"
+    },
+    {
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/springfield-missouri-temple/springfield-missouri-temple-62666.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Architectural Drawing",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/springfield-missouri-temple/springfield-missouri-temple-62666-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/springfield-missouri-temple/springfield-missouri-temple-56022-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/springfield-missouri-temple/springfield-missouri-temple-56022.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "19 September 2025 | Michael Richards",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/springfield-missouri-temple/springfield-missouri-temple-64581.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/springfield-missouri-temple/springfield-missouri-temple-64581-thumb.jpg",
+      "caption": "19 September 2025 Courtesy of Michael Richards City preparations at the temple site, including road reconstruction"
+    },
+    {
+      "type": "photograph",
+      "credit": "19 September 2025 | Michael Richards",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/springfield-missouri-temple/springfield-missouri-temple-64582.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/springfield-missouri-temple/springfield-missouri-temple-64582-thumb.jpg",
+      "caption": "19 September 2025 Courtesy of Michael Richards City preparations at the temple site, including road reconstruction",
+      "subject": "construction"
+    },
+    {
+      "caption": "19 September 2025 Courtesy of Michael Richards City preparations at the temple site, including road reconstruction",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/springfield-missouri-temple/springfield-missouri-temple-64583-thumb.jpg",
+      "credit": "19 September 2025 | Michael Richards",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/springfield-missouri-temple/springfield-missouri-temple-64583.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "20 July 2025 | Rick McGee",
+      "type": "photograph",
+      "caption": "20 July 2025 Courtesy of Rick McGee Road improvements underway",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/springfield-missouri-temple/springfield-missouri-temple-62499.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/springfield-missouri-temple/springfield-missouri-temple-62499-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/springfield-missouri-temple/springfield-missouri-temple-62500.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/springfield-missouri-temple/springfield-missouri-temple-62500-thumb.jpg",
+      "credit": "20 July 2025 | Rick McGee",
+      "subject": "construction",
+      "caption": "20 July 2025 Courtesy of Rick McGee Road improvements underway"
+    },
+    {
+      "caption": "20 July 2025 Courtesy of Rick McGee Road improvements underway",
+      "type": "photograph",
+      "credit": "20 July 2025 | Rick McGee",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/springfield-missouri-temple/springfield-missouri-temple-62503.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/springfield-missouri-temple/springfield-missouri-temple-62503-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/springfield-missouri-temple/springfield-missouri-temple-62504-thumb.jpg",
+      "credit": "20 July 2025 | Rick McGee",
+      "caption": "20 July 2025 Courtesy of Rick McGee Road improvements underway",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/springfield-missouri-temple/springfield-missouri-temple-62504.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "20 July 2025 | Rick McGee",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/springfield-missouri-temple/springfield-missouri-temple-62505-thumb.jpg",
+      "caption": "20 July 2025 Courtesy of Rick McGee Road improvements underway",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/springfield-missouri-temple/springfield-missouri-temple-62505.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "20 July 2025 Courtesy of Rick McGee Road improvements underway",
+      "type": "photograph",
+      "credit": "20 July 2025 | Rick McGee",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/springfield-missouri-temple/springfield-missouri-temple-62506-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/springfield-missouri-temple/springfield-missouri-temple-62506.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/springfield-missouri-temple/springfield-missouri-temple-62507.jpg",
+      "caption": "20 July 2025 Courtesy of Rick McGee Road improvements underway",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/springfield-missouri-temple/springfield-missouri-temple-62507-thumb.jpg",
+      "type": "photograph",
+      "credit": "20 July 2025 | Rick McGee"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/springfield-missouri-temple/springfield-missouri-temple-60957-thumb.jpg",
+      "type": "photograph",
+      "credit": "5 June 2025 | Steve Pokin | Springfield Daily Citizen",
+      "caption": "5 June 2025 Courtesy of Steve Pokin | Springfield Daily Citizen",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/springfield-missouri-temple/springfield-missouri-temple-60957.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "28 June 2024 | Russ Tidlund",
+      "subject": "construction",
+      "caption": "28 June 2024 Courtesy of Russ Tidlund",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/springfield-missouri-temple/springfield-missouri-temple-62129.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/springfield-missouri-temple/springfield-missouri-temple-62129-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/springfield-missouri-temple/springfield-missouri-temple-49999.jpg",
+      "caption": "August 2023 Courtesy of Google Temple site",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/springfield-missouri-temple/springfield-missouri-temple-49999-thumb.jpg",
+      "credit": "August 2023 | Google"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/springfield-missouri-temple/springfield-missouri-temple-56022-main.jpg",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "thumb": null,
+      "subject": "unofficial",
+      "caption": null
+    }
+  ]
+}

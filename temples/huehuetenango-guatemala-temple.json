@@ -1,0 +1,98 @@
+{
+  "id": "huehuetenango-guatemala-temple",
+  "name": "Huehuetenango Guatemala Temple",
+  "description": "The Huehuetenango Guatemala Temple is in the planning phase, with no groundbreaking date set yet. The official exterior rendering was made public on May 13, 2024. The temple's location was revealed on March 20, 2023, situated on a long, narrow parcel across from the Barrio Sión meetinghouse. It will feature a single-story structure of about 10,787 square feet. Announced by President Russell M. Nelson on October 2, 2022, this temple will be the fifth in Guatemala, joining the existing Cobán, Guatemala City, Miraflores, and Quetzeltenango temples.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:15.030080Z",
+  "__createTime": "2025-10-17T01:24:15.030080Z",
+  "info": {
+    "rooms": {
+      "instruction": 1,
+      "sealing": 1,
+      "baptistry": 1
+    },
+    "totalfloorarea": "10,787 square feet",
+    "elevation": "6,163 feet"
+  },
+  "location": {
+    "postalCode": null,
+    "country": "Guatemala",
+    "city": "Huehuetenango",
+    "longitude": -91.48993,
+    "state": null,
+    "phone": null,
+    "officialLocation": "Guatemala",
+    "latitude": 15.32618492,
+    "address": "18 Avenida Zona 4 El Terrero"
+  },
+  "more": {
+    "nativeName": "Templo de Huehuetenango (Spanish)",
+    "FHECode": "HUEHU",
+    "flag": "🇬🇹"
+  },
+  "timeline": [
+    {
+      "date": "October 2, 2022",
+      "milestone": "Announced"
+    }
+  ],
+  "services": {
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "distributionCenter": false,
+    "cafeteria": false,
+    "templeClothing": false
+  },
+  "links": {
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/huehuetenango-guatemala-temple/",
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/huehuetenango-guatemala-temple?lang=eng"
+  },
+  "dedicatoryPrayer": {},
+  "closures": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "caption": "Huehuetenango Guatemala Temple",
+      "subject": "cover",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/bf42800a13a611ef895deeeeac1ef602fa0871de/full/800%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "full": "https://www.churchofjesuschrist.org/imgs/bf42800a13a611ef895deeeeac1ef602fa0871de/full/1600%2C/0/default"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/huehuetenango-guatemala-temple/huehuetenango-guatemala-temple-48801.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/huehuetenango-guatemala-temple/huehuetenango-guatemala-temple-48801-thumb.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc. Exterior rendering"
+    },
+    {
+      "type": "photograph",
+      "credit": "May 2023 | Bryan Herrera",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/huehuetenango-guatemala-temple/huehuetenango-guatemala-temple-37966-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/huehuetenango-guatemala-temple/huehuetenango-guatemala-temple-37966.jpg",
+      "caption": "May 2023 Courtesy of Bryan Herrera",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/huehuetenango-guatemala-temple/huehuetenango-guatemala-temple-34777-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/huehuetenango-guatemala-temple/huehuetenango-guatemala-temple-34777.jpg",
+      "caption": "August 2016 Courtesy of Google",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "August 2016 | Google"
+    },
+    {
+      "type": "photograph",
+      "caption": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/huehuetenango-guatemala-temple/huehuetenango-guatemala-temple-48801-main.jpg",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "thumb": null,
+      "subject": "unofficial"
+    }
+  ]
+}

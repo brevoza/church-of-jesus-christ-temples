@@ -1,0 +1,65 @@
+{
+  "id": "piura-peru-temple",
+  "name": "Piura Peru Temple",
+  "description": "The Piura Peru Temple is in the planning phase, with no groundbreaking date or official site location announced yet. President Russell M. Nelson revealed plans for the temple during the October 2023 General Conference on October 1, 2023. This temple will be the first in the Piura Region and the eighth in Peru. At the time of the announcement, there were approximately 630,000 Latter-day Saints in over 775 congregations across the country. Existing temples in Peru include the Arequipa, Chiclayo, Cusco, Iquitos, Lima, Lima Los Olivos, and Trujillo temples.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:26.593059Z",
+  "__createTime": "2025-10-17T01:24:26.593059Z",
+  "location": {
+    "latitude": null,
+    "address": null,
+    "longitude": null,
+    "country": "Peru",
+    "officialLocation": "Peru",
+    "postalCode": null,
+    "city": "Piura",
+    "phone": null,
+    "state": null
+  },
+  "links": {
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/piura-peru-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/piura-peru-temple/",
+    "appointment": null
+  },
+  "more": {
+    "FHECode": "PIURA",
+    "flag": "🇵🇪",
+    "nativeName": "Templo de Piura, Perú (Spanish)"
+  },
+  "closures": {},
+  "services": {
+    "templeHousing": false,
+    "templeClothing": false,
+    "cafeteria": false,
+    "distributionCenter": false,
+    "arrivalCenter": false
+  },
+  "dedicatoryPrayer": {},
+  "timeline": [
+    {
+      "date": "October 1, 2023",
+      "milestone": "Announced"
+    }
+  ],
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/piura-peru-temple/piura-peru-temple-41348.jpg",
+      "subject": "cover",
+      "caption": "Piura Peru Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/piura-peru-temple/piura-peru-temple-41348.jpg"
+    },
+    {
+      "caption": "2 May 2023 Courtesy of Google",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/piura-peru-temple/piura-peru-temple-41348.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/piura-peru-temple/piura-peru-temple-41348-thumb.jpg",
+      "subject": "construction",
+      "credit": "2 May 2023 | Google"
+    }
+  ]
+}

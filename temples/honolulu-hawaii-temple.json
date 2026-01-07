@@ -1,0 +1,65 @@
+{
+  "id": "honolulu-hawaii-temple",
+  "name": "Honolulu Hawaii Temple",
+  "description": "The Honolulu Hawaii Temple is in the planning phase, with no groundbreaking date or official site location announced yet. President Russell M. Nelson revealed the construction plans during the 194th Annual General Conference on April 7, 2024. This temple will be the fourth in Hawaii, joining the Laie Hawaii Temple, Kahului Hawaii Temple, and Kona Hawaii Temple. Honolulu, located on the island of Oahu, is the capital and most populous city of Hawaii. At the time of the announcement, there were about 75,000 Latter-day Saints organized into 145 congregations across the state.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:14.618122Z",
+  "__createTime": "2025-10-17T01:24:14.618122Z",
+  "location": {
+    "state": "Hawaii",
+    "latitude": null,
+    "phone": null,
+    "country": "United States",
+    "postalCode": null,
+    "longitude": null,
+    "city": "Honolulu",
+    "address": null,
+    "officialLocation": "Hawaii, United States"
+  },
+  "more": {
+    "flag": "🇺🇸",
+    "nativeName": "Honolulu Hawaii Temple (English)",
+    "FHECode": "HONOL"
+  },
+  "closures": {},
+  "timeline": [
+    {
+      "date": "April 7, 2024",
+      "milestone": "Announced"
+    }
+  ],
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/honolulu-hawaii-temple/",
+    "appointment": null,
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/honolulu-hawaii-temple?lang=eng"
+  },
+  "dedicatoryPrayer": {},
+  "services": {
+    "templeHousing": false,
+    "templeClothing": false,
+    "cafeteria": false,
+    "distributionCenter": false,
+    "arrivalCenter": false
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/honolulu-hawaii-temple/honolulu-hawaii-temple-46868.jpg",
+      "caption": "Honolulu Hawaii Temple",
+      "type": "photograph",
+      "subject": "cover",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/honolulu-hawaii-temple/honolulu-hawaii-temple-46868.jpg"
+    },
+    {
+      "caption": "15 January 2023 Courtesy of Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/honolulu-hawaii-temple/honolulu-hawaii-temple-46868.jpg",
+      "type": "photograph",
+      "credit": "15 January 2023 | Google",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/honolulu-hawaii-temple/honolulu-hawaii-temple-46868-thumb.jpg"
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+{
+  "id": "san-luis-potosi-mexico-temple",
+  "name": "San Luis Potosí Mexico Temple",
+  "description": "The San Luis Potosí Mexico Temple will have its groundbreaking ceremony on Saturday, March 9, 2024, presided over by Elder Sean Douglas, a General Authority Seventy. This temple will cover 9,300 square feet and be situated on a 3.87-acre site across from Parque Morales in San Luis Potosí. The announcement for the temple was made in April 2022, with the site location revealed in October 2022. The official exterior rendering was released on February 5, 2024, coinciding with the groundbreaking announcement. This temple will be the 18th in Mexico, joining 17 others already established in the country.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:31.745541Z",
+  "__createTime": "2025-10-17T01:24:31.745541Z",
+  "info": {
+    "site": "3.87 acres",
+    "elevation": "6,169 feet",
+    "totalfloorarea": "9,300 square feet",
+    "rooms": {
+      "sealing": 1,
+      "baptistry": 1,
+      "instruction": 1
+    }
+  },
+  "location": {
+    "address": "Arboleda 100 Fraccionamiento del Parque",
+    "officialLocation": "Mexico",
+    "postalCode": "78260",
+    "state": "San Luis Potosí",
+    "country": "Mexico",
+    "phone": null,
+    "latitude": 22.15320582,
+    "longitude": -101.01515,
+    "city": "San Luis Potosí"
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 3, 2022"
+    },
+    {
+      "date": "March 9, 2024",
+      "by": "Sean Douglas",
+      "milestone": "Groundbreaking"
+    }
+  ],
+  "more": {
+    "nativeName": "Templo de San Luis Potosí, México (Spanish)",
+    "flag": "🇲🇽",
+    "FHECode": "POTOS"
+  },
+  "services": {
+    "cafeteria": false,
+    "templeHousing": false,
+    "distributionCenter": false,
+    "templeClothing": false,
+    "arrivalCenter": false
+  },
+  "closures": {},
+  "dedicatoryPrayer": {},
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/san-luis-potosi-mexico-temple?lang=eng",
+    "dedicatoryPrayer": null,
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/san-luis-potosi-mexico-temple/"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "thumb": "https://www.churchofjesuschrist.org/imgs/cf49e2b1baef11ee9e50eeeeac1e47dfa340ce64/full/800%2C/0/default",
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org",
+      "caption": "San Luis Potosí Mexico Temple",
+      "full": "https://www.churchofjesuschrist.org/imgs/cf49e2b1baef11ee9e50eeeeac1e47dfa340ce64/full/1600%2C/0/default",
+      "subject": "cover"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-44841-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-44841.jpg",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-64803.jpg",
+      "caption": "30 September 2025 Courtesy of Aaron Allen",
+      "credit": "30 September 2025 | Aaron Allen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-64803-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-64369.jpg",
+      "type": "photograph",
+      "caption": "14 September 2025 Courtesy of Lane Casper",
+      "credit": "14 September 2025 | Lane Casper",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-64369-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "14 September 2025 | Lane Casper",
+      "caption": "14 September 2025 Courtesy of Lane Casper",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-64370.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-64370-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "14 September 2025 | Lane Casper",
+      "caption": "14 September 2025 Courtesy of Lane Casper",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-64371-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-64371.jpg"
+    },
+    {
+      "caption": "13 September 2025 Courtesy of Ulises Ramirez",
+      "credit": "13 September 2025 | Ulises Ramirez",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-64352.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-64352-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-64353.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-64353-thumb.jpg",
+      "caption": "13 September 2025 Courtesy of Ulises Ramirez",
+      "subject": "construction",
+      "credit": "13 September 2025 | Ulises Ramirez",
+      "type": "photograph"
+    },
+    {
+      "caption": "1 September 2025 Courtesy of Venir a Él Facebook page",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-64123-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-64123.jpg",
+      "credit": "1 September 2025 | Venir a Él Facebook page"
+    },
+    {
+      "credit": "23 August 2025 | Gabriel Rosas",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-64001.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-64001-thumb.jpg",
+      "caption": "23 August 2025 Courtesy of Gabriel Rosas"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-63670-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-63670.jpg",
+      "caption": "Summer 2025",
+      "subject": "construction",
+      "credit": "Summer 2025"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-62151-thumb.jpg",
+      "type": "photograph",
+      "credit": "10 July 2025 | Venir a Él Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-62151.jpg",
+      "caption": "10 July 2025 Courtesy of Venir a Él Facebook page",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-62150-thumb.jpg",
+      "credit": "6 July 2025 | Joda Te Vé",
+      "caption": "6 July 2025 Courtesy of Joda Te Vé",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-62150.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "18 June 2025 Courtesy of Cintia Cervantes De Anda",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-61364.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-61364-thumb.jpg",
+      "subject": "construction",
+      "credit": "18 June 2025 | Cintia Cervantes De Anda"
+    },
+    {
+      "credit": "18 June 2025 | Cintia Cervantes De Anda",
+      "caption": "18 June 2025 Courtesy of Cintia Cervantes De Anda",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-61365.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-61365-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-61366-thumb.jpg",
+      "credit": "18 June 2025 | Cintia Cervantes De Anda",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-61366.jpg",
+      "caption": "18 June 2025 Courtesy of Cintia Cervantes De Anda"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-61367.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-61367-thumb.jpg",
+      "credit": "18 June 2025 | Cintia Cervantes De Anda",
+      "caption": "18 June 2025 Courtesy of Cintia Cervantes De Anda"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-61368.jpg",
+      "credit": "18 June 2025 | Cintia Cervantes De Anda",
+      "caption": "18 June 2025 Courtesy of Cintia Cervantes De Anda",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-61368-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "18 June 2025 | Cintia Cervantes De Anda",
+      "caption": "18 June 2025 Courtesy of Cintia Cervantes De Anda",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-61369.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-61369-thumb.jpg"
+    },
+    {
+      "caption": "9 June 2025 Courtesy of Beth Jensen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-61202.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-61202-thumb.jpg",
+      "credit": "9 June 2025 | Beth Jensen",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "29 May 2025 | Kevin Todd Castillo",
+      "subject": "construction",
+      "caption": "29 May 2025 Courtesy of Kevin Todd Castillo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-63227.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-63227-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-63228-thumb.jpg",
+      "subject": "construction",
+      "credit": "29 May 2025 | Kevin Todd Castillo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-63228.jpg",
+      "type": "photograph",
+      "caption": "29 May 2025 Courtesy of Kevin Todd Castillo"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-63229.jpg",
+      "type": "photograph",
+      "credit": "29 May 2025 | Kevin Todd Castillo",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-63229-thumb.jpg",
+      "subject": "construction",
+      "caption": "29 May 2025 Courtesy of Kevin Todd Castillo"
+    },
+    {
+      "credit": "29 May 2025 | Kevin Todd Castillo",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-63230.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-63230-thumb.jpg",
+      "subject": "construction",
+      "caption": "29 May 2025 Courtesy of Kevin Todd Castillo"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-60470.jpg",
+      "subject": "construction",
+      "credit": "14 May 2025 | Eduardo Sotto",
+      "type": "photograph",
+      "caption": "14 May 2025 Courtesy of Eduardo Sotto",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-60470-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-60471-thumb.jpg",
+      "credit": "14 May 2025 | Eduardo Sotto",
+      "caption": "14 May 2025 Courtesy of Eduardo Sotto",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-60471.jpg"
+    },
+    {
+      "caption": "8 March 2025 Courtesy of Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-59266-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-59266.jpg",
+      "credit": "8 March 2025 | Google"
+    },
+    {
+      "caption": "15 February 2025 Courtesy of Cintia Cervantes De Anda",
+      "type": "photograph",
+      "credit": "15 February 2025 | Cintia Cervantes De Anda",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-57762.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-57762-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-57763-thumb.jpg",
+      "caption": "15 February 2025 Courtesy of Cintia Cervantes De Anda",
+      "credit": "15 February 2025 | Cintia Cervantes De Anda",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-57763.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "15 February 2025 Courtesy of Cintia Cervantes De Anda",
+      "credit": "15 February 2025 | Cintia Cervantes De Anda",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-57764.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-57764-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "caption": "28 January 2025 Courtesy of San Luis Potosí México Benito Juárez Stake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-60088.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-60088-thumb.jpg",
+      "type": "photograph",
+      "credit": "28 January 2025 | San Luis Potosí México Benito Juárez Stake"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-57005-thumb.jpg",
+      "type": "photograph",
+      "credit": "23 January 2025 | Ruben Magdaleno",
+      "subject": "construction",
+      "caption": "23 January 2025 Courtesy of Ruben Magdaleno",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-57005.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-56048.jpg",
+      "caption": "4 December 2024 Courtesy of Jorge Ríos",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-56048-thumb.jpg",
+      "credit": "4 December 2024 | Jorge Ríos",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "5 November 2024 | Ruben",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-54914.jpg",
+      "caption": "5 November 2024 Courtesy of Ruben",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-54914-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-52285.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-52285-thumb.jpg",
+      "caption": "May 2024 Courtesy of Google",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "May 2024 | Google"
+    },
+    {
+      "type": "photograph",
+      "credit": "May 2024 | Google",
+      "subject": "construction",
+      "caption": "May 2024 Courtesy of Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-52286-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-52286.jpg"
+    },
+    {
+      "credit": "22 March 2024 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-48611.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-48611-thumb.jpg",
+      "caption": "22 March 2024 Courtesy of Google Site cleared"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-45838-thumb.jpg",
+      "type": "photograph",
+      "credit": "9 March 2024 | Intellectual Reserve, Inc.",
+      "caption": "9 March 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-45838.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-45839.jpg",
+      "caption": "9 March 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "9 March 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-45839-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-45840-thumb.jpg",
+      "credit": "9 March 2024 | Intellectual Reserve, Inc.",
+      "caption": "9 March 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-45840.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-45841.jpg",
+      "credit": "9 March 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-45841-thumb.jpg",
+      "subject": "construction",
+      "caption": "9 March 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "credit": "9 March 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-45842.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-45842-thumb.jpg",
+      "subject": "construction",
+      "caption": "9 March 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-45843-thumb.jpg",
+      "caption": "9 March 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-45843.jpg",
+      "credit": "9 March 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "credit": "9 March 2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-45844.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-45844-thumb.jpg",
+      "caption": "9 March 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-31682.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-31682-thumb.jpg",
+      "caption": "September 2021 Courtesy of Google",
+      "subject": "construction",
+      "credit": "September 2021 | Google"
+    },
+    {
+      "caption": null,
+      "subject": "unofficial",
+      "thumb": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-44841-main.jpg",
+      "type": "photograph"
+    }
+  ]
+}

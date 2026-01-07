@@ -1,0 +1,1089 @@
+{
+  "id": "antofagasta-chile-temple",
+  "name": "Antofagasta Chile Temple",
+  "description": "The Antofagasta Chile Temple is the third temple established in Chile, following the Santiago Chile Temple in 1983 and the Concepción Chile Temple in 2018. It was announced by President Russell M. Nelson on April 7, 2019, during the Sunday Afternoon Session of General Conference. Prior to this temple, members in Antofagasta traveled 830 miles to the Santiago temple for ordinances. The temple's location was confirmed on October 2, 2020, on a 2.2-acre site on Avenida de Las Palmeras, featuring a two-story, 23,000-square-foot design in Spanish Colonial style. The temple will serve the local stakes and is set to hold a public open house from May 14 to May 24, 2025, with dedication by Elder Gary E. Stevenson on June 15, 2025.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:23:58.072881Z",
+  "__createTime": "2025-10-17T01:23:58.072881Z",
+  "info": {
+    "site": "2 acres",
+    "elevation": "66 feet",
+    "rooms": {
+      "baptistry": 1,
+      "instruction": 2,
+      "sealing": 2
+    },
+    "numberDedicated": 207,
+    "totalfloorarea": "26,163 square feet",
+    "height": "116 feet"
+  },
+  "location": {
+    "phone": "(+56) 55-288-9420",
+    "longitude": -70.394525,
+    "officialLocation": "Antofagasta, Chile",
+    "state": null,
+    "address": "Avenida de Las Palmeras 44",
+    "latitude": -23.571891,
+    "postalCode": null,
+    "city": "Antofagasta",
+    "country": "Chile"
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/antofagasta-chile-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/antofagasta-chile-temple/",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4119596",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/antofagasta-chile-temple/2025-06-15?lang=eng"
+  },
+  "services": {
+    "arrivalCenter": false,
+    "visitorsCenter": false,
+    "templeClothing": false,
+    "distributionCenter": true,
+    "templeHousing": true
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 15 June 2025 by Gary E. Stevenson",
+    "text": "Our beloved Father in Heaven, in the holy name of Thy Son, Jesus Christ, we Thy Saints are assembled today to dedicate the Antofagasta temple unto Thee and Thy Beloved Son. Our hearts are full of gratitude for this Thy holy house, and this historic day of its dedication in this beautiful part of Thy vineyard.\nWe express gratitude for the Restoration of the gospel in this dispensation, for the Prophet Joseph Smith who stands at its head, even continuing through our modern-day prophet, our dear President Russell M. Nelson. We love, honor and sustain him and pray for his continued health and vitality.\nWe are grateful for Thee, O God the Eternal Father, the author of the great plan of happiness, who enables us to receive temple blessings. We thank Thee for Thy Beloved Son, Jesus Christ, our Advocate with Thee and our Savior and Redeemer. We are indebted unto Thee and Him for His infinite Atonement, providing a pathway to eternal life in presence with Thee and our families. We express our gratitude for the tithe payers of the Church who make possible the construction and maintenance of temples throughout the world. \nNow our Heavenly Father, in the sacred name of Thy Son, Jesus Christ, by the authority of the holy Melchizedek Priesthood, in the office of the holy apostleship and acting under the direction of President Russell M. Nelson, we dedicate to Thee, the Antofagasta temple of The Church of Jesus Christ of Latter-day Saints. We dedicate and consecrate the house of the Lord to God the Father and His Son, Jesus Christ, for its sacred purposes. We dedicate this entire sacred structure and the grounds upon which it stands to function according to its design as the house of the Lord, with holiness to the Lord. May all these premises be protected from the ravages of nature, time and any hands who would do it harm.\nWe bless the nation of Chile and its citizens. We bless the leaders of this region and this nation, that Thy Spirit will be with them, that their hearts and minds will be drawn to Thee, allowing principles of freedom and human dignity to flourish.\nWe ask Thee to bless the president and matron of the temple, the counselors to the president and assistants to the matron. Bless those who will perform these sacred roles in the future. Bless all other temple workers in their sacred roles, helping to gather Israel on both sides of the veil. Please bless each and every patron who will worship and serve here, with spiritual and temporal blessings, joy and knowledge from on high.\nWe pray that the close proximity of this temple will be a blessing to the members of this temple district and that Thou wilt bless each member and family with a desire and the circumstances to worship here often. We pray that the hearts of the rising generation might be stirred with an eagerness to walk the covenant path to this Thy holy house, that the power of godliness will be manifest unto them (see Doctrine and Covenants 84:29).\nWe love Thee and desire that Thou wouldst accept this dedicated Antofagasta Chile Temple as the house of the Lord. We close with devotion to Thee in the sacred name of Jesus Christ, amen."
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025 - Sunday, October 5, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025 - Thursday, January 1, 2026"
+    ]
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 7, 2019"
+    },
+    {
+      "by": "Juan Pablo Villar",
+      "milestone": "Groundbreaking",
+      "date": "November 27, 2020"
+    },
+    {
+      "by": "Gary E. Stevenson",
+      "date": "June 15, 2025",
+      "milestone": "Dedicated"
+    },
+    {
+      "date": "14–24 May 2025",
+      "milestone": "Open House"
+    }
+  ],
+  "more": {
+    "FHECode": "ANTOF",
+    "flag": "🇨🇱",
+    "nativeName": "Templo de Antofagasta, Chile (Spanish)"
+  },
+  "presidents": [
+    {
+      "years": "2025–2025",
+      "president": "Claudio Antonio Manuel González Salamanca",
+      "matron": "Yolanda Patricia Torrejon Vergara de González"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Alto Hospicio Chile Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Antofagasta Chile La Portada Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Antofagasta Chile Stake"
+    },
+    {
+      "name": "Arica Chile Costanera Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Arica Chile Los Olivos Stake"
+    },
+    {
+      "name": "Calama Chile Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Copiapó Chile Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Iquique Chile Stake",
+      "type": "stake"
+    }
+  ],
+  "media": [
+    {
+      "full": "https://churchofjesuschrist.org/imgs/e02ad85a9f8a3c4fc4192a1d5a7969a2e3cbfcc7/full/1600%2C/0/default",
+      "subject": "cover",
+      "caption": "Antofagasta Chile Temple",
+      "thumb": "https://churchofjesuschrist.org/imgs/e02ad85a9f8a3c4fc4192a1d5a7969a2e3cbfcc7/full/800%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60183-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Bride's Room",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60183.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60184-thumb.jpg",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60184.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Baptistry",
+      "credit": "2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60185.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60185-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Celestial Room"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60186.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60186-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "caption": "© 2025, Intellectual Reserve, Inc. Foyer"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60187-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60187.jpg",
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "caption": "© 2025, Intellectual Reserve, Inc. Instruction Room"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60188.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Waiting Room",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60188-thumb.jpg",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60189.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60189-thumb.jpg",
+      "type": "photograph",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "caption": "© 2025, Intellectual Reserve, Inc. Celestial Room",
+      "subject": "official"
+    },
+    {
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60190.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60190-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60191.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60191-thumb.jpg",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60192-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60192.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60193-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60193.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60194.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60194-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "credit": "2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60195.jpg",
+      "type": "photograph",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60195-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60196-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60196.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Sealing Room"
+    },
+    {
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60197-thumb.jpg",
+      "type": "photograph",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60197.jpg"
+    },
+    {
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60198-thumb.jpg",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60198.jpg"
+    },
+    {
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60199-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60199.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60200-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60200.jpg"
+    },
+    {
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60201.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60201-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2025, Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60202.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Baptistry",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60202-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60203-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60203.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60216.jpg",
+      "type": "photograph",
+      "caption": "© 2025, Intellectual Reserve, Inc. Upstairs Hallway",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60216-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60217.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Bride's Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60217-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60218.jpg",
+      "subject": "official",
+      "caption": "© 2025, Intellectual Reserve, Inc. Furniture Grouping",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60218-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60219-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Art Glass Detail",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60219.jpg",
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2025, Intellectual Reserve, Inc. Instruction Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60220.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60220-thumb.jpg",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60221.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60221-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Grand Staircase Landing",
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60222-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60222.jpg",
+      "type": "photograph",
+      "caption": "© 2025, Intellectual Reserve, Inc. Baptistry",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "caption": "© 2025, Intellectual Reserve, Inc. Grand Staircase",
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60223.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60223-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "caption": "© 2025, Intellectual Reserve, Inc. Door Handles",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60224-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60224.jpg"
+    },
+    {
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60232.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2025, Intellectual Reserve, Inc. Sealing Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60232-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60257-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2025, Intellectual Reserve, Inc. Bride's Room Mirror",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60257.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2020, Intellectual Reserve, Inc.",
+      "credit": "2020 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-12069-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-12069.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "official",
+      "type": "photograph",
+      "credit": "2020 | Intellectual Reserve, Inc.",
+      "caption": "© 2020, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-12074.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-12074-thumb.jpg"
+    },
+    {
+      "credit": "7 May 2024 | Francisco Rivero",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-48608-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-48608.jpg",
+      "caption": "© 7 May 2024, Francisco Rivero ."
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61275-thumb.jpg",
+      "credit": "15 June 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61275.jpg",
+      "caption": "15 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61276.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61276-thumb.jpg",
+      "caption": "15 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "credit": "15 June 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61277.jpg",
+      "caption": "15 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction",
+      "credit": "15 June 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61277-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61278.jpg",
+      "caption": "15 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "15 June 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61278-thumb.jpg"
+    },
+    {
+      "credit": "15 June 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "15 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61279-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61279.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61280-thumb.jpg",
+      "caption": "15 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "credit": "15 June 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61280.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "credit": "15 June 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61281.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61281-thumb.jpg",
+      "caption": "15 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61282-thumb.jpg",
+      "type": "photograph",
+      "credit": "15 June 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61282.jpg",
+      "caption": "15 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61283.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "15 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "credit": "15 June 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61283-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61284-thumb.jpg",
+      "credit": "15 June 2025 | Intellectual Reserve, Inc.",
+      "caption": "15 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61284.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61285-thumb.jpg",
+      "caption": "15 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61285.jpg",
+      "credit": "15 June 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "construction",
+      "caption": "15 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61286.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61286-thumb.jpg",
+      "type": "photograph",
+      "credit": "15 June 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "15 June 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "15 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61287.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61287-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61288-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "15 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61288.jpg",
+      "credit": "15 June 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61289-thumb.jpg",
+      "credit": "15 June 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61289.jpg",
+      "caption": "15 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61290-thumb.jpg",
+      "credit": "15 June 2025 | Intellectual Reserve, Inc.",
+      "caption": "15 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61290.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61291-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61291.jpg",
+      "credit": "15 June 2025 | Intellectual Reserve, Inc.",
+      "caption": "15 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction"
+    },
+    {
+      "credit": "15 June 2025 | Intellectual Reserve, Inc.",
+      "caption": "15 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61292-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61292.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61293-thumb.jpg",
+      "caption": "15 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "credit": "15 June 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61293.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61294-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61294.jpg",
+      "credit": "15 June 2025 | Intellectual Reserve, Inc.",
+      "caption": "15 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61295.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61295-thumb.jpg",
+      "credit": "15 June 2025 | Intellectual Reserve, Inc.",
+      "caption": "15 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day"
+    },
+    {
+      "subject": "construction",
+      "caption": "15 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61296-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-61296.jpg",
+      "type": "photograph",
+      "credit": "15 June 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60880-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60880.jpg",
+      "credit": "28 May 2025 | Maria Carolina Maldonado",
+      "caption": "28 May 2025 Courtesy of Maria Carolina Maldonado",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "caption": "15 April 2025 Courtesy of Puertas Abiertas Templo Antofagasta Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60063-thumb.jpg",
+      "subject": "construction",
+      "credit": "15 April 2025 | Puertas Abiertas Templo Antofagasta Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60063.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-58576.jpg",
+      "caption": "15 March 2025 Courtesy of Juan Galleguillos Member and Missionary (M&M) Activity",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-58576-thumb.jpg",
+      "credit": "15 March 2025 | Juan Galleguillos",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-57078.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-57078-thumb.jpg",
+      "credit": "21 January 2025 | Anny Campos",
+      "caption": "21 January 2025 Courtesy of Anny Campos",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "caption": "12 January 2025 Courtesy of Dick Roman Adaos Zapata",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-56544-thumb.jpg",
+      "credit": "12 January 2025 | Dick Roman Adaos Zapata",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-56544.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-56361.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-56361-thumb.jpg",
+      "caption": "2 January 2025 Courtesy of Catalina Miralles",
+      "credit": "2 January 2025 | Catalina Miralles"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-56362-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-56362.jpg",
+      "subject": "construction",
+      "caption": "2 January 2025 Courtesy of Catalina Miralles",
+      "credit": "2 January 2025 | Catalina Miralles"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-56363.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-56363-thumb.jpg",
+      "type": "photograph",
+      "credit": "2 January 2025 | Catalina Miralles",
+      "subject": "construction",
+      "caption": "2 January 2025 Courtesy of Catalina Miralles"
+    },
+    {
+      "type": "photograph",
+      "credit": "7 December 2024 | Ximena Alejandra Rodríguez Cruz",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-56058-thumb.jpg",
+      "subject": "construction",
+      "caption": "7 December 2024 Courtesy of Ximena Alejandra Rodríguez Cruz",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-56058.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-56059-thumb.jpg",
+      "caption": "7 December 2024 Courtesy of Ximena Alejandra Rodríguez Cruz",
+      "credit": "7 December 2024 | Ximena Alejandra Rodríguez Cruz",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-56059.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "7 December 2024 Courtesy of Ximena Alejandra Rodríguez Cruz",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-56060-thumb.jpg",
+      "credit": "7 December 2024 | Ximena Alejandra Rodríguez Cruz",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-56060.jpg"
+    },
+    {
+      "credit": "7 December 2024 | Ximena Alejandra Rodríguez Cruz",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-56061-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-56061.jpg",
+      "type": "photograph",
+      "caption": "7 December 2024 Courtesy of Ximena Alejandra Rodríguez Cruz"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-52781-thumb.jpg",
+      "credit": "14 September 2024 | Francisco Rivero Araya",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-52781.jpg",
+      "caption": "14 September 2024 Courtesy of Francisco Rivero Araya"
+    },
+    {
+      "credit": "9 September 2024 | Jeanet Cortes",
+      "type": "photograph",
+      "caption": "9 September 2024 Courtesy of Jeanet Cortes",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-52488.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-52488-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "9 September 2024 | Jeanet Cortes",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-52489.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-52489-thumb.jpg",
+      "caption": "9 September 2024 Courtesy of Jeanet Cortes"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-51816.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-51816-thumb.jpg",
+      "subject": "construction",
+      "credit": "18 August 2024 | Andrea Flores",
+      "caption": "18 August 2024 Courtesy of Andrea Flores"
+    },
+    {
+      "credit": "18 August 2024 | Andrea Flores",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-51817.jpg",
+      "caption": "18 August 2024 Courtesy of Andrea Flores",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-51817-thumb.jpg"
+    },
+    {
+      "credit": "11 August 2024 | Kote Aceval",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-51506.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "11 August 2024 Courtesy of Kote Aceval",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-51506-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-51110-thumb.jpg",
+      "caption": "3 August 2024 Courtesy of Vianka Hidalgo de Ahumada",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-51110.jpg",
+      "type": "photograph",
+      "credit": "3 August 2024 | Vianka Hidalgo de Ahumada",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-51049.jpg",
+      "caption": "23 July 2024 Courtesy of Andrea Flores",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-51049-thumb.jpg",
+      "credit": "23 July 2024 | Andrea Flores"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-51050-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-51050.jpg",
+      "subject": "construction",
+      "credit": "23 July 2024 | Andrea Flores",
+      "type": "photograph",
+      "caption": "23 July 2024 Courtesy of Andrea Flores"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-51051.jpg",
+      "credit": "23 July 2024 | Andrea Flores",
+      "subject": "construction",
+      "caption": "23 July 2024 Courtesy of Andrea Flores",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-51051-thumb.jpg"
+    },
+    {
+      "caption": "23 July 2024 Courtesy of Andrea Flores",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "23 July 2024 | Andrea Flores",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-51052-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-51052.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-51053-thumb.jpg",
+      "type": "photograph",
+      "credit": "23 July 2024 | Andrea Flores",
+      "subject": "construction",
+      "caption": "23 July 2024 Courtesy of Andrea Flores",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-51053.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-51054-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-51054.jpg",
+      "subject": "construction",
+      "credit": "23 July 2024 | Andrea Flores",
+      "type": "photograph",
+      "caption": "23 July 2024 Courtesy of Andrea Flores"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-50580.jpg",
+      "credit": "12 July 2024 | Israel Duran",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-50580-thumb.jpg",
+      "caption": "12 July 2024 Courtesy of Israel Duran",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-50581.jpg",
+      "subject": "construction",
+      "caption": "12 July 2024 Courtesy of Israel Duran",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-50581-thumb.jpg",
+      "credit": "12 July 2024 | Israel Duran"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-50582-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-50582.jpg",
+      "credit": "12 July 2024 | Israel Duran",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "12 July 2024 Courtesy of Israel Duran"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-50137.jpg",
+      "subject": "construction",
+      "caption": "25 June 2024 Courtesy of Graciela Falcon Prasca",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-50137-thumb.jpg",
+      "credit": "25 June 2024 | Graciela Falcon Prasca",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-49834-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-49834.jpg",
+      "subject": "construction",
+      "caption": "11 June 2024",
+      "credit": "11 June 2024"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-49835.jpg",
+      "subject": "construction",
+      "credit": "11 June 2024",
+      "type": "photograph",
+      "caption": "11 June 2024",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-49835-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-49832.jpg",
+      "credit": "11 June 2024",
+      "type": "photograph",
+      "caption": "11 June 2024 Ancillary building",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-49832-thumb.jpg"
+    },
+    {
+      "caption": "11 June 2024 Ancillary building",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-49833.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-49833-thumb.jpg",
+      "credit": "11 June 2024",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-49836.jpg",
+      "type": "photograph",
+      "credit": "11 June 2024",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-49836-thumb.jpg",
+      "subject": "construction",
+      "caption": "11 June 2024 Ancillary building"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-49616-thumb.jpg",
+      "subject": "construction",
+      "caption": "8 June 2024 Courtesy of Templos Sempiternos",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-49616.jpg",
+      "credit": "8 June 2024 | Templos Sempiternos"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-49617-thumb.jpg",
+      "credit": "8 June 2024 | Templos Sempiternos",
+      "type": "photograph",
+      "caption": "8 June 2024 Courtesy of Templos Sempiternos",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-49617.jpg"
+    },
+    {
+      "caption": "8 June 2024 Courtesy of Templos Sempiternos",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-49618-thumb.jpg",
+      "credit": "8 June 2024 | Templos Sempiternos",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-49618.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-49190.jpg",
+      "credit": "25 May 2024 | Patricia Saez",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-49190-thumb.jpg",
+      "caption": "25 May 2024 Courtesy of Patricia Saez"
+    },
+    {
+      "credit": "17 May 2024 | Santiago Garcia",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-48932-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-48932.jpg",
+      "type": "photograph",
+      "caption": "17 May 2024 Courtesy of Santiago Garcia"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-48609.jpg",
+      "credit": "7 May 2024 | Francisco Rivero",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-48609-thumb.jpg",
+      "subject": "construction",
+      "caption": "7 May 2024 Courtesy of Francisco Rivero"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-48505-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "4 May 2024 Courtesy of Santiago Garcia",
+      "credit": "4 May 2024 | Santiago Garcia",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-48505.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-48206.jpg",
+      "credit": "28 April 2024 | Santiago Garcia",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-48206-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "28 April 2024 Courtesy of Santiago Garcia"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-47448.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-47448-thumb.jpg",
+      "caption": "21 April 2024 Courtesy of Santiago Garcia",
+      "credit": "21 April 2024 | Santiago Garcia"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-46995-thumb.jpg",
+      "credit": "10 April 2024 | Santiago Garcia",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-46995.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "10 April 2024 Courtesy of Santiago Garcia View of the temple from the Patagua Building"
+    },
+    {
+      "caption": "28 March 2024 Courtesy of Renato Gomez",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-46455.jpg",
+      "credit": "28 March 2024 | Renato Gomez",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-46455-thumb.jpg"
+    },
+    {
+      "caption": "28 March 2024 Courtesy of Renato Gomez",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-46456.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-46456-thumb.jpg",
+      "credit": "28 March 2024 | Renato Gomez"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-46457-thumb.jpg",
+      "credit": "24 March 2024 | Veronica Cristina Rios P",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-46457.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "24 March 2024 Courtesy of Veronica Cristina Rios P"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-45912.jpg",
+      "caption": "12 March 2024 Courtesy of Francisco Rivero Araya Construction barrier removed",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-45912-thumb.jpg",
+      "type": "photograph",
+      "credit": "12 March 2024 | Francisco Rivero Araya"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-45913-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-45913.jpg",
+      "credit": "12 March 2024 | Francisco Rivero Araya",
+      "type": "photograph",
+      "caption": "12 March 2024 Courtesy of Francisco Rivero Araya Construction barrier removed"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-45965-thumb.jpg",
+      "credit": "12 March 2024 | Nanii Castillo T",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-45965.jpg",
+      "caption": "12 March 2024 Courtesy of Nanii Castillo T",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-45966-thumb.jpg",
+      "caption": "12 March 2024 Courtesy of Nanii Castillo T",
+      "credit": "12 March 2024 | Nanii Castillo T",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-45966.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "3 March 2024 Courtesy of Santiago Garcia",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-45620-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-45620.jpg",
+      "subject": "construction",
+      "credit": "3 March 2024 | Santiago Garcia"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-45621-thumb.jpg",
+      "type": "photograph",
+      "credit": "3 March 2024 | Santiago Garcia",
+      "subject": "construction",
+      "caption": "3 March 2024 Courtesy of Santiago Garcia",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-45621.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-45110.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-45110-thumb.jpg",
+      "credit": "12 February 2024 | Andrea Flores",
+      "caption": "12 February 2024 Courtesy of Andrea Flores"
+    },
+    {
+      "type": "photograph",
+      "credit": "12 February 2024 | Andrea Flores",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-45111.jpg",
+      "caption": "12 February 2024 Courtesy of Andrea Flores",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-45111-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-45112.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-45112-thumb.jpg",
+      "caption": "12 February 2024 Courtesy of Andrea Flores",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "12 February 2024 | Andrea Flores"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-45113-thumb.jpg",
+      "caption": "12 February 2024 Courtesy of Andrea Flores",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-45113.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "12 February 2024 | Andrea Flores"
+    },
+    {
+      "caption": "12 February 2024 Courtesy of Andrea Flores",
+      "credit": "12 February 2024 | Andrea Flores",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-45114.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-45114-thumb.jpg"
+    },
+    {
+      "caption": null,
+      "subject": "unofficial",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/antofagasta-chile-temple/antofagasta-chile-temple-60193-main.jpg",
+      "thumb": null,
+      "type": "photograph"
+    },
+    {
+      "caption": "3D Model created by Brian Olson",
+      "youtubeID": "kQTVFEiI07I",
+      "subject": "3d model",
+      "type": "video"
+    },
+    {
+      "youtubeID": "zw1TaBE7XU8",
+      "caption": "Virtual Tour created by The Church of Jesus Christ of Latter-day Saints",
+      "type": "video",
+      "subject": "virtual tour"
+    },
+    {
+      "youtubeID": "KWVkYQ9fHAY",
+      "type": "video",
+      "subject": "other",
+      "caption": "Construction update video created by Andres Salazar"
+    },
+    {
+      "type": "video",
+      "subject": "other",
+      "caption": "Construction update video created by Andres Salazar",
+      "youtubeID": "FHPj_y9R6kw"
+    },
+    {
+      "youtubeID": "BWdVhQTMS04",
+      "type": "video",
+      "caption": "Construction update video created by Andres Salazar",
+      "subject": "other"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "campo-grande-brazil-temple",
+  "name": "Campo Grande Brazil Temple",
+  "description": "The Campo Grande Brazil Temple is in the planning phase, with no groundbreaking date or site location announced yet. President Russell M. Nelson revealed the plans for this temple during the 195th Annual General Conference on April 6, 2025. It will be the 24th temple in Brazil. At the time of the announcement, nine other temples were also recently announced for the country, while eleven temples were already in operation and three were under construction. Brazil has over 1.5 million Latter-day Saints, making it the third-largest population of Latter-day Saints outside the United States.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:04.621740Z",
+  "__createTime": "2025-10-17T01:24:04.621740Z",
+  "location": {
+    "latitude": null,
+    "phone": null,
+    "address": null,
+    "state": "Mato Grosso do Sul",
+    "city": "Campo Grande",
+    "country": "Brazil",
+    "longitude": null,
+    "postalCode": null,
+    "officialLocation": "Brazil"
+  },
+  "services": {
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "templeClothing": false,
+    "distributionCenter": false,
+    "cafeteria": false
+  },
+  "dedicatoryPrayer": {},
+  "closures": {},
+  "more": {
+    "flag": "🇧🇷",
+    "FHECode": "CAMPO",
+    "nativeName": "Templo de Campo Grande, Brasil (Portuguese)"
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 6, 2025"
+    }
+  ],
+  "links": {
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/campo-grande-brazil-temple/",
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/campo-grande-brazil-temple?lang=eng"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/campo-grande-brazil-temple/campo-grande-brazil-temple-59003.jpg",
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org",
+      "caption": "Campo Grande Brazil Temple",
+      "subject": "cover",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/campo-grande-brazil-temple/campo-grande-brazil-temple-59003.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/campo-grande-brazil-temple/campo-grande-brazil-temple-59003-thumb.jpg",
+      "caption": "18 July 2024 Courtesy of Google",
+      "credit": "18 July 2024 | Google",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/campo-grande-brazil-temple/campo-grande-brazil-temple-59003.jpg",
+      "subject": "construction"
+    }
+  ]
+}

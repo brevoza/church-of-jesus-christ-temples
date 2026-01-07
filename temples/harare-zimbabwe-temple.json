@@ -1,0 +1,809 @@
+{
+  "id": "harare-zimbabwe-temple",
+  "name": "Harare Zimbabwe Temple",
+  "description": "The Harare Zimbabwe Temple will open for public tours from January 22 to February 7, 2026. A media day is scheduled for January 19, followed by two days of tours for invited guests. Elder Gerrit W. Gong of the Quorum of the Twelve Apostles will dedicate the temple on March 1, 2026, with the session broadcast to local congregations. The groundbreaking took place on December 12, 2020, presided over by Elder Edward Dube, with the attendance of Zimbabwe's President Emmerson Mnangagwa. This temple, the first in Zimbabwe and the eighth in Africa, will serve the growing Church membership in the region, which currently numbers 26,000 members across six stakes and two districts.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:13.778125Z",
+  "__createTime": "2025-10-17T01:24:13.778125Z",
+  "info": {
+    "site": "6.7 acres",
+    "totalfloorarea": "17,250 square feet",
+    "elevation": "4,990 feet",
+    "rooms": {
+      "sealing": 2,
+      "baptistry": 1,
+      "instruction": 2
+    }
+  },
+  "location": {
+    "city": "Harare",
+    "country": "Zimbabwe",
+    "phone": null,
+    "longitude": 31.082426,
+    "latitude": -17.804085,
+    "postalCode": null,
+    "address": "65 Enterprise Road Highlands",
+    "state": null,
+    "officialLocation": "Harare, Zimbabwe"
+  },
+  "more": {
+    "flag": "🇿🇼",
+    "nativeName": "Templo de Harare (English)",
+    "FHECode": "HARAR"
+  },
+  "closures": {},
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 3, 2016"
+    },
+    {
+      "date": "December 12, 2020",
+      "by": "Edward Dube",
+      "milestone": "Groundbreaking"
+    },
+    {
+      "date": "March 1, 2026",
+      "by": "Gerrit W. Gong",
+      "milestone": "Dedicated"
+    },
+    {
+      "milestone": "Open House",
+      "date": "22 January–7 February 2026"
+    }
+  ],
+  "dedicatoryPrayer": {},
+  "services": {
+    "templeClothing": false,
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "distributionCenter": false,
+    "cafeteria": false
+  },
+  "links": {
+    "appointment": null,
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/harare-zimbabwe-temple/2026-03-01?lang=eng",
+    "official": "https://www.churchofjesuschrist.org/temples/details/harare-zimbabwe-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/harare-zimbabwe-temple/"
+  },
+  "presidents": [
+    {
+      "president": "Dunstan George Bernard Tiwayi Chadambuka",
+      "matron": "Pertunia Mudarikwa Chadambuka",
+      "years": "2025–2025"
+    }
+  ],
+  "districts": [],
+  "media": [
+    {
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org",
+      "caption": "Harare Zimbabwe Temple",
+      "type": "photograph",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/13d2f6cf147a36f20e52890a7d46c054541a5357/full/800%2C/0/default",
+      "full": "https://www.churchofjesuschrist.org/imgs/13d2f6cf147a36f20e52890a7d46c054541a5357/full/1600%2C/0/default"
+    },
+    {
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-63352-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-63352.jpg",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-63353.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-63353-thumb.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2025, Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-63354.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-63354-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2025, Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-63355-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-63355.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-63356.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-63356-thumb.jpg",
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2020, Intellectual Reserve, Inc.",
+      "credit": "2020 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-12039-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-12039.jpg",
+      "subject": "official"
+    },
+    {
+      "credit": "9 July 2025 | Trust Cytole",
+      "caption": "© 9 July 2025, Trust Cytole.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-63136.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-63136-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-62147.jpg",
+      "caption": "10 July 2025 Courtesy of Trust Cytole",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "10 July 2025 | Trust Cytole",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-62147-thumb.jpg"
+    },
+    {
+      "caption": "10 July 2025 Courtesy of Trust Cytole",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-62148.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "10 July 2025 | Trust Cytole",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-62148-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-62149.jpg",
+      "subject": "construction",
+      "caption": "10 July 2025 Courtesy of Trust Cytole",
+      "credit": "10 July 2025 | Trust Cytole",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-62149-thumb.jpg"
+    },
+    {
+      "credit": "9 July 2025 | Trust Cytole",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-62166.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-62166-thumb.jpg",
+      "caption": "9 July 2025 Courtesy of Trust Cytole",
+      "subject": "construction"
+    },
+    {
+      "credit": "9 July 2025 | Trust Cytole",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-62167.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-62167-thumb.jpg",
+      "caption": "9 July 2025 Courtesy of Trust Cytole"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-61163-thumb.jpg",
+      "subject": "construction",
+      "caption": "5 June 2025 Courtesy of Harare Zimbabwe Chitungwiza Stake Dombotombo Primary visits the temple grounds",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-61163.jpg",
+      "credit": "5 June 2025 | Harare Zimbabwe Chitungwiza Stake",
+      "type": "photograph"
+    },
+    {
+      "caption": "5 May 2025 Courtesy of Harare Zimbabwe Chitungwiza Stake",
+      "subject": "construction",
+      "credit": "5 May 2025 | Harare Zimbabwe Chitungwiza Stake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-60744.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-60744-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59401-thumb.jpg",
+      "credit": "16 April 2025 | Harare Zimbabwe South Saints Facebook page",
+      "caption": "16 April 2025 Courtesy of Harare Zimbabwe South Saints Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59401.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "credit": "16 April 2025 | Harare Zimbabwe South Saints Facebook page",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "16 April 2025 Courtesy of Harare Zimbabwe South Saints Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59402.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59402-thumb.jpg"
+    },
+    {
+      "credit": "16 April 2025 | Harare Zimbabwe South Saints Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59403-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59403.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "16 April 2025 Courtesy of Harare Zimbabwe South Saints Facebook page"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59404.jpg",
+      "credit": "16 April 2025 | Harare Zimbabwe South Saints Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59404-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "16 April 2025 Courtesy of Harare Zimbabwe South Saints Facebook page"
+    },
+    {
+      "caption": "16 April 2025 Courtesy of Harare Zimbabwe South Saints Facebook page",
+      "credit": "16 April 2025 | Harare Zimbabwe South Saints Facebook page",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59405-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59405.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59406-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59406.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "16 April 2025 Courtesy of Harare Zimbabwe South Saints Facebook page",
+      "credit": "16 April 2025 | Harare Zimbabwe South Saints Facebook page"
+    },
+    {
+      "subject": "construction",
+      "credit": "16 April 2025 | Harare Zimbabwe South Saints Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59407-thumb.jpg",
+      "caption": "16 April 2025 Courtesy of Harare Zimbabwe South Saints Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59407.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "caption": "16 April 2025 Courtesy of Harare Zimbabwe South Saints Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59408-thumb.jpg",
+      "credit": "16 April 2025 | Harare Zimbabwe South Saints Facebook page",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59408.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59409-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59409.jpg",
+      "caption": "16 April 2025 Courtesy of Harare Zimbabwe South Saints Facebook page",
+      "type": "photograph",
+      "credit": "16 April 2025 | Harare Zimbabwe South Saints Facebook page"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59410-thumb.jpg",
+      "credit": "16 April 2025 | Harare Zimbabwe South Saints Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59410.jpg",
+      "caption": "16 April 2025 Courtesy of Harare Zimbabwe South Saints Facebook page"
+    },
+    {
+      "caption": "27 March 2025 Courtesy of Google",
+      "type": "photograph",
+      "credit": "27 March 2025 | Google",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59260.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59260-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59253.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "March 2025 | Rofelix Media",
+      "caption": "March 2025 Courtesy of Rofelix Media",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59253-thumb.jpg"
+    },
+    {
+      "credit": "March 2025 | Rofelix Media",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59254.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59254-thumb.jpg",
+      "subject": "construction",
+      "caption": "March 2025 Courtesy of Rofelix Media"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59255-thumb.jpg",
+      "type": "photograph",
+      "credit": "March 2025 | Rofelix Media",
+      "caption": "March 2025 Courtesy of Rofelix Media",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59255.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "March 2025 | Rofelix Media",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "March 2025 Courtesy of Rofelix Media",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59256.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59256-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "March 2025 Courtesy of Rofelix Media",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59257-thumb.jpg",
+      "credit": "March 2025 | Rofelix Media",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59257.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59258-thumb.jpg",
+      "subject": "construction",
+      "caption": "March 2025 Courtesy of Rofelix Media",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-59258.jpg",
+      "credit": "March 2025 | Rofelix Media"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-56545-thumb.jpg",
+      "credit": "7 January 2025 | Edgar Gramu",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-56545.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "7 January 2025 Courtesy of Edgar Gramu"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-56161.jpg",
+      "credit": "21 December 2024 | Cornelia and Reeve",
+      "caption": "21 December 2024 Courtesy of Cornelia and Reeve",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-56161-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-56162-thumb.jpg",
+      "caption": "21 December 2024 Courtesy of Cornelia and Reeve",
+      "credit": "21 December 2024 | Cornelia and Reeve",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-56162.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "21 December 2024 Courtesy of Cornelia and Reeve",
+      "credit": "21 December 2024 | Cornelia and Reeve",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-56163-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-56163.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-56164-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-56164.jpg",
+      "caption": "21 December 2024 Courtesy of Cornelia and Reeve",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "21 December 2024 | Cornelia and Reeve"
+    },
+    {
+      "credit": "21 December 2024 | Cornelia and Reeve",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-56165-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-56165.jpg",
+      "caption": "21 December 2024 Courtesy of Cornelia and Reeve",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "21 December 2024 | Cornelia and Reeve",
+      "caption": "21 December 2024 Courtesy of Cornelia and Reeve",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-56166-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-56166.jpg"
+    },
+    {
+      "credit": "21 December 2024 | Cornelia and Reeve",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-56167.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-56167-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "21 December 2024 Courtesy of Cornelia and Reeve"
+    },
+    {
+      "subject": "construction",
+      "caption": "21 December 2024 Courtesy of Cornelia and Reeve",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-56168.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-56168-thumb.jpg",
+      "type": "photograph",
+      "credit": "21 December 2024 | Cornelia and Reeve"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-55679-thumb.jpg",
+      "caption": "3 December 2024 Courtesy of Reeve Nield",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-55679.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "3 December 2024 | Reeve Nield"
+    },
+    {
+      "type": "photograph",
+      "caption": "3 December 2024 Courtesy of Reeve Nield",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-55680.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-55680-thumb.jpg",
+      "credit": "3 December 2024 | Reeve Nield"
+    },
+    {
+      "caption": "3 December 2024 Courtesy of Reeve Nield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-55681-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-55681.jpg",
+      "type": "photograph",
+      "credit": "3 December 2024 | Reeve Nield",
+      "subject": "construction"
+    },
+    {
+      "credit": "3 December 2024 | Reeve Nield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-55682-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-55682.jpg",
+      "caption": "3 December 2024 Courtesy of Reeve Nield"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-55683-thumb.jpg",
+      "caption": "3 December 2024 Courtesy of Reeve Nield",
+      "credit": "3 December 2024 | Reeve Nield",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-55683.jpg"
+    },
+    {
+      "caption": "26 November 2024 Courtesy of Michael David Sibanda",
+      "credit": "26 November 2024 | Michael David Sibanda",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-55423.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-55423-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "20 November 2024 Courtesy of Rofelix Media",
+      "credit": "20 November 2024 | Rofelix Media",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-55185-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-55185.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "20 November 2024 Courtesy of Rofelix Media",
+      "credit": "20 November 2024 | Rofelix Media",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-55181.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-55181-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "20 November 2024 | Rofelix Media",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-55182-thumb.jpg",
+      "type": "photograph",
+      "caption": "20 November 2024 Courtesy of Rofelix Media",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-55182.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-55183.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-55183-thumb.jpg",
+      "credit": "20 November 2024 | Rofelix Media",
+      "caption": "20 November 2024 Courtesy of Rofelix Media",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "credit": "20 November 2024 | Rofelix Media",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-55184-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-55184.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "20 November 2024 Courtesy of Rofelix Media"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-53457.jpg",
+      "subject": "construction",
+      "credit": "29 September 2024 | Draper YSA Gathering Place",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-53457-thumb.jpg",
+      "type": "photograph",
+      "caption": "29 September 2024 Courtesy of Draper YSA Gathering Place"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-53454.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-53454-thumb.jpg",
+      "subject": "construction",
+      "caption": "29 September 2024 Courtesy of Draper YSA Gathering Place",
+      "type": "photograph",
+      "credit": "29 September 2024 | Draper YSA Gathering Place"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-53455.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-53455-thumb.jpg",
+      "caption": "29 September 2024 Courtesy of Draper YSA Gathering Place",
+      "credit": "29 September 2024 | Draper YSA Gathering Place",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51322-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51322.jpg",
+      "caption": "30 July 2024 Courtesy of Donnell Nigel",
+      "credit": "30 July 2024 | Donnell Nigel",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "caption": "30 July 2024 Courtesy of Donnell Nigel",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51323-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51323.jpg",
+      "credit": "30 July 2024 | Donnell Nigel"
+    },
+    {
+      "credit": "30 July 2024 | Donnell Nigel",
+      "type": "photograph",
+      "caption": "30 July 2024 Courtesy of Donnell Nigel",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51324-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51324.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51325-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51325.jpg",
+      "caption": "30 July 2024 Courtesy of Donnell Nigel",
+      "credit": "30 July 2024 | Donnell Nigel",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "caption": "30 July 2024 Courtesy of Donnell Nigel",
+      "credit": "30 July 2024 | Donnell Nigel",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51326.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51326-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51328-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51328.jpg",
+      "caption": "30 July 2024 Courtesy of Donnell Nigel",
+      "credit": "30 July 2024 | Donnell Nigel"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51329-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51329.jpg",
+      "type": "photograph",
+      "credit": "30 July 2024 | Donnell Nigel",
+      "subject": "construction",
+      "caption": "30 July 2024 Courtesy of Donnell Nigel"
+    },
+    {
+      "type": "photograph",
+      "credit": "15 July 2024 | Donnell Nigel",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51318-thumb.jpg",
+      "caption": "15 July 2024 Courtesy of Donnell Nigel",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51318.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51319.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51319-thumb.jpg",
+      "credit": "15 July 2024 | Donnell Nigel",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "15 July 2024 Courtesy of Donnell Nigel"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51320-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "15 July 2024 | Donnell Nigel",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51320.jpg",
+      "caption": "15 July 2024 Courtesy of Donnell Nigel"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "15 July 2024 Courtesy of Donnell Nigel",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51321.jpg",
+      "credit": "15 July 2024 | Donnell Nigel",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51321-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "5 July 2024 | Donnell Nigel",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51315-thumb.jpg",
+      "caption": "5 July 2024 Courtesy of Donnell Nigel",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51315.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "5 July 2024 | Donnell Nigel",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51316-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51316.jpg",
+      "caption": "5 July 2024 Courtesy of Donnell Nigel"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51317-thumb.jpg",
+      "type": "photograph",
+      "caption": "5 July 2024 Courtesy of Donnell Nigel",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51317.jpg",
+      "credit": "5 July 2024 | Donnell Nigel"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51945.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51945-thumb.jpg",
+      "caption": "29 June 2024 Courtesy of Zimbabwe Harare Mission Incoming and outgoing mission presidents and companions",
+      "credit": "29 June 2024 | Zimbabwe Harare Mission"
+    },
+    {
+      "caption": "26 June 2024 Courtesy of Reeve Nield",
+      "subject": "construction",
+      "credit": "26 June 2024 | Reeve Nield",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-50064.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-50064-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "26 June 2024 Courtesy of Reeve Nield",
+      "subject": "construction",
+      "credit": "26 June 2024 | Reeve Nield",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-50065.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-50065-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-50068-thumb.jpg",
+      "credit": "26 June 2024 | Donnell",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-50068.jpg",
+      "type": "photograph",
+      "caption": "26 June 2024 Courtesy of Donnell Exterior lighting"
+    },
+    {
+      "type": "photograph",
+      "caption": "26 June 2024 Courtesy of Zimbabwe Harare Mission",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-50069.jpg",
+      "credit": "26 June 2024 | Zimbabwe Harare Mission",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-50069-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "4 June 2024 Courtesy of Google",
+      "credit": "4 June 2024 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-49955.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-49955-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-48678.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-48678-thumb.jpg",
+      "type": "photograph",
+      "credit": "6 May 2024 | Harare Zimbabwe South Saints Facebook page",
+      "subject": "construction",
+      "caption": "6 May 2024 Courtesy of Harare Zimbabwe South Saints Facebook page"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-48399-thumb.jpg",
+      "credit": "28 April 2024 | Rofelix Media",
+      "caption": "28 April 2024 Courtesy of Rofelix Media",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-48399.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-48400-thumb.jpg",
+      "type": "photograph",
+      "caption": "28 April 2024 Courtesy of Rofelix Media",
+      "credit": "28 April 2024 | Rofelix Media",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-48400.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": "28 April 2024 Courtesy of Rofelix Media",
+      "credit": "28 April 2024 | Rofelix Media",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-48401-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-48401.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-48402.jpg",
+      "subject": "construction",
+      "credit": "28 April 2024 | Rofelix Media",
+      "caption": "28 April 2024 Courtesy of Rofelix Media",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-48402-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "28 April 2024 | Rofelix Media",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-48403-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-48403.jpg",
+      "caption": "28 April 2024 Courtesy of Rofelix Media"
+    },
+    {
+      "subject": "construction",
+      "credit": "28 April 2024 | Rofelix Media",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-48404-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-48404.jpg",
+      "type": "photograph",
+      "caption": "28 April 2024 Courtesy of Rofelix Media"
+    },
+    {
+      "caption": "28 April 2024 Courtesy of Rofelix Media",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-48405.jpg",
+      "credit": "28 April 2024 | Rofelix Media",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-48405-thumb.jpg"
+    },
+    {
+      "credit": "28 April 2024 | Zimbabwe Harare Mission",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51944-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51944.jpg",
+      "type": "photograph",
+      "caption": "28 April 2024 Courtesy of Zimbabwe Harare Mission"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51943.jpg",
+      "caption": "22 April 2024 Courtesy of Joshua Odei",
+      "credit": "22 April 2024 | Joshua Odei",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51943-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51942-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-51942.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "14 April 2024 | Mary Ogwang Machakaire",
+      "caption": "14 April 2024 Courtesy of Mary Ogwang Machakaire"
+    },
+    {
+      "caption": "21 March 2024 Courtesy of Nyasha Shepard Ushewokunze",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-46464-thumb.jpg",
+      "credit": "21 March 2024 | Nyasha Shepard Ushewokunze",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-46464.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "10 March 2024 Courtesy of Sechrest Africa South Area Mission",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-45964-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-45964.jpg",
+      "subject": "construction",
+      "credit": "10 March 2024 | Sechrest Africa South Area Mission",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/harare-zimbabwe-temple/harare-zimbabwe-temple-63352-main.jpg",
+      "type": "photograph",
+      "thumb": null,
+      "caption": null,
+      "subject": "unofficial",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved."
+    },
+    {
+      "youtubeID": "rG4SYe3SNeA",
+      "subject": "3d model",
+      "type": "video",
+      "caption": "3D Model created by Brian Olson"
+    },
+    {
+      "type": "video",
+      "subject": "other",
+      "caption": "Groundbreaking highlights video created by The Church of Jesus Christ of Latter-day Saints",
+      "youtubeID": "kIkyv4yZDnQ"
+    },
+    {
+      "type": "video",
+      "subject": "other",
+      "youtubeID": "H9Aj0lYGMRs",
+      "caption": "Groundbreaking video created by The Church of Jesus Christ of Latter-day Saints"
+    }
+  ]
+}

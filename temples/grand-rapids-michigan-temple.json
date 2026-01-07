@@ -1,0 +1,751 @@
+{
+  "id": "grand-rapids-michigan-temple",
+  "name": "Grand Rapids Michigan Temple",
+  "description": "The Grand Rapids Michigan Temple's groundbreaking ceremony took place on December 7, 2024, led by Elder Mathias Held of the North America Northeast Area Presidency. He offered a dedicatory prayer for the site, seeking divine protection and strength for the future temple. The official exterior rendering was unveiled on November 6, 2023, with an updated design released on November 11, 2024. Announced by President Russell M. Nelson during the October 2022 General Conference, this temple will be situated on a 10.5-acre site at 2400 Forest Hill Avenue in Grand Rapids, covering approximately 20,000 square feet. It will serve as the second temple in Michigan, following the Detroit Michigan Temple, which was dedicated in 1999.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:13.090591Z",
+  "__createTime": "2025-10-17T01:24:13.090591Z",
+  "info": {
+    "totalfloorarea": "20,123 square feet",
+    "site": "10.32 acres",
+    "rooms": {
+      "instruction": 1,
+      "baptistry": 1,
+      "sealing": 2
+    },
+    "elevation": "786 feet",
+    "height": "95 feet"
+  },
+  "location": {
+    "address": "2400 Forest Hill Ave SE",
+    "postalCode": "49546",
+    "longitude": -85.5582121,
+    "city": "Grand Rapids",
+    "officialLocation": "Michigan, United States",
+    "latitude": 42.91961105,
+    "phone": null,
+    "state": "Michigan",
+    "country": "United States"
+  },
+  "closures": {},
+  "dedicatoryPrayer": {},
+  "services": {
+    "templeHousing": false,
+    "arrivalCenter": false,
+    "templeClothing": false,
+    "cafeteria": false,
+    "distributionCenter": false
+  },
+  "timeline": [
+    {
+      "date": "October 2, 2022",
+      "milestone": "Announced"
+    },
+    {
+      "by": "Mathias Held",
+      "milestone": "Groundbreaking",
+      "date": "December 7, 2024"
+    }
+  ],
+  "links": {
+    "appointment": null,
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/grand-rapids-michigan-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/grand-rapids-michigan-temple?lang=eng"
+  },
+  "more": {
+    "flag": "🇺🇸",
+    "nativeName": "Grand Rapids Michigan Temple (English)",
+    "FHECode": "RAPID"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "subject": "cover",
+      "full": "https://www.churchofjesuschrist.org/imgs/cdb5d74a13a611ef8bf5eeeeac1e39175cec8fa9/full/1600%2C/0/default",
+      "caption": "Grand Rapids Michigan Temple",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/cdb5d74a13a611ef8bf5eeeeac1e39175cec8fa9/full/800%2C/0/default",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-54994.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-54994-thumb.jpg",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-46102-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-46102.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "caption": "© 2023, Intellectual Reserve, Inc. Concept site plan"
+    },
+    {
+      "caption": "© 2023, Intellectual Reserve, Inc. Original exterior rendering",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-42538-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-42538.jpg",
+      "subject": "official",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "caption": "9 September 2025 Courtesy of Michael Bennett",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-64117-thumb.jpg",
+      "credit": "9 September 2025 | Michael Bennett",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-64117.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-64118-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-64118.jpg",
+      "type": "photograph",
+      "caption": "9 September 2025 Courtesy of Michael Bennett",
+      "credit": "9 September 2025 | Michael Bennett",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": "9 September 2025 Courtesy of Michael Bennett",
+      "credit": "9 September 2025 | Michael Bennett",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-64119.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-64119-thumb.jpg"
+    },
+    {
+      "caption": "9 September 2025 Courtesy of Michael Bennett",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-64120.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-64120-thumb.jpg",
+      "credit": "9 September 2025 | Michael Bennett"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-64121-thumb.jpg",
+      "caption": "9 September 2025 Courtesy of Michael Bennett",
+      "type": "photograph",
+      "credit": "9 September 2025 | Michael Bennett",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-64121.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "9 September 2025 Courtesy of Michael Bennett",
+      "credit": "9 September 2025 | Michael Bennett",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-64122-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-64122.jpg"
+    },
+    {
+      "caption": "30 August 2025 Courtesy of Grand Rapids Michigan Temple Facebook page",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-64013.jpg",
+      "credit": "30 August 2025 | Grand Rapids Michigan Temple Facebook page",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-64013-thumb.jpg"
+    },
+    {
+      "caption": "20 August 2025 Courtesy of Grand Rapids Michigan Temple Facebook page",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-63528-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-63528.jpg",
+      "credit": "20 August 2025 | Grand Rapids Michigan Temple Facebook page",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "caption": "20 August 2025 Courtesy of Grand Rapids Michigan Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-63529.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-63529-thumb.jpg",
+      "credit": "20 August 2025 | Grand Rapids Michigan Temple Facebook page",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-63530-thumb.jpg",
+      "caption": "20 August 2025 Courtesy of Grand Rapids Michigan Temple Facebook page",
+      "subject": "construction",
+      "credit": "20 August 2025 | Grand Rapids Michigan Temple Facebook page",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-63530.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-63531.jpg",
+      "subject": "construction",
+      "credit": "20 August 2025 | Grand Rapids Michigan Temple Facebook page",
+      "type": "photograph",
+      "caption": "20 August 2025 Courtesy of Grand Rapids Michigan Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-63531-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-63232.jpg",
+      "caption": "14 August 2025 Courtesy of Michael Bennett",
+      "credit": "14 August 2025 | Michael Bennett",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-63232-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "14 August 2025 | Michael Bennett",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-63233-thumb.jpg",
+      "caption": "14 August 2025 Courtesy of Michael Bennett",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-63233.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-63234.jpg",
+      "type": "photograph",
+      "credit": "14 August 2025 | Michael Bennett",
+      "caption": "14 August 2025 Courtesy of Michael Bennett",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-63234-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-63235.jpg",
+      "credit": "14 August 2025 | Michael Bennett",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-63235-thumb.jpg",
+      "caption": "14 August 2025 Courtesy of Michael Bennett"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-63236.jpg",
+      "type": "photograph",
+      "caption": "14 August 2025 Courtesy of Michael Bennett",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-63236-thumb.jpg",
+      "credit": "14 August 2025 | Michael Bennett"
+    },
+    {
+      "caption": "14 August 2025 Courtesy of Michael Bennett",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-63231.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-63231-thumb.jpg",
+      "credit": "14 August 2025 | Michael Bennett",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-63350-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-63350.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "12 August 2025 | Grand Rapids Michigan Temple Facebook page",
+      "caption": "12 August 2025 Courtesy of Grand Rapids Michigan Temple Facebook page"
+    },
+    {
+      "type": "photograph",
+      "caption": "12 August 2025 Courtesy of Grand Rapids Michigan Temple Facebook page Grounds maintenance building",
+      "credit": "12 August 2025 | Grand Rapids Michigan Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-63351-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-63351.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-63156.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "25 July 2025 | Grand Rapids Michigan Temple Facebook page",
+      "caption": "25 July 2025 Courtesy of Grand Rapids Michigan Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-63156-thumb.jpg"
+    },
+    {
+      "caption": "25 July 2025 Courtesy of Grand Rapids Michigan Temple Facebook page",
+      "credit": "25 July 2025 | Grand Rapids Michigan Temple Facebook page",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-63157-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-63157.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "25 July 2025 Courtesy of Grand Rapids Michigan Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-63158.jpg",
+      "subject": "construction",
+      "credit": "25 July 2025 | Grand Rapids Michigan Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-63158-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "25 July 2025 Courtesy of Grand Rapids Michigan Temple Facebook page",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-63159-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-63159.jpg",
+      "credit": "25 July 2025 | Grand Rapids Michigan Temple Facebook page"
+    },
+    {
+      "caption": "20 July 2025 Courtesy of Ashley Keyes View of the temple from the visitors' center viewing platform",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-62830-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-62830.jpg",
+      "subject": "construction",
+      "credit": "20 July 2025 | Ashley Keyes"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-62614-thumb.jpg",
+      "credit": "8 July 2025 | Michael Bennett",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-62614.jpg",
+      "caption": "8 July 2025 Courtesy of Michael Bennett",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-62615.jpg",
+      "credit": "8 July 2025 | Michael Bennett",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-62615-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "8 July 2025 Courtesy of Michael Bennett"
+    },
+    {
+      "credit": "8 July 2025 | Michael Bennett",
+      "caption": "8 July 2025 Courtesy of Michael Bennett",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-62616-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-62616.jpg"
+    },
+    {
+      "caption": "8 July 2025 Courtesy of Michael Bennett",
+      "credit": "8 July 2025 | Michael Bennett",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-62617.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-62617-thumb.jpg"
+    },
+    {
+      "caption": "8 July 2025 Courtesy of Michael Bennett",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-62618-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-62618.jpg",
+      "credit": "8 July 2025 | Michael Bennett",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "caption": "8 July 2025 Courtesy of Michael Bennett",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-62619.jpg",
+      "credit": "8 July 2025 | Michael Bennett",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-62619-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-61371.jpg",
+      "subject": "construction",
+      "caption": "19 June 2025 Courtesy of Ned Thomas",
+      "credit": "19 June 2025 | Ned Thomas",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-61371-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "caption": "13 June 2025 Courtesy of Grand Rapids Michigan Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-61311.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-61311-thumb.jpg",
+      "type": "photograph",
+      "credit": "13 June 2025 | Grand Rapids Michigan Temple Facebook page"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-61312.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-61312-thumb.jpg",
+      "credit": "13 June 2025 | Grand Rapids Michigan Temple Facebook page",
+      "type": "photograph",
+      "caption": "13 June 2025 Courtesy of Grand Rapids Michigan Temple Facebook page"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-61313-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-61313.jpg",
+      "credit": "13 June 2025 | Grand Rapids Michigan Temple Facebook page",
+      "subject": "construction",
+      "caption": "13 June 2025 Courtesy of Grand Rapids Michigan Temple Facebook page"
+    },
+    {
+      "type": "photograph",
+      "credit": "13 June 2025 | Grand Rapids Michigan Temple Facebook page",
+      "subject": "construction",
+      "caption": "13 June 2025 Courtesy of Grand Rapids Michigan Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-61314-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-61314.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "13 June 2025 Courtesy of Grand Rapids Michigan Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-61315.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-61315-thumb.jpg",
+      "credit": "13 June 2025 | Grand Rapids Michigan Temple Facebook page"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-62620-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-62620.jpg",
+      "credit": "3 June 2025 | Michael Bennett",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "3 June 2025 Courtesy of Michael Bennett"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-62621.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-62621-thumb.jpg",
+      "caption": "3 June 2025 Courtesy of Michael Bennett",
+      "credit": "3 June 2025 | Michael Bennett"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-60823-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-60823.jpg",
+      "caption": "28 May 2025 Courtesy of Grand Rapids Michigan Temple Facebook page",
+      "subject": "construction",
+      "credit": "28 May 2025 | Grand Rapids Michigan Temple Facebook page",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "caption": "25 May 2025 Courtesy of Vanita Miller",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-60819.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-60819-thumb.jpg",
+      "credit": "25 May 2025 | Vanita Miller"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-60820-thumb.jpg",
+      "type": "photograph",
+      "credit": "25 May 2025 | Vanita Miller",
+      "caption": "25 May 2025 Courtesy of Vanita Miller",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-60820.jpg"
+    },
+    {
+      "caption": "25 May 2025 Courtesy of Vanita Miller",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-60821.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-60821-thumb.jpg",
+      "subject": "construction",
+      "credit": "25 May 2025 | Vanita Miller",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-60822-thumb.jpg",
+      "caption": "25 May 2025 Courtesy of Vanita Miller",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-60822.jpg",
+      "type": "photograph",
+      "credit": "25 May 2025 | Vanita Miller"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-60091.jpg",
+      "caption": "7 May 2025 Courtesy of Grand Rapids Michigan Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-60091-thumb.jpg",
+      "credit": "7 May 2025 | Grand Rapids Michigan Temple Facebook page",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-60092-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "7 May 2025 | Grand Rapids Michigan Temple Facebook page",
+      "caption": "7 May 2025 Courtesy of Grand Rapids Michigan Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-60092.jpg"
+    },
+    {
+      "caption": "7 May 2025 Courtesy of Grand Rapids Michigan Temple Facebook page",
+      "credit": "7 May 2025 | Grand Rapids Michigan Temple Facebook page",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-60093.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-60093-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "7 May 2025 | Grand Rapids Michigan Temple Facebook page",
+      "caption": "7 May 2025 Courtesy of Grand Rapids Michigan Temple Facebook page",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-60094.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-60094-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-60095-thumb.jpg",
+      "credit": "7 May 2025 | Grand Rapids Michigan Temple Facebook page",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-60095.jpg",
+      "caption": "7 May 2025 Courtesy of Grand Rapids Michigan Temple Facebook page",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": "7 May 2025 Courtesy of Grand Rapids Michigan Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-60096.jpg",
+      "credit": "7 May 2025 | Grand Rapids Michigan Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-60096-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-59352-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "15 April 2025 Courtesy of Cynthia Rackham",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-59352.jpg",
+      "credit": "15 April 2025 | Cynthia Rackham"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-59174-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-59174.jpg",
+      "credit": "6 April 2025 | Grand Rapids Michigan Temple Facebook page",
+      "caption": "6 April 2025 Courtesy of Grand Rapids Michigan Temple Facebook page"
+    },
+    {
+      "type": "photograph",
+      "caption": "6 April 2025 Courtesy of Grand Rapids Michigan Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-59175-thumb.jpg",
+      "subject": "construction",
+      "credit": "6 April 2025 | Grand Rapids Michigan Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-59175.jpg"
+    },
+    {
+      "credit": "6 April 2025 | Grand Rapids Michigan Temple Facebook page",
+      "caption": "6 April 2025 Courtesy of Grand Rapids Michigan Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-59176.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-59176-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "6 April 2025 Courtesy of Grand Rapids Michigan Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-59177-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-59177.jpg",
+      "type": "photograph",
+      "credit": "6 April 2025 | Grand Rapids Michigan Temple Facebook page"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-59178-thumb.jpg",
+      "subject": "construction",
+      "credit": "6 April 2025 | Grand Rapids Michigan Temple Facebook page",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-59178.jpg",
+      "caption": "6 April 2025 Courtesy of Grand Rapids Michigan Temple Facebook page"
+    },
+    {
+      "credit": "10 March 2025 | Chris Pangerl",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-58214-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-58214.jpg",
+      "caption": "10 March 2025 Courtesy of Chris Pangerl"
+    },
+    {
+      "credit": "10 March 2025 | Chris Pangerl",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-58215.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-58215-thumb.jpg",
+      "caption": "10 March 2025 Courtesy of Chris Pangerl"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55809.jpg",
+      "caption": "7 December 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55809-thumb.jpg",
+      "credit": "7 December 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55810-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55810.jpg",
+      "credit": "7 December 2024 | Intellectual Reserve, Inc.",
+      "caption": "7 December 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph"
+    },
+    {
+      "caption": "7 December 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "credit": "7 December 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55811.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55811-thumb.jpg"
+    },
+    {
+      "credit": "7 December 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55812.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55812-thumb.jpg",
+      "type": "photograph",
+      "caption": "7 December 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "credit": "7 December 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "7 December 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55813.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55813-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55814.jpg",
+      "credit": "7 December 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55814-thumb.jpg",
+      "caption": "7 December 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55815.jpg",
+      "subject": "construction",
+      "credit": "7 December 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55815-thumb.jpg",
+      "caption": "7 December 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55816.jpg",
+      "credit": "7 December 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55816-thumb.jpg",
+      "caption": "7 December 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55817-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "7 December 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55817.jpg",
+      "credit": "7 December 2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "7 December 2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55818-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55818.jpg",
+      "caption": "7 December 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "caption": "7 December 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "7 December 2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55819-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55819.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55820.jpg",
+      "caption": "7 December 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55820-thumb.jpg",
+      "credit": "7 December 2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55748.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55748-thumb.jpg",
+      "subject": "construction",
+      "credit": "7 December 2024 | WOOD TV8",
+      "caption": "7 December 2024 Courtesy of WOOD TV8 Groundbreaking day",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55749-thumb.jpg",
+      "credit": "7 December 2024 | WOOD TV8",
+      "caption": "7 December 2024 Courtesy of WOOD TV8 Groundbreaking day",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55749.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": "7 December 2024 Courtesy of WOOD TV8 Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55750-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55750.jpg",
+      "subject": "construction",
+      "credit": "7 December 2024 | WOOD TV8"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55751.jpg",
+      "caption": "7 December 2024 Courtesy of WOOD TV8 Groundbreaking day",
+      "type": "photograph",
+      "credit": "7 December 2024 | WOOD TV8",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55751-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55189.jpg",
+      "credit": "15 November 2024 | Melissa Frick | mlive.com",
+      "caption": "15 November 2024 Courtesy of Melissa Frick | mlive.com",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-55189-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": "10 September 2024 Courtesy of Melissa Frick",
+      "credit": "10 September 2024 | Melissa Frick",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-52630.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-52630-thumb.jpg"
+    },
+    {
+      "caption": "10 September 2024 Courtesy of Melissa Frick",
+      "type": "photograph",
+      "credit": "10 September 2024 | Melissa Frick",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-52631.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-52631-thumb.jpg"
+    },
+    {
+      "credit": "19 August 2024 | Grand Rapids Michigan Temple Facebook page",
+      "subject": "construction",
+      "caption": "19 August 2024 Courtesy of Grand Rapids Michigan Temple Facebook page",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-51755-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-51755.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-51638-thumb.jpg",
+      "type": "photograph",
+      "caption": "18 August 2024 Courtesy of Michael J. Moran Jr. Temple site cleared",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-51638.jpg",
+      "credit": "18 August 2024 | Michael J. Moran Jr."
+    },
+    {
+      "caption": "18 August 2024 Courtesy of Michael J. Moran Jr. Temple site cleared",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-51639.jpg",
+      "credit": "18 August 2024 | Michael J. Moran Jr.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-51639-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "18 August 2024 Courtesy of Michael J. Moran Jr. Temple site cleared",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-51640-thumb.jpg",
+      "credit": "18 August 2024 | Michael J. Moran Jr.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-51640.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-rapids-michigan-temple/grand-rapids-michigan-temple-54994-main.jpg",
+      "thumb": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "subject": "unofficial",
+      "caption": null,
+      "type": "photograph"
+    },
+    {
+      "youtubeID": "oqFlwKku7vA",
+      "type": "video",
+      "subject": "3d model",
+      "caption": "3D Model created by Brian Olson"
+    }
+  ]
+}

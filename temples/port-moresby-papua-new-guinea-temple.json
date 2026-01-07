@@ -1,0 +1,649 @@
+{
+  "id": "port-moresby-papua-new-guinea-temple",
+  "name": "Port Moresby Papua New Guinea Temple",
+  "description": "The Port Moresby Papua New Guinea Temple is set to become a significant landmark for the local community. The groundbreaking ceremony took place on April 22, 2023, attended by notable figures including Sir Bob Dadae, the Governor General of Papua New Guinea. This temple will be the first in the country, serving over 28,000 Latter-day Saints across 80 congregations. It will feature a single-level building of approximately 9,550 square feet, along with accommodations for temple missionaries and a distribution center. Construction is expected to be completed between late 2025 and early 2026.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:26.858389Z",
+  "__createTime": "2025-10-17T01:24:26.858389Z",
+  "info": {
+    "totalfloorarea": "9,550 square feet",
+    "elevation": "82 feet",
+    "rooms": {
+      "sealing": 1,
+      "baptistry": 1,
+      "instruction": 1
+    },
+    "site": "3.76 acres"
+  },
+  "location": {
+    "city": "Port Moresby",
+    "officialLocation": "Papua New Guinea",
+    "address": "Muniogo Crescent Badili",
+    "phone": null,
+    "country": "Papua New Guinea",
+    "longitude": 147.176546,
+    "postalCode": null,
+    "latitude": -9.477474,
+    "state": null
+  },
+  "closures": {},
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "October 5, 2019"
+    },
+    {
+      "date": "April 22, 2023",
+      "by": "Peter F. Meurs",
+      "milestone": "Groundbreaking"
+    }
+  ],
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/port-moresby-papua-new-guinea-temple/",
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/port-moresby-papua-new-guinea-temple?lang=eng",
+    "appointment": null
+  },
+  "more": {
+    "nativeName": "Port Moresby Papua New Guinea Temple (English)",
+    "flag": "🇵🇬"
+  },
+  "dedicatoryPrayer": {},
+  "services": {
+    "templeClothing": false,
+    "cafeteria": false,
+    "templeHousing": false,
+    "distributionCenter": false,
+    "arrivalCenter": false
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "caption": "Port Moresby Papua New Guinea Temple",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "subject": "cover",
+      "full": "https://www.churchofjesuschrist.org/imgs/7354c9a42d8ab6005be1448bc7d0afd4bf412c36/full/1600%2C/0/default",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/7354c9a42d8ab6005be1448bc7d0afd4bf412c36/full/800%2C/0/default"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-11739-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-11739.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2020 | Intellectual Reserve, Inc.",
+      "caption": "© 2020, Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "construction",
+      "credit": "21 September 2025 | Bruce Mori",
+      "caption": "21 September 2025 Courtesy of Bruce Mori",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-64660-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-64660.jpg"
+    },
+    {
+      "caption": "4 September 2025 Courtesy of Bradley Anderson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-64287-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "4 September 2025 | Bradley Anderson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-64287.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "25 August 2025 | Oscar Lawrence",
+      "caption": "25 August 2025 Courtesy of Oscar Lawrence",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-63783-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-63783.jpg"
+    },
+    {
+      "credit": "Mid-2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-62640.jpg",
+      "subject": "construction",
+      "caption": "Mid-2025 Courtesy of Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-62640-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-60835-thumb.jpg",
+      "caption": "25 May 2025 Courtesy of Josephine Vauro",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-60835.jpg",
+      "subject": "construction",
+      "credit": "25 May 2025 | Josephine Vauro"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-60836-thumb.jpg",
+      "credit": "21 May 2025 | Piuna Talanoa",
+      "caption": "21 May 2025 Courtesy of Piuna Talanoa",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-60836.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "21 April 2025 | Abrahsouth Piksa",
+      "caption": "21 April 2025 Courtesy of Abrahsouth Piksa",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-60233.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-60233-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-60006-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-60006.jpg",
+      "type": "photograph",
+      "credit": "18 April 2025 | Baxter Oimu",
+      "caption": "18 April 2025 Courtesy of Baxter Oimu"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-59150-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-59150.jpg",
+      "credit": "3 April 2025 | Jay-Ou Multimedia",
+      "caption": "3 April 2025 Courtesy of Jay-Ou Multimedia",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "credit": "24 March 2025 | Richard Mclean",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-59151-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-59151.jpg",
+      "type": "photograph",
+      "caption": "24 March 2025 Courtesy of Richard Mclean"
+    },
+    {
+      "subject": "construction",
+      "caption": "24 March 2025 Courtesy of Richard Mclean",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-59152.jpg",
+      "credit": "24 March 2025 | Richard Mclean",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-59152-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-58071-thumb.jpg",
+      "credit": "3 March 2025 | Ëric Borillö",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-58071.jpg",
+      "caption": "3 March 2025 Courtesy of Ëric Borillö",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-60254-thumb.jpg",
+      "caption": "26 January 2025 Courtesy of Christopher Haro",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-60254.jpg",
+      "credit": "26 January 2025 | Christopher Haro"
+    },
+    {
+      "credit": "24 January 2025 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "24 January 2025 Courtesy of Intellectual Reserve, Inc. Elder Valenzuela and Elder Meurs stand in front of the temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-57077-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-57077.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-57501-thumb.jpg",
+      "credit": "15 January 2025 | Ideal Hardware Badili",
+      "caption": "15 January 2025 Courtesy of Ideal Hardware Badili",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-57501.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "credit": "5 January 2025 | Jason WP",
+      "caption": "5 January 2025 Courtesy of Jason WP",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-56571.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-56571-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "19 December 2024",
+      "caption": "19 December 2024",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-56280.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-56280-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-56054-thumb.jpg",
+      "caption": "18 November 2024 Courtesy of Michael Kimber",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-56054.jpg",
+      "type": "photograph",
+      "credit": "18 November 2024 | Michael Kimber"
+    },
+    {
+      "type": "photograph",
+      "caption": "10 November 2024 Courtesy of Chris Huston",
+      "credit": "10 November 2024 | Chris Huston",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-55115-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-55115.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "6 October 2024 | Maynard Sariman",
+      "caption": "6 October 2024 Courtesy of Maynard Sariman",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-54457-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-54457.jpg"
+    },
+    {
+      "caption": "28 September 2024 Courtesy of Chris Huston",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-53419-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-53419.jpg",
+      "credit": "28 September 2024 | Chris Huston",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-53420.jpg",
+      "caption": "28 September 2024 Courtesy of Chris Huston",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-53420-thumb.jpg",
+      "credit": "28 September 2024 | Chris Huston",
+      "type": "photograph"
+    },
+    {
+      "caption": "14 July 2024 Courtesy of Papua New Guinea Port Moresby Mission",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-52668.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-52668-thumb.jpg",
+      "type": "photograph",
+      "credit": "14 July 2024 | Papua New Guinea Port Moresby Mission",
+      "subject": "construction"
+    },
+    {
+      "caption": "2 July 2024 Courtesy of Google",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-51089.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-51089-thumb.jpg",
+      "credit": "2 July 2024 | Google",
+      "type": "photograph"
+    },
+    {
+      "credit": "15 June 2024 | Abel Dii Esena",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-49932-thumb.jpg",
+      "caption": "15 June 2024 Courtesy of Abel Dii Esena Taurama Branch visit to the temple site",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-49932.jpg"
+    },
+    {
+      "credit": "15 June 2024 | Abel Dii Esena",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-49933.jpg",
+      "caption": "15 June 2024 Courtesy of Abel Dii Esena Taurama Branch visit to the temple site",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-49933-thumb.jpg"
+    },
+    {
+      "caption": "15 June 2024 Courtesy of Abel Dii Esena Taurama Branch visit to the temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-49934-thumb.jpg",
+      "subject": "construction",
+      "credit": "15 June 2024 | Abel Dii Esena",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-49934.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-49935.jpg",
+      "credit": "15 June 2024 | Abel Dii Esena",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-49935-thumb.jpg",
+      "caption": "15 June 2024 Courtesy of Abel Dii Esena Taurama Branch visit to the temple site"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-49298.jpg",
+      "subject": "construction",
+      "credit": "3 May 2024 | Papua New Guinea Port Moresby Mission",
+      "caption": "3 May 2024 Courtesy of Papua New Guinea Port Moresby Mission Office visits by appointment only",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-49298-thumb.jpg"
+    },
+    {
+      "credit": "30 March 2024 | Jay Pala",
+      "caption": "30 March 2024 Courtesy of Jay Pala",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-46878-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-46878.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-44025.jpg",
+      "type": "photograph",
+      "credit": "Mid-December 2023 | Kenol Xavier",
+      "caption": "Mid-December 2023 Courtesy of Kenol Xavier",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-44025-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-43628-thumb.jpg",
+      "caption": "15 December 2023 View of temple hill from Hubert Murray Highway",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-43628.jpg",
+      "subject": "construction",
+      "credit": "15 December 2023",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-43629.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "15 December 2023 View of temple hill from Hubert Murray Highway",
+      "credit": "15 December 2023",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-43629-thumb.jpg"
+    },
+    {
+      "credit": "15 December 2023",
+      "type": "photograph",
+      "caption": "15 December 2023 View of temple hill from Hubert Murray Highway",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-43630.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-43630-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-43619-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "9 November 2023",
+      "caption": "9 November 2023 View of temple site from Hubert Murray Highway",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-43619.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-43620.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-43620-thumb.jpg",
+      "credit": "9 November 2023",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "9 November 2023 View of temple site from Koki Bay Hill"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-43621-thumb.jpg",
+      "credit": "9 November 2023",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-43621.jpg",
+      "type": "photograph",
+      "caption": "9 November 2023 View of temple site from Koki Bay Hill"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36605-thumb.jpg",
+      "subject": "construction",
+      "caption": "24 April 2023 Courtesy of Google Site clearing and grading underway",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36605.jpg",
+      "credit": "24 April 2023 | Google",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36064.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "22 April 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36064-thumb.jpg",
+      "credit": "22 April 2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "22 April 2023 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "22 April 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36065.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36065-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36066-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36066.jpg",
+      "caption": "22 April 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "22 April 2023 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36067.jpg",
+      "credit": "22 April 2023 | Intellectual Reserve, Inc.",
+      "caption": "22 April 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36067-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "22 April 2023 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "caption": "22 April 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36068.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36068-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36069.jpg",
+      "credit": "22 April 2023 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36069-thumb.jpg",
+      "caption": "22 April 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36070-thumb.jpg",
+      "caption": "22 April 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "22 April 2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36070.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36071-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36071.jpg",
+      "credit": "22 April 2023 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "caption": "22 April 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36072-thumb.jpg",
+      "type": "photograph",
+      "credit": "22 April 2023 | Intellectual Reserve, Inc.",
+      "caption": "22 April 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36072.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36073.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36073-thumb.jpg",
+      "type": "photograph",
+      "credit": "22 April 2023 | Intellectual Reserve, Inc.",
+      "caption": "22 April 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36074.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36074-thumb.jpg",
+      "caption": "22 April 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "credit": "22 April 2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36076.jpg",
+      "subject": "construction",
+      "credit": "22 April 2023 | Intellectual Reserve, Inc.",
+      "caption": "22 April 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36076-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36045.jpg",
+      "type": "photograph",
+      "caption": "22 April 2023 Courtesy of Enos Jerry",
+      "subject": "construction",
+      "credit": "22 April 2023 | Enos Jerry",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36045-thumb.jpg"
+    },
+    {
+      "credit": "22 April 2023 | Enos Jerry",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36046.jpg",
+      "caption": "22 April 2023 Courtesy of Enos Jerry",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36046-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "22 April 2023 Courtesy of Enos Jerry",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36047.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36047-thumb.jpg",
+      "credit": "22 April 2023 | Enos Jerry",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36048.jpg",
+      "type": "photograph",
+      "credit": "22 April 2023 | Enos Jerry",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36048-thumb.jpg",
+      "caption": "22 April 2023 Courtesy of Enos Jerry",
+      "subject": "construction"
+    },
+    {
+      "caption": "22 April 2023 Courtesy of Enos Jerry",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36049-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36049.jpg",
+      "credit": "22 April 2023 | Enos Jerry"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36050-thumb.jpg",
+      "type": "photograph",
+      "credit": "22 April 2023 | Enos Jerry",
+      "subject": "construction",
+      "caption": "22 April 2023 Courtesy of Enos Jerry",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36050.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36051-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36051.jpg",
+      "caption": "22 April 2023 Courtesy of Enos Jerry",
+      "credit": "22 April 2023 | Enos Jerry",
+      "type": "photograph"
+    },
+    {
+      "caption": "22 April 2023 Courtesy of Enos Jerry",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36052-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36052.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "22 April 2023 | Enos Jerry"
+    },
+    {
+      "type": "photograph",
+      "caption": "22 April 2023 Courtesy of Enos Jerry",
+      "credit": "22 April 2023 | Enos Jerry",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36053.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36053-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "22 April 2023 | Enos Jerry",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36054.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36054-thumb.jpg",
+      "type": "photograph",
+      "caption": "22 April 2023 Courtesy of Enos Jerry"
+    },
+    {
+      "caption": "21 April 2023 Courtesy of Enos Jerry Site inspection prior to groundbreaking",
+      "credit": "21 April 2023 | Enos Jerry",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36055-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36055.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36056.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-36056-thumb.jpg",
+      "type": "photograph",
+      "caption": "21 April 2023 Courtesy of Enos Jerry Site inspection prior to groundbreaking",
+      "credit": "21 April 2023 | Enos Jerry"
+    },
+    {
+      "caption": "2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking Committee",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-35150.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-35150-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "6 September 2022 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-31453.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-31453-thumb.jpg",
+      "caption": "6 September 2022 Courtesy of Google"
+    },
+    {
+      "caption": "25 August 2022 Courtesy of Google Demolition of meetinghouse underway",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-30957.jpg",
+      "type": "photograph",
+      "credit": "25 August 2022 | Google",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-30957-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-24107.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-24107-thumb.jpg",
+      "credit": "31 July 2021 | Google",
+      "caption": "31 July 2021 Courtesy of Google",
+      "type": "photograph"
+    },
+    {
+      "credit": "2020 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-9577.jpg",
+      "caption": "2020 Courtesy of Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-9577-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-8015.jpg",
+      "caption": "December 2011",
+      "credit": "December 2011",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-8015-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-moresby-papua-new-guinea-temple/port-moresby-papua-new-guinea-temple-11739-main.jpg",
+      "thumb": null,
+      "subject": "unofficial",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "type": "photograph"
+    },
+    {
+      "youtubeID": "MMeJWFSY0z8",
+      "caption": "3D Model created by Brian Olson",
+      "subject": "3d model",
+      "type": "video"
+    },
+    {
+      "subject": "other",
+      "type": "video",
+      "youtubeID": "2dFNTj9lh8U",
+      "caption": "Groundbreaking highlights video created by The Church of Jesus Christ of Latter-day Saints"
+    },
+    {
+      "subject": "other",
+      "type": "video",
+      "youtubeID": "mp5UhFPKfc4",
+      "caption": "News story on groundbreaking announcement created by  EMTV Online"
+    }
+  ]
+}

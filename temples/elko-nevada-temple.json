@@ -1,0 +1,1011 @@
+{
+  "id": "elko-nevada-temple",
+  "name": "Elko Nevada Temple",
+  "description": "The Elko Nevada Temple's open house and dedication dates have been confirmed. A media day is set for Wednesday, August 27, followed by tours for invited guests over two days. Public tours will be available from Saturday, August 30, to Saturday, September 13, excluding Sundays. Elder Gary E. Stevenson of the Quorum of the Twelve Apostles will dedicate the temple on Sunday, October 12, 2025, with the session broadcast to all local units. The temple, which will be approximately 10,000 square feet, is located on a 5.2-acre site adjacent to the Ruby View Golf Course.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:10.721760Z",
+  "__createTime": "2025-10-17T01:24:10.721760Z",
+  "info": {
+    "totalfloorarea": "12,901 square feet",
+    "site": "5.2 acres",
+    "rooms": {
+      "instruction": 1,
+      "baptistry": 1,
+      "sealing": 1
+    },
+    "elevation": "5,133 feet",
+    "height": "108 feet 10 inches"
+  },
+  "location": {
+    "longitude": -115.750084,
+    "latitude": 40.85249525,
+    "city": "Elko",
+    "address": "Ruby Vista Drive",
+    "officialLocation": "Nevada, United States",
+    "state": "Nevada",
+    "postalCode": null,
+    "country": "United States",
+    "phone": "+1 (775) 401-5010"
+  },
+  "closures": {
+    "2025": [
+      "Wednesday, November 26, 2025",
+      "Thursday, November 27, 2025",
+      "Wednesday, December 24, 2025",
+      "Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025"
+    ],
+    "2026": [
+      "Thursday, January 1, 2026",
+      "Saturday, April 4, 2026",
+      "Monday, April 13, 2026 - Monday, April 27, 2026",
+      "Saturday, July 4, 2026",
+      "Saturday, October 3, 2026",
+      "Monday, October 12, 2026 - Monday, October 26, 2026",
+      "Wednesday, November 25, 2026",
+      "Thursday, November 26, 2026",
+      "Thursday, December 24, 2026",
+      "Friday, December 25, 2026",
+      "Thursday, December 31, 2026"
+    ]
+  },
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/elko-nevada-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/elko-nevada-temple?lang=eng",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4138367",
+    "dedicatoryPrayer": null
+  },
+  "dedicatoryPrayer": {},
+  "services": {
+    "arrivalCenter": false,
+    "templeClothing": false,
+    "visitorsCenter": false,
+    "distributionCenter": false,
+    "templeHousing": false
+  },
+  "timeline": [
+    {
+      "date": "April 4, 2021",
+      "milestone": "Announced"
+    },
+    {
+      "by": "Paul B. Pieper",
+      "date": "May 7, 2022",
+      "milestone": "Groundbreaking"
+    },
+    {
+      "date": "October 12, 2025",
+      "milestone": "Dedicated",
+      "by": "Gary E. Stevenson"
+    },
+    {
+      "milestone": "Open House",
+      "date": "30 August–13 September 2025"
+    }
+  ],
+  "more": {
+    "FHECode": "ELKO",
+    "nativeName": "Elko Nevada Temple (English)",
+    "flag": "🇺🇸"
+  },
+  "presidents": [
+    {
+      "years": "2025–2025",
+      "president": "Kendle Bowler",
+      "matron": "Robin Lynn Howell Bowler"
+    }
+  ],
+  "districts": [],
+  "media": [
+    {
+      "full": "https://www.churchofjesuschrist.org/imgs/jgi73fw8hvn8p7x5g43iahh9nb3vwcj3agi33i7r/full/1600%2C/0/default",
+      "type": "photograph",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/jgi73fw8hvn8p7x5g43iahh9nb3vwcj3agi33i7r/full/800%2C/0/default",
+      "subject": "cover",
+      "caption": "Elko Nevada Temple",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63557-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "caption": "© 2025, Intellectual Reserve, Inc. Baptismal Font Oxen",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63557.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2025, Intellectual Reserve, Inc. Celestial Room",
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63558-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63558.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2025, Intellectual Reserve, Inc. Foyer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63559-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63559.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63560.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63560-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2025, Intellectual Reserve, Inc. Art Glass Detail"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63561.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63561-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2025, Intellectual Reserve, Inc. Furniture Grouping"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63562.jpg",
+      "type": "photograph",
+      "caption": "© 2025, Intellectual Reserve, Inc. Celestial Room",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63562-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63563-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Waiting Area",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63563.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63564-thumb.jpg",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63564.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Sealing Room",
+      "type": "photograph",
+      "credit": "2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63565.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Instruction Room Altar",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63565-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63566-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "caption": "© 2025, Intellectual Reserve, Inc. Instruction Room",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63566.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63567-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63567.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "caption": "© 2025, Intellectual Reserve, Inc. Instruction Room",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63568.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63568-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Celestial Room",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63569-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63569.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Baptistry",
+      "subject": "official"
+    },
+    {
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2025, Intellectual Reserve, Inc. Baptismal Font",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63570-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63570.jpg"
+    },
+    {
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63571-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63571.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2025, Intellectual Reserve, Inc. Recommend Desk"
+    },
+    {
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63572.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2025, Intellectual Reserve, Inc. Recommend Desk",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63572-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63573-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63573.jpg",
+      "subject": "official"
+    },
+    {
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63574-thumb.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63574.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63575.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63575-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63576-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63576.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Celestial Room Chairs",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63344.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63344-thumb.jpg"
+    },
+    {
+      "caption": "© 2021, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-21919.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-21919-thumb.jpg",
+      "credit": "2021 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 14 June 2025, Scott Sorensen.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-61350-thumb.jpg",
+      "credit": "14 June 2025 | Scott Sorensen",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-61350.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-61351-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-61351.jpg",
+      "credit": "14 June 2025 | Scott Sorensen",
+      "caption": "© 14 June 2025, Scott Sorensen."
+    },
+    {
+      "subject": "gallery",
+      "credit": "14 June 2025 | Scott Sorensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-61352-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-61352.jpg",
+      "caption": "© 14 June 2025, Scott Sorensen.",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-61353.jpg",
+      "caption": "© 14 June 2025, Scott Sorensen.",
+      "credit": "14 June 2025 | Scott Sorensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-61353-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 14 June 2025, Scott Sorensen.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-61354-thumb.jpg",
+      "credit": "14 June 2025 | Scott Sorensen",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-61354.jpg"
+    },
+    {
+      "caption": "© 14 June 2025, Scott Sorensen.",
+      "type": "photograph",
+      "credit": "14 June 2025 | Scott Sorensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-61355-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-61355.jpg",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-61356.jpg",
+      "subject": "gallery",
+      "credit": "14 June 2025 | Scott Sorensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-61356-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 14 June 2025, Scott Sorensen."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-61357.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-61357-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 14 June 2025, Scott Sorensen.",
+      "credit": "14 June 2025 | Scott Sorensen"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 14 June 2025, Scott Sorensen.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-61358-thumb.jpg",
+      "credit": "14 June 2025 | Scott Sorensen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-61358.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-64203-thumb.jpg",
+      "subject": "construction",
+      "credit": "5 September 2025 | Michael Payzant",
+      "type": "photograph",
+      "caption": "5 September 2025 Courtesy of Michael Payzant",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-64203.jpg"
+    },
+    {
+      "caption": "5 September 2025 Courtesy of Michael Payzant",
+      "credit": "5 September 2025 | Michael Payzant",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-64204-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-64204.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-64205-thumb.jpg",
+      "caption": "5 September 2025 Courtesy of Michael Payzant",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-64205.jpg",
+      "credit": "5 September 2025 | Michael Payzant",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-64206.jpg",
+      "caption": "5 September 2025 Courtesy of Michael Payzant",
+      "credit": "5 September 2025 | Michael Payzant",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-64206-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "2 September 2025 Courtesy of Nathaniel Jones",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63837.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63837-thumb.jpg",
+      "credit": "2 September 2025 | Nathaniel Jones"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63847.jpg",
+      "caption": "2 September 2025 Courtesy of Nathaniel Jones",
+      "credit": "2 September 2025 | Nathaniel Jones",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63847-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "2 September 2025 | Nathaniel Jones",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63849-thumb.jpg",
+      "type": "photograph",
+      "caption": "2 September 2025 Courtesy of Nathaniel Jones",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63849.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63856-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63856.jpg",
+      "caption": "2 September 2025 Courtesy of Nathaniel Jones",
+      "type": "photograph",
+      "credit": "2 September 2025 | Nathaniel Jones"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63864.jpg",
+      "subject": "construction",
+      "credit": "2 September 2025 | Nathaniel Jones",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63864-thumb.jpg",
+      "caption": "2 September 2025 Courtesy of Nathaniel Jones"
+    },
+    {
+      "credit": "2 September 2025 | Nathaniel Jones",
+      "caption": "2 September 2025 Courtesy of Nathaniel Jones",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63865.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63865-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "2 September 2025 Courtesy of Nathaniel Jones",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63866-thumb.jpg",
+      "type": "photograph",
+      "credit": "2 September 2025 | Nathaniel Jones",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63866.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "2 September 2025 | Nathaniel Jones",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63867-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63867.jpg",
+      "caption": "2 September 2025 Courtesy of Nathaniel Jones",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63868.jpg",
+      "subject": "construction",
+      "credit": "2 September 2025 | Nathaniel Jones",
+      "caption": "2 September 2025 Courtesy of Nathaniel Jones",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63868-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63869-thumb.jpg",
+      "credit": "2 September 2025 | Nathaniel Jones",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63869.jpg",
+      "caption": "2 September 2025 Courtesy of Nathaniel Jones",
+      "type": "photograph"
+    },
+    {
+      "caption": "2 September 2025 Courtesy of Nathaniel Jones",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63888.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63888-thumb.jpg",
+      "credit": "2 September 2025 | Nathaniel Jones",
+      "subject": "construction"
+    },
+    {
+      "caption": "2 September 2025 Courtesy of Nathaniel Jones",
+      "credit": "2 September 2025 | Nathaniel Jones",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63890.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63890-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "caption": "2 September 2025 Courtesy of Nathaniel Jones",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63891.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63891-thumb.jpg",
+      "credit": "2 September 2025 | Nathaniel Jones"
+    },
+    {
+      "subject": "construction",
+      "caption": "2 September 2025 Courtesy of Nathaniel Jones",
+      "credit": "2 September 2025 | Nathaniel Jones",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63893.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63893-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "2 September 2025 Courtesy of Nathaniel Jones",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63894.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63894-thumb.jpg",
+      "credit": "2 September 2025 | Nathaniel Jones"
+    },
+    {
+      "credit": "2 September 2025 | Nathaniel Jones",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "2 September 2025 Courtesy of Nathaniel Jones",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63895-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63895.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63897-thumb.jpg",
+      "credit": "2 September 2025 | Nathaniel Jones",
+      "type": "photograph",
+      "caption": "2 September 2025 Courtesy of Nathaniel Jones",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63897.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63899-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63899.jpg",
+      "credit": "2 September 2025 | Nathaniel Jones",
+      "caption": "2 September 2025 Courtesy of Nathaniel Jones",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63900-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63900.jpg",
+      "credit": "2 September 2025 | Nathaniel Jones",
+      "caption": "2 September 2025 Courtesy of Nathaniel Jones"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63901.jpg",
+      "caption": "2 September 2025 Courtesy of Nathaniel Jones",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63901-thumb.jpg",
+      "credit": "2 September 2025 | Nathaniel Jones"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63904-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63904.jpg",
+      "credit": "2 September 2025 | Nathaniel Jones",
+      "caption": "2 September 2025 Courtesy of Nathaniel Jones",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63907.jpg",
+      "type": "photograph",
+      "credit": "2 September 2025 | Nathaniel Jones",
+      "caption": "2 September 2025 Courtesy of Nathaniel Jones",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63907-thumb.jpg"
+    },
+    {
+      "credit": "18 August 2025 | Nate Currey",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63987-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63987.jpg",
+      "caption": "18 August 2025 Courtesy of Nate Currey",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63989.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63989-thumb.jpg",
+      "caption": "18 August 2025 Courtesy of Nate Currey",
+      "type": "photograph",
+      "credit": "18 August 2025 | Nate Currey"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63990-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63990.jpg",
+      "credit": "18 August 2025 | Nate Currey",
+      "caption": "18 August 2025 Courtesy of Nate Currey"
+    },
+    {
+      "caption": "10 May 2025 Courtesy of Julie Eardley",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-60152.jpg",
+      "credit": "10 May 2025 | Julie Eardley",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-60152-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-59894.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-59894-thumb.jpg",
+      "caption": "29 April 2025 Courtesy of Travis Sawyer",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "29 April 2025 | Travis Sawyer"
+    },
+    {
+      "credit": "7 April 2025 | B. Rich Tenney",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-59023.jpg",
+      "type": "photograph",
+      "caption": "7 April 2025 Courtesy of B. Rich Tenney",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-59023-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "28 March 2025 | Kim Qualls",
+      "caption": "28 March 2025 Courtesy of Kim Qualls",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-58726.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-58726-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "28 March 2025 Courtesy of Kim Qualls",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-58727-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-58727.jpg",
+      "type": "photograph",
+      "credit": "28 March 2025 | Kim Qualls"
+    },
+    {
+      "type": "photograph",
+      "credit": "28 March 2025 | Kim Qualls",
+      "caption": "28 March 2025 Courtesy of Kim Qualls",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-58728-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-58728.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-58729-thumb.jpg",
+      "credit": "28 March 2025 | Kim Qualls",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-58729.jpg",
+      "subject": "construction",
+      "caption": "28 March 2025 Courtesy of Kim Qualls"
+    },
+    {
+      "caption": "28 March 2025 Courtesy of Kim Qualls",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-58730.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-58730-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "28 March 2025 | Kim Qualls"
+    },
+    {
+      "credit": "28 March 2025 | Kim Qualls",
+      "caption": "28 March 2025 Courtesy of Kim Qualls",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-58731-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-58731.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-57511.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-57511-thumb.jpg",
+      "credit": "11 February 2025 | Kim Otheim",
+      "type": "photograph",
+      "caption": "11 February 2025 Courtesy of Kim Otheim",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-57073-thumb.jpg",
+      "credit": "26 January 2025 | Amy York",
+      "type": "photograph",
+      "caption": "26 January 2025 Courtesy of Amy York",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-57073.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "22 January 2025 Courtesy of Stefani Rhodehouse Winkelkotter",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-57094.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-57094-thumb.jpg",
+      "subject": "construction",
+      "credit": "22 January 2025 | Stefani Rhodehouse Winkelkotter"
+    },
+    {
+      "credit": "22 January 2025 | Stefani Rhodehouse Winkelkotter",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-57095-thumb.jpg",
+      "subject": "construction",
+      "caption": "22 January 2025 Courtesy of Stefani Rhodehouse Winkelkotter",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-57095.jpg"
+    },
+    {
+      "credit": "1 January 2025 | Stephanie Bourque",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-56470-thumb.jpg",
+      "type": "photograph",
+      "caption": "1 January 2025 Courtesy of Stephanie Bourque",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-56470.jpg"
+    },
+    {
+      "caption": "22 December 2024 Courtesy of Elko NV Temple Progress Facebook page",
+      "subject": "construction",
+      "credit": "22 December 2024 | Elko NV Temple Progress Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-56157-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-56157.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "22 December 2024 Courtesy of Elko NV Temple Progress Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-56158-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-56158.jpg",
+      "credit": "22 December 2024 | Elko NV Temple Progress Facebook page",
+      "type": "photograph"
+    },
+    {
+      "credit": "22 December 2024 | Elko NV Temple Progress Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-56159.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-56159-thumb.jpg",
+      "caption": "22 December 2024 Courtesy of Elko NV Temple Progress Facebook page"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-56160-thumb.jpg",
+      "subject": "construction",
+      "caption": "22 December 2024 Courtesy of Elko NV Temple Progress Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-56160.jpg",
+      "credit": "22 December 2024 | Elko NV Temple Progress Facebook page"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-56013-thumb.jpg",
+      "credit": "4 December 2024 | Julie Eardley",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-56013.jpg",
+      "caption": "4 December 2024 Courtesy of Julie Eardley",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-55665.jpg",
+      "subject": "construction",
+      "caption": "3 December 2024 Courtesy of Julie Eardley",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-55665-thumb.jpg",
+      "type": "photograph",
+      "credit": "3 December 2024 | Julie Eardley"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-55666-thumb.jpg",
+      "caption": "3 December 2024 Courtesy of Julie Eardley",
+      "subject": "construction",
+      "credit": "3 December 2024 | Julie Eardley",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-55666.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-55667-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-55667.jpg",
+      "type": "photograph",
+      "caption": "3 December 2024 Courtesy of Julie Eardley",
+      "credit": "3 December 2024 | Julie Eardley",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-55668.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-55668-thumb.jpg",
+      "credit": "3 December 2024 | Julie Eardley",
+      "caption": "3 December 2024 Courtesy of Julie Eardley",
+      "subject": "construction"
+    },
+    {
+      "credit": "3 December 2024 | Julie Eardley",
+      "caption": "3 December 2024 Courtesy of Julie Eardley",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-55669.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-55669-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "3 December 2024 | Julie Eardley",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-55670-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-55670.jpg",
+      "caption": "3 December 2024 Courtesy of Julie Eardley"
+    },
+    {
+      "caption": "30 November 2024 Courtesy of Tim and Meranda Welsch",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-56014-thumb.jpg",
+      "credit": "30 November 2024 | Tim and Meranda Welsch",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-56014.jpg"
+    },
+    {
+      "credit": "27 November 2024 | B. Rich Tenney",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-55825-thumb.jpg",
+      "subject": "construction",
+      "caption": "27 November 2024 Courtesy of B. Rich Tenney Entrance",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-55825.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-54906.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-54906-thumb.jpg",
+      "credit": "4 November 2024 | Dani Riding Haskin",
+      "type": "photograph",
+      "caption": "4 November 2024 Courtesy of Dani Riding Haskin"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-54359.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-54359-thumb.jpg",
+      "caption": "20 October 2024 Courtesy of Elko NV Temple Progress Facebook page",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "20 October 2024 | Elko NV Temple Progress Facebook page"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-54360-thumb.jpg",
+      "caption": "20 October 2024 Courtesy of Elko NV Temple Progress Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-54360.jpg",
+      "credit": "20 October 2024 | Elko NV Temple Progress Facebook page",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-54361-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-54361.jpg",
+      "subject": "construction",
+      "caption": "20 October 2024 Courtesy of Elko NV Temple Progress Facebook page",
+      "credit": "20 October 2024 | Elko NV Temple Progress Facebook page",
+      "type": "photograph"
+    },
+    {
+      "caption": "20 October 2024 Courtesy of Elko NV Temple Progress Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-54362.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-54362-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "20 October 2024 | Elko NV Temple Progress Facebook page"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-54363.jpg",
+      "caption": "20 October 2024 Courtesy of Elko NV Temple Progress Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-54363-thumb.jpg",
+      "credit": "20 October 2024 | Elko NV Temple Progress Facebook page",
+      "type": "photograph"
+    },
+    {
+      "caption": "20 October 2024 Courtesy of Elko NV Temple Progress Facebook page",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-54364.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-54364-thumb.jpg",
+      "credit": "20 October 2024 | Elko NV Temple Progress Facebook page"
+    },
+    {
+      "type": "photograph",
+      "credit": "20 October 2024 | Elko NV Temple Progress Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-54365.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-54365-thumb.jpg",
+      "subject": "construction",
+      "caption": "20 October 2024 Courtesy of Elko NV Temple Progress Facebook page"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-54366-thumb.jpg",
+      "subject": "construction",
+      "caption": "20 October 2024 Courtesy of Elko NV Temple Progress Facebook page",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-54366.jpg",
+      "credit": "20 October 2024 | Elko NV Temple Progress Facebook page"
+    },
+    {
+      "type": "photograph",
+      "caption": "13 October 2024 Courtesy of Justin Ervin Lehman",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-54703-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-54703.jpg",
+      "credit": "13 October 2024 | Justin Ervin Lehman"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-54704-thumb.jpg",
+      "credit": "13 October 2024 | Justin Ervin Lehman",
+      "caption": "13 October 2024 Courtesy of Justin Ervin Lehman",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-54704.jpg"
+    },
+    {
+      "credit": "13 October 2024 | Justin Ervin Lehman",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-54705.jpg",
+      "caption": "13 October 2024 Courtesy of Justin Ervin Lehman",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-54705-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-54706-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-54706.jpg",
+      "type": "photograph",
+      "caption": "13 October 2024 Courtesy of Justin Ervin Lehman",
+      "credit": "13 October 2024 | Justin Ervin Lehman",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-54707.jpg",
+      "type": "photograph",
+      "credit": "13 October 2024 | Justin Ervin Lehman",
+      "caption": "13 October 2024 Courtesy of Justin Ervin Lehman",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-54707-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-54708.jpg",
+      "subject": "construction",
+      "credit": "13 October 2024 | Justin Ervin Lehman",
+      "caption": "13 October 2024 Courtesy of Justin Ervin Lehman",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-54708-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-54709-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-54709.jpg",
+      "credit": "13 October 2024 | Justin Ervin Lehman",
+      "type": "photograph",
+      "caption": "13 October 2024 Courtesy of Justin Ervin Lehman"
+    },
+    {
+      "type": "photograph",
+      "caption": "6 October 2024 Courtesy of Miles Belnap",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-53813-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-53813.jpg",
+      "credit": "6 October 2024 | Miles Belnap",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-53814-thumb.jpg",
+      "credit": "6 October 2024 | Miles Belnap",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-53814.jpg",
+      "caption": "6 October 2024 Courtesy of Miles Belnap"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-53815-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-53815.jpg",
+      "caption": "6 October 2024 Courtesy of Miles Belnap",
+      "credit": "6 October 2024 | Miles Belnap",
+      "type": "photograph"
+    },
+    {
+      "caption": "6 October 2024 Courtesy of Miles Belnap",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-53816-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-53816.jpg",
+      "subject": "construction",
+      "credit": "6 October 2024 | Miles Belnap"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-53817-thumb.jpg",
+      "caption": "6 October 2024 Courtesy of Miles Belnap",
+      "credit": "6 October 2024 | Miles Belnap",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-53817.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "6 October 2024 Courtesy of Miles Belnap",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-53818-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-53818.jpg",
+      "credit": "6 October 2024 | Miles Belnap",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-53819.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "6 October 2024 | Miles Belnap",
+      "caption": "6 October 2024 Courtesy of Miles Belnap",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-53819-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-53820-thumb.jpg",
+      "caption": "6 October 2024 Courtesy of Miles Belnap",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-53820.jpg",
+      "credit": "6 October 2024 | Miles Belnap"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/elko-nevada-temple/elko-nevada-temple-63344-main.jpg",
+      "type": "photograph",
+      "thumb": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "caption": null,
+      "subject": "unofficial"
+    },
+    {
+      "caption": "3D Model created by Brian Olson",
+      "type": "video",
+      "subject": "3d model",
+      "youtubeID": "cPu1OiwWLB0"
+    }
+  ]
+}

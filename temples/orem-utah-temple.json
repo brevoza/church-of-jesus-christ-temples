@@ -1,0 +1,1591 @@
+{
+  "id": "orem-utah-temple",
+  "name": "Orem Utah Temple",
+  "description": "The Orem Utah Temple is situated between the Wasatch Mountains and Utah Lake, on land originally settled by Norwegian immigrants in 1864. The Church of Jesus Christ of Latter-day Saints acquired the 15-acre site in 2004, which was previously homesteaded by the Williamsen family. The temple's interior design prominently features cherry blossoms, reflecting the area's agricultural history, while the overall aesthetic emphasizes simplicity and natural materials. Announced by President Russell M. Nelson on October 5, 2019, the temple is the nineteenth built in Utah and was dedicated on January 21, 2024. The structure includes a three-story building with a central spire, granite cladding, and various artistic elements inspired by local flora and wetlands.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:24.882511Z",
+  "__createTime": "2025-10-17T01:24:24.882511Z",
+  "info": {
+    "height": "218 feet",
+    "site": "15.39 acres",
+    "numberDedicated": 188,
+    "rooms": {
+      "sealing": 4,
+      "baptistry": 1,
+      "instruction": 4
+    },
+    "elevation": "4,539 feet",
+    "totalfloorarea": "71,998 square feet"
+  },
+  "location": {
+    "city": "Orem",
+    "address": "1451 S 1100 W",
+    "phone": "(+1) 801-762-6720",
+    "postalCode": "84058",
+    "longitude": -111.720916,
+    "country": "United States",
+    "state": "Utah",
+    "latitude": 40.270755,
+    "officialLocation": "Orem, Utah, United States"
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Wednesday, November 26, 2025 - Thursday, November 27, 2025",
+      "Monday, December 15, 2025 - Monday, December 29, 2025",
+      "Tuesday, December 30, 2025",
+      "Wednesday, December 31, 2025"
+    ],
+    "2026": [
+      "Thursday, January 1, 2026",
+      "Monday, February 23, 2026 - Monday, March 9, 2026",
+      "Saturday, April 4, 2026",
+      "Saturday, July 4, 2026",
+      "Friday, July 24, 2026",
+      "Monday, August 24, 2026 - Monday, September 7, 2026",
+      "Saturday, October 3, 2026",
+      "Wednesday, November 25, 2026 - Thursday, November 26, 2026",
+      "Thursday, December 24, 2026 - Friday, December 25, 2026",
+      "Thursday, December 31, 2026"
+    ]
+  },
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/orem-utah-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/orem-utah-temple?lang=eng",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/orem-utah-temple/2024-01-21?lang=eng",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4124791"
+  },
+  "more": {
+    "nativeName": "Orem Utah Temple (English)",
+    "flag": "🇺🇸",
+    "FHECode": "OREM"
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 21 January 2024 by D. Todd Christofferson",
+    "text": "O God, the Eternal Father, Thou great Elohim, Creator of heaven and earth, we present ourselves before Thee in humility to dedicate unto Thee and Thy Son this, the Orem Utah Temple. We are grateful for this privilege, and we pray that Thou wilt look upon us in Thy tender mercy and grant that Thy Holy Spirit may attend us.\nWe are grateful to live in the day of the hastening of Thy work. We thank Thee for the multiplying of temples across the earth in our time. We thank Thee, dear Father, for Thy perfect plan that provided our first estate as spirits in Thy presence, and now our second estate in this mortal sphere, and the promise of celestial glory with Thee and Thy Son for all who are “valiant in the testimony of Jesus.” We are grateful for Thy Beloved Son, whose Atonement and Resurrection enable and sustain Thy plan and redeem us. We feel impelled to exclaim in joy, “For thine is the kingdom, and the power, and the glory, forever” (Matthew 6:13).\nWe are grateful for our membership in The Church of Jesus Christ of Latter-day Saints. Many of us have enjoyed this blessing throughout our lives thanks to the faith and example of our fathers and mothers, grandparents and other ancestors. Through their nobility and sacrifices they built families of faith that have endured and will yet endure through generations. Bless them, dear Father, and help us to be faithful in our time as they were in theirs.\nOthers participating in these dedicatory services have come into the Church as the first in their family’s generations. Bless them and all members similarly situated as they begin a chain of eternal families including both their ancestors and their descendants.\nWe thank Thee for the Book of Mormon, the great instrument of gathering and conversion that Thou has prepared and preserved for this great and last dispensation. We thank Thee that Thou didst raise up the Prophet Joseph Smith and by Thy gift and power enable him to translate and publish this uniquely powerful testament of thy Holy Son, Jesus Christ. Grant that our faith in the Savior may grow as we study the Book of Mormon such that we “shall have power to do whatsoever thing is expedient in [Him]” (Moroni 7:33).\nFather, we recognize The Church of Jesus Christ of Latter-day Saints as the kingdom of God upon the earth, tasked to gather Thy scattered covenant people both here and in the world of spirits. And so, we pray, “May the kingdom of God go forth, that the kingdom of heaven may come, that thou, O God, mayest be glorified in heaven so on earth” (Doctrine and Covenants 65:6).\nNow, Father, on this day of joy and gladness, with hearts full of love and yearning to please Thee, acting at the direction of the First Presidency and in the authority of the Holy Priesthood, we humbly dedicate to Thee and Thy Son, this, the Orem Utah Temple of The Church of Jesus Christ of Latter-day Saints. We pray that Thou wilt accept this offering and put Thy name and the name of Thy Son upon this house that it may indeed become The House of the Lord. We pray that the presence of Thy Holy Spirit may be here continually.\nWe dedicate the foundation, the walls and windows, the roof, and all elements of the construction. We dedicate each of the rooms that they may serve their intended purpose. We dedicate the furnishings and fixtures, the mechanical equipment, the beautiful grounds, and all else pertaining to this holy building.\nWe also dedicate the stake center and service buildings located on this property to the purpose of worshipping Thee in the name of Christ and for accomplishing the work of the Church — the work of salvation and exaltation — in all its facets.\nHoly Father, we ask Thee to bless and protect this temple and the other buildings we dedicate today. Grant that they may not be marred by earthquakes, storms or other natural forces. We pray that they may be protected from evil-disposed persons and any form of desecration. May Thy Saints be permitted to worship and serve Thee here without distraction or disturbance. May Thy servants “go forth from [the temple] armed with thy power, and ... thy name may be upon them, and thy glory be round about them, and thine angels have charge over them” (Doctrine and Covenants 109:22).\nWe pray for Thy blessings upon the leaders, members and missionaries of the Church from the First Presidency to the newest convert. Minister to us through Thy Holy Spirit and the grace of Christ in our individual needs and together as the body of Christ. We ask to be filled with joy and light. We would be holy.\nWe also pray for the United States of America, the host nation for the headquarters of the Church and some 85 of its temples with more to come. For the sake of the righteous, we plead that this nation might be preserved in freedom and that its moral foundations be strengthened. Wilt Thou maintain it as a force for liberty and a beacon of hope in the world. May its citizens repent and turn unto Thee that Thou canst bless them.\nOur gracious God, we thank Thee for this day and for this temple. Most of all, we thank Thee for Thy Beloved and Only Begotten Son, Jesus the Christ. We thank Thee for His birth, His sinless life, His death to atone for our sins, and for His Resurrection that we might have immortality and eternal life. We raise to Thee this dedicatory prayer of gratitude and supplication in the name of Jesus Christ, amen."
+  },
+  "timeline": [
+    {
+      "date": "October 5, 2019",
+      "milestone": "Announced"
+    },
+    {
+      "date": "September 5, 2020",
+      "by": "Craig C. Christensen",
+      "milestone": "Groundbreaking"
+    },
+    {
+      "milestone": "Dedicated",
+      "by": "D. Todd Christofferson",
+      "date": "January 21, 2024"
+    },
+    {
+      "date": "27 October–16 December 2023",
+      "milestone": "Open House"
+    }
+  ],
+  "services": {
+    "templeHousing": false,
+    "distributionCenter": false,
+    "templeClothing": true,
+    "arrivalCenter": false,
+    "visitorsCenter": false
+  },
+  "presidents": [
+    {
+      "matron": "Kristy Nelson Sorber",
+      "years": "2024–2024",
+      "president": "Kenneth Lee Sorber"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Orem Utah Cherry Hill Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Orem Utah City Center Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Orem Utah Geneva Heights Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Orem Utah Lakeridge Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Orem Utah Lakeview Stake"
+    },
+    {
+      "name": "Orem Utah Park Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Orem Utah Stonewood Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Orem Utah Suncrest Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Orem Utah Sunset Heights Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Orem Utah YSA 1st Stake"
+    },
+    {
+      "name": "Orem Utah YSA 2nd Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Orem Utah YSA 3rd Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Orem Utah YSA 4th Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Orem Utah YSA 5th Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Provo Utah Grandview South Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Provo Utah Grandview Stake"
+    },
+    {
+      "name": "Provo Utah Parkway Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Vineyard Utah Grove Park Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Vineyard Utah Springs Park Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Vineyard Utah Springwater Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Vineyard Utah Stake",
+      "type": "stake"
+    }
+  ],
+  "media": [
+    {
+      "subject": "cover",
+      "caption": "Orem Utah Temple",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/071079264cd111eeb455eeeeac1eb5a4c7edde59/full/800%2C/0/default",
+      "type": "photograph",
+      "full": "https://www.churchofjesuschrist.org/imgs/071079264cd111eeb455eeeeac1eb5a4c7edde59/full/1600%2C/0/default"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44415.jpg",
+      "caption": "© 21 January 2024, Intellectual Reserve, Inc. Dedication day",
+      "subject": "official",
+      "credit": "21 January 2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44415-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42110.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42110-thumb.jpg",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "caption": "© 2023, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42111-thumb.jpg",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42111.jpg",
+      "type": "photograph",
+      "credit": "2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2023, Intellectual Reserve, Inc. Door Handle Detail",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42112.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42112-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42113-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42113.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Marriage Waiting Room"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42114-thumb.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42114.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42115.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Celestial Room",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42115-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2023, Intellectual Reserve, Inc. Celestial Room Chandelier",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42116-thumb.jpg",
+      "subject": "official",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42116.jpg"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42117-thumb.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Sealing Room",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42117.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42118.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Baptismal Font Oxen",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42118-thumb.jpg",
+      "type": "photograph",
+      "credit": "2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2023, Intellectual Reserve, Inc. Baptistry",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42119.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42119-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "caption": "© 2023, Intellectual Reserve, Inc. Bride's Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42120-thumb.jpg",
+      "type": "photograph",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42120.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42121.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42121-thumb.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Bride's Room Chandelier",
+      "subject": "official"
+    },
+    {
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42122.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42122-thumb.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Welcome Desk"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2023, Intellectual Reserve, Inc. Grand Staircase Railing Detail",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42123.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42123-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42124-thumb.jpg",
+      "subject": "official",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42124.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Grand Staircase"
+    },
+    {
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2023, Intellectual Reserve, Inc. Instruction Room",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42135.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42135-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42136.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Lobby",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42136-thumb.jpg",
+      "subject": "official",
+      "credit": "2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2020 | Intellectual Reserve, Inc.",
+      "caption": "© 2020, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-10423-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-10423.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-8919-thumb.jpg",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-8919.jpg",
+      "type": "photograph",
+      "credit": "2020",
+      "caption": "2020 Concept site plan"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-63093-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-63093.jpg",
+      "caption": "© 8 August 2025, Brayden Barney.",
+      "type": "photograph",
+      "credit": "8 August 2025 | Brayden Barney",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 8 August 2025, Brayden Barney.",
+      "credit": "8 August 2025 | Brayden Barney",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-63094.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-63094-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 8 August 2025, Brayden Barney.",
+      "credit": "8 August 2025 | Brayden Barney",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-63095-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-63095.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-63096-thumb.jpg",
+      "credit": "8 August 2025 | Brayden Barney",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-63096.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 8 August 2025, Brayden Barney."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-63015.jpg",
+      "credit": "7 August 2025 | Mike Petersen",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-63015-thumb.jpg",
+      "caption": "© 7 August 2025, Mike Petersen.",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-62145.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-62145-thumb.jpg",
+      "caption": "© 3 July 2025, Mike Petersen.",
+      "type": "photograph",
+      "credit": "3 July 2025 | Mike Petersen"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-61793-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 15 June 2025, Frank Lewis. A blue sky and the Wasatch Mountain behind the Orem Utah Temple",
+      "credit": "15 June 2025 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-61793.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-61794-thumb.jpg",
+      "credit": "15 June 2025 | Frank Lewis",
+      "caption": "© 15 June 2025, Frank Lewis. A blue sky and the Wasatch Mountain behind the Orem Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-61794.jpg",
+      "subject": "gallery"
+    },
+    {
+      "credit": "15 June 2025 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-61795.jpg",
+      "caption": "© 15 June 2025, Frank Lewis. A blue sky and the Wasatch Mountain behind the Orem Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-61795-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 5 April 2025, Frank Lewis. Snow-covered mountain peaks and heavenly clouds at the Orem Utah Temple",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "5 April 2025 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-59372.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-59372-thumb.jpg"
+    },
+    {
+      "caption": "© 5 April 2025, Frank Lewis. Snow-covered mountain peaks and heavenly clouds at the Orem Utah Temple",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-59373-thumb.jpg",
+      "credit": "5 April 2025 | Frank Lewis",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-59373.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-59374-thumb.jpg",
+      "credit": "5 April 2025 | Frank Lewis",
+      "subject": "gallery",
+      "caption": "© 5 April 2025, Frank Lewis. Snow-covered mountain peaks and heavenly clouds at the Orem Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-59374.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-58905.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-58905-thumb.jpg",
+      "caption": "© 1 April 2025, Mahjolee Kershaw.",
+      "type": "photograph",
+      "credit": "1 April 2025 | Mahjolee Kershaw"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-55329-thumb.jpg",
+      "credit": "2 November 2024 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-55329.jpg",
+      "type": "photograph",
+      "caption": "© 2 November 2024, Frank Lewis. Sun rising on the Orem Utah Temple"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 10 October 2024, Preston Duke.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-53938.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-53938-thumb.jpg",
+      "type": "photograph",
+      "credit": "10 October 2024 | Preston Duke"
+    },
+    {
+      "credit": "28 August 2024 | Miles Belnap",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-53744-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-53744.jpg",
+      "caption": "© 28 August 2024, Miles Belnap.",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-53745.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-53745-thumb.jpg",
+      "caption": "© 28 August 2024, Miles Belnap.",
+      "credit": "28 August 2024 | Miles Belnap"
+    },
+    {
+      "credit": "28 August 2024 | Miles Belnap",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-53746.jpg",
+      "caption": "© 28 August 2024, Miles Belnap.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-53746-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 10 August 2024, Frank Lewis. A dark cloudy sky over the Orem Utah Temple",
+      "credit": "10 August 2024 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-51364-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-51364.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-51372.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-51372-thumb.jpg",
+      "caption": "© 10 August 2024, Frank Lewis. After the storm clouds passed the Orem Utah Temple",
+      "credit": "10 August 2024 | Frank Lewis"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "10 August 2024 | Frank Lewis",
+      "caption": "© 10 August 2024, Frank Lewis. Summer colors under storm clouds at the Orem Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-51373.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-51373-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-51643-thumb.jpg",
+      "credit": "10 August 2024 | Joseph Brems",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-51643.jpg",
+      "caption": "© 10 August 2024, Joseph Brems.",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-51644-thumb.jpg",
+      "caption": "© 10 August 2024, Joseph Brems.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-51644.jpg",
+      "credit": "10 August 2024 | Joseph Brems"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-51393-thumb.jpg",
+      "credit": "10 August 2024 | Joseph Brems",
+      "type": "photograph",
+      "caption": "© 10 August 2024, Joseph Brems.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-51393.jpg"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 1 August 2024, Frank Lewis. Rays of light break through the hazy sky above the Orem Utah Temple",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-51085-thumb.jpg",
+      "credit": "1 August 2024 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-51085.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-49335-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-49335.jpg",
+      "caption": "© 30 May 2024, Michael A McCorristin.",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "30 May 2024 | Michael A McCorristin"
+    },
+    {
+      "credit": "30 April 2024 | Aaron Nuffer",
+      "caption": "© 30 April 2024, Aaron Nuffer.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-53344-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-53344.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 30 April 2024, Aaron Nuffer.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-53345-thumb.jpg",
+      "credit": "30 April 2024 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-53345.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-53346.jpg",
+      "credit": "30 April 2024 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-53346-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 30 April 2024, Aaron Nuffer."
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-53347.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-53347-thumb.jpg",
+      "credit": "30 April 2024 | Aaron Nuffer",
+      "subject": "gallery",
+      "caption": "© 30 April 2024, Aaron Nuffer."
+    },
+    {
+      "caption": "© 30 April 2024, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-53348.jpg",
+      "type": "photograph",
+      "credit": "30 April 2024 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-53348-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 30 April 2024, Aaron Nuffer.",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-53349-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-53349.jpg",
+      "credit": "30 April 2024 | Aaron Nuffer"
+    },
+    {
+      "caption": "© 30 April 2024, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-53350.jpg",
+      "subject": "gallery",
+      "credit": "30 April 2024 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-53350-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 27 April 2024, Frank Lewis. Cherry blossoms at the Orem Utah Temple",
+      "credit": "27 April 2024 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-48258.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-48258-thumb.jpg"
+    },
+    {
+      "credit": "27 April 2024 | Frank Lewis",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-48300.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-48300-thumb.jpg",
+      "caption": "© 27 April 2024, Frank Lewis. Tulips at the rear entrance of the Orem Utah Temple"
+    },
+    {
+      "subject": "gallery",
+      "credit": "27 April 2024 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-48301-thumb.jpg",
+      "caption": "© 27 April 2024, Frank Lewis. Tulips at the rear entrance of the Orem Utah Temple",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-48301.jpg"
+    },
+    {
+      "credit": "27 April 2024 | Frank Lewis",
+      "type": "photograph",
+      "caption": "© 27 April 2024, Frank Lewis. Tulips at the rear entrance of the Orem Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-48302-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-48302.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "credit": "27 April 2024 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-48321.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-48321-thumb.jpg",
+      "caption": "© 27 April 2024, Frank Lewis. South elevation of the Orem Utah Temple",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-48325-thumb.jpg",
+      "type": "photograph",
+      "credit": "27 April 2024 | Frank Lewis",
+      "caption": "© 27 April 2024, Frank Lewis. North elevation of the Orem Utah Temple",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-48325.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "27 April 2024 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-48326.jpg",
+      "caption": "© 27 April 2024, Frank Lewis. A perspective view from the east of the Orem Utah Temple",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-48326-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-48327.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-48327-thumb.jpg",
+      "caption": "© 27 April 2024, Frank Lewis. A perspective view from the east of the Orem Utah Temple",
+      "type": "photograph",
+      "credit": "27 April 2024 | Frank Lewis"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-48328-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 27 April 2024, Frank Lewis. A perspective view from the east of the Orem Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-48328.jpg",
+      "type": "photograph",
+      "credit": "27 April 2024 | Frank Lewis"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-48344.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-48344-thumb.jpg",
+      "subject": "gallery",
+      "credit": "27 April 2024 | Frank Lewis",
+      "caption": "© 27 April 2024, Frank Lewis. Pavers on the courtyard of the Orem Utah Temple"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-52407-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 24 March 2024, Aaron Nuffer.",
+      "credit": "24 March 2024 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-52407.jpg"
+    },
+    {
+      "caption": "© 24 March 2024, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-52408-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-52408.jpg",
+      "type": "photograph",
+      "credit": "24 March 2024 | Aaron Nuffer",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-52409.jpg",
+      "subject": "gallery",
+      "caption": "© 24 March 2024, Aaron Nuffer.",
+      "type": "photograph",
+      "credit": "24 March 2024 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-52409-thumb.jpg"
+    },
+    {
+      "caption": "© 24 March 2024, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-52410-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-52410.jpg",
+      "subject": "gallery",
+      "credit": "24 March 2024 | Aaron Nuffer"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-52411-thumb.jpg",
+      "credit": "24 March 2024 | Aaron Nuffer",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-52411.jpg",
+      "caption": "© 24 March 2024, Aaron Nuffer.",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-52412-thumb.jpg",
+      "credit": "24 March 2024 | Aaron Nuffer",
+      "caption": "© 24 March 2024, Aaron Nuffer.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-52412.jpg"
+    },
+    {
+      "credit": "24 March 2024 | Aaron Nuffer",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-52413-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-52413.jpg",
+      "caption": "© 24 March 2024, Aaron Nuffer.",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 24 March 2024, Aaron Nuffer.",
+      "credit": "24 March 2024 | Aaron Nuffer",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-52414.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-52414-thumb.jpg"
+    },
+    {
+      "credit": "21 March 2024 | Frank Lewis",
+      "caption": "© 21 March 2024, Frank Lewis. Early morning; watching the night turn into day at the Orem Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-46196.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-46196-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "21 March 2024 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-46197.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-46197-thumb.jpg",
+      "caption": "© 21 March 2024, Frank Lewis. Early morning; watching the night turn into day at the Orem Utah Temple"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-46100-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 18 March 2024, Pam Burt.",
+      "credit": "18 March 2024 | Pam Burt",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-46100.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-46101.jpg",
+      "caption": "© 18 March 2024, Pam Burt.",
+      "credit": "18 March 2024 | Pam Burt",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-46101-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-46090-thumb.jpg",
+      "caption": "© 16 March 2024, Frank Lewis. Sunset at the Orem Utah Temple",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-46090.jpg",
+      "credit": "16 March 2024 | Frank Lewis",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-45331.jpg",
+      "credit": "15 February 2024 | Braxton Todd",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-45331-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 15 February 2024, Braxton Todd.",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44761-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44761.jpg",
+      "subject": "gallery",
+      "credit": "31 January 2024 | Alan Flake Parry",
+      "caption": "© 31 January 2024, Alan Flake Parry."
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 21 January 2024, Don Savage. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44508-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44508.jpg",
+      "type": "photograph",
+      "credit": "21 January 2024 | Don Savage"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44509.jpg",
+      "caption": "© 21 January 2024, Don Savage. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44509-thumb.jpg",
+      "credit": "21 January 2024 | Don Savage",
+      "subject": "gallery"
+    },
+    {
+      "credit": "21 January 2024 | Don Savage",
+      "type": "photograph",
+      "caption": "© 21 January 2024, Don Savage. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44510-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44510.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44511-thumb.jpg",
+      "caption": "© 21 January 2024, Don Savage. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44511.jpg",
+      "credit": "21 January 2024 | Don Savage"
+    },
+    {
+      "caption": "© 26 December 2023, Brian Whiting.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-43939-thumb.jpg",
+      "subject": "gallery",
+      "credit": "26 December 2023 | Brian Whiting",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-43939.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-59328-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 21 August 2023, Gina Decker.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-59328.jpg",
+      "credit": "21 August 2023 | Gina Decker"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-39549-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 12 August 2023, Greg Farley.",
+      "credit": "12 August 2023 | Greg Farley",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-39549.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-39593.jpg",
+      "credit": "12 August 2023 | Frank Lewis",
+      "type": "photograph",
+      "caption": "© 12 August 2023, Frank Lewis.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-39593-thumb.jpg"
+    },
+    {
+      "credit": "12 August 2023 | Frank Lewis",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-39594.jpg",
+      "caption": "© 12 August 2023, Frank Lewis.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-39594-thumb.jpg"
+    },
+    {
+      "caption": "© 5 August 2023, Frank Lewis.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-39349.jpg",
+      "credit": "5 August 2023 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-39349-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 3 June 2023, Greg Farley.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-37503.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-37503-thumb.jpg",
+      "credit": "3 June 2023 | Greg Farley",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-37506-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-37506.jpg",
+      "caption": "© 3 June 2023, Greg Farley.",
+      "credit": "3 June 2023 | Greg Farley"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-37243.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-37243-thumb.jpg",
+      "credit": "28 May 2023 | Greg Farley",
+      "caption": "© 28 May 2023, Greg Farley."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44416-thumb.jpg",
+      "caption": "21 January 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44416.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "21 January 2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "21 January 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "credit": "21 January 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44417.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44417-thumb.jpg"
+    },
+    {
+      "credit": "21 January 2024 | Intellectual Reserve, Inc.",
+      "caption": "21 January 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44418-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44418.jpg"
+    },
+    {
+      "credit": "21 January 2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44419-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44419.jpg",
+      "caption": "21 January 2024 Courtesy of Intellectual Reserve, Inc. Dedication day"
+    },
+    {
+      "credit": "21 January 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44420-thumb.jpg",
+      "caption": "21 January 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44420.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44421-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44421.jpg",
+      "caption": "21 January 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "credit": "21 January 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44422-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44422.jpg",
+      "subject": "construction",
+      "caption": "21 January 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "credit": "21 January 2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "21 January 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44423-thumb.jpg",
+      "credit": "21 January 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44423.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "21 January 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44424.jpg",
+      "subject": "construction",
+      "credit": "21 January 2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44424-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "21 January 2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44425-thumb.jpg",
+      "caption": "21 January 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44425.jpg"
+    },
+    {
+      "caption": "21 January 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44426-thumb.jpg",
+      "credit": "21 January 2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44426.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44427-thumb.jpg",
+      "caption": "21 January 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44427.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "21 January 2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44428-thumb.jpg",
+      "caption": "21 January 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44428.jpg",
+      "credit": "21 January 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "credit": "21 January 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "caption": "21 January 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44429.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44429-thumb.jpg"
+    },
+    {
+      "credit": "21 January 2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44430.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44430-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "21 January 2024 Courtesy of Intellectual Reserve, Inc. Dedication day"
+    },
+    {
+      "credit": "21 January 2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44431.jpg",
+      "caption": "21 January 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44431-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44432.jpg",
+      "credit": "20 January 2024 | Vard Lunnen",
+      "caption": "20 January 2024 Courtesy of Vard Lunnen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44432-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44153.jpg",
+      "subject": "construction",
+      "caption": "2 January 2024 Courtesy of Josh Bengtzen",
+      "credit": "2 January 2024 | Josh Bengtzen",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44153-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44154-thumb.jpg",
+      "type": "photograph",
+      "caption": "2 January 2024 Courtesy of Josh Bengtzen",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44154.jpg",
+      "credit": "2 January 2024 | Josh Bengtzen"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44155.jpg",
+      "credit": "2 January 2024 | Josh Bengtzen",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-44155-thumb.jpg",
+      "subject": "construction",
+      "caption": "2 January 2024 Courtesy of Josh Bengtzen"
+    },
+    {
+      "credit": "17 December 2023 | Scott Waite",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-43706.jpg",
+      "subject": "construction",
+      "caption": "17 December 2023 Courtesy of Scott Waite",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-43706-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-43645.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "16 December 2023 Courtesy of James Turner",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-43645-thumb.jpg",
+      "credit": "16 December 2023 | James Turner"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-43631.jpg",
+      "subject": "construction",
+      "credit": "15 December 2023 | Jonas Scoubes",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-43631-thumb.jpg",
+      "caption": "15 December 2023 Courtesy of Jonas Scoubes View of temple from I-15"
+    },
+    {
+      "type": "photograph",
+      "caption": "15 December 2023 Courtesy of Charles Schmalz Railroad side of the temple",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-43716-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-43716.jpg",
+      "credit": "15 December 2023 | Charles Schmalz"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-43644.jpg",
+      "subject": "construction",
+      "credit": "13 December 2023 | James Turner",
+      "type": "photograph",
+      "caption": "13 December 2023 Courtesy of James Turner",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-43644-thumb.jpg"
+    },
+    {
+      "caption": "12 December 2023 Courtesy of Jonas Scoubes",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-43624-thumb.jpg",
+      "credit": "12 December 2023 | Jonas Scoubes",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-43624.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "12 December 2023 | Jonas Scoubes",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-43625-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-43625.jpg",
+      "caption": "12 December 2023 Courtesy of Jonas Scoubes",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42960-thumb.jpg",
+      "credit": "12 November 2023 | Polina Arciniega Chindina",
+      "caption": "12 November 2023 Courtesy of Polina Arciniega Chindina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42960.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "credit": "12 November 2023 | Polina Arciniega Chindina",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42961.jpg",
+      "type": "photograph",
+      "caption": "12 November 2023 Courtesy of Polina Arciniega Chindina",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42961-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42962-thumb.jpg",
+      "credit": "12 November 2023 | Polina Arciniega Chindina",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42962.jpg",
+      "caption": "12 November 2023 Courtesy of Polina Arciniega Chindina",
+      "type": "photograph"
+    },
+    {
+      "credit": "11 November 2023 | Scott Waite",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42963.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42963-thumb.jpg",
+      "caption": "11 November 2023 Courtesy of Scott Waite"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-43044-thumb.jpg",
+      "credit": "6 November 2023 | Michael Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-43044.jpg",
+      "type": "photograph",
+      "caption": "6 November 2023 Courtesy of Michael Lewis"
+    },
+    {
+      "credit": "5 November 2023 | Josh Packer",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42990.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42990-thumb.jpg",
+      "caption": "5 November 2023 Courtesy of Josh Packer"
+    },
+    {
+      "caption": "4 November 2023 Courtesy of Gavin Stone",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42537.jpg",
+      "credit": "4 November 2023 | Gavin Stone",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42537-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-51354-thumb.jpg",
+      "type": "photograph",
+      "credit": "4 November 2023 | Mason Rock",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-51354.jpg",
+      "caption": "4 November 2023 Courtesy of Mason Rock"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-51355-thumb.jpg",
+      "caption": "4 November 2023 Courtesy of Mason Rock",
+      "subject": "construction",
+      "credit": "4 November 2023 | Mason Rock",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-51355.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "credit": "4 November 2023 | Mason Rock",
+      "caption": "4 November 2023 Courtesy of Mason Rock",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-51357.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-51357-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "4 November 2023 | Mason Rock",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-51358-thumb.jpg",
+      "type": "photograph",
+      "caption": "4 November 2023 Courtesy of Mason Rock",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-51358.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-51360.jpg",
+      "credit": "4 November 2023 | Mason Rock",
+      "type": "photograph",
+      "caption": "4 November 2023 Courtesy of Mason Rock",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-51360-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42340.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42340-thumb.jpg",
+      "type": "photograph",
+      "caption": "28 October 2023 Courtesy of Kary Ann Hoopes",
+      "credit": "28 October 2023 | Kary Ann Hoopes"
+    },
+    {
+      "subject": "construction",
+      "credit": "28 October 2023 | Kary Ann Hoopes",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42341.jpg",
+      "caption": "28 October 2023 Courtesy of Kary Ann Hoopes",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42341-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42349.jpg",
+      "credit": "28 October 2023 | Carolyn Ralph",
+      "subject": "construction",
+      "caption": "28 October 2023 Courtesy of Carolyn Ralph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42349-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42351-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42351.jpg",
+      "caption": "27 October 2023 Courtesy of Kelsy Farrell",
+      "subject": "construction",
+      "credit": "27 October 2023 | Kelsy Farrell"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42356-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42356.jpg",
+      "credit": "26 October 2023 | Robert Moore",
+      "caption": "26 October 2023 Courtesy of Robert Moore"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42424-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42424.jpg",
+      "caption": "24 October 2023 Courtesy of Brynna Blair Jorgensen",
+      "type": "photograph",
+      "credit": "24 October 2023 | Brynna Blair Jorgensen"
+    },
+    {
+      "type": "photograph",
+      "credit": "23 October 2023 | Kelsy Farrell",
+      "subject": "construction",
+      "caption": "23 October 2023 Courtesy of Kelsy Farrell",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42339-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42339.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42350.jpg",
+      "type": "photograph",
+      "credit": "23 October 2023 | Jill Bishop Adair",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42350-thumb.jpg",
+      "caption": "23 October 2023 Courtesy of Jill Bishop Adair",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "23 October 2023 | Carine Strom Clark",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42425-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42425.jpg",
+      "caption": "23 October 2023 Courtesy of Carine Strom Clark",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": "23 October 2023 Courtesy of Nick Crow",
+      "credit": "23 October 2023 | Nick Crow",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42191-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42191.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42357.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42357-thumb.jpg",
+      "caption": "22 October 2023 Courtesy of Mike Provard",
+      "subject": "construction",
+      "credit": "22 October 2023 | Mike Provard",
+      "type": "photograph"
+    },
+    {
+      "credit": "21 October 2023 | Patrick Liechty",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42342-thumb.jpg",
+      "caption": "21 October 2023 Courtesy of Patrick Liechty",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42342.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "21 October 2023 | Jordan Reimschüssel",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42128.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42128-thumb.jpg",
+      "caption": "21 October 2023 Courtesy of Jordan Reimschüssel Open house"
+    },
+    {
+      "subject": "construction",
+      "caption": "21 October 2023 Courtesy of Jordan Reimschüssel Open house",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42129.jpg",
+      "type": "photograph",
+      "credit": "21 October 2023 | Jordan Reimschüssel",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42129-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42130.jpg",
+      "subject": "construction",
+      "credit": "21 October 2023 | Jordan Reimschüssel",
+      "caption": "21 October 2023 Courtesy of Jordan Reimschüssel Open house",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42130-thumb.jpg"
+    },
+    {
+      "caption": "21 October 2023 Courtesy of Jordan Reimschüssel Open house",
+      "credit": "21 October 2023 | Jordan Reimschüssel",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42131.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42131-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42132.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42132-thumb.jpg",
+      "caption": "21 October 2023 Courtesy of Jordan Reimschüssel Open house",
+      "type": "photograph",
+      "credit": "21 October 2023 | Jordan Reimschüssel",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "20 October 2023 | Kelsy Farrell",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42192.jpg",
+      "caption": "20 October 2023 Courtesy of Kelsy Farrell",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-42192-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "17 October 2023 | Vard Lunnen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41927.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41927-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "17 October 2023 Courtesy of Vard Lunnen"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41928.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41928-thumb.jpg",
+      "type": "photograph",
+      "credit": "17 October 2023 | Vard Lunnen",
+      "caption": "17 October 2023 Courtesy of Vard Lunnen"
+    },
+    {
+      "type": "photograph",
+      "caption": "17 October 2023 Courtesy of Vard Lunnen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41929.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41929-thumb.jpg",
+      "subject": "construction",
+      "credit": "17 October 2023 | Vard Lunnen"
+    },
+    {
+      "subject": "construction",
+      "caption": "13 October 2023 Courtesy of Sharon Goff",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41811-thumb.jpg",
+      "credit": "13 October 2023 | Sharon Goff",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41811.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41514-thumb.jpg",
+      "subject": "construction",
+      "caption": "4 October 2023 Courtesy of Nancy Trevino",
+      "credit": "4 October 2023 | Nancy Trevino",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41514.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "4 October 2023 | Nancy Trevino",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41515-thumb.jpg",
+      "caption": "4 October 2023 Courtesy of Nancy Trevino",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41515.jpg"
+    },
+    {
+      "credit": "1 October 2023 | Sarah Smith",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41391-thumb.jpg",
+      "caption": "1 October 2023 Courtesy of Sarah Smith",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41391.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41393.jpg",
+      "subject": "construction",
+      "credit": "1 October 2023 | Amanda Zirbel Kidman",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41393-thumb.jpg",
+      "caption": "1 October 2023 Courtesy of Amanda Zirbel Kidman"
+    },
+    {
+      "type": "photograph",
+      "credit": "1 October 2023 | James and Diane Hacking",
+      "subject": "construction",
+      "caption": "1 October 2023 Courtesy of James and Diane Hacking",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41395.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41395-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41226-thumb.jpg",
+      "credit": "29 September 2023 | Santiago Garcia",
+      "caption": "29 September 2023 Courtesy of Santiago Garcia",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41226.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41229-thumb.jpg",
+      "type": "photograph",
+      "caption": "29 September 2023 Courtesy of Santiago Garcia",
+      "credit": "29 September 2023 | Santiago Garcia",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41229.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "29 September 2023 Courtesy of Santiago Garcia",
+      "credit": "29 September 2023 | Santiago Garcia",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41230.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41230-thumb.jpg"
+    },
+    {
+      "caption": "29 September 2023 Courtesy of Santiago Garcia",
+      "credit": "29 September 2023 | Santiago Garcia",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41235-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41235.jpg"
+    },
+    {
+      "caption": "28 September 2023 Courtesy of Kevin Fuller",
+      "credit": "28 September 2023 | Kevin Fuller",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41392.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41392-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-40968.jpg",
+      "caption": "21 September 2023 Courtesy of Samantha Kemp Morning sun over the temple",
+      "credit": "21 September 2023 | Samantha Kemp",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-40968-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41599-thumb.jpg",
+      "credit": "16 September 2023 | Natalie Bowers",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41599.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "16 September 2023 Courtesy of Natalie Bowers"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41600.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41600-thumb.jpg",
+      "caption": "16 September 2023 Courtesy of Natalie Bowers",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "16 September 2023 | Natalie Bowers"
+    },
+    {
+      "credit": "16 September 2023 | Natalie Bowers",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41601.jpg",
+      "type": "photograph",
+      "caption": "16 September 2023 Courtesy of Natalie Bowers",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41601-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41602-thumb.jpg",
+      "subject": "construction",
+      "credit": "16 September 2023 | Natalie Bowers",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-41602.jpg",
+      "caption": "16 September 2023 Courtesy of Natalie Bowers"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-40517-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-40517.jpg",
+      "subject": "construction",
+      "credit": "7 September 2023 | Alan Christensen",
+      "caption": "7 September 2023 Courtesy of Alan Christensen"
+    },
+    {
+      "credit": "7 September 2023 | Alan Christensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-40518-thumb.jpg",
+      "subject": "construction",
+      "caption": "7 September 2023 Courtesy of Alan Christensen",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-40518.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-40507.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-40507-thumb.jpg",
+      "caption": "1 September 2023 Courtesy of Charles Schmalz",
+      "type": "photograph",
+      "credit": "1 September 2023 | Charles Schmalz"
+    },
+    {
+      "type": "photograph",
+      "credit": "31 August 2023 | Scott Andersen",
+      "caption": "31 August 2023 Courtesy of Scott Andersen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-40728-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-40728.jpg"
+    },
+    {
+      "thumb": null,
+      "subject": "unofficial",
+      "caption": null,
+      "type": "photograph",
+      "credit": "© Greg Farley. All rights reserved.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/orem-utah-temple/orem-utah-temple-39549-main.jpg"
+    },
+    {
+      "subject": "3d model",
+      "caption": "3D Model created by Brian Olson",
+      "youtubeID": "7_xjHwhvFb8",
+      "type": "video"
+    },
+    {
+      "caption": "Virtual Tour created by The Church of Jesus Christ of Latter-day Saints",
+      "type": "video",
+      "subject": "virtual tour",
+      "youtubeID": "5Kt0ydvhAd0"
+    },
+    {
+      "caption": "Groundbreaking video created by The Church of Jesus Christ of Latter-day Saints",
+      "type": "video",
+      "subject": "other",
+      "youtubeID": "rVNpZquVZ70"
+    }
+  ]
+}

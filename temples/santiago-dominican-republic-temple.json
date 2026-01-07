@@ -1,0 +1,64 @@
+{
+  "id": "santiago-dominican-republic-temple",
+  "name": "Santiago Dominican Republic Temple",
+  "description": "The Santiago Dominican Republic Temple is in the planning phase, with no groundbreaking date or official site location announced. President Russell M. Nelson revealed the intention to build this temple during the 194th Semiannual General Conference on October 6, 2024. This temple will be the second in the Dominican Republic, which is home to nearly 150,000 Latter-day Saints across about 200 congregations. Santiago is the country's second largest city. The first temple, located in Santo Domingo, was dedicated in 2000.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:32.259367Z",
+  "__createTime": "2025-10-17T01:24:32.259367Z",
+  "location": {
+    "postalCode": null,
+    "city": "Santiago",
+    "latitude": null,
+    "country": "Dominican Republic",
+    "phone": null,
+    "officialLocation": "Dominican Republic",
+    "state": null,
+    "longitude": null,
+    "address": null
+  },
+  "more": {
+    "nativeName": "Templo de Santiago, República Dominicana (Spanish)",
+    "flag": null
+  },
+  "services": {
+    "templeClothing": false,
+    "cafeteria": false,
+    "distributionCenter": false,
+    "arrivalCenter": false,
+    "templeHousing": false
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/santiago-dominican-republic-temple?lang=eng",
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/santiago-dominican-republic-temple/",
+    "appointment": null
+  },
+  "timeline": [
+    {
+      "date": "October 6, 2024",
+      "milestone": "Announced"
+    }
+  ],
+  "closures": {},
+  "dedicatoryPrayer": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "subject": "cover",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-dominican-republic-temple/santiago-dominican-republic-temple-53830.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-dominican-republic-temple/santiago-dominican-republic-temple-53830.jpg",
+      "credit": "churchofjesuschrist.org",
+      "caption": "Santiago Dominican Republic Temple"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-dominican-republic-temple/santiago-dominican-republic-temple-53830.jpg",
+      "credit": "23 February 2024 | Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-dominican-republic-temple/santiago-dominican-republic-temple-53830-thumb.jpg",
+      "caption": "23 February 2024 Courtesy of Google"
+    }
+  ]
+}

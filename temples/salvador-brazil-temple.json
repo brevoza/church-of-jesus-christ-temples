@@ -1,0 +1,1277 @@
+{
+  "id": "salvador-brazil-temple",
+  "name": "Salvador Brazil Temple",
+  "description": "The Salvador Brazil Temple will be the eleventh temple established in Brazil. President Russell M. Nelson announced its construction on October 7, 2018, during the 188th Semiannual General Conference. At that time, Brazil had the third-largest population of Latter-day Saints, totaling 1.39 million members. The temple is situated on a knoll in the Patamares neighborhood, easily accessible from major routes and close to the Luís Eduardo Magalhães International Airport. The temple will feature Portuguese colonial-style architecture and is set to open for public tours from August 22 to September 7, 2024, with its dedication scheduled for October 20, 2024.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:31.109204Z",
+  "__createTime": "2025-10-17T01:24:31.109204Z",
+  "info": {
+    "rooms": {
+      "baptistry": 1,
+      "sealing": 2,
+      "instruction": 2
+    },
+    "elevation": "82 feet",
+    "numberDedicated": 199,
+    "site": "4.6 acres",
+    "totalfloorarea": "29,963 square feet"
+  },
+  "location": {
+    "postalCode": "Bahia",
+    "city": "Piata",
+    "state": null,
+    "address": "Avenida Luis Viana Filho 9636",
+    "officialLocation": "Salvador, Bahia, Brazil",
+    "phone": "Brazil",
+    "country": "41650-500",
+    "latitude": -12.929251,
+    "longitude": -38.386386
+  },
+  "services": {
+    "distributionCenter": true,
+    "visitorsCenter": false,
+    "templeClothing": false,
+    "arrivalCenter": false,
+    "templeHousing": true
+  },
+  "more": {
+    "nativeName": "Templo do Salvador (Portuguese)",
+    "flag": null,
+    "FHECode": "SALVA"
+  },
+  "links": {
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4114411",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/salvador-brazil-temple/2024-10-20?lang=eng",
+    "official": "https://www.churchofjesuschrist.org/temples/details/salvador-brazil-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/salvador-brazil-temple/"
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Monday, October 6, 2025 - Monday, October 20, 2025"
+    ],
+    "2026": [
+      "Monday, March 30, 2026 - Monday, April 13, 2026",
+      "Monday, September 28, 2026 - Monday, October 12, 2026"
+    ]
+  },
+  "timeline": [
+    {
+      "date": "October 7, 2018",
+      "milestone": "Announced"
+    },
+    {
+      "by": "Adilson de Paula Parrella",
+      "milestone": "Groundbreaking",
+      "date": "August 7, 2021"
+    },
+    {
+      "milestone": "Dedicated",
+      "by": "Neil L. Andersen",
+      "date": "October 20, 2024"
+    },
+    {
+      "milestone": "Open House",
+      "date": "22 August–7 September 2024"
+    }
+  ],
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 20 October 2024 by Neil L. Andersen",
+    "text": "O God, our Eternal Father, in reverence and love and in the name of Thy Beloved Son, we come unto Thee to dedicate this holy and sacred house, the Salvador Brazil Temple.\nWe thank Thee, Father, for this choice land of Brazil with its freedom to openly worship Thee and Thy Son. We thank Thee for the goodness of Thy sons and daughters here in this country, and especially for those in this region of Salvador who have embraced the restored gospel of Thy Son, those who are living and those who are now beyond the veil. We especially honor those early Saints for their faith and courage and the devoted missionaries who have served in this part of Brazil.\nFather, we are grateful for the Restoration of the gospel through the Prophet Joseph Smith and for Thy kindness to us in restoring to earth the priesthood keys and ordinances of the holy temple, allowing us to seal in heaven what is sealed here on earth. We are humbled by those here in Brazil and across the world who are honest in their tithes, allowing this sacred house of the Lord to be constructed and maintaining the scores of temples in dozens of nations. We pray, “May the kingdom of God go forth, that the kingdom of heaven may come, that thou, O God, mayest be glorified in heaven [and] on earth” (Doctrine and Covenants 65:6).\nNow, as an Apostle of the Lord Jesus Christ, with the authority of the holy Melchizedek Priesthood and as designated by Thy Prophet upon the earth, President Russell M. Nelson, I hereby dedicate and consecrate unto Thee and Thy Beloved Son this holy house, the Salvador Brazil Temple of The Church of Jesus Christ of Latter-day Saints, that the sacred ordinances of salvation and exaltation may be performed within these walls for the blessing of individuals and families on both sides of the veil.\nI dedicate this sacred structure from its footings and foundation to its majestic tower. I dedicate the beautiful rooms, the furnishings, the adjacent building and the beautiful grounds. Please, Father, protect this, Thy house, from natural disasters, fire, vandalism and any intent to deface or defile it.\nWe ask Thee, Holy Father, to bless all who serve here, the temple presidency, the matron and assistants to the matron, the ordinance workers and the patrons, that Thy house may be a house of prayer, of revelation and of peace. Especially bless the youth and all others, that they might feel the love of Thy Son. Please, Father, put Thy name and the name of Thy Son upon this holy refuge, and allow Thy Holy Spirit to be here continually.\nMay Thy servants “go forth from this house armed with thy power, and that thy name may be upon them, and thy glory be round about them, and thine angels have charge over them” (Doctrine and Covenants 109:22).\nWe express our eternal gratitude for the gift of Thy Son and for Thy love and His love for us. We cannot express fully our love for Thee and for Thy Son. We know that it is only through Him that we can return to Thee.\nWe express our devotion to Thee and our desire to remain faithful and true throughout all our lives. In the name of Jesus Christ, amen."
+  },
+  "presidents": [
+    {
+      "years": "2024–2024",
+      "matron": "Inês Estercio de Oliveira",
+      "president": "Vicente Bento de Oliveira Filho"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Camaçari Brazil Central Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Camaçari Brazil Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Feira de Santana Brazil Kalilândia Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Feira de Santana Brazil North Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Feira de Santana Brazil Stake"
+    },
+    {
+      "name": "Itabuna Brazil Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Porto Seguro Brazil District",
+      "type": "district"
+    },
+    {
+      "name": "Salvador Brazil Imbuí Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Salvador Brazil Liberdade Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Salvador Brazil North Stake"
+    },
+    {
+      "name": "Salvador Brazil Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Vitória da Conquista Brazil Stake"
+    }
+  ],
+  "media": [
+    {
+      "type": "photograph",
+      "full": "https://www.churchofjesuschrist.org/imgs/UlFyrs8Nz5vUZKIrUWEuLcfmvVr5wLfBnrDFKkAy/full/1600%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "caption": "Salvador Brazil Temple",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/UlFyrs8Nz5vUZKIrUWEuLcfmvVr5wLfBnrDFKkAy/full/800%2C/0/default",
+      "subject": "cover"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc. Bride's Room",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51757.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51757-thumb.jpg"
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc. Celestial Room",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51758.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51758-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51759-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc. Welcome Desk",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51759.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51760.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51760-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Baptismal Font"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51761.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51761-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Celestial Room",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51762-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51762.jpg"
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc. Floral Arrangement",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51763-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51763.jpg"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51665.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51665-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc. Bride's Room"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51666.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51666-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc. Celestial Room",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51667.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51667-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc. Welcome Desk"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51668.jpg",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51668-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51669.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51669-thumb.jpg",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc. Baptistry",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51670.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51670-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51671-thumb.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc. Instruction Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51671.jpg"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51672.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51672-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc. Sealing Room",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51674-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51674.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51675.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51675-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51676-thumb.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51676.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51677-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc. Baptismal Font",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51677.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51678.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51678-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc. Grand Staircase"
+    },
+    {
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51679.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51679-thumb.jpg"
+    },
+    {
+      "caption": "© 2021, Intellectual Reserve, Inc.",
+      "credit": "2021 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-18659.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-18659-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "credit": "2021 | Intellectual Reserve, Inc.",
+      "caption": "© 2021, Intellectual Reserve, Inc. Rendering of rear side of temple as seen from Avenida Paralela",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-25376.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-25376-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-64214-thumb.jpg",
+      "credit": "4 September 2025 | Josimar Figar",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-64214.jpg",
+      "subject": "gallery",
+      "caption": "© 4 September 2025, Josimar Figar."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-64217.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-64217-thumb.jpg",
+      "credit": "4 September 2025 | Josimar Figar",
+      "subject": "gallery",
+      "caption": "© 4 September 2025, Josimar Figar.",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 4 September 2025, Josimar Figar.",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "4 September 2025 | Josimar Figar",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-64220-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-64220.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-64221.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-64221-thumb.jpg",
+      "caption": "© 4 September 2025, Josimar Figar.",
+      "subject": "gallery",
+      "credit": "4 September 2025 | Josimar Figar"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-61464-thumb.jpg",
+      "caption": "© 11 June 2025, Josimar FigAr.",
+      "subject": "gallery",
+      "credit": "11 June 2025 | Josimar FigAr",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-61464.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-61140-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-61140.jpg",
+      "credit": "11 June 2025 | Josimar FigAr",
+      "caption": "© 11 June 2025, Josimar FigAr."
+    },
+    {
+      "caption": "© 11 June 2025, Josimar FigAr.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-61141-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-61141.jpg",
+      "credit": "11 June 2025 | Josimar FigAr",
+      "subject": "gallery"
+    },
+    {
+      "credit": "23 May 2025 | Josimar FigAr",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-60697-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 23 May 2025, Josimar FigAr.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-60697.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-64379-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 23 May 2025, Josimar FigAr.",
+      "credit": "23 May 2025 | Josimar FigAr",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-64379.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-64380.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-64380-thumb.jpg",
+      "credit": "23 May 2025 | Josimar FigAr",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 23 May 2025, Josimar FigAr."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-64381.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-64381-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "23 May 2025 | Josimar FigAr",
+      "caption": "© 23 May 2025, Josimar FigAr."
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-59680.jpg",
+      "subject": "gallery",
+      "caption": "© 25 April 2025, Mike Petersen.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-59680-thumb.jpg",
+      "credit": "25 April 2025 | Mike Petersen"
+    },
+    {
+      "caption": "© 25 April 2025, Mike Petersen.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-59681.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-59681-thumb.jpg",
+      "credit": "25 April 2025 | Mike Petersen",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 25 April 2025, Mike Petersen.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-59682.jpg",
+      "subject": "gallery",
+      "credit": "25 April 2025 | Mike Petersen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-59682-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-59683.jpg",
+      "caption": "© 25 April 2025, Mike Petersen.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-59683-thumb.jpg",
+      "subject": "gallery",
+      "credit": "25 April 2025 | Mike Petersen"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58269.jpg",
+      "caption": "© 8 March 2025, Josimar FigAr.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58269-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "8 March 2025 | Josimar FigAr"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58270-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58270.jpg",
+      "credit": "8 March 2025 | Josimar FigAr",
+      "caption": "© 8 March 2025, Josimar FigAr.",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58252.jpg",
+      "caption": "© 27 February 2025, Josimar FigAr.",
+      "credit": "27 February 2025 | Josimar FigAr",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58252-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 27 February 2025, Josimar FigAr.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58253.jpg",
+      "credit": "27 February 2025 | Josimar FigAr",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58253-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58254-thumb.jpg",
+      "credit": "27 February 2025 | Josimar FigAr",
+      "caption": "© 27 February 2025, Josimar FigAr.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58254.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "27 February 2025 | Josimar FigAr",
+      "caption": "© 27 February 2025, Josimar FigAr.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58255-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58255.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58263-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58263.jpg",
+      "type": "photograph",
+      "caption": "© 27 February 2025, Josimar FigAr.",
+      "credit": "27 February 2025 | Josimar FigAr",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 27 February 2025, Josimar FigAr.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58264.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58264-thumb.jpg",
+      "credit": "27 February 2025 | Josimar FigAr",
+      "subject": "gallery"
+    },
+    {
+      "credit": "25 February 2025 | Josimar FigAr",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58265.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58265-thumb.jpg",
+      "caption": "© 25 February 2025, Josimar FigAr."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58266-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 25 February 2025, Josimar FigAr.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58266.jpg",
+      "credit": "25 February 2025 | Josimar FigAr"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58267-thumb.jpg",
+      "credit": "25 February 2025 | Josimar FigAr",
+      "type": "photograph",
+      "caption": "© 25 February 2025, Josimar FigAr.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58267.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 25 February 2025, Josimar FigAr.",
+      "subject": "gallery",
+      "credit": "25 February 2025 | Josimar FigAr",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58268.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58268-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 22 February 2025, Josimar FigAr.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58256.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58256-thumb.jpg",
+      "credit": "22 February 2025 | Josimar FigAr"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58257-thumb.jpg",
+      "caption": "© 22 February 2025, Josimar FigAr.",
+      "credit": "22 February 2025 | Josimar FigAr",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58257.jpg"
+    },
+    {
+      "credit": "22 February 2025 | Josimar FigAr",
+      "subject": "gallery",
+      "caption": "© 22 February 2025, Josimar FigAr.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58258.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58258-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58259.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58259-thumb.jpg",
+      "caption": "© 22 February 2025, Josimar FigAr.",
+      "credit": "22 February 2025 | Josimar FigAr"
+    },
+    {
+      "credit": "22 February 2025 | Josimar FigAr",
+      "caption": "© 22 February 2025, Josimar FigAr.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58260.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58260-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58261.jpg",
+      "caption": "© 22 February 2025, Josimar FigAr.",
+      "subject": "gallery",
+      "credit": "22 February 2025 | Josimar FigAr",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58261-thumb.jpg"
+    },
+    {
+      "caption": "© 22 February 2025, Josimar FigAr.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58262.jpg",
+      "type": "photograph",
+      "credit": "22 February 2025 | Josimar FigAr",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-58262-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54371-thumb.jpg",
+      "credit": "20 October 2024 | Intellectual Reserve, Inc.",
+      "caption": "20 October 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54371.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54372-thumb.jpg",
+      "caption": "20 October 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction",
+      "credit": "20 October 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54372.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54373-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54373.jpg",
+      "caption": "20 October 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "20 October 2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "construction",
+      "caption": "20 October 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "credit": "20 October 2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54374.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54374-thumb.jpg"
+    },
+    {
+      "credit": "20 October 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "caption": "20 October 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54375.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54375-thumb.jpg"
+    },
+    {
+      "caption": "20 October 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54376-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54376.jpg",
+      "credit": "20 October 2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54377.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54377-thumb.jpg",
+      "credit": "20 October 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "20 October 2024 Courtesy of Intellectual Reserve, Inc. Dedication day"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54378-thumb.jpg",
+      "credit": "20 October 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "caption": "20 October 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54378.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54379.jpg",
+      "subject": "construction",
+      "caption": "20 October 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54379-thumb.jpg",
+      "credit": "20 October 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54380.jpg",
+      "credit": "20 October 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "caption": "20 October 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54380-thumb.jpg"
+    },
+    {
+      "caption": "20 October 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54381.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54381-thumb.jpg",
+      "credit": "20 October 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "20 October 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54382.jpg",
+      "caption": "20 October 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54382-thumb.jpg"
+    },
+    {
+      "credit": "20 October 2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54383-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54383.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "20 October 2024 Courtesy of Intellectual Reserve, Inc. Dedication day"
+    },
+    {
+      "caption": "20 October 2024 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54384.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54384-thumb.jpg",
+      "credit": "20 October 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "caption": "20 October 2024 Courtesy of Josimar FigAr Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54530.jpg",
+      "credit": "20 October 2024 | Josimar FigAr",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54530-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "20 October 2024 Courtesy of Josimar FigAr Dedication day",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54531.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54531-thumb.jpg",
+      "credit": "20 October 2024 | Josimar FigAr"
+    },
+    {
+      "type": "photograph",
+      "caption": "20 October 2024 Courtesy of Josimar FigAr Dedication day",
+      "credit": "20 October 2024 | Josimar FigAr",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54532.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54532-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "20 October 2024 | Josimar FigAr",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54533-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54533.jpg",
+      "caption": "20 October 2024 Courtesy of Josimar FigAr Dedication day"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54534-thumb.jpg",
+      "caption": "20 October 2024 Courtesy of Josimar FigAr Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54534.jpg",
+      "subject": "construction",
+      "credit": "20 October 2024 | Josimar FigAr"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "17 October 2024 Courtesy of Josimar FigAr",
+      "credit": "17 October 2024 | Josimar FigAr",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54529.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-54529-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-52590-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "7 September 2024 | Renan Silva",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-52590.jpg",
+      "caption": "7 September 2024 Courtesy of Renan Silva Final day of the open house"
+    },
+    {
+      "credit": "7 September 2024 | Renan Silva",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-52591-thumb.jpg",
+      "caption": "7 September 2024 Courtesy of Renan Silva Final day of the open house",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-52591.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-52592.jpg",
+      "caption": "7 September 2024 Courtesy of Renan Silva Final day of the open house",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-52592-thumb.jpg",
+      "type": "photograph",
+      "credit": "7 September 2024 | Renan Silva"
+    },
+    {
+      "caption": "7 September 2024 Courtesy of Renan Silva Final day of the open house",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-52593.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-52593-thumb.jpg",
+      "type": "photograph",
+      "credit": "7 September 2024 | Renan Silva"
+    },
+    {
+      "caption": "7 September 2024 Courtesy of Renan Silva Final day of the open house",
+      "credit": "7 September 2024 | Renan Silva",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-52594.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-52594-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51507.jpg",
+      "type": "photograph",
+      "credit": "31 July 2024 | Templo de Salvador Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51507-thumb.jpg",
+      "subject": "construction",
+      "caption": "31 July 2024 Courtesy of Templo de Salvador Facebook page"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51066-thumb.jpg",
+      "type": "photograph",
+      "caption": "31 July 2024 Courtesy of Templo de Salvador Facebook page",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51066.jpg",
+      "credit": "31 July 2024 | Templo de Salvador Facebook page"
+    },
+    {
+      "type": "photograph",
+      "credit": "1 May 2024 | Josimar FigAr",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-48537.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-48537-thumb.jpg",
+      "caption": "1 May 2024 Courtesy of Josimar FigAr"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-48538-thumb.jpg",
+      "caption": "1 May 2024 Courtesy of Josimar FigAr",
+      "subject": "construction",
+      "credit": "1 May 2024 | Josimar FigAr",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-48538.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-48539.jpg",
+      "subject": "construction",
+      "caption": "1 May 2024 Courtesy of Josimar FigAr",
+      "credit": "1 May 2024 | Josimar FigAr",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-48539-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-48540.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-48540-thumb.jpg",
+      "caption": "1 May 2024 Courtesy of Josimar FigAr",
+      "subject": "construction",
+      "credit": "1 May 2024 | Josimar FigAr"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-48541-thumb.jpg",
+      "type": "photograph",
+      "caption": "1 May 2024 Courtesy of Josimar FigAr",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-48541.jpg",
+      "subject": "construction",
+      "credit": "1 May 2024 | Josimar FigAr"
+    },
+    {
+      "credit": "1 May 2024 | Josimar FigAr",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-48542.jpg",
+      "subject": "construction",
+      "caption": "1 May 2024 Courtesy of Josimar FigAr",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-48542-thumb.jpg"
+    },
+    {
+      "credit": "1 May 2024 | Josimar FigAr",
+      "caption": "1 May 2024 Courtesy of Josimar FigAr",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-48543.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-48543-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "11 April 2024 Courtesy of Teixeira Duarte Eng Const BR",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-47147.jpg",
+      "credit": "11 April 2024 | Teixeira Duarte Eng Const BR",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-47147-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-47148-thumb.jpg",
+      "caption": "11 April 2024 Courtesy of Teixeira Duarte Eng Const BR",
+      "type": "photograph",
+      "credit": "11 April 2024 | Teixeira Duarte Eng Const BR",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-47148.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-47149.jpg",
+      "type": "photograph",
+      "credit": "11 April 2024 | Teixeira Duarte Eng Const BR",
+      "caption": "11 April 2024 Courtesy of Teixeira Duarte Eng Const BR",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-47149-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-47150.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-47150-thumb.jpg",
+      "type": "photograph",
+      "caption": "11 April 2024 Courtesy of Teixeira Duarte Eng Const BR",
+      "credit": "11 April 2024 | Teixeira Duarte Eng Const BR",
+      "subject": "construction"
+    },
+    {
+      "caption": "11 April 2024 Courtesy of Teixeira Duarte Eng Const BR",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-47151.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-47151-thumb.jpg",
+      "credit": "11 April 2024 | Teixeira Duarte Eng Const BR"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-47152-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-47152.jpg",
+      "subject": "construction",
+      "credit": "11 April 2024 | Teixeira Duarte Eng Const BR",
+      "type": "photograph",
+      "caption": "11 April 2024 Courtesy of Teixeira Duarte Eng Const BR"
+    },
+    {
+      "type": "photograph",
+      "caption": "11 April 2024 Courtesy of Teixeira Duarte Eng Const BR",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-47153-thumb.jpg",
+      "subject": "construction",
+      "credit": "11 April 2024 | Teixeira Duarte Eng Const BR",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-47153.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-47154.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-47154-thumb.jpg",
+      "credit": "11 April 2024 | Teixeira Duarte Eng Const BR",
+      "caption": "11 April 2024 Courtesy of Teixeira Duarte Eng Const BR"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-46765.jpg",
+      "caption": "3 April 2024 Courtesy of Templo de Salvador Facebook page",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-46765-thumb.jpg",
+      "type": "photograph",
+      "credit": "3 April 2024 | Templo de Salvador Facebook page"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-45897.jpg",
+      "caption": "2 March 2024 Courtesy of Sanderson Neiva Ijcsud",
+      "subject": "construction",
+      "credit": "2 March 2024 | Sanderson Neiva Ijcsud",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-45897-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-44316.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "16 January 2024 Courtesy of Templo de Salvador (Obra) Instagram page Oliveira family",
+      "credit": "16 January 2024 | Templo de Salvador (Obra) Instagram page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-44316-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-44433.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-44433-thumb.jpg",
+      "caption": "15 January 2024 Courtesy of Josimar FigAr",
+      "subject": "construction",
+      "credit": "15 January 2024 | Josimar FigAr"
+    },
+    {
+      "type": "photograph",
+      "credit": "15 January 2024 | Josimar FigAr",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-44434.jpg",
+      "caption": "15 January 2024 Courtesy of Josimar FigAr",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-44434-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43858.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43858-thumb.jpg",
+      "caption": "23 December 2023 Courtesy of Josimar FigAr",
+      "credit": "23 December 2023 | Josimar FigAr",
+      "subject": "construction"
+    },
+    {
+      "caption": "23 December 2023 Courtesy of Josimar FigAr",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43859.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43859-thumb.jpg",
+      "credit": "23 December 2023 | Josimar FigAr"
+    },
+    {
+      "credit": "23 December 2023 | Josimar FigAr",
+      "type": "photograph",
+      "caption": "23 December 2023 Courtesy of Josimar FigAr",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43860.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43860-thumb.jpg"
+    },
+    {
+      "credit": "23 December 2023 | Josimar FigAr",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43861-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43861.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "23 December 2023 Courtesy of Josimar FigAr"
+    },
+    {
+      "credit": "23 December 2023 | Josimar FigAr",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43862.jpg",
+      "subject": "construction",
+      "caption": "23 December 2023 Courtesy of Josimar FigAr",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43862-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "23 December 2023 | Josimar FigAr",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43863-thumb.jpg",
+      "caption": "23 December 2023 Courtesy of Josimar FigAr",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43863.jpg"
+    },
+    {
+      "credit": "23 December 2023 | Josimar FigAr",
+      "type": "photograph",
+      "caption": "23 December 2023 Courtesy of Josimar FigAr",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43864.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43864-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43865.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43865-thumb.jpg",
+      "type": "photograph",
+      "credit": "23 December 2023 | Josimar FigAr",
+      "caption": "23 December 2023 Courtesy of Josimar FigAr"
+    },
+    {
+      "credit": "23 December 2023 | Josimar FigAr",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43866.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43866-thumb.jpg",
+      "subject": "construction",
+      "caption": "23 December 2023 Courtesy of Josimar FigAr"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43867.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43867-thumb.jpg",
+      "credit": "23 December 2023 | Josimar FigAr",
+      "caption": "23 December 2023 Courtesy of Josimar FigAr",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43868.jpg",
+      "caption": "23 December 2023 Courtesy of Josimar FigAr",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43868-thumb.jpg",
+      "subject": "construction",
+      "credit": "23 December 2023 | Josimar FigAr"
+    },
+    {
+      "subject": "construction",
+      "credit": "23 December 2023 | Josimar FigAr",
+      "caption": "23 December 2023 Courtesy of Josimar FigAr",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43869.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43869-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43870-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43870.jpg",
+      "subject": "construction",
+      "caption": "23 December 2023 Courtesy of Josimar FigAr",
+      "type": "photograph",
+      "credit": "23 December 2023 | Josimar FigAr"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43699-thumb.jpg",
+      "credit": "15 December 2023 | Isaac William Rebouças",
+      "type": "photograph",
+      "caption": "15 December 2023 Courtesy of Isaac William Rebouças",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43699.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "15 December 2023 | Isaac William Rebouças",
+      "caption": "15 December 2023 Courtesy of Isaac William Rebouças",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43700.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43700-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "15 December 2023 | Isaac William Rebouças",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43701.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43701-thumb.jpg",
+      "type": "photograph",
+      "caption": "15 December 2023 Courtesy of Isaac William Rebouças"
+    },
+    {
+      "caption": "15 December 2023 Courtesy of Isaac William Rebouças",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43702-thumb.jpg",
+      "credit": "15 December 2023 | Isaac William Rebouças",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43702.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "7 December 2023 Courtesy of Marcos Reis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43486.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43486-thumb.jpg",
+      "credit": "7 December 2023 | Marcos Reis",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43489-thumb.jpg",
+      "caption": "7 December 2023 Courtesy of Marcos Reis",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43489.jpg",
+      "credit": "7 December 2023 | Marcos Reis",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43491-thumb.jpg",
+      "credit": "7 December 2023 | Marcos Reis",
+      "caption": "7 December 2023 Courtesy of Marcos Reis",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43491.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43493-thumb.jpg",
+      "credit": "7 December 2023 | Marcos Reis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43493.jpg",
+      "caption": "7 December 2023 Courtesy of Marcos Reis",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43494-thumb.jpg",
+      "credit": "7 December 2023 | Marcos Reis",
+      "caption": "7 December 2023 Courtesy of Marcos Reis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43494.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43495-thumb.jpg",
+      "caption": "7 December 2023 Courtesy of Marcos Reis",
+      "subject": "construction",
+      "credit": "7 December 2023 | Marcos Reis",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43495.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43497-thumb.jpg",
+      "credit": "7 December 2023 | Marcos Reis",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43497.jpg",
+      "caption": "7 December 2023 Courtesy of Marcos Reis"
+    },
+    {
+      "credit": "4 December 2023 | Templo de Salvador Facebook page",
+      "type": "photograph",
+      "caption": "4 December 2023 Courtesy of Templo de Salvador Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43356.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43356-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43357.jpg",
+      "credit": "4 December 2023 | Templo de Salvador Facebook page",
+      "caption": "4 December 2023 Courtesy of Templo de Salvador Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43357-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43358-thumb.jpg",
+      "subject": "construction",
+      "caption": "4 December 2023 Courtesy of Templo de Salvador Facebook page",
+      "type": "photograph",
+      "credit": "4 December 2023 | Templo de Salvador Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43358.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43359.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "4 December 2023 | Templo de Salvador Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43359-thumb.jpg",
+      "caption": "4 December 2023 Courtesy of Templo de Salvador Facebook page"
+    },
+    {
+      "type": "photograph",
+      "credit": "4 December 2023 | Templo de Salvador Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43360.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43360-thumb.jpg",
+      "caption": "4 December 2023 Courtesy of Templo de Salvador Facebook page",
+      "subject": "construction"
+    },
+    {
+      "caption": "4 December 2023 Courtesy of Templo de Salvador Facebook page",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43361.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43361-thumb.jpg",
+      "credit": "4 December 2023 | Templo de Salvador Facebook page",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43327.jpg",
+      "subject": "construction",
+      "credit": "1 December 2023 | Templo de Salvador (Obra) Instagram page",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-43327-thumb.jpg",
+      "caption": "1 December 2023 Courtesy of Templo de Salvador (Obra) Instagram page"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "20 October 2023 Courtesy of YSB Drones",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-42405-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-42405.jpg",
+      "credit": "20 October 2023 | YSB Drones"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-41709-thumb.jpg",
+      "subject": "construction",
+      "caption": "2 October 2023 Courtesy of Templo de Salvador (Obra) Instagram page",
+      "credit": "2 October 2023 | Templo de Salvador (Obra) Instagram page",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-41709.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/salvador-brazil-temple/salvador-brazil-temple-51668-main.jpg",
+      "subject": "unofficial",
+      "thumb": null,
+      "caption": null
+    },
+    {
+      "youtubeID": "r_GX7crfK00",
+      "type": "video",
+      "caption": "3D Model created by Brian Olson",
+      "subject": "3d model"
+    },
+    {
+      "type": "video",
+      "youtubeID": "7I-UvLFcVfA",
+      "caption": "Virtual Tour created by The Church of Jesus Christ of Latter-day Saints",
+      "subject": "virtual tour"
+    },
+    {
+      "caption": "Temple construction video created by YSB Drones",
+      "type": "video",
+      "subject": "other",
+      "youtubeID": "M6aLA4BB10s"
+    },
+    {
+      "youtubeID": "aEzBtciEd0I",
+      "type": "video",
+      "subject": "other",
+      "caption": "Groundbreaking video created by The Church of Jesus Christ of Latter-day Saints"
+    }
+  ]
+}

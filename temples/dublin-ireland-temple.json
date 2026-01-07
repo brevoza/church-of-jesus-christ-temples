@@ -1,0 +1,65 @@
+{
+  "id": "dublin-ireland-temple",
+  "name": "Dublin Ireland Temple",
+  "description": "The Dublin Ireland Temple is in the planning phase, with no groundbreaking date or site location announced yet. President Russell M. Nelson revealed plans for the temple during the 194th Semiannual General Conference on October 6, 2024. This temple will be the first of its kind in Ireland. The capital city, Dublin, is where the restored gospel of the Church of Jesus Christ was first introduced in 1840. Currently, approximately 4,000 Latter-day Saints in Ireland worship in 13 congregations and travel to England for temple services.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:10.096973Z",
+  "__createTime": "2025-10-17T01:24:10.096973Z",
+  "location": {
+    "address": null,
+    "latitude": null,
+    "officialLocation": "Ireland",
+    "country": "Ireland",
+    "postalCode": null,
+    "city": "Dublin",
+    "phone": null,
+    "state": null,
+    "longitude": null
+  },
+  "services": {
+    "cafeteria": false,
+    "distributionCenter": false,
+    "templeClothing": false,
+    "arrivalCenter": false,
+    "templeHousing": false
+  },
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/dublin-ireland-temple/",
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/dublin-ireland-temple?lang=eng",
+    "dedicatoryPrayer": null
+  },
+  "dedicatoryPrayer": {},
+  "closures": {},
+  "timeline": [
+    {
+      "date": "October 6, 2024",
+      "milestone": "Announced"
+    }
+  ],
+  "more": {
+    "nativeName": "Templo de Dublín, Irlanda (Spanish)",
+    "FHECode": "DUBLI",
+    "flag": "🇮🇪"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "subject": "cover",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/dublin-ireland-temple/dublin-ireland-temple-53832.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/dublin-ireland-temple/dublin-ireland-temple-53832.jpg",
+      "type": "photograph",
+      "caption": "Dublin Ireland Temple",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "caption": "19 April 2020 Courtesy of Google",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/dublin-ireland-temple/dublin-ireland-temple-53832.jpg",
+      "credit": "19 April 2020 | Google",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/dublin-ireland-temple/dublin-ireland-temple-53832-thumb.jpg"
+    }
+  ]
+}

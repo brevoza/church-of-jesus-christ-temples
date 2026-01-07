@@ -1,0 +1,161 @@
+{
+  "id": "pachuca-mexico-temple",
+  "name": "Pachuca Mexico Temple",
+  "description": "The Pachuca Mexico Temple is in the planning phase, with no groundbreaking date or official site location announced. President Russell M. Nelson revealed the intention to build the temple during the October 2022 General Conference. This temple will be the first in the state of Hidalgo. Pachuca, the capital and largest city of Hidalgo, is situated approximately 75 miles northeast of Mexico City and has a population of around 277,000. An official rendering of the temple has not yet been made public.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:25.209145Z",
+  "__createTime": "2025-10-17T01:24:25.209145Z",
+  "location": {
+    "officialLocation": "Mexico",
+    "phone": null,
+    "latitude": 20.10227408,
+    "postalCode": null,
+    "country": "Mexico",
+    "city": "Pachuca",
+    "state": "Hidalgo",
+    "address": null,
+    "longitude": -98.762569
+  },
+  "closures": {},
+  "dedicatoryPrayer": {},
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/pachuca-mexico-temple/",
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/pachuca-mexico-temple?lang=eng",
+    "appointment": null
+  },
+  "timeline": [
+    {
+      "date": "October 2, 2022",
+      "milestone": "Announced"
+    }
+  ],
+  "more": {
+    "flag": "🇲🇽",
+    "nativeName": "Templo de Pachuca, México (Spanish)",
+    "FHECode": "PACHU"
+  },
+  "services": {
+    "arrivalCenter": false,
+    "distributionCenter": false,
+    "cafeteria": false,
+    "templeClothing": false,
+    "templeHousing": false
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "caption": "Pachuca Mexico Temple",
+      "type": "photograph",
+      "subject": "cover",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pachuca-mexico-temple/pachuca-mexico-temple-33718.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pachuca-mexico-temple/pachuca-mexico-temple-33718.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pachuca-mexico-temple/pachuca-mexico-temple-33718-thumb.jpg",
+      "caption": "6 February 2023 Courtesy of Mauricio Vergara Vite Panoramic view of the city",
+      "credit": "6 February 2023 | Mauricio Vergara Vite",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pachuca-mexico-temple/pachuca-mexico-temple-33718.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "6 February 2023 Courtesy of Mauricio Vergara Vite Panoramic view of the city",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pachuca-mexico-temple/pachuca-mexico-temple-33719-thumb.jpg",
+      "credit": "6 February 2023 | Mauricio Vergara Vite",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pachuca-mexico-temple/pachuca-mexico-temple-33719.jpg"
+    },
+    {
+      "credit": "6 February 2023 | Mauricio Vergara Vite",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pachuca-mexico-temple/pachuca-mexico-temple-33720-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pachuca-mexico-temple/pachuca-mexico-temple-33720.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "6 February 2023 Courtesy of Mauricio Vergara Vite Candidate temple site"
+    },
+    {
+      "type": "photograph",
+      "credit": "6 February 2023 | Mauricio Vergara Vite",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pachuca-mexico-temple/pachuca-mexico-temple-33721.jpg",
+      "caption": "6 February 2023 Courtesy of Mauricio Vergara Vite Candidate temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pachuca-mexico-temple/pachuca-mexico-temple-33721-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pachuca-mexico-temple/pachuca-mexico-temple-33722-thumb.jpg",
+      "caption": "6 February 2023 Courtesy of Mauricio Vergara Vite Candidate temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pachuca-mexico-temple/pachuca-mexico-temple-33722.jpg",
+      "subject": "construction",
+      "credit": "6 February 2023 | Mauricio Vergara Vite",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "credit": "6 February 2023 | Mauricio Vergara Vite",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pachuca-mexico-temple/pachuca-mexico-temple-33723.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pachuca-mexico-temple/pachuca-mexico-temple-33723-thumb.jpg",
+      "caption": "6 February 2023 Courtesy of Mauricio Vergara Vite Candidate temple site"
+    },
+    {
+      "subject": "construction",
+      "caption": "6 February 2023 Courtesy of Mauricio Vergara Vite Bridge near candidate temple site (Puente Atirantado Pachuca)",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pachuca-mexico-temple/pachuca-mexico-temple-33724.jpg",
+      "type": "photograph",
+      "credit": "6 February 2023 | Mauricio Vergara Vite",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pachuca-mexico-temple/pachuca-mexico-temple-33724-thumb.jpg"
+    },
+    {
+      "credit": "6 February 2023 | Mauricio Vergara Vite",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pachuca-mexico-temple/pachuca-mexico-temple-33725-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pachuca-mexico-temple/pachuca-mexico-temple-33725.jpg",
+      "type": "photograph",
+      "caption": "6 February 2023 Courtesy of Mauricio Vergara Vite Miguel Hidalgo Monument"
+    },
+    {
+      "caption": "6 February 2023 Courtesy of Mauricio Vergara Vite Candidate temple site",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pachuca-mexico-temple/pachuca-mexico-temple-33726.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pachuca-mexico-temple/pachuca-mexico-temple-33726-thumb.jpg",
+      "subject": "construction",
+      "credit": "6 February 2023 | Mauricio Vergara Vite"
+    },
+    {
+      "credit": "6 February 2023 | Mauricio Vergara Vite",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pachuca-mexico-temple/pachuca-mexico-temple-33727.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pachuca-mexico-temple/pachuca-mexico-temple-33727-thumb.jpg",
+      "caption": "6 February 2023 Courtesy of Mauricio Vergara Vite Candidate temple site"
+    },
+    {
+      "type": "photograph",
+      "caption": "6 February 2023 Courtesy of Mauricio Vergara Vite Street in front of candidate temple site (Mexican Federal Highway 85)",
+      "credit": "6 February 2023 | Mauricio Vergara Vite",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pachuca-mexico-temple/pachuca-mexico-temple-33728.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pachuca-mexico-temple/pachuca-mexico-temple-33728-thumb.jpg"
+    },
+    {
+      "credit": "6 February 2023 | Mauricio Vergara Vite",
+      "caption": "6 February 2023 Courtesy of Mauricio Vergara Vite Street in front of candidate temple site (Mexican Federal Highway 85)",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pachuca-mexico-temple/pachuca-mexico-temple-33729-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pachuca-mexico-temple/pachuca-mexico-temple-33729.jpg"
+    },
+    {
+      "credit": "4 May 2020 | Google",
+      "subject": "construction",
+      "caption": "4 May 2020 Courtesy of Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/pachuca-mexico-temple/pachuca-mexico-temple-30934.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/pachuca-mexico-temple/pachuca-mexico-temple-30934-thumb.jpg",
+      "type": "photograph"
+    }
+  ]
+}

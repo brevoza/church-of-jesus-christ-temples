@@ -1,0 +1,65 @@
+{
+  "id": "naga-philippines-temple",
+  "name": "Naga Philippines Temple",
+  "description": "The Naga Philippines Temple is in the planning phase, with no groundbreaking date or site location announced yet. President Russell M. Nelson revealed the plans for this temple during the October 2022 General Conference, marking it as the ninth temple to be announced in the Philippines. Naga City is situated approximately 250 miles southeast of Manila, where the first temple was dedicated in 1984. The Philippines has over 833,000 Latter-day Saints across more than 1,250 congregations, experiencing rapid growth since the introduction of missionary work in 1961. An official rendering of the temple has not yet been made public.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:22.928031Z",
+  "__createTime": "2025-10-17T01:24:22.928031Z",
+  "location": {
+    "state": null,
+    "latitude": null,
+    "officialLocation": "Philippines",
+    "longitude": null,
+    "country": "Philippines",
+    "city": "Naga",
+    "phone": null,
+    "postalCode": null,
+    "address": null
+  },
+  "dedicatoryPrayer": {},
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "October 2, 2022"
+    }
+  ],
+  "closures": {},
+  "more": {
+    "nativeName": "Templo de Naga (Tagalog)",
+    "flag": null,
+    "FHECode": "NAGA"
+  },
+  "links": {
+    "appointment": null,
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/naga-philippines-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/naga-philippines-temple?lang=eng"
+  },
+  "services": {
+    "arrivalCenter": false,
+    "cafeteria": false,
+    "templeClothing": false,
+    "templeHousing": false,
+    "distributionCenter": false
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "caption": "Naga Philippines Temple",
+      "credit": "churchofjesuschrist.org",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/naga-philippines-temple/naga-philippines-temple-30920.jpg",
+      "subject": "cover",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/naga-philippines-temple/naga-philippines-temple-30920.jpg"
+    },
+    {
+      "credit": "January 2022 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/naga-philippines-temple/naga-philippines-temple-30920.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "January 2022 Courtesy of Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/naga-philippines-temple/naga-philippines-temple-30920-thumb.jpg"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "santiago-philippines-temple",
+  "name": "Santiago Philippines Temple",
+  "description": "The Santiago Philippines Temple is currently in the planning phase, with no groundbreaking date or official site location announced. An official rendering of the temple has not yet been made public. President Russell M. Nelson revealed the intention to build the Santiago Philippines Temple during the October 2022 General Conference. This temple will be the tenth for the Philippines, which already has nine temples that are either announced, under construction, or dedicated, including the Alabang, Bacolod, Cagayan de Oro, Cebu City, Davao, Manila, Naga, Tacloban City, and Urdaneta temples. The temple is situated approximately 225 miles northeast of Manila.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:32.334325Z",
+  "__createTime": "2025-10-17T01:24:32.334325Z",
+  "location": {
+    "longitude": null,
+    "latitude": null,
+    "country": "Philippines",
+    "city": "Santiago",
+    "address": null,
+    "postalCode": null,
+    "state": null,
+    "officialLocation": "Philippines",
+    "phone": null
+  },
+  "closures": {},
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/santiago-philippines-temple/",
+    "appointment": null,
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/santiago-philippines-temple?lang=eng"
+  },
+  "dedicatoryPrayer": {},
+  "services": {
+    "templeHousing": false,
+    "distributionCenter": false,
+    "arrivalCenter": false,
+    "templeClothing": false,
+    "cafeteria": false
+  },
+  "more": {
+    "FHECode": "SPHIL",
+    "nativeName": "Templo de Santiago, Filipinas (Tagalog)",
+    "flag": null
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "October 2, 2022"
+    }
+  ],
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "caption": "Santiago Philippines Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-philippines-temple/santiago-philippines-temple-43205.jpg",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "subject": "cover",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-philippines-temple/santiago-philippines-temple-43205.jpg"
+    },
+    {
+      "credit": "July 2023 | Google",
+      "caption": "July 2023 Courtesy of Google The Pan-Philippine Highway in Santiago",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-philippines-temple/santiago-philippines-temple-43205-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-philippines-temple/santiago-philippines-temple-43205.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "June 2021 Courtesy of Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-philippines-temple/santiago-philippines-temple-30921.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-philippines-temple/santiago-philippines-temple-30921-thumb.jpg",
+      "subject": "construction",
+      "credit": "June 2021 | Google"
+    }
+  ]
+}

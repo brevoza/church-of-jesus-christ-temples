@@ -1,0 +1,57 @@
+{
+  "id": "ribeirao-preto-brazil-temple",
+  "name": "Ribeirão Prêto Brazil Temple",
+  "status": null,
+  "__updateTime": "2025-10-17T01:24:39.448050Z",
+  "__createTime": "2025-10-17T01:24:29.836442Z",
+  "location": {
+    "postalCode": null,
+    "longitude": null,
+    "phone": null,
+    "city": null,
+    "state": null,
+    "address": null,
+    "latitude": null,
+    "country": null,
+    "officialLocation": "Brazil"
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "October 2, 2022"
+    },
+    {
+      "date": "June 22, 2024",
+      "milestone": "Groundbreaking"
+    }
+  ],
+  "closures": {},
+  "links": {
+    "dedicatoryPrayer": null,
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/ribeirao-preto-brazil-temple?lang=eng",
+    "unofficial": null
+  },
+  "more": {
+    "nativeName": "Templo de Ribeirão Prêto (Portuguese)",
+    "flag": null
+  },
+  "services": {
+    "cafeteria": false,
+    "templeHousing": false,
+    "templeClothing": false,
+    "distributionCenter": false,
+    "arrivalCenter": false
+  },
+  "dedicatoryPrayer": {},
+  "media": [
+    {
+      "type": "photograph",
+      "caption": "Ribeirão Prêto Brazil Temple",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/bea09ab913a611ef8febeeeeac1ead4a85cec2d0/full/800%2C/0/default",
+      "subject": "cover",
+      "full": "https://www.churchofjesuschrist.org/imgs/bea09ab913a611ef8febeeeeac1ead4a85cec2d0/full/1600%2C/0/default"
+    }
+  ]
+}

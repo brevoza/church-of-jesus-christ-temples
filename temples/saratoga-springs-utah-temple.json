@@ -1,0 +1,1725 @@
+{
+  "id": "saratoga-springs-utah-temple",
+  "name": "Saratoga Springs Utah Temple",
+  "description": "The Saratoga Springs Utah Temple is situated on a 22.71-acre site near Utah Lake, accessible via Founders Boulevard. Its design harmonizes with the tranquil mountains and wetlands nearby, featuring a tiered water feature and landscaped gardens. Announced by President Thomas S. Monson on April 2, 2017, it is the eighteenth temple in Utah and the fifth in Utah County. The groundbreaking ceremony took place on October 19, 2019, and the temple was dedicated on August 13, 2023, by President Henry B. Eyring. The temple's architecture includes beige concrete, art glass inspired by nature, and various decorative elements reflecting local flora and landscapes.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:32.971879Z",
+  "__createTime": "2025-10-17T01:24:32.971879Z",
+  "info": {
+    "height": "199 feet 9 inches",
+    "numberDedicated": 179,
+    "elevation": "4,652 feet",
+    "rooms": {
+      "sealing": 6,
+      "instruction": 4,
+      "baptistry": 1
+    },
+    "totalfloorarea": "97,836 square feet",
+    "site": "22.71 acres"
+  },
+  "location": {
+    "address": "987 South Ensign Drive",
+    "state": "Utah",
+    "country": "United States",
+    "city": "Saratoga Springs",
+    "phone": "(+1) 801-341-1860",
+    "latitude": 40.34422619,
+    "officialLocation": "Saratoga Springs, Utah, United States",
+    "longitude": -111.932607,
+    "postalCode": "84045-3839"
+  },
+  "more": {
+    "nativeName": "Saratoga Springs Utah Temple (English)",
+    "flag": "🇺🇸",
+    "FHECode": "SARAT"
+  },
+  "dedicatoryPrayer": {
+    "text": "O God, our Beloved Father, we come before Thee on this occasion in the sacred name of Thy Son, Jesus Christ, and in the authority of the holy Melchizedek Priesthood to dedicate unto Thee the Saratoga Springs Utah Temple of The Church of Jesus Christ of Latter-day Saints.\nWe dedicate this beautiful edifice unto Thee for Thy sacred purposes. We dedicate the ground upon which it stands. We dedicate its foundation; its footings; its walls, windows, and spire. We dedicate the altars and the interior and exterior walls; the baptistry and confirmation rooms, endowment rooms, sealing rooms, celestial room, administrative rooms, and adjacent meetinghouse; and all the support systems required to maintain the beauty and comfort of this sacred temple. We dedicate the beautiful grounds, the trees, the shrubs, and the systems necessary to maintain that beauty.\nWe ask Thee to accept this house as our offering to Thee and to Thy Son as a place worthy of Thy holy habitation. We ask Thee to protect this holy house against any force that would harm or defile it. May it be a physical and spiritual refuge for all who are blessed to come to it. Bless all who even step onto the ground upon which it stands. Bless them to feel Thy presence and to leave with a sense of hope and a desire to draw closer to Thee and to Thy Son.\nWe thank Thee for the gift of Thy Son, whose sacrifice and Atonement assure us of immortality and enable us to repent and live with Thee forever in families.\nWe bow before Thee in reverent prayer to honor Thee and to express our gratitude. We thank Thee for the Restoration of the fulness of the gospel of Jesus Christ through the Prophet Joseph Smith. We are thankful for the keys of the priesthood being conferred through angels, which enables us to perform sacred ordinances in this temple for the eternal benefit of Thy children on both sides of the veil.\nWe are deeply grateful that Thou hast blessed us with the resources necessary to construct this house of the Lord. We thank Thee for faithful Saints who, in their prosperity or in their poverty, have made sacred offerings for this holy edifice. We thank Thee for devoted workers, skilled craftspeople, and many faithful volunteers who labored to create and to beautify this sacred space.\nWe pray for the families and the individual members who now reside, and who will reside, in the district this temple will serve. Wilt Thou allow them to prosper. Provide them with needed blessings and with the desire to worship in this sacred temple.\nWe pray for the youth that they may be drawn to this house of the Lord. We pray for the children that their hearts may be turned to their parents and their ancestors. Because of faithful service by those who attend here, may ordinances and covenants of salvation and exaltation be offered to all who will receive them—including those living in mortality and those in the spirit world.\nPlease bless those who will depart from this sacred temple for missionary service. May they go forth with courage and determination to gather Israel in preparation for the coming of the Lord. May the power they receive from keeping the covenants they make in this temple strengthen them in their missions—both in this life and into eternity.\nWe plead with Thee to bless the current temple presidency, and each of the succeeding temple presidents and their counselors, the matrons and her assistants, and all who will offer consecrated service within this holy house. Bless them all with love, kindness, and the power of spiritual discernment to know the hearts and needs of all who come to worship here. Bless all who come to the temple to gain greater faith in the glorious future that is ahead of them as they keep the covenants they make here.\nMay the sacred ordinances they receive here and those they offer to loved ones in the spirit world bring joy, hope, and the peace Thy Son promises His faithful disciples.\nBeloved Father, we honor Thy holy name and that of Thy Son. We pray that the great plan of salvation will roll forward to bless Thy children. On this joyful day of dedication, we rededicate our lives to Thee and Thy work. And we do so in the sacred name of Thy Beloved Son, Jesus Christ, whom we love and serve, amen.",
+    "heading": "Dedicated 13 August 2023 by Henry B. Eyring"
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/saratoga-springs-utah-temple?lang=eng",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/saratoga-springs-utah-temple/2023-08-13?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/saratoga-springs-utah-temple/",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4098475"
+  },
+  "timeline": [
+    {
+      "date": "April 2, 2017",
+      "milestone": "Announced"
+    },
+    {
+      "milestone": "Groundbreaking",
+      "date": "October 19, 2019",
+      "by": "Craig C. Christensen"
+    },
+    {
+      "date": "August 13, 2023",
+      "by": "Henry B. Eyring",
+      "milestone": "Dedicated"
+    },
+    {
+      "date": "15 April–8 July 2023",
+      "milestone": "Open House"
+    }
+  ],
+  "services": {
+    "templeClothing": true,
+    "distributionCenter": false,
+    "arrivalCenter": false,
+    "visitorsCenter": false,
+    "templeHousing": false
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025 - Sunday, October 5, 2025",
+      "Wednesday, November 26, 2025 - Thursday, November 27, 2025",
+      "Monday, December 1, 2025 - Monday, December 15, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025 - Thursday, January 1, 2026"
+    ],
+    "2026": [
+      "Monday, June 1, 2026 - Monday, June 15, 2026",
+      "Monday, November 30, 2026 - Monday, December 14, 2026"
+    ]
+  },
+  "presidents": [
+    {
+      "matron": "Marie Ellen Hardy Sorensen",
+      "president": "Lon William Sorensen",
+      "years": "2023–2023"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Eagle Mountain Utah Cedar Pass Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Eagle Mountain Utah Central Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Eagle Mountain Utah Eagle Valley Stake"
+    },
+    {
+      "name": "Eagle Mountain Utah East Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Eagle Mountain Utah Nolen Park Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Eagle Mountain Utah North Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Eagle Mountain Utah Porter's Crossing Stake"
+    },
+    {
+      "name": "Eagle Mountain Utah Silver Lake Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Eagle Mountain Utah Stake"
+    },
+    {
+      "name": "Eagle Mountain Utah Sweetwater Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Eagle Mountain Utah West Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Lehi Utah Central Stake"
+    },
+    {
+      "name": "Lehi Utah Cold Spring Ranch Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Lehi Utah Gateway Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Lehi Utah Hardman Farms Stake"
+    },
+    {
+      "name": "Lehi Utah Holbrook Farms Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Lehi Utah Jordan River Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Lehi Utah Jordan River YSA Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Lehi Utah Jordan Willows Stake"
+    },
+    {
+      "name": "Lehi Utah North Lake Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Lehi Utah North YSA Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Lehi Utah Snow Springs Stake"
+    },
+    {
+      "name": "Lehi Utah South Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Lehi Utah Stake"
+    },
+    {
+      "name": "Lehi Utah Thanksgiving Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Lehi Utah Willow Park Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Saratoga Springs Utah Crossroads Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Saratoga Springs Utah Israel Canyon Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Saratoga Springs Utah Lake Mountain Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Saratoga Springs Utah Mount Saratoga Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Saratoga Springs Utah North Stake"
+    },
+    {
+      "name": "Saratoga Springs Utah Quailhill Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Saratoga Springs Utah Riverside Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Saratoga Springs Utah Saratoga Hills Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Saratoga Springs Utah South Stake"
+    },
+    {
+      "name": "Saratoga Springs Utah Springside Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Saratoga Springs Utah Stake",
+      "type": "stake"
+    }
+  ],
+  "media": [
+    {
+      "subject": "cover",
+      "type": "photograph",
+      "full": "https://www.churchofjesuschrist.org/imgs/550bf261ac7911ed8c4beeeeac1e96d814e4a849/full/1600%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "caption": "Saratoga Springs Utah Temple",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/550bf261ac7911ed8c4beeeeac1e96d814e4a849/full/800%2C/0/default"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35617.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35617-thumb.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2023, Intellectual Reserve, Inc. Instruction Room"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35618.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2023, Intellectual Reserve, Inc. Ornamental Exterior Panel",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35618-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35619.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35619-thumb.jpg",
+      "type": "photograph",
+      "credit": "2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35620.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35620-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2023, Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "type": "photograph",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35621.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35621-thumb.jpg"
+    },
+    {
+      "caption": "© 2023, Intellectual Reserve, Inc. Baptistry",
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35622-thumb.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35622.jpg"
+    },
+    {
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35623.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35623-thumb.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35624-thumb.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Baptismal Font Oxen",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35624.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35625-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2023, Intellectual Reserve, Inc. Bride's Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35625.jpg"
+    },
+    {
+      "caption": "© 2023, Intellectual Reserve, Inc. Door Handle Detail",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35626-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35626.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2023, Intellectual Reserve, Inc. Stained-Glass Doors",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35627.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35627-thumb.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35628-thumb.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35628.jpg",
+      "type": "photograph",
+      "caption": "© 2023, Intellectual Reserve, Inc. Welcome Desk",
+      "subject": "official"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35629-thumb.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Celestial Room Chandelier",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35629.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2023, Intellectual Reserve, Inc. Lobby",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35630-thumb.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35630.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35631.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35631-thumb.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Non-Patron Waiting Room",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35632-thumb.jpg",
+      "type": "photograph",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "caption": "© 2023, Intellectual Reserve, Inc. Grand Staircase",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35632.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2023, Intellectual Reserve, Inc. Sealing Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35633.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35633-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2023, Intellectual Reserve, Inc. Celestial Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35634-thumb.jpg",
+      "type": "photograph",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35634.jpg"
+    },
+    {
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35635-thumb.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Instruction Room",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35635.jpg",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-6547.jpg",
+      "subject": "official",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2019, Intellectual Reserve, Inc. Exterior Rendering",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-6547-thumb.jpg"
+    },
+    {
+      "caption": "© 23 June 2025, Frank Lewis. A vibrant sunset unfolds across the sky at the Saratoga Springs Utah Temple",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-61791.jpg",
+      "credit": "23 June 2025 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-61791-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "23 June 2025 | Frank Lewis",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-61792.jpg",
+      "type": "photograph",
+      "caption": "© 23 June 2025, Frank Lewis. A vibrant sunset unfolds across the sky at the Saratoga Springs Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-61792-thumb.jpg"
+    },
+    {
+      "credit": "21 June 2025 | Frank Lewis",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-61471.jpg",
+      "caption": "© 21 June 2025, Frank Lewis. Summer solstice—sunburst reflecting on the water at the Saratoga Springs Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-61471-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-61790.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-61790-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 12 June 2025, Frank Lewis. A dark cloudy evening over the Saratoga Springs Utah Temple",
+      "credit": "12 June 2025 | Frank Lewis"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-60357.jpg",
+      "caption": "© 11 May 2025, Frank Lewis. Reflecting lights on the water feature at the Saratoga Springs Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-60357-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "11 May 2025 | Frank Lewis"
+    },
+    {
+      "subject": "gallery",
+      "credit": "4 May 2025 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-60359.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-60359-thumb.jpg",
+      "caption": "© 4 May 2025, Frank Lewis. Rain-soaked reflections illuminate the Saratoga Springs Utah Temple"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-59394-thumb.jpg",
+      "caption": "© 6 April 2025, Frank Lewis. Soft golden sun-light sweeps across the Saratoga Springs Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-59394.jpg",
+      "credit": "6 April 2025 | Frank Lewis",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-58310.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "14 March 2025 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-58310-thumb.jpg",
+      "caption": "© 14 March 2025, Frank Lewis. Sunrise, covered in snow at the Saratoga Springs Utah Temple"
+    },
+    {
+      "type": "photograph",
+      "credit": "14 March 2025 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-58311.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-58311-thumb.jpg",
+      "caption": "© 14 March 2025, Frank Lewis. Sunrise, covered in snow at the Saratoga Springs Utah Temple"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-58353-thumb.jpg",
+      "caption": "© 14 March 2025, Frank Lewis. A bright and snowy morning at the Saratoga Springs Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-58353.jpg",
+      "type": "photograph",
+      "credit": "14 March 2025 | Frank Lewis",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-58151-thumb.jpg",
+      "caption": "© 14 February 2025, Frank Lewis. A winter sky beyond the Saratoga Springs Utah Temple",
+      "subject": "gallery",
+      "credit": "14 February 2025 | Frank Lewis",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-58151.jpg"
+    },
+    {
+      "credit": "14 February 2025 | Frank Lewis",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-58152.jpg",
+      "caption": "© 14 February 2025, Frank Lewis. A winter sky beyond the Saratoga Springs Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-58152-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "29 November 2024 | Miles Belnap",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-55490.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-55490-thumb.jpg",
+      "caption": "© 29 November 2024, Miles Belnap."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-55492-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "29 November 2024 | Miles Belnap",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-55492.jpg",
+      "caption": "© 29 November 2024, Miles Belnap."
+    },
+    {
+      "caption": "© 29 November 2024, Miles Belnap.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-55494-thumb.jpg",
+      "credit": "29 November 2024 | Miles Belnap",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-55494.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-53931.jpg",
+      "type": "photograph",
+      "credit": "8 October 2024 | Jonathan E West",
+      "caption": "© 8 October 2024, Jonathan E West.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-53931-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-53932-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 8 October 2024, Jonathan E West.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-53932.jpg",
+      "credit": "8 October 2024 | Jonathan E West",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "credit": "8 October 2024 | Jonathan E West",
+      "caption": "© 8 October 2024, Jonathan E West.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-53933.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-53933-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-53934-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-53934.jpg",
+      "caption": "© 8 October 2024, Jonathan E West.",
+      "type": "photograph",
+      "credit": "8 October 2024 | Jonathan E West"
+    },
+    {
+      "credit": "25 September 2024 | Preston Duke",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-53388.jpg",
+      "type": "photograph",
+      "caption": "© 25 September 2024, Preston Duke. View of the illuminated temple at night in front of the reflecting water feature",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-53388-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-53158-thumb.jpg",
+      "caption": "© 21 September 2024, Kieden Lundell.",
+      "type": "photograph",
+      "credit": "21 September 2024 | Kieden Lundell",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-53158.jpg",
+      "subject": "gallery"
+    },
+    {
+      "credit": "7 September 2024 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-53129-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 7 September 2024, Frank Lewis. Reflections in the Water Feature of the Saratoga Springs Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-53129.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-53130.jpg",
+      "caption": "© 7 September 2024, Frank Lewis. Reflections in the Water Feature of the Saratoga Springs Utah Temple",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-53130-thumb.jpg",
+      "credit": "7 September 2024 | Frank Lewis",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-53131-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 7 September 2024, Frank Lewis. Reflections in the Water Feature of the Saratoga Springs Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-53131.jpg",
+      "credit": "7 September 2024 | Frank Lewis"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-53132.jpg",
+      "type": "photograph",
+      "credit": "7 September 2024 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-53132-thumb.jpg",
+      "caption": "© 7 September 2024, Frank Lewis. Reflections in the Water Feature of the Saratoga Springs Utah Temple"
+    },
+    {
+      "type": "photograph",
+      "credit": "7 September 2024 | Frank Lewis",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-53133-thumb.jpg",
+      "caption": "© 7 September 2024, Frank Lewis. Reflections in the Water Feature of the Saratoga Springs Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-53133.jpg"
+    },
+    {
+      "credit": "18 August 2024 | Frank Lewis",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-51642.jpg",
+      "caption": "© 18 August 2024, Frank Lewis. Reflections left by a rain storm at the Saratoga Springs Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-51642-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 18 August 2024, Frank Lewis. After a rainstorm, serene colors emerge as the sun sets behind the Saratoga Springs Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-51702.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-51702-thumb.jpg",
+      "credit": "18 August 2024 | Frank Lewis"
+    },
+    {
+      "credit": "18 August 2024 | Frank Lewis",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-51703.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-51703-thumb.jpg",
+      "caption": "© 18 August 2024, Frank Lewis. After a rainstorm, serene colors emerge as the sun sets behind the Saratoga Springs Utah Temple",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-53282.jpg",
+      "caption": "© 5 August 2024, Frank Lewis. A magical moment just before sunset at the Saratoga Springs Utah Temple",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-53282-thumb.jpg",
+      "credit": "5 August 2024 | Frank Lewis"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 2 August 2024, Frank Lewis. Sunburst through the evening sky at the Saratoga Springs Utah Temple",
+      "type": "photograph",
+      "credit": "2 August 2024 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-51171.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-51171-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-51172.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-51172-thumb.jpg",
+      "caption": "© 2 August 2024, Frank Lewis. Sunburst through the evening sky at the Saratoga Springs Utah Temple",
+      "credit": "2 August 2024 | Frank Lewis"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-51173.jpg",
+      "subject": "gallery",
+      "caption": "© 2 August 2024, Frank Lewis. Sunburst through the evening sky at the Saratoga Springs Utah Temple",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-51173-thumb.jpg",
+      "credit": "2 August 2024 | Frank Lewis"
+    },
+    {
+      "caption": "© 2 August 2024, Frank Lewis. A smoky night sky envelops the Saratoga Springs Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-51192.jpg",
+      "subject": "gallery",
+      "credit": "2 August 2024 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-51192-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-51193-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 2 August 2024, Frank Lewis. A smoky night sky envelops the Saratoga Springs Utah Temple",
+      "credit": "2 August 2024 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-51193.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-51194.jpg",
+      "type": "photograph",
+      "caption": "© 2 August 2024, Frank Lewis. A smoky night sky envelops the Saratoga Springs Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-51194-thumb.jpg",
+      "credit": "2 August 2024 | Frank Lewis"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-50960.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-50960-thumb.jpg",
+      "credit": "27 July 2024 | Frank Lewis",
+      "caption": "© 27 July 2024, Frank Lewis. Early Saturday morning at the Saratoga Springs Utah Temple",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-50961-thumb.jpg",
+      "caption": "© 27 July 2024, Frank Lewis. Early Saturday morning at the Saratoga Springs Utah Temple",
+      "type": "photograph",
+      "credit": "27 July 2024 | Frank Lewis",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-50961.jpg"
+    },
+    {
+      "credit": "27 July 2024 | Frank Lewis",
+      "caption": "© 27 July 2024, Frank Lewis. Early Saturday morning at the Saratoga Springs Utah Temple",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-50962.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-50962-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-57283.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-57283-thumb.jpg",
+      "caption": "© 14 July 2024, Aaron Nuffer.",
+      "credit": "14 July 2024 | Aaron Nuffer"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-57284.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-57284-thumb.jpg",
+      "credit": "14 July 2024 | Aaron Nuffer",
+      "subject": "gallery",
+      "caption": "© 14 July 2024, Aaron Nuffer.",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-57285-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-57285.jpg",
+      "subject": "gallery",
+      "caption": "© 14 July 2024, Aaron Nuffer.",
+      "type": "photograph",
+      "credit": "14 July 2024 | Aaron Nuffer"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-57286-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-57286.jpg",
+      "caption": "© 14 July 2024, Aaron Nuffer.",
+      "credit": "14 July 2024 | Aaron Nuffer"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-57287-thumb.jpg",
+      "caption": "© 14 July 2024, Aaron Nuffer.",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "14 July 2024 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-57287.jpg"
+    },
+    {
+      "credit": "14 July 2024 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-57288.jpg",
+      "type": "photograph",
+      "caption": "© 14 July 2024, Aaron Nuffer.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-57288-thumb.jpg"
+    },
+    {
+      "credit": "14 July 2024 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-57289.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-57289-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 14 July 2024, Aaron Nuffer."
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 13 July 2024, Cathy L Krimme.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-50604.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-50604-thumb.jpg",
+      "credit": "13 July 2024 | Cathy L Krimme",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-50860-thumb.jpg",
+      "caption": "© 2 July 2024, Harrison Birch .",
+      "credit": "2 July 2024 | Harrison Birch",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-50860.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-50861.jpg",
+      "caption": "© 2 July 2024, Harrison Birch .",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-50861-thumb.jpg",
+      "credit": "2 July 2024 | Harrison Birch",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-48930-thumb.jpg",
+      "type": "photograph",
+      "credit": "16 May 2024 | Porter Logan",
+      "caption": "© 16 May 2024, Porter Logan. The temple at dawn",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-48930.jpg"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 10 May 2024, Justin Ervin Lehman.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-48766-thumb.jpg",
+      "type": "photograph",
+      "credit": "10 May 2024 | Justin Ervin Lehman",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-48766.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "3 April 2024 | Anthony Nelson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-48576.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-48576-thumb.jpg",
+      "caption": "© 3 April 2024, Anthony Nelson.",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-48577-thumb.jpg",
+      "credit": "3 April 2024 | Anthony Nelson",
+      "type": "photograph",
+      "caption": "© 3 April 2024, Anthony Nelson.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-48577.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-46689.jpg",
+      "caption": "© 2 April 2024, Glenn Pearson.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-46689-thumb.jpg",
+      "type": "photograph",
+      "credit": "2 April 2024 | Glenn Pearson"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-52415.jpg",
+      "type": "photograph",
+      "credit": "24 March 2024 | Aaron Nuffer",
+      "caption": "© 24 March 2024, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-52415-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 24 March 2024, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-52416.jpg",
+      "credit": "24 March 2024 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-52416-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-52417-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 24 March 2024, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-52417.jpg",
+      "credit": "24 March 2024 | Aaron Nuffer"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-52418-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-52418.jpg",
+      "credit": "24 March 2024 | Aaron Nuffer",
+      "caption": "© 24 March 2024, Aaron Nuffer."
+    },
+    {
+      "subject": "gallery",
+      "credit": "24 March 2024 | Aaron Nuffer",
+      "caption": "© 24 March 2024, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-52419.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-52419-thumb.jpg"
+    },
+    {
+      "credit": "24 March 2024 | Aaron Nuffer",
+      "subject": "gallery",
+      "caption": "© 24 March 2024, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-52420.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-52420-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-52421.jpg",
+      "credit": "24 March 2024 | Aaron Nuffer",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-52421-thumb.jpg",
+      "caption": "© 24 March 2024, Aaron Nuffer.",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-52422-thumb.jpg",
+      "credit": "24 March 2024 | Aaron Nuffer",
+      "caption": "© 24 March 2024, Aaron Nuffer.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-52422.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 22 February 2024, Frank Lewis. A cold winter sunset at the Saratoga Springs Utah Temple",
+      "credit": "22 February 2024 | Frank Lewis",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-45736.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-45736-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-45737.jpg",
+      "credit": "22 February 2024 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-45737-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 22 February 2024, Frank Lewis. A cold winter sunset at the Saratoga Springs Utah Temple",
+      "subject": "gallery"
+    },
+    {
+      "credit": "22 February 2024 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-45738-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 22 February 2024, Frank Lewis. A cold winter sunset at the Saratoga Springs Utah Temple",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-45738.jpg"
+    },
+    {
+      "caption": "© 8 January 2024, Frank Lewis. A blue sky after a winter storm at the Saratoga Springs Utah Temple",
+      "type": "photograph",
+      "credit": "8 January 2024 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-44191-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-44191.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-43936.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-43936-thumb.jpg",
+      "credit": "26 December 2023 | Brian Whiting",
+      "caption": "© 26 December 2023, Brian Whiting.",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 26 December 2023, Brian Whiting.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-43937-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "26 December 2023 | Brian Whiting",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-43937.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "26 December 2023 | Brian Whiting",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-43938.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-43938-thumb.jpg",
+      "caption": "© 26 December 2023, Brian Whiting."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-43879-thumb.jpg",
+      "credit": "20 December 2023 | Frank Lewis",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-43879.jpg",
+      "caption": "© 20 December 2023, Frank Lewis. The nativity display on an early winter morning"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-43471-thumb.jpg",
+      "credit": "6 December 2023 | Jeff Beck",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 6 December 2023, Jeff Beck.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-43471.jpg"
+    },
+    {
+      "credit": "4 December 2023 | Jeff Beck",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-43362-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-43362.jpg",
+      "caption": "© 4 December 2023, Jeff Beck."
+    },
+    {
+      "credit": "4 November 2023 | David Peters",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-44036-thumb.jpg",
+      "caption": "© 4 November 2023, David Peters.",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-44036.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "4 November 2023 | David Peters",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-44037.jpg",
+      "type": "photograph",
+      "caption": "© 4 November 2023, David Peters.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-44037-thumb.jpg"
+    },
+    {
+      "credit": "4 November 2023 | David Peters",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-44038.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-44038-thumb.jpg",
+      "caption": "© 4 November 2023, David Peters.",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-40224.jpg",
+      "credit": "30 August 2023 | Allen Arballo",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-40224-thumb.jpg",
+      "caption": "© 30 August 2023, Allen Arballo. The temple as seen from across Utah Lake at about 4:30 AM, taken from the beach shore of the American Fork Boat Harbor",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 20 August 2023, David Freestone.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-39853-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "20 August 2023 | David Freestone",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-39853.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-39228.jpg",
+      "caption": "© 31 July 2023, Jeff Beck.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-39228-thumb.jpg",
+      "credit": "31 July 2023 | Jeff Beck"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-44296-thumb.jpg",
+      "credit": "5 July 2023 | Erika Andrus",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-44296.jpg",
+      "caption": "© 5 July 2023, Erika Andrus.",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-32872.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-32872-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 1 December 2022, Greg Farley.",
+      "credit": "1 December 2022 | Greg Farley"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-39601-thumb.jpg",
+      "caption": "13 August 2023 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-39601.jpg",
+      "subject": "construction",
+      "credit": "13 August 2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-39602-thumb.jpg",
+      "credit": "13 August 2023 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "caption": "13 August 2023 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-39602.jpg"
+    },
+    {
+      "credit": "13 August 2023 | Intellectual Reserve, Inc.",
+      "caption": "13 August 2023 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-39603.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-39603-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-39604-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-39604.jpg",
+      "caption": "13 August 2023 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "credit": "13 August 2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "13 August 2023 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-39605.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-39605-thumb.jpg",
+      "subject": "construction",
+      "credit": "13 August 2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-39606-thumb.jpg",
+      "caption": "13 August 2023 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "credit": "13 August 2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-39606.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-39607-thumb.jpg",
+      "subject": "construction",
+      "caption": "13 August 2023 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph",
+      "credit": "13 August 2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-39607.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-39608-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "13 August 2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-39608.jpg",
+      "caption": "13 August 2023 Courtesy of Intellectual Reserve, Inc. Dedication day"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-39609-thumb.jpg",
+      "credit": "13 August 2023 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-39609.jpg",
+      "caption": "13 August 2023 Courtesy of Intellectual Reserve, Inc. Dedication day"
+    },
+    {
+      "caption": "13 August 2023 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-39610.jpg",
+      "credit": "13 August 2023 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-39610-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "19 July 2023 | Jordan John Shipley",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-38864.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-38864-thumb.jpg",
+      "caption": "19 July 2023 Courtesy of Jordan John Shipley"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-38788.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-38788-thumb.jpg",
+      "credit": "17 July 2023 | James Turner",
+      "type": "photograph",
+      "caption": "17 July 2023 Courtesy of James Turner Evening view of the temple with the Orem Utah Temple visible across the lake"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-38789-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-38789.jpg",
+      "credit": "15 July 2023 | James Turner",
+      "caption": "15 July 2023 Courtesy of James Turner",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-38790-thumb.jpg",
+      "type": "photograph",
+      "credit": "15 July 2023 | James Turner",
+      "caption": "15 July 2023 Courtesy of James Turner",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-38790.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "15 July 2023 Courtesy of James Turner",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-38791-thumb.jpg",
+      "credit": "15 July 2023 | James Turner",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-38791.jpg"
+    },
+    {
+      "credit": "15 July 2023 | James Turner",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "15 July 2023 Courtesy of James Turner",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-38792.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-38792-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-38647.jpg",
+      "caption": "8 July 2023 Courtesy of Jonas Scoubes View of the temple from the north",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-38647-thumb.jpg",
+      "credit": "8 July 2023 | Jonas Scoubes",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "1 July 2023 Courtesy of Mary-Kirsten Eggett",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-38506.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-38506-thumb.jpg",
+      "credit": "1 July 2023 | Mary-Kirsten Eggett"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-38510.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-38510-thumb.jpg",
+      "caption": "1 July 2023 Courtesy of Mary-Kirsten Eggett",
+      "credit": "1 July 2023 | Mary-Kirsten Eggett",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "caption": "24 June 2023 Courtesy of Tammy Burningham Clayton",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-38380.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-38380-thumb.jpg",
+      "credit": "24 June 2023 | Tammy Burningham Clayton"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-38020-thumb.jpg",
+      "caption": "16 June 2023 Courtesy of Michael McCorristin",
+      "credit": "16 June 2023 | Michael McCorristin",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-38020.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-38150.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-38150-thumb.jpg",
+      "subject": "construction",
+      "credit": "14 June 2023 | Kristen Molen",
+      "caption": "14 June 2023 Courtesy of Kristen Molen Reflections of light on a rainy day"
+    },
+    {
+      "subject": "construction",
+      "credit": "1 June 2023 | Michael McCorristin",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-37712-thumb.jpg",
+      "caption": "1 June 2023 Courtesy of Michael McCorristin",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-37712.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-37713.jpg",
+      "caption": "1 June 2023 Courtesy of Michael McCorristin",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-37713-thumb.jpg",
+      "credit": "1 June 2023 | Michael McCorristin",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-37714.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-37714-thumb.jpg",
+      "type": "photograph",
+      "credit": "1 June 2023 | Michael McCorristin",
+      "caption": "1 June 2023 Courtesy of Michael McCorristin"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-43217.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-43217-thumb.jpg",
+      "caption": "31 May 2023 Courtesy of Kristen Molen The temple is the calm in the storm",
+      "subject": "construction",
+      "credit": "31 May 2023 | Kristen Molen"
+    },
+    {
+      "subject": "construction",
+      "caption": "31 May 2023 Courtesy of Kristen Molen Open house",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-43218.jpg",
+      "credit": "31 May 2023 | Kristen Molen",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-43218-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-40512-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-40512.jpg",
+      "type": "photograph",
+      "caption": "25 May 2023 Courtesy of David Fullmer",
+      "credit": "25 May 2023 | David Fullmer"
+    },
+    {
+      "subject": "construction",
+      "caption": "25 May 2023 Courtesy of David Fullmer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-40513.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-40513-thumb.jpg",
+      "type": "photograph",
+      "credit": "25 May 2023 | David Fullmer"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-40514.jpg",
+      "type": "photograph",
+      "credit": "25 May 2023 | David Fullmer",
+      "caption": "25 May 2023 Courtesy of David Fullmer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-40514-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "caption": "25 May 2023 Courtesy of David Fullmer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-40515.jpg",
+      "credit": "25 May 2023 | David Fullmer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-40515-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "25 May 2023 | David Fullmer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-40516-thumb.jpg",
+      "subject": "construction",
+      "caption": "25 May 2023 Courtesy of David Fullmer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-40516.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-37203.jpg",
+      "caption": "25 May 2023 Courtesy of Spencer Kelly Open house",
+      "credit": "25 May 2023 | Spencer Kelly",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-37203-thumb.jpg"
+    },
+    {
+      "caption": "25 May 2023 Courtesy of Spencer Kelly Open house",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-37204.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-37204-thumb.jpg",
+      "subject": "construction",
+      "credit": "25 May 2023 | Spencer Kelly"
+    },
+    {
+      "caption": "25 May 2023 Courtesy of Spencer Kelly Open house",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-37205-thumb.jpg",
+      "type": "photograph",
+      "credit": "25 May 2023 | Spencer Kelly",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-37205.jpg"
+    },
+    {
+      "caption": "25 May 2023 Courtesy of Spencer Kelly Open house",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-37206.jpg",
+      "subject": "construction",
+      "credit": "25 May 2023 | Spencer Kelly",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-37206-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-37242-thumb.jpg",
+      "caption": "25 May 2023 Courtesy of David J Fullmer West view of the temple",
+      "type": "photograph",
+      "credit": "25 May 2023 | David J Fullmer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-37242.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "22 May 2023 | Joseph Coburn",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-38225-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-38225.jpg",
+      "caption": "22 May 2023 Courtesy of Joseph Coburn A view of the temple with garden plants in the foreground",
+      "subject": "construction"
+    },
+    {
+      "caption": "17 May 2023 Courtesy of Brian Olson",
+      "subject": "construction",
+      "credit": "17 May 2023 | Brian Olson",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-36901.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-36901-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "7 May 2023 | Niranjan Bhandari",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-36525.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-36525-thumb.jpg",
+      "caption": "7 May 2023 Courtesy of Niranjan Bhandari"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-36345-thumb.jpg",
+      "caption": "3 May 2023 Courtesy of Cindy Tom",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "3 May 2023 | Cindy Tom",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-36345.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-36346.jpg",
+      "caption": "3 May 2023 Courtesy of Cindy Tom",
+      "credit": "3 May 2023 | Cindy Tom",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-36346-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-36347.jpg",
+      "caption": "3 May 2023 Courtesy of Cindy Tom",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-36347-thumb.jpg",
+      "credit": "3 May 2023 | Cindy Tom",
+      "subject": "construction"
+    },
+    {
+      "caption": "1 May 2023 Courtesy of David Jolley",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-36698.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-36698-thumb.jpg",
+      "subject": "construction",
+      "credit": "1 May 2023 | David Jolley",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35900-thumb.jpg",
+      "caption": "17 April 2023 Courtesy of James Turner",
+      "subject": "construction",
+      "credit": "17 April 2023 | James Turner",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35900.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "17 April 2023 | James Turner",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35901.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35901-thumb.jpg",
+      "caption": "17 April 2023 Courtesy of James Turner",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35902.jpg",
+      "caption": "17 April 2023 Courtesy of James Turner",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35902-thumb.jpg",
+      "subject": "construction",
+      "credit": "17 April 2023 | James Turner"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35903.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35903-thumb.jpg",
+      "type": "photograph",
+      "credit": "17 April 2023 | James Turner",
+      "subject": "construction",
+      "caption": "17 April 2023 Courtesy of James Turner"
+    },
+    {
+      "credit": "17 April 2023 | James Turner",
+      "caption": "17 April 2023 Courtesy of James Turner",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35904.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35904-thumb.jpg"
+    },
+    {
+      "caption": "15 April 2023 Courtesy of Gavin Stone",
+      "credit": "15 April 2023 | Gavin Stone",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-37431-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-37431.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35794.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35794-thumb.jpg",
+      "credit": "15 April 2023 | James Turner",
+      "caption": "15 April 2023 Courtesy of James Turner First day of the public open house",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35795.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35795-thumb.jpg",
+      "caption": "15 April 2023 Courtesy of James Turner First day of the public open house",
+      "credit": "15 April 2023 | James Turner",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "12 April 2023 | Ling James",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35756.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35756-thumb.jpg",
+      "caption": "12 April 2023 Courtesy of Ling James",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35796-thumb.jpg",
+      "subject": "construction",
+      "caption": "10 April 2023 Courtesy of Frank Lewis The colors of spring 2023: brown stone, brown lawn, brown flowerbeds, and a blue sky",
+      "type": "photograph",
+      "credit": "10 April 2023 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35796.jpg"
+    },
+    {
+      "caption": "8 April 2023 Courtesy of Thomas Nehren",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35573.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35573-thumb.jpg",
+      "credit": "8 April 2023 | Thomas Nehren"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35574.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35574-thumb.jpg",
+      "caption": "8 April 2023 Courtesy of Thomas Nehren Entrance water feature",
+      "credit": "8 April 2023 | Thomas Nehren",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35575.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35575-thumb.jpg",
+      "credit": "8 April 2023 | Thomas Nehren",
+      "caption": "8 April 2023 Courtesy of Thomas Nehren Temple reflection in water feature"
+    },
+    {
+      "subject": "construction",
+      "caption": "7 April 2023 Courtesy of James Turner Beautiful Friday night lights",
+      "type": "photograph",
+      "credit": "7 April 2023 | James Turner",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35566.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35566-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35490.jpg",
+      "subject": "construction",
+      "credit": "6 April 2023 | James Turner",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35490-thumb.jpg",
+      "caption": "6 April 2023 Courtesy of James Turner Open house tents"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35491-thumb.jpg",
+      "caption": "6 April 2023 Courtesy of James Turner Open house tents",
+      "credit": "6 April 2023 | James Turner",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35491.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35492.jpg",
+      "subject": "construction",
+      "caption": "6 April 2023 Courtesy of James Turner Open house tents",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35492-thumb.jpg",
+      "credit": "6 April 2023 | James Turner"
+    },
+    {
+      "caption": "6 April 2023 Courtesy of James Turner Open house tents",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35493-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35493.jpg",
+      "subject": "construction",
+      "credit": "6 April 2023 | James Turner"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35450.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35450-thumb.jpg",
+      "credit": "5 April 2023 | Don Savage",
+      "type": "photograph",
+      "caption": "5 April 2023 Courtesy of Don Savage"
+    },
+    {
+      "caption": "24 March 2023 Courtesy of Bryan Bassett",
+      "credit": "24 March 2023 | Bryan Bassett",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35008.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-35008-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "23 March 2023 Courtesy of Malinda Crow",
+      "subject": "construction",
+      "credit": "23 March 2023 | Malinda Crow",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-34858.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-34858-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-34952.jpg",
+      "credit": "20 March 2023 | James Turner",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-34952-thumb.jpg",
+      "caption": "20 March 2023 Courtesy of James Turner"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-34953.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-34953-thumb.jpg",
+      "credit": "19 February 2023 | James Turner",
+      "caption": "19 February 2023 Courtesy of James Turner",
+      "subject": "construction"
+    },
+    {
+      "credit": "18 February 2023 | Judy Taylor",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-34518-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-34518.jpg",
+      "caption": "18 February 2023 Courtesy of Judy Taylor"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-34519.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-34519-thumb.jpg",
+      "caption": "18 February 2023 Courtesy of Judy Taylor",
+      "credit": "18 February 2023 | Judy Taylor",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-34520.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-34520-thumb.jpg",
+      "credit": "18 February 2023 | Judy Taylor",
+      "caption": "18 February 2023 Courtesy of Judy Taylor",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "18 February 2023 | Judy Taylor",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-34521-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-34521.jpg",
+      "caption": "18 February 2023 Courtesy of Judy Taylor"
+    },
+    {
+      "type": "photograph",
+      "credit": "12 February 2023 | Chad James L. Fournier",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-34021.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-34021-thumb.jpg",
+      "caption": "12 February 2023 Courtesy of Chad James L. Fournier"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-33786.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-33786-thumb.jpg",
+      "credit": "6 February 2023 | Chris Colwell",
+      "type": "photograph",
+      "caption": "6 February 2023 Courtesy of Chris Colwell"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-33661-thumb.jpg",
+      "subject": "construction",
+      "credit": "3 February 2023 | Lane Merrill",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-33661.jpg",
+      "type": "photograph",
+      "caption": "3 February 2023 Courtesy of Lane Merrill"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-33714-thumb.jpg",
+      "credit": "1 February 2023 | Eduardo Maradiaga",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "1 February 2023 Courtesy of Eduardo Maradiaga",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-33714.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-33248.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-33248-thumb.jpg",
+      "subject": "construction",
+      "credit": "12 January 2023 | James Turner",
+      "caption": "12 January 2023 Courtesy of James Turner Sunrise"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-33249-thumb.jpg",
+      "caption": "12 January 2023 Courtesy of James Turner Sunrise",
+      "subject": "construction",
+      "credit": "12 January 2023 | James Turner",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-33249.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-33188.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-33188-thumb.jpg",
+      "credit": "7 January 2023 | Bruce Allred",
+      "caption": "7 January 2023 Courtesy of Bruce Allred",
+      "subject": "construction"
+    },
+    {
+      "credit": "6 January 2023 | James Turner",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-33161.jpg",
+      "caption": "6 January 2023 Courtesy of James Turner",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-33161-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "caption": "30 December 2022 Courtesy of Lori Lowe Hatfield",
+      "credit": "30 December 2022 | Lori Lowe Hatfield",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-32987.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-32987-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": null,
+      "subject": "unofficial",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/saratoga-springs-utah-temple/saratoga-springs-utah-temple-32872-main.jpg",
+      "thumb": null,
+      "credit": "© Greg Farley. All rights reserved."
+    },
+    {
+      "type": "video",
+      "caption": "3D Model created by Brian Olson",
+      "youtubeID": "6J9dlq3mBgg",
+      "subject": "3d model"
+    },
+    {
+      "subject": "virtual tour",
+      "type": "video",
+      "youtubeID": "vP4dhANwNKU",
+      "caption": "Virtual Tour created by The Church of Jesus Christ of Latter-day Saints"
+    },
+    {
+      "youtubeID": "qwNC_UPx0Iw",
+      "caption": "Media day video created by The Church of Jesus Christ of Latter-day Saints",
+      "subject": "other",
+      "type": "video"
+    },
+    {
+      "youtubeID": "mPPTMoSkIyc",
+      "caption": "Construction update video created by Ace Aerial Photography, LLC",
+      "subject": "other",
+      "type": "video"
+    }
+  ]
+}

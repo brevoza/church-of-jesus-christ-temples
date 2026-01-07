@@ -1,0 +1,740 @@
+{
+  "id": "montpelier-idaho-temple",
+  "name": "Montpelier Idaho Temple",
+  "description": "The Montpelier Idaho Temple had its groundbreaking ceremony on June 17, 2023, presided over by Elder Ryan K. Olsen, a General Authority Seventy. The event attracted over 600 attendees and featured speakers along with a children's choir from local congregations. An official exterior rendering of the temple was released on April 24, 2023, following the announcement of its location on May 20, 2022, which is a 2.6-acre site on Washington Street. This temple will be the eighth in Idaho, joining others such as the Idaho Falls Idaho Temple and the Boise Idaho Temple. The Montpelier Idaho Temple was announced by President Russell M. Nelson during the April 2022 General Conference.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:22.500340Z",
+  "__createTime": "2025-10-17T01:24:22.500340Z",
+  "info": {
+    "elevation": "5,969 feet",
+    "site": "2.6 acres",
+    "totalfloorarea": "27,000 square feet",
+    "rooms": {
+      "baptistry": 1,
+      "sealing": 2,
+      "instruction": 2
+    }
+  },
+  "location": {
+    "address": "534 Washington Street",
+    "state": "Idaho",
+    "country": "United States",
+    "latitude": 42.31819185,
+    "longitude": -111.30165,
+    "postalCode": null,
+    "city": "Montpelier",
+    "officialLocation": "Idaho, United States",
+    "phone": null
+  },
+  "timeline": [
+    {
+      "date": "April 3, 2022",
+      "milestone": "Announced"
+    },
+    {
+      "by": "Ryan K. Olsen",
+      "date": "June 17, 2023",
+      "milestone": "Groundbreaking"
+    }
+  ],
+  "services": {
+    "templeClothing": false,
+    "distributionCenter": false,
+    "arrivalCenter": false,
+    "cafeteria": false,
+    "templeHousing": false
+  },
+  "links": {
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/montpelier-idaho-temple/",
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/montpelier-idaho-temple?lang=eng"
+  },
+  "more": {
+    "FHECode": "MONTP",
+    "nativeName": "Montpelier Idaho Temple (English)",
+    "flag": "🇺🇸"
+  },
+  "closures": {},
+  "dedicatoryPrayer": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "type": "photograph",
+      "full": "https://www.churchofjesuschrist.org/imgs/248326f1e0ed11eeba72eeeeac1e988ab7d9d7ce/full/1600%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "caption": "Montpelier Idaho Temple",
+      "subject": "cover",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/248326f1e0ed11eeba72eeeeac1e988ab7d9d7ce/full/800%2C/0/default"
+    },
+    {
+      "caption": "© 2023, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-36129-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-36129.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64814-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64814.jpg",
+      "caption": "1 October 2025 Courtesy of Christine Lake Benches for outdoor seating have been delivered",
+      "credit": "1 October 2025 | Christine Lake",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64763-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64763.jpg",
+      "subject": "construction",
+      "credit": "29 September 2025 | Christine Lake",
+      "caption": "29 September 2025 Courtesy of Christine Lake Posts for the front gate are set",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64764.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64764-thumb.jpg",
+      "caption": "29 September 2025 Courtesy of Christine Lake Afternoon sun lights the front doors",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "29 September 2025 | Christine Lake"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64765-thumb.jpg",
+      "type": "photograph",
+      "caption": "29 September 2025 Courtesy of Christine Lake New asphalt is paved on the north side of the temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64765.jpg",
+      "subject": "construction",
+      "credit": "29 September 2025 | Christine Lake"
+    },
+    {
+      "type": "photograph",
+      "caption": "29 September 2025 Courtesy of Christine Lake New road is paved on the west side of the temple; privacy screen is removed from the construction fence",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64766-thumb.jpg",
+      "credit": "29 September 2025 | Christine Lake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64766.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64767-thumb.jpg",
+      "caption": "29 September 2025 Courtesy of Christine Lake New sod laid on the southwest corner, as asphalt is paved in the parking lot",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64767.jpg",
+      "credit": "29 September 2025 | Christine Lake"
+    },
+    {
+      "subject": "construction",
+      "caption": "24 September 2025 Courtesy of Alex Reniersch Sod laid on the temple grounds today",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64566.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64566-thumb.jpg",
+      "credit": "24 September 2025 | Alex Reniersch"
+    },
+    {
+      "caption": "22 September 2025 Courtesy of Teichert-Mills Sally",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64541-thumb.jpg",
+      "credit": "22 September 2025 | Teichert-Mills Sally",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64541.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "22 September 2025 | Teichert-Mills Sally",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64542.jpg",
+      "caption": "22 September 2025 Courtesy of Teichert-Mills Sally",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64542-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64543.jpg",
+      "credit": "22 September 2025 | Teichert-Mills Sally",
+      "caption": "22 September 2025 Courtesy of Teichert-Mills Sally",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64543-thumb.jpg"
+    },
+    {
+      "caption": "22 September 2025 Courtesy of Teichert-Mills Sally",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64544-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64544.jpg",
+      "credit": "22 September 2025 | Teichert-Mills Sally"
+    },
+    {
+      "caption": "22 September 2025 Courtesy of Teichert-Mills Sally",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64545-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64545.jpg",
+      "type": "photograph",
+      "credit": "22 September 2025 | Teichert-Mills Sally",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": "22 September 2025 Courtesy of Teichert-Mills Sally",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64546.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64546-thumb.jpg",
+      "credit": "22 September 2025 | Teichert-Mills Sally",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64547-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64547.jpg",
+      "subject": "construction",
+      "credit": "22 September 2025 | Teichert-Mills Sally",
+      "caption": "22 September 2025 Courtesy of Teichert-Mills Sally",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64548.jpg",
+      "caption": "22 September 2025 Courtesy of Teichert-Mills Sally",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64548-thumb.jpg",
+      "subject": "construction",
+      "credit": "22 September 2025 | Teichert-Mills Sally"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64551-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64551.jpg",
+      "credit": "19 September 2025 | Riley Phillips",
+      "caption": "19 September 2025 Courtesy of Riley Phillips Sunrise reflection"
+    },
+    {
+      "caption": "18 September 2025 Courtesy of Nate Currey",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64414-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "18 September 2025 | Nate Currey",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64414.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64415.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64415-thumb.jpg",
+      "subject": "construction",
+      "credit": "18 September 2025 | Nate Currey",
+      "caption": "18 September 2025 Courtesy of Nate Currey",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64416.jpg",
+      "credit": "18 September 2025 | Nate Currey",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64416-thumb.jpg",
+      "subject": "construction",
+      "caption": "18 September 2025 Courtesy of Nate Currey"
+    },
+    {
+      "caption": "18 September 2025 Courtesy of Nate Currey",
+      "credit": "18 September 2025 | Nate Currey",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64417-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64417.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64419.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64419-thumb.jpg",
+      "credit": "18 September 2025 | Nate Currey",
+      "type": "photograph",
+      "caption": "18 September 2025 Courtesy of Nate Currey"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64420-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64420.jpg",
+      "caption": "18 September 2025 Courtesy of Christine Lake Installing the front steps",
+      "credit": "18 September 2025 | Christine Lake"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64421.jpg",
+      "credit": "18 September 2025 | Christine Lake",
+      "type": "photograph",
+      "caption": "18 September 2025 Courtesy of Christine Lake Installing watering system for the trees along Washington street in front of the temple",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64421-thumb.jpg"
+    },
+    {
+      "caption": "18 September 2025 Courtesy of Christine Lake Installing watering system for the new trees on Washington street in front of the temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64422.jpg",
+      "credit": "18 September 2025 | Christine Lake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64422-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64391-thumb.jpg",
+      "caption": "17 September 2025 Courtesy of Christine Lake Pressure washing sidewalks and the areas being set with stone",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64391.jpg",
+      "credit": "17 September 2025 | Christine Lake"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64392-thumb.jpg",
+      "caption": "17 September 2025 Courtesy of Christine Lake Cutting stone for the entryway",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64392.jpg",
+      "type": "photograph",
+      "credit": "17 September 2025 | Christine Lake"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64393-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64393.jpg",
+      "credit": "17 September 2025 | Christine Lake",
+      "caption": "17 September 2025 Courtesy of Christine Lake Flowerbed on the east side of the entryway is planted",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64394-thumb.jpg",
+      "caption": "17 September 2025 Courtesy of Christine Lake Road on the east side of the temple being replaced",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64394.jpg",
+      "type": "photograph",
+      "credit": "17 September 2025 | Christine Lake"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64395.jpg",
+      "type": "photograph",
+      "credit": "17 September 2025 | Christine Lake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64395-thumb.jpg",
+      "caption": "17 September 2025 Courtesy of Christine Lake Temple construction service missionaries bring goodies to construction workers"
+    },
+    {
+      "caption": "17 September 2025 Courtesy of Christine Lake Bedding areas are prepared around the new trees on Washington Street in front of the temple",
+      "subject": "construction",
+      "credit": "17 September 2025 | Christine Lake",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64396.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64396-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64375.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "15 September 2025 | Christine Lake",
+      "caption": "15 September 2025 Courtesy of Christine Lake Paving sections are trimmed to fit the front plaza",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64375-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64376-thumb.jpg",
+      "credit": "15 September 2025 | Christine Lake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64376.jpg",
+      "type": "photograph",
+      "caption": "15 September 2025 Courtesy of Christine Lake After reflection stones have been put in place, topsoil is leveled in preparation for planting"
+    },
+    {
+      "caption": "13 September 2025 Courtesy of Christine Lake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64374-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "13 September 2025 | Christine Lake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64374.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64550-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64550.jpg",
+      "type": "photograph",
+      "caption": "12 September 2025 Courtesy of Riley Phillips September sunrise",
+      "credit": "12 September 2025 | Riley Phillips"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64190.jpg",
+      "subject": "construction",
+      "caption": "11 September 2025 Courtesy of Christine Lake New trees for Washington Street in front of the temple are brought in",
+      "credit": "11 September 2025 | Christine Lake",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64190-thumb.jpg"
+    },
+    {
+      "caption": "11 September 2025 Courtesy of Christine Lake New trees are planted on Washington Street in front of the temple",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64191.jpg",
+      "credit": "11 September 2025 | Christine Lake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64191-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "11 September 2025 | Christine Lake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64192.jpg",
+      "caption": "11 September 2025 Courtesy of Christine Lake New trees planted on Washington Street, as the flag flies in front of the temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64192-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "11 September 2025 Courtesy of Christine Lake Close-up of concrete sidewalk and gutters poured for the new parking lot entrance on the northeast corner",
+      "credit": "11 September 2025 | Christine Lake",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64193.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64193-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64194.jpg",
+      "credit": "11 September 2025 | Christine Lake",
+      "subject": "construction",
+      "caption": "11 September 2025 Courtesy of Christine Lake Sidewalk and gutters poured for new entrance on northeast corner",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64194-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "11 September 2025 | Christine Lake",
+      "caption": "11 September 2025 Courtesy of Christine Lake Stained glass installed in the side doors",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64195-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64195.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64196.jpg",
+      "subject": "construction",
+      "credit": "11 September 2025 | Christine Lake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64196-thumb.jpg",
+      "type": "photograph",
+      "caption": "11 September 2025 Courtesy of Christine Lake Stained glass installed in the front doors"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64197.jpg",
+      "subject": "construction",
+      "caption": "11 September 2025 Courtesy of Christine Lake Stained glass installed in the arch above the front doors",
+      "type": "photograph",
+      "credit": "11 September 2025 | Christine Lake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64197-thumb.jpg"
+    },
+    {
+      "caption": "10 September 2025 Courtesy of Christine Lake Gutters poured for a parking lot entrance at the northeast corner",
+      "credit": "10 September 2025 | Christine Lake",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64134.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64134-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64135-thumb.jpg",
+      "type": "photograph",
+      "caption": "10 September 2025 Courtesy of Christine Lake Stained glass installed in the main doors",
+      "credit": "10 September 2025 | Christine Lake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64135.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64136-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64136.jpg",
+      "caption": "10 September 2025 Courtesy of Christine Lake A landscaping stone is moved into place",
+      "credit": "10 September 2025 | Christine Lake"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64124-thumb.jpg",
+      "subject": "construction",
+      "credit": "9 September 2025 | Christine Lake",
+      "caption": "9 September 2025 Courtesy of Christine Lake Work continues removing trees on Washington Street",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64124.jpg"
+    },
+    {
+      "caption": "9 September 2025 Courtesy of Christine Lake Installing snowmelt system on the stairs and stone inside the front portico",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64125-thumb.jpg",
+      "credit": "9 September 2025 | Christine Lake",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64125.jpg"
+    },
+    {
+      "credit": "9 September 2025 | Christine Lake",
+      "caption": "9 September 2025 Courtesy of Christine Lake Carpet is delivered for installation",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64126.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64126-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64100-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "8 September 2025 Courtesy of Christine Lake Sidewalk poured in front of the temple",
+      "credit": "8 September 2025 | Christine Lake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64100.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64101.jpg",
+      "credit": "8 September 2025 | Christine Lake",
+      "caption": "8 September 2025 Courtesy of Christine Lake Three trees on Washington street, west of the temple, are removed",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64101-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64102-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64102.jpg",
+      "caption": "8 September 2025 Courtesy of Christine Lake Tree fragments are processed through a chipper",
+      "credit": "8 September 2025 | Christine Lake",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "credit": "8 September 2025 | Christine Lake",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64103-thumb.jpg",
+      "caption": "8 September 2025 Courtesy of Christine Lake Concrete work on Washington Street in front of the temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64103.jpg"
+    },
+    {
+      "credit": "8 September 2025 | Christine Lake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64104-thumb.jpg",
+      "type": "photograph",
+      "caption": "8 September 2025 Courtesy of Christine Lake Work progresses on removing trees",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-64104.jpg"
+    },
+    {
+      "credit": "4 September 2025 | Jim Parker",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63980-thumb.jpg",
+      "type": "photograph",
+      "caption": "4 September 2025 Courtesy of Jim Parker Washington Street view of the temple; black privacy screen removed",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63980.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "2 September 2025 Courtesy of Christine Lake Setting sun captures a worker on the entry portico",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63908.jpg",
+      "subject": "construction",
+      "credit": "2 September 2025 | Christine Lake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63908-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "2 September 2025 Courtesy of Christine Lake Moonrise over the temple",
+      "type": "photograph",
+      "credit": "2 September 2025 | Christine Lake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63909.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63909-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63910-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63910.jpg",
+      "credit": "2 September 2025 | Christine Lake",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "2 September 2025 Courtesy of Christine Lake Worker scales the base of the spire in the setting sun"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63664-thumb.jpg",
+      "credit": "29 August 2025 | Christine Lake",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63664.jpg",
+      "caption": "29 August 2025 Courtesy of Christine Lake All the scaffolding is down and cladding is complete"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63637-thumb.jpg",
+      "type": "photograph",
+      "caption": "28 August 2025 Courtesy of Christine Lake Last spandrel is installed and scaffolding comes down on the north side",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63637.jpg",
+      "credit": "28 August 2025 | Christine Lake"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63593-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63593.jpg",
+      "credit": "27 August 2025 | Christine Lake",
+      "type": "photograph",
+      "caption": "27 August 2025 Courtesy of Christine Lake Planting bed on the northwest corner"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63594.jpg",
+      "type": "photograph",
+      "credit": "27 August 2025 | Christine Lake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63594-thumb.jpg",
+      "caption": "27 August 2025 Courtesy of Christine Lake Unloading another shipment of stone"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63542-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63542.jpg",
+      "subject": "construction",
+      "caption": "26 August 2025 Courtesy of Christine Lake Sometimes digging a hole for planting is more challenging than others",
+      "credit": "26 August 2025 | Christine Lake"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63543-thumb.jpg",
+      "subject": "construction",
+      "credit": "26 August 2025 | Christine Lake",
+      "caption": "26 August 2025 Courtesy of Christine Lake Moving delivered topsoil into place for planting areas on the southeast corner",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63543.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63521.jpg",
+      "credit": "25 August 2025 | Christine Lake",
+      "type": "photograph",
+      "caption": "25 August 2025 Courtesy of Christine Lake Main construction entrance closed so that work can proceed on the sidewalks in that area",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63521-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63522.jpg",
+      "caption": "25 August 2025 Courtesy of Christine Lake Main construction entrance moved to the driveway entrance; guard shack relocated to this entrance, just outside the construction fence",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "25 August 2025 | Christine Lake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63522-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63527.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63527-thumb.jpg",
+      "caption": "25 August 2025 Courtesy of Mark R Jacobs Sunrise",
+      "credit": "25 August 2025 | Mark R Jacobs",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "caption": "22 August 2025 Courtesy of Christine Lake Laying stone in front of the monument sign",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63442.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63442-thumb.jpg",
+      "subject": "construction",
+      "credit": "22 August 2025 | Christine Lake"
+    },
+    {
+      "credit": "21 August 2025 | Mark R Jacobs",
+      "type": "photograph",
+      "caption": "21 August 2025 Courtesy of Mark R Jacobs \"The Spirit of God Like a Fire Is Burning\"",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63384.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63384-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63377-thumb.jpg",
+      "subject": "construction",
+      "credit": "20 August 2025 | Christine Lake",
+      "caption": "20 August 2025 Courtesy of Christine Lake Sidewalk is poured on the south side",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63377.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "20 August 2025 | Christine Lake",
+      "subject": "construction",
+      "caption": "20 August 2025 Courtesy of Christine Lake Fitting stones in the plaza area on the southwest corner",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63378.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63378-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63379.jpg",
+      "credit": "20 August 2025 | Christine Lake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63379-thumb.jpg",
+      "caption": "20 August 2025 Courtesy of Christine Lake Cutting stones to fit for the plaza on the southwest corner",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63363-thumb.jpg",
+      "caption": "19 August 2025 Courtesy of Christine Lake Workers custom cut materials for the temple",
+      "credit": "19 August 2025 | Christine Lake",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63363.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63364.jpg",
+      "caption": "19 August 2025 Courtesy of Christine Lake Morning light casts intriguing shadows on the base of the spire",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63364-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "19 August 2025 | Christine Lake"
+    },
+    {
+      "credit": "19 August 2025 | Christine Lake",
+      "caption": "19 August 2025 Courtesy of Christine Lake Cladding is almost complete—only the panel between the two windows remains",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63367-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63367.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "19 August 2025 | Christine Lake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63368.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63368-thumb.jpg",
+      "caption": "19 August 2025 Courtesy of Christine Lake Planting in the flowerbeds continues, and the drip system is in place",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63252-thumb.jpg",
+      "credit": "14 August 2025 | Christine Lake",
+      "caption": "14 August 2025 Courtesy of Christine Lake Sidewalk for the Montpelier Tabernacle is poured west of the temple",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63252.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "14 August 2025 Courtesy of Christine Lake Progress planting on the southwest corner",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63253.jpg",
+      "credit": "14 August 2025 | Christine Lake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63253-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63254.jpg",
+      "caption": "14 August 2025 Courtesy of Christine Lake Planting evergreens on the southwest corner",
+      "credit": "14 August 2025 | Christine Lake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63254-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "caption": "13 August 2025 Courtesy of Christine Lake Stone arch complete over the north window",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63196-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63196.jpg",
+      "credit": "13 August 2025 | Christine Lake"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63197.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-63197-thumb.jpg",
+      "subject": "construction",
+      "credit": "13 August 2025 | Christine Lake",
+      "type": "photograph",
+      "caption": "13 August 2025 Courtesy of Christine Lake Preparing to add the next stone panel"
+    },
+    {
+      "thumb": null,
+      "subject": "unofficial",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montpelier-idaho-temple/montpelier-idaho-temple-36129-main.jpg",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "caption": null,
+      "type": "photograph"
+    },
+    {
+      "youtubeID": "CsmZzXDH0sM",
+      "type": "video",
+      "subject": "3d model",
+      "caption": "3D Model created by Brian Olson"
+    },
+    {
+      "youtubeID": "6sE1qIdXFPg",
+      "caption": "News story video created by KIFI Local News 8",
+      "subject": "other",
+      "type": "video"
+    }
+  ]
+}

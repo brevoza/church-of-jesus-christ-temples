@@ -1,0 +1,65 @@
+{
+  "id": "goiania-brazil-temple",
+  "name": "Goiânia Brazil Temple",
+  "description": "The Goiânia Brazil Temple is currently in the planning phase, with no groundbreaking date or site location announced yet. President Russell M. Nelson revealed the plans for the temple during the October 2023 General Conference. Goiânia, the capital of Goiás, has a population of approximately 2.9 million and will be the 21st temple in Brazil. Prior to this announcement, eight other temples were in the planning stages across various Brazilian cities. Additionally, there are ten dedicated temples in Brazil and two more under construction in Belo Horizonte and Salvador.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:12.825685Z",
+  "__createTime": "2025-10-17T01:24:12.825685Z",
+  "location": {
+    "city": "Goiânia",
+    "longitude": null,
+    "latitude": null,
+    "country": "Brazil",
+    "address": null,
+    "phone": null,
+    "officialLocation": "Brazil",
+    "postalCode": null,
+    "state": "Goiás"
+  },
+  "timeline": [
+    {
+      "date": "October 1, 2023",
+      "milestone": "Announced"
+    }
+  ],
+  "closures": {},
+  "links": {
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/goiania-brazil-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/goiania-brazil-temple?lang=eng",
+    "appointment": null
+  },
+  "dedicatoryPrayer": {},
+  "services": {
+    "arrivalCenter": false,
+    "distributionCenter": false,
+    "templeClothing": false,
+    "cafeteria": false,
+    "templeHousing": false
+  },
+  "more": {
+    "flag": "🇧🇷",
+    "nativeName": "Templo de Goiânia (Portuguese)",
+    "FHECode": "GOIAN"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/goiania-brazil-temple/goiania-brazil-temple-41351.jpg",
+      "caption": "Goiânia Brazil Temple",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/goiania-brazil-temple/goiania-brazil-temple-41351.jpg",
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/goiania-brazil-temple/goiania-brazil-temple-41351-thumb.jpg",
+      "caption": "10 May 2023 Courtesy of Google",
+      "type": "photograph",
+      "credit": "10 May 2023 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/goiania-brazil-temple/goiania-brazil-temple-41351.jpg",
+      "subject": "construction"
+    }
+  ]
+}

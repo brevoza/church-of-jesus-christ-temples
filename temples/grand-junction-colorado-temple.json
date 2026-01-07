@@ -1,0 +1,1180 @@
+{
+  "id": "grand-junction-colorado-temple",
+  "name": "Grand Junction Colorado Temple",
+  "description": "The Grand Junction Colorado Temple's open house and dedication dates have been set. A media day is scheduled for Monday, September 8, followed by tours for invited guests on September 9 and 10. Public tours will take place from September 11 to September 27, excluding Sundays. President Jeffrey R. Holland will dedicate the temple on October 19, 2025, with the session broadcast to all local congregations. This temple, which will be the third in Colorado, is located on a 6.94-acre site at the intersection of Horizon Drive and North 12th Street and features design elements inspired by the region's natural environment.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:12.964779Z",
+  "__createTime": "2025-10-17T01:24:12.964779Z",
+  "info": {
+    "height": "118 feet 8 inches",
+    "site": "7.93 acres",
+    "totalfloorarea": "29,630 square feet",
+    "rooms": {
+      "sealing": 2,
+      "instruction": 2,
+      "baptistry": 1
+    },
+    "elevation": "4,692 feet"
+  },
+  "location": {
+    "postalCode": null,
+    "address": "678 Horizon Drive",
+    "officialLocation": "Colorado, United States",
+    "phone": null,
+    "city": "Grand Junction",
+    "country": "United States",
+    "latitude": 39.10144203,
+    "state": "Colorado",
+    "longitude": -108.551144
+  },
+  "links": {
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/grand-junction-colorado-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/grand-junction-colorado-temple/",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4138363"
+  },
+  "services": {
+    "visitorsCenter": false,
+    "distributionCenter": false,
+    "templeHousing": false,
+    "templeClothing": false,
+    "arrivalCenter": false
+  },
+  "dedicatoryPrayer": {},
+  "more": {
+    "flag": "🇺🇸",
+    "FHECode": "JUNCT",
+    "nativeName": "Grand Junction Colorado Temple (English)"
+  },
+  "timeline": [
+    {
+      "date": "April 4, 2021",
+      "milestone": "Announced"
+    },
+    {
+      "milestone": "Groundbreaking",
+      "by": "Chi Hong",
+      "date": "April 16, 2022"
+    },
+    {
+      "milestone": "Dedicated",
+      "date": "October 19, 2025",
+      "by": "Jeffrey R. Holland"
+    },
+    {
+      "milestone": "Open House",
+      "date": "11–27 September 2025"
+    }
+  ],
+  "closures": {
+    "2025": [
+      "Wednesday, November 26, 2025 - Thursday, November 27, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025 - Thursday, January 1, 2026"
+    ],
+    "2026": [
+      "Saturday, April 4, 2026",
+      "Monday, April 6, 2026 - Monday, April 20, 2026",
+      "Saturday, July 4, 2026",
+      "Saturday, October 3, 2026",
+      "Monday, October 5, 2026 - Monday, October 19, 2026",
+      "Wednesday, November 25, 2026 - Thursday, November 26, 2026",
+      "Thursday, December 24, 2026 - Saturday, December 26, 2026",
+      "Thursday, December 31, 2026 - Friday, January 1, 2027"
+    ]
+  },
+  "presidents": [
+    {
+      "years": "2025–2025",
+      "president": "Allan Lee Allphin",
+      "matron": "Diane Peacock Allphin"
+    }
+  ],
+  "districts": [],
+  "media": [
+    {
+      "caption": "Grand Junction Colorado Temple",
+      "subject": "cover",
+      "full": "https://www.churchofjesuschrist.org/imgs/n234f2c89ig7tt8uqokudt1wg5pb9dbbm8gxpjvt/full/1600%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/n234f2c89ig7tt8uqokudt1wg5pb9dbbm8gxpjvt/full/800%2C/0/default",
+      "type": "photograph"
+    },
+    {
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64066-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64066.jpg",
+      "subject": "official"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2025, Intellectual Reserve, Inc. Recommend Desk",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64067.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64067-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64068-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Chandelier",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64068.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "credit": "2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64069.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Baptismal Font Oxen",
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64069-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "caption": "© 2025, Intellectual Reserve, Inc. Art Glass",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64070-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64070.jpg",
+      "subject": "official"
+    },
+    {
+      "caption": "© 2025, Intellectual Reserve, Inc. Waiting Room",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64071.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64071-thumb.jpg",
+      "type": "photograph",
+      "credit": "2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "caption": "© 2025, Intellectual Reserve, Inc. Celestial Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64072.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64072-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64073-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Baptistry",
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64073.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2025, Intellectual Reserve, Inc. Sealing Room",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64074.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64074-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64075-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2025, Intellectual Reserve, Inc. Bride's Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64075.jpg"
+    },
+    {
+      "caption": "© 2025, Intellectual Reserve, Inc. Instruction Room",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64076-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64076.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64077.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64077-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64084-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64084.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Chandelier",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64085-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64085.jpg"
+    },
+    {
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64086-thumb.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64086.jpg"
+    },
+    {
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64087.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Dome Vault Ceiling",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64087-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64088-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64088.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64089.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64089-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64090-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64090.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2025, Intellectual Reserve, Inc. Celestial Room"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64091.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64091-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "caption": "© 2025, Intellectual Reserve, Inc. Art Glass Detail"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64092.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64092-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "caption": "© 2025, Intellectual Reserve, Inc. Waiting Area"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64759-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64759.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2021, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-21918.jpg",
+      "type": "photograph",
+      "credit": "2021 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-21918-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 5 August 2025, Carol Cowgill. Beautiful sunset at the Grand Junction Colorado Temple",
+      "credit": "5 August 2025 | Carol Cowgill",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-62885.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-62885-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-62886.jpg",
+      "credit": "5 August 2025 | Carol Cowgill",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-62886-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 5 August 2025, Carol Cowgill. Beautiful sunset at the Grand Junction Colorado Temple"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-62888.jpg",
+      "credit": "5 August 2025 | Carol Cowgill",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-62888-thumb.jpg",
+      "caption": "© 5 August 2025, Carol Cowgill. Beautiful sunset at the Grand Junction Colorado Temple",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-62889.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-62889-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "5 August 2025 | Carol Cowgill",
+      "caption": "© 5 August 2025, Carol Cowgill. Beautiful sunset at the Grand Junction Colorado Temple"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-62890.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 5 August 2025, Carol Cowgill. Beautiful sunset at the Grand Junction Colorado Temple",
+      "credit": "5 August 2025 | Carol Cowgill",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-62890-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "5 August 2025 | Carol Cowgill",
+      "caption": "© 5 August 2025, Carol Cowgill. Beautiful sunset at the Grand Junction Colorado Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-62892.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-62892-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 5 August 2025, Carol Cowgill. Beautiful sunset at the Grand Junction Colorado Temple",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-62893-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-62893.jpg",
+      "credit": "5 August 2025 | Carol Cowgill"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-63825.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 3 August 2025, Frank Lewis. A clear blue sky over the Grand Junction Colorado Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-63825-thumb.jpg",
+      "credit": "3 August 2025 | Frank Lewis"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-63826-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-63826.jpg",
+      "credit": "3 August 2025 | Frank Lewis",
+      "type": "photograph",
+      "caption": "© 3 August 2025, Frank Lewis. A clear blue sky over the Grand Junction Colorado Temple",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-63827-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-63827.jpg",
+      "subject": "gallery",
+      "credit": "3 August 2025 | Frank Lewis",
+      "type": "photograph",
+      "caption": "© 3 August 2025, Frank Lewis. A clear blue sky over the Grand Junction Colorado Temple"
+    },
+    {
+      "credit": "3 August 2025 | Frank Lewis",
+      "subject": "gallery",
+      "caption": "© 3 August 2025, Frank Lewis. A clear blue sky over the Grand Junction Colorado Temple",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-63828-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-63828.jpg"
+    },
+    {
+      "credit": "14 July 2025 | Carol Cowgill",
+      "caption": "© 14 July 2025, Carol Cowgill. A beautiful July evening at the Grand Junction Colorado Temple",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-62314-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-62314.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "14 July 2025 | Carol Cowgill",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-62316.jpg",
+      "subject": "gallery",
+      "caption": "© 14 July 2025, Carol Cowgill. A beautiful July evening at the Grand Junction Colorado Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-62316-thumb.jpg"
+    },
+    {
+      "credit": "14 July 2025 | Carol Cowgill",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-62318.jpg",
+      "caption": "© 14 July 2025, Carol Cowgill. A beautiful July evening at the Grand Junction Colorado Temple",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-62318-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-62319-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 14 July 2025, Carol Cowgill. A beautiful July evening at the Grand Junction Colorado Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-62319.jpg",
+      "credit": "14 July 2025 | Carol Cowgill"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-62320-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 14 July 2025, Carol Cowgill. A beautiful July evening at the Grand Junction Colorado Temple",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-62320.jpg",
+      "credit": "14 July 2025 | Carol Cowgill"
+    },
+    {
+      "caption": "© 14 July 2025, Carol Cowgill. A beautiful July evening at the Grand Junction Colorado Temple",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-62321.jpg",
+      "subject": "gallery",
+      "credit": "14 July 2025 | Carol Cowgill",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-62321-thumb.jpg"
+    },
+    {
+      "credit": "24 May 2025 | Aaron Hart",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 24 May 2025, Aaron Hart.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-60700.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-60700-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 20 May 2025, Scott C. Sorensen.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-60793.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-60793-thumb.jpg",
+      "credit": "20 May 2025 | Scott C. Sorensen"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-60794-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 20 May 2025, Scott C. Sorensen.",
+      "credit": "20 May 2025 | Scott C. Sorensen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-60794.jpg"
+    },
+    {
+      "caption": "© 20 May 2025, Scott C. Sorensen.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-60795-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-60795.jpg",
+      "subject": "gallery",
+      "credit": "20 May 2025 | Scott C. Sorensen",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-60796-thumb.jpg",
+      "caption": "© 20 May 2025, Scott C. Sorensen.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-60796.jpg",
+      "credit": "20 May 2025 | Scott C. Sorensen",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-60797-thumb.jpg",
+      "credit": "20 May 2025 | Scott C. Sorensen",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-60797.jpg",
+      "caption": "© 20 May 2025, Scott C. Sorensen."
+    },
+    {
+      "credit": "20 May 2025 | Scott C. Sorensen",
+      "caption": "© 20 May 2025, Scott C. Sorensen.",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-60798.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-60798-thumb.jpg"
+    },
+    {
+      "credit": "20 May 2025 | Scott C. Sorensen",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-60799.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-60799-thumb.jpg",
+      "caption": "© 20 May 2025, Scott C. Sorensen."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-60800.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-60800-thumb.jpg",
+      "type": "photograph",
+      "credit": "20 May 2025 | Scott C. Sorensen",
+      "subject": "gallery",
+      "caption": "© 20 May 2025, Scott C. Sorensen."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-60801.jpg",
+      "type": "photograph",
+      "caption": "© 20 May 2025, Scott C. Sorensen.",
+      "credit": "20 May 2025 | Scott C. Sorensen",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-60801-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-60802.jpg",
+      "credit": "20 May 2025 | Scott C. Sorensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-60802-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 20 May 2025, Scott C. Sorensen."
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-56327.jpg",
+      "caption": "© 31 December 2024, Greg Farley.",
+      "credit": "31 December 2024 | Greg Farley",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-56327-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64672.jpg",
+      "type": "photograph",
+      "credit": "27 September 2025 | Elijah Langford",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64672-thumb.jpg",
+      "caption": "27 September 2025 Courtesy of Elijah Langford Open house"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64673.jpg",
+      "caption": "27 September 2025 Courtesy of Elijah Langford Open house",
+      "credit": "27 September 2025 | Elijah Langford",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64673-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": "27 September 2025 Courtesy of Elijah Langford Open house",
+      "subject": "construction",
+      "credit": "27 September 2025 | Elijah Langford",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64678-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64678.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64679.jpg",
+      "credit": "27 September 2025 | Elijah Langford",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64679-thumb.jpg",
+      "type": "photograph",
+      "caption": "27 September 2025 Courtesy of Elijah Langford Open house"
+    },
+    {
+      "type": "photograph",
+      "credit": "16 September 2025 | Shane Markham",
+      "caption": "16 September 2025 Courtesy of Shane Markham Evening view taken during the open house",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64389-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64389.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64646-thumb.jpg",
+      "credit": "12 September 2025 | Jamie Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64646.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "12 September 2025 Courtesy of Jamie Lewis When a tornado warning was issued and visitors were sheltered in place"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-62450-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-62450.jpg",
+      "subject": "construction",
+      "credit": "18 July 2025 | Elijah Langford",
+      "type": "photograph",
+      "caption": "18 July 2025 Courtesy of Elijah Langford"
+    },
+    {
+      "credit": "18 July 2025 | Elijah Langford",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-62451.jpg",
+      "caption": "18 July 2025 Courtesy of Elijah Langford",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-62451-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "13 June 2025 Courtesy of Logan Nye",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-61226.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-61226-thumb.jpg",
+      "credit": "13 June 2025 | Logan Nye"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-61227-thumb.jpg",
+      "subject": "construction",
+      "credit": "13 June 2025 | Logan Nye",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-61227.jpg",
+      "caption": "13 June 2025 Courtesy of Logan Nye"
+    },
+    {
+      "type": "photograph",
+      "caption": "13 June 2025 Courtesy of Logan Nye",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-61228.jpg",
+      "credit": "13 June 2025 | Logan Nye",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-61228-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-59977-thumb.jpg",
+      "credit": "4 May 2025 | Michael Holt",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-59977.jpg",
+      "type": "photograph",
+      "caption": "4 May 2025 Courtesy of Michael Holt Claret Cup cacti, the state cactus, in bloom on the temple grounds; the blossoms are featured in the designs for the temple"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-59978.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-59978-thumb.jpg",
+      "caption": "4 May 2025 Courtesy of Michael Holt Claret Cup cacti, the state cactus, in bloom on the temple grounds; the blossoms are featured in the designs for the temple",
+      "credit": "4 May 2025 | Michael Holt",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-58969-thumb.jpg",
+      "credit": "6 April 2025 | Aaron Hart",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-58969.jpg",
+      "caption": "6 April 2025 Courtesy of Aaron Hart",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "23 March 2025 | Aaron Hart",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-58566-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-58566.jpg",
+      "caption": "23 March 2025 Courtesy of Aaron Hart",
+      "subject": "construction"
+    },
+    {
+      "caption": "23 February 2025 Courtesy of Aaron Hart",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-57827.jpg",
+      "credit": "23 February 2025 | Aaron Hart",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-57827-thumb.jpg"
+    },
+    {
+      "caption": "23 February 2025 Courtesy of Aaron Hart",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-57828.jpg",
+      "credit": "23 February 2025 | Aaron Hart",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-57828-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-57350-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-57350.jpg",
+      "caption": "2 February 2025 Courtesy of Teresha Taylor",
+      "subject": "construction",
+      "credit": "2 February 2025 | Teresha Taylor"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-57351-thumb.jpg",
+      "caption": "2 February 2025 Courtesy of Teresha Taylor",
+      "credit": "2 February 2025 | Teresha Taylor",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-57351.jpg"
+    },
+    {
+      "caption": "2 February 2025 Courtesy of Teresha Taylor",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "2 February 2025 | Teresha Taylor",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-57352.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-57352-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-57353-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-57353.jpg",
+      "credit": "2 February 2025 | Teresha Taylor",
+      "subject": "construction",
+      "caption": "2 February 2025 Courtesy of Teresha Taylor"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-57071.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-57071-thumb.jpg",
+      "credit": "26 January 2025 | Aaron Hart",
+      "type": "photograph",
+      "caption": "26 January 2025 Courtesy of Aaron Hart",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-57072.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-57072-thumb.jpg",
+      "subject": "construction",
+      "caption": "26 January 2025 Courtesy of Aaron Hart",
+      "credit": "26 January 2025 | Aaron Hart",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-57045-thumb.jpg",
+      "subject": "construction",
+      "caption": "24 January 2025 Courtesy of Philip Walton",
+      "credit": "24 January 2025 | Philip Walton",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-57045.jpg"
+    },
+    {
+      "credit": "19 January 2025 | Steven Howes",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-56815.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-56815-thumb.jpg",
+      "caption": "19 January 2025 Courtesy of Steven Howes"
+    },
+    {
+      "credit": "19 January 2025 | Steven Howes",
+      "type": "photograph",
+      "caption": "19 January 2025 Courtesy of Steven Howes",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-56816-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-56816.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-56817-thumb.jpg",
+      "credit": "19 January 2025 | Steven Howes",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-56817.jpg",
+      "type": "photograph",
+      "caption": "19 January 2025 Courtesy of Steven Howes"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-56818-thumb.jpg",
+      "credit": "19 January 2025 | Steven Howes",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-56818.jpg",
+      "subject": "construction",
+      "caption": "19 January 2025 Courtesy of Steven Howes",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-56819-thumb.jpg",
+      "credit": "19 January 2025 | Steven Howes",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-56819.jpg",
+      "subject": "construction",
+      "caption": "19 January 2025 Courtesy of Steven Howes"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-56528-thumb.jpg",
+      "credit": "11 January 2025 | Aaron Hart",
+      "caption": "11 January 2025 Courtesy of Aaron Hart",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-56528.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "9 January 2025 | Evalyn Christensen",
+      "caption": "9 January 2025 Courtesy of Evalyn Christensen",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-56483-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-56483.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-56484.jpg",
+      "type": "photograph",
+      "caption": "9 January 2025 Courtesy of Evalyn Christensen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-56484-thumb.jpg",
+      "credit": "9 January 2025 | Evalyn Christensen",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-56392-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "4 January 2025 Courtesy of Aaron Hart",
+      "credit": "4 January 2025 | Aaron Hart",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-56392.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-56225.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-56225-thumb.jpg",
+      "caption": "23 December 2024 Courtesy of Keith Rasmussen Motif of the Claret Cup cactus found within and on the grounds of the temple",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "23 December 2024 | Keith Rasmussen"
+    },
+    {
+      "caption": "22 December 2024 Courtesy of Ashlee Page",
+      "credit": "22 December 2024 | Ashlee Page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-56179-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-56179.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "14 December 2024 | Aaron Hart",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-56015.jpg",
+      "caption": "14 December 2024 Courtesy of Aaron Hart",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-56015-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-55525.jpg",
+      "type": "photograph",
+      "caption": "30 November 2024 Courtesy of Nate Currey",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-55525-thumb.jpg",
+      "credit": "30 November 2024 | Nate Currey"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-55526.jpg",
+      "type": "photograph",
+      "caption": "30 November 2024 Courtesy of Nate Currey",
+      "credit": "30 November 2024 | Nate Currey",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-55526-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-55527.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-55527-thumb.jpg",
+      "credit": "30 November 2024 | Nate Currey",
+      "type": "photograph",
+      "caption": "30 November 2024 Courtesy of Nate Currey"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-55528.jpg",
+      "caption": "30 November 2024 Courtesy of Nate Currey",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-55528-thumb.jpg",
+      "credit": "30 November 2024 | Nate Currey",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "credit": "29 November 2024 | David Koons",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-55646-thumb.jpg",
+      "type": "photograph",
+      "caption": "29 November 2024 Courtesy of David Koons Final layer of asphalt paved; parking lot striped",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-55646.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-55104-thumb.jpg",
+      "subject": "construction",
+      "credit": "16 November 2024 | Zanaan Gregory Frame",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-55104.jpg",
+      "caption": "16 November 2024 Courtesy of Zanaan Gregory Frame"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-55053.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-55053-thumb.jpg",
+      "credit": "Early November 2024 | Michael Holt",
+      "caption": "Early November 2024 Courtesy of Michael Holt"
+    },
+    {
+      "credit": "Early November 2024 | Michael Holt",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-55054.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-55054-thumb.jpg",
+      "caption": "Early November 2024 Courtesy of Michael Holt"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-54840-thumb.jpg",
+      "subject": "construction",
+      "credit": "3 November 2024 | Jennifer Barney Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-54840.jpg",
+      "caption": "3 November 2024 Courtesy of Jennifer Barney Lewis"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-54841-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-54841.jpg",
+      "credit": "3 November 2024 | Jennifer Barney Lewis",
+      "type": "photograph",
+      "caption": "3 November 2024 Courtesy of Jennifer Barney Lewis"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-54842-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-54842.jpg",
+      "caption": "3 November 2024 Courtesy of Jennifer Barney Lewis",
+      "type": "photograph",
+      "credit": "3 November 2024 | Jennifer Barney Lewis"
+    },
+    {
+      "credit": "3 November 2024 | Jennifer Barney Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-54843-thumb.jpg",
+      "caption": "3 November 2024 Courtesy of Jennifer Barney Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-54843.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-54844.jpg",
+      "caption": "3 November 2024 Courtesy of Jennifer Barney Lewis",
+      "credit": "3 November 2024 | Jennifer Barney Lewis",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-54844-thumb.jpg"
+    },
+    {
+      "caption": "30 October 2024 Courtesy of Jennifer Barney Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-54794.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-54794-thumb.jpg",
+      "credit": "30 October 2024 | Jennifer Barney Lewis",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-54795-thumb.jpg",
+      "credit": "30 October 2024 | Jennifer Barney Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-54795.jpg",
+      "caption": "30 October 2024 Courtesy of Jennifer Barney Lewis"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-54796-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "30 October 2024 Courtesy of Jennifer Barney Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-54796.jpg",
+      "credit": "30 October 2024 | Jennifer Barney Lewis"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-54664-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-54664.jpg",
+      "subject": "construction",
+      "credit": "26 October 2024 | Jennifer Barney Lewis",
+      "caption": "26 October 2024 Courtesy of Jennifer Barney Lewis",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-54665-thumb.jpg",
+      "credit": "26 October 2024 | Jennifer Barney Lewis",
+      "type": "photograph",
+      "caption": "26 October 2024 Courtesy of Jennifer Barney Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-54665.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "26 October 2024 | Jennifer Barney Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-54666-thumb.jpg",
+      "caption": "26 October 2024 Courtesy of Jennifer Barney Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-54666.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-54444.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-54444-thumb.jpg",
+      "type": "photograph",
+      "credit": "19 October 2024 | Jennifer Barney Lewis",
+      "caption": "19 October 2024 Courtesy of Jennifer Barney Lewis"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-54445-thumb.jpg",
+      "subject": "construction",
+      "credit": "19 October 2024 | Jennifer Barney Lewis",
+      "caption": "19 October 2024 Courtesy of Jennifer Barney Lewis",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-54445.jpg"
+    },
+    {
+      "credit": "18 October 2024 | Logan Nye",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-56505-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "18 October 2024 Courtesy of Logan Nye",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-56505.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "14 October 2024 | Susan Thompson",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-56464.jpg",
+      "caption": "14 October 2024 Courtesy of Susan Thompson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-56464-thumb.jpg"
+    },
+    {
+      "caption": "14 October 2024 Courtesy of Grand Junction Colorado West Stake",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-54711.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-54711-thumb.jpg",
+      "type": "photograph",
+      "credit": "14 October 2024 | Grand Junction Colorado West Stake"
+    },
+    {
+      "subject": "construction",
+      "caption": "14 October 2024 Courtesy of Grand Junction Colorado West Stake",
+      "type": "photograph",
+      "credit": "14 October 2024 | Grand Junction Colorado West Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-54712-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-54712.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-54713-thumb.jpg",
+      "caption": "14 October 2024 Courtesy of Grand Junction Colorado West Stake",
+      "type": "photograph",
+      "credit": "14 October 2024 | Grand Junction Colorado West Stake",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-54713.jpg"
+    },
+    {
+      "credit": "12 October 2024 | Jilleeann Warinner",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-53956-thumb.jpg",
+      "caption": "12 October 2024 Courtesy of Jilleeann Warinner",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-53956.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-53957-thumb.jpg",
+      "credit": "12 October 2024 | Jilleeann Warinner",
+      "subject": "construction",
+      "caption": "12 October 2024 Courtesy of Jilleeann Warinner",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-53957.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-53384.jpg",
+      "credit": "29 September 2024 | Logan Nye",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-53384-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "29 September 2024 Courtesy of Logan Nye"
+    },
+    {
+      "caption": "29 September 2024 Courtesy of Logan Nye",
+      "credit": "29 September 2024 | Logan Nye",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-53385-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-53385.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "caption": "29 September 2024 Courtesy of Logan Nye",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-53386-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-53386.jpg",
+      "credit": "29 September 2024 | Logan Nye",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "credit": "29 September 2024 | Logan Nye",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-53387.jpg",
+      "type": "photograph",
+      "caption": "29 September 2024 Courtesy of Logan Nye",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-53387-thumb.jpg"
+    },
+    {
+      "caption": "23 September 2024 Courtesy of Zanaan Gregory Frame",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-53250.jpg",
+      "type": "photograph",
+      "credit": "23 September 2024 | Zanaan Gregory Frame",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-53250-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-53251-thumb.jpg",
+      "type": "photograph",
+      "credit": "23 September 2024 | Zanaan Gregory Frame",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-53251.jpg",
+      "subject": "construction",
+      "caption": "23 September 2024 Courtesy of Zanaan Gregory Frame"
+    },
+    {
+      "credit": "18 September 2024 | Keith Rasmussen",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-52904.jpg",
+      "caption": "18 September 2024 Courtesy of Keith Rasmussen Delivering benches to the temple",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-52904-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-56463.jpg",
+      "caption": "16 September 2024 Courtesy of Susan Thompson",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-56463-thumb.jpg",
+      "credit": "16 September 2024 | Susan Thompson"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-52873-thumb.jpg",
+      "credit": "12 September 2024 | Jennifer Barney Lewis",
+      "subject": "construction",
+      "caption": "12 September 2024 Courtesy of Jennifer Barney Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-52873.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "credit": "12 September 2024 | Jennifer Barney Lewis",
+      "type": "photograph",
+      "caption": "12 September 2024 Courtesy of Jennifer Barney Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-52874.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-52874-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-52875.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-52875-thumb.jpg",
+      "subject": "construction",
+      "credit": "12 September 2024 | Jennifer Barney Lewis",
+      "type": "photograph",
+      "caption": "12 September 2024 Courtesy of Jennifer Barney Lewis"
+    },
+    {
+      "credit": "12 September 2024 | Jennifer Barney Lewis",
+      "caption": "12 September 2024 Courtesy of Jennifer Barney Lewis",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-52876.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-52876-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "12 September 2024 | Jennifer Barney Lewis",
+      "caption": "12 September 2024 Courtesy of Jennifer Barney Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-52877.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-52877-thumb.jpg"
+    },
+    {
+      "credit": "12 September 2024 | Jennifer Barney Lewis",
+      "caption": "12 September 2024 Courtesy of Jennifer Barney Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-52878.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-52878-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-52879.jpg",
+      "subject": "construction",
+      "caption": "12 September 2024 Courtesy of Jennifer Barney Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-52879-thumb.jpg",
+      "credit": "12 September 2024 | Jennifer Barney Lewis",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-52880-thumb.jpg",
+      "credit": "12 September 2024 | Jennifer Barney Lewis",
+      "caption": "12 September 2024 Courtesy of Jennifer Barney Lewis",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-52880.jpg"
+    },
+    {
+      "thumb": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "subject": "unofficial",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/grand-junction-colorado-temple/grand-junction-colorado-temple-64759-main.jpg",
+      "type": "photograph",
+      "caption": null
+    },
+    {
+      "caption": "3D Model created by Brian Olson",
+      "subject": "3d model",
+      "youtubeID": "jLVJWHLMelI",
+      "type": "video"
+    },
+    {
+      "type": "video",
+      "caption": "Groundbreaking video created by The Church of Jesus Christ of Latter-day Saints",
+      "youtubeID": "H_12byhljHQ",
+      "subject": "other"
+    }
+  ]
+}

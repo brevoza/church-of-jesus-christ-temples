@@ -1,0 +1,73 @@
+{
+  "id": "coeur-dalene-idaho-temple",
+  "name": "Coeur d'Alene Idaho Temple",
+  "description": "The Coeur d'Alene Idaho Temple is currently in the planning phase, with no groundbreaking date or official site location announced. President Russell M. Nelson revealed the plans for the temple during the 194th Semiannual General Conference on October 6, 2024. This temple will be the tenth in Idaho, joining others such as the Boise Idaho Temple and the Idaho Falls Idaho Temple. Coeur d'Alene, located in northern Idaho, has a population exceeding 50,000. Idaho is home to over 475,000 members of the Church, with a rich history dating back to early pioneers in 1855.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:07.388697Z",
+  "__createTime": "2025-10-17T01:24:07.388697Z",
+  "location": {
+    "phone": null,
+    "address": null,
+    "country": "United States",
+    "officialLocation": "Idaho, United States",
+    "postalCode": null,
+    "state": "Idaho",
+    "city": "Coeur d'Alene",
+    "latitude": null,
+    "longitude": null
+  },
+  "closures": {},
+  "timeline": [
+    {
+      "date": "October 6, 2024",
+      "milestone": "Announced"
+    }
+  ],
+  "services": {
+    "templeHousing": false,
+    "distributionCenter": false,
+    "cafeteria": false,
+    "arrivalCenter": false,
+    "templeClothing": false
+  },
+  "dedicatoryPrayer": {},
+  "links": {
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/coeur-d'alene-idaho-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/coeur-d'alene-idaho-temple/",
+    "appointment": null
+  },
+  "more": {
+    "FHECode": "COEUR",
+    "flag": "🇺🇸",
+    "nativeName": "Templo de Coeur d'Alene Idaho (English)"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "caption": "Coeur d'Alene Idaho Temple",
+      "subject": "cover",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/coeur-d'alene-idaho-temple/coeur-d'alene-idaho-temple-53837.jpg",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/coeur-d'alene-idaho-temple/coeur-d'alene-idaho-temple-53837.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "19 May 2023 | Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/coeur-d'alene-idaho-temple/coeur-d'alene-idaho-temple-53837-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/coeur-d'alene-idaho-temple/coeur-d'alene-idaho-temple-53837.jpg",
+      "type": "photograph",
+      "caption": "19 May 2023 Courtesy of Google"
+    },
+    {
+      "credit": "July 2019 | Google",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/coeur-d'alene-idaho-temple/coeur-d'alene-idaho-temple-53851-thumb.jpg",
+      "caption": "July 2019 Courtesy of Google A Church-owned parcel in Kootenai County",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/coeur-d'alene-idaho-temple/coeur-d'alene-idaho-temple-53851.jpg",
+      "type": "photograph"
+    }
+  ]
+}

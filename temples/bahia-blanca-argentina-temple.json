@@ -1,0 +1,771 @@
+{
+  "id": "bahia-blanca-argentina-temple",
+  "name": "Bahía Blanca Argentina Temple",
+  "description": "The Bahía Blanca Argentina Temple is set to hold a public open house from October 16 to November 1, 2025, excluding Sundays. Prior to this, a media day will occur on October 14, followed by tours for invited guests. Elder Ulisses Soares from the Quorum of the Twelve Apostles will dedicate the temple on November 23, 2025, with the session broadcast to local congregations. The groundbreaking ceremony took place on April 9, 2022, presided over by Elder Joaquin E. Costa of the Quorum of the Seventy. This temple, located on an 8.14-acre site in the Aldea Romana neighborhood, will be approximately 19,000 square feet and will include a 25,000-square-foot ancillary building for patron housing and a distribution center.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:23:59.243334Z",
+  "__createTime": "2025-10-17T01:23:59.243334Z",
+  "info": {
+    "totalfloorarea": "19,000 square feet",
+    "rooms": {
+      "instruction": 2,
+      "baptistry": 1,
+      "sealing": 2
+    },
+    "site": "8.14 acres",
+    "elevation": "134 feet"
+  },
+  "location": {
+    "officialLocation": "Argentina",
+    "city": "Bahia Blanca",
+    "country": "Argentina",
+    "postalCode": null,
+    "address": "3200 Avenida Alberto Pedro Cabrera Aldea Romana",
+    "state": null,
+    "phone": null,
+    "longitude": -62.235937,
+    "latitude": -38.69117
+  },
+  "timeline": [
+    {
+      "date": "April 5, 2020",
+      "milestone": "Announced"
+    },
+    {
+      "milestone": "Groundbreaking",
+      "date": "April 9, 2022",
+      "by": "Joaquin E. Costa"
+    },
+    {
+      "milestone": "Dedicated",
+      "date": "November 23, 2025",
+      "by": "Ulisses Soares"
+    },
+    {
+      "milestone": "Open House",
+      "date": "16 October–1 November 2025"
+    }
+  ],
+  "closures": {},
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/bahia-blanca-argentina-temple/",
+    "dedicatoryPrayer": null,
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4130710",
+    "official": "https://www.churchofjesuschrist.org/temples/details/bahia-blanca-argentina-temple?lang=eng"
+  },
+  "more": {
+    "FHECode": "BAHIA",
+    "nativeName": "Templo de Bahía Blanca, Argentina (Spanish)",
+    "flag": "🇦🇷"
+  },
+  "dedicatoryPrayer": {},
+  "services": {
+    "distributionCenter": true,
+    "templeHousing": true,
+    "templeClothing": false,
+    "visitorsCenter": false,
+    "arrivalCenter": false
+  },
+  "presidents": [
+    {
+      "president": "Horacio Abel Paez",
+      "years": "2025–2025",
+      "matron": "Sonia Adriana Sanchez Paez"
+    }
+  ],
+  "districts": [],
+  "media": [
+    {
+      "thumb": "https://www.churchofjesuschrist.org/imgs/eyafcdinietc2piwwuclmjgus8kq6af3w0h3xz7a/full/800%2C/0/default",
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "caption": "Bahía Blanca Argentina Temple",
+      "full": "https://www.churchofjesuschrist.org/imgs/eyafcdinietc2piwwuclmjgus8kq6af3w0h3xz7a/full/1600%2C/0/default"
+    },
+    {
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-64758-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-64758.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-59970.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-59970-thumb.jpg",
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2022, Intellectual Reserve, Inc. Site plan",
+      "subject": "official"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-24944-thumb.jpg",
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-24944.jpg",
+      "caption": "© 2022, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-60881.jpg",
+      "credit": "29 May 2025 | Alvarez Ahumada Esteban",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-60881-thumb.jpg",
+      "type": "photograph",
+      "caption": "29 May 2025 Courtesy of Alvarez Ahumada Esteban"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-58527.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-58527-thumb.jpg",
+      "subject": "construction",
+      "credit": "23 March 2025 | Lorena Mansilla",
+      "type": "photograph",
+      "caption": "23 March 2025 Courtesy of Lorena Mansilla"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-58529-thumb.jpg",
+      "credit": "23 March 2025 | Lorena Mansilla",
+      "type": "photograph",
+      "caption": "23 March 2025 Courtesy of Lorena Mansilla",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-58529.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-58531-thumb.jpg",
+      "caption": "23 March 2025 Courtesy of Lorena Mansilla",
+      "credit": "23 March 2025 | Lorena Mansilla",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-58531.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-58532.jpg",
+      "credit": "23 March 2025 | Iñaki Goyeneche",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-58532-thumb.jpg",
+      "subject": "construction",
+      "caption": "23 March 2025 Courtesy of Iñaki Goyeneche"
+    },
+    {
+      "type": "photograph",
+      "caption": "23 March 2025 Courtesy of Iñaki Goyeneche",
+      "credit": "23 March 2025 | Iñaki Goyeneche",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-58533-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-58533.jpg"
+    },
+    {
+      "caption": "10 February 2025 Courtesy of Baltasar Tidei",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57639.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "10 February 2025 | Baltasar Tidei",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57639-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57228-thumb.jpg",
+      "caption": "26 January 2025 Courtesy of Juan Caraballo",
+      "credit": "26 January 2025 | Juan Caraballo",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57228.jpg"
+    },
+    {
+      "caption": "26 January 2025 Courtesy of Juan Caraballo",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57229-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57229.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "26 January 2025 | Juan Caraballo"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57236-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "26 January 2025 Courtesy of Mariela Francomagro Ocampo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57236.jpg",
+      "credit": "26 January 2025 | Mariela Francomagro Ocampo"
+    },
+    {
+      "credit": "26 January 2025 | Mariela Francomagro Ocampo",
+      "type": "photograph",
+      "caption": "26 January 2025 Courtesy of Mariela Francomagro Ocampo",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57237-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57237.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57238.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57238-thumb.jpg",
+      "credit": "26 January 2025 | Mariela Francomagro Ocampo",
+      "caption": "26 January 2025 Courtesy of Mariela Francomagro Ocampo",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57239-thumb.jpg",
+      "caption": "26 January 2025 Courtesy of Mariela Francomagro Ocampo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57239.jpg",
+      "credit": "26 January 2025 | Mariela Francomagro Ocampo",
+      "type": "photograph"
+    },
+    {
+      "credit": "26 January 2025 | Mariela Francomagro Ocampo",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "26 January 2025 Courtesy of Mariela Francomagro Ocampo",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57240-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57240.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57241-thumb.jpg",
+      "caption": "26 January 2025 Courtesy of Mariela Francomagro Ocampo",
+      "credit": "26 January 2025 | Mariela Francomagro Ocampo",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57241.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "20 January 2025 | Arener Valeria",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57230-thumb.jpg",
+      "caption": "20 January 2025 Courtesy of Arener Valeria",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57230.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57231.jpg",
+      "credit": "20 January 2025 | Arener Valeria",
+      "caption": "20 January 2025 Courtesy of Arener Valeria",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57231-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57232-thumb.jpg",
+      "caption": "20 January 2025 Courtesy of Arener Valeria",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57232.jpg",
+      "credit": "20 January 2025 | Arener Valeria"
+    },
+    {
+      "caption": "20 January 2025 Courtesy of Arener Valeria",
+      "type": "photograph",
+      "credit": "20 January 2025 | Arener Valeria",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57233.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57233-thumb.jpg"
+    },
+    {
+      "caption": "20 January 2025 Courtesy of Arener Valeria",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57234-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57234.jpg",
+      "type": "photograph",
+      "credit": "20 January 2025 | Arener Valeria",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57235-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57235.jpg",
+      "caption": "20 January 2025 Courtesy of Arener Valeria",
+      "credit": "20 January 2025 | Arener Valeria",
+      "subject": "construction"
+    },
+    {
+      "credit": "17 January 2025 | Débora Loiza",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-56820-thumb.jpg",
+      "subject": "construction",
+      "caption": "17 January 2025 Courtesy of Débora Loiza",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-56820.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-56482.jpg",
+      "subject": "construction",
+      "credit": "6 January 2025 | Ricardo Dómina",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-56482-thumb.jpg",
+      "caption": "6 January 2025 Courtesy of Ricardo Dómina",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57408.jpg",
+      "caption": "5 January 2025 Courtesy of Martinez Angeles",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57408-thumb.jpg",
+      "subject": "construction",
+      "credit": "5 January 2025 | Martinez Angeles"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57409-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57409.jpg",
+      "subject": "construction",
+      "credit": "5 January 2025 | Martinez Angeles",
+      "caption": "5 January 2025 Courtesy of Martinez Angeles"
+    },
+    {
+      "caption": "5 January 2025 Courtesy of Martinez Angeles",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57410.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-57410-thumb.jpg",
+      "credit": "5 January 2025 | Martinez Angeles",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-56317.jpg",
+      "credit": "30 December 2024 | Edith Alma",
+      "caption": "30 December 2024 Courtesy of Edith Alma",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-56317-thumb.jpg"
+    },
+    {
+      "credit": "29 December 2024 | Edith Alma",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-56365.jpg",
+      "type": "photograph",
+      "caption": "29 December 2024 Courtesy of Edith Alma",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-56365-thumb.jpg"
+    },
+    {
+      "credit": "19 November 2024 | Mauro Andres Rosell",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-55167.jpg",
+      "caption": "19 November 2024 Courtesy of Mauro Andres Rosell",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-55167-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-55168-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-55168.jpg",
+      "type": "photograph",
+      "caption": "19 November 2024 Courtesy of Mauro Andres Rosell",
+      "credit": "19 November 2024 | Mauro Andres Rosell"
+    },
+    {
+      "type": "photograph",
+      "credit": "19 November 2024 | Mauro Andres Rosell",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-55169.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-55169-thumb.jpg",
+      "subject": "construction",
+      "caption": "19 November 2024 Courtesy of Mauro Andres Rosell"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-55170.jpg",
+      "caption": "19 November 2024 Courtesy of Mauro Andres Rosell",
+      "credit": "19 November 2024 | Mauro Andres Rosell",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-55170-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-55171-thumb.jpg",
+      "caption": "19 November 2024 Courtesy of Mauro Andres Rosell",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-55171.jpg",
+      "credit": "19 November 2024 | Mauro Andres Rosell",
+      "subject": "construction"
+    },
+    {
+      "credit": "19 November 2024 | Mauro Andres Rosell",
+      "subject": "construction",
+      "caption": "19 November 2024 Courtesy of Mauro Andres Rosell",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-55172.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-55172-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-55173.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "19 November 2024 | Mauro Andres Rosell",
+      "caption": "19 November 2024 Courtesy of Mauro Andres Rosell",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-55173-thumb.jpg"
+    },
+    {
+      "caption": "19 November 2024 Courtesy of Mauro Andres Rosell",
+      "subject": "construction",
+      "credit": "19 November 2024 | Mauro Andres Rosell",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-55174-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-55174.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "credit": "19 November 2024 | Mauro Andres Rosell",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-55175-thumb.jpg",
+      "caption": "19 November 2024 Courtesy of Mauro Andres Rosell",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-55175.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-55176.jpg",
+      "caption": "19 November 2024 Courtesy of Mauro Andres Rosell",
+      "credit": "19 November 2024 | Mauro Andres Rosell",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-55176-thumb.jpg"
+    },
+    {
+      "caption": "8 November 2024 Courtesy of Victoria Rosell",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54953-thumb.jpg",
+      "credit": "8 November 2024 | Victoria Rosell",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54953.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54835.jpg",
+      "credit": "3 November 2024 | Prisci Sorbellini",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54835-thumb.jpg",
+      "type": "photograph",
+      "caption": "3 November 2024 Courtesy of Prisci Sorbellini",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54836.jpg",
+      "credit": "3 November 2024 | Prisci Sorbellini",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54836-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "3 November 2024 Courtesy of Prisci Sorbellini"
+    },
+    {
+      "caption": "3 November 2024 Courtesy of Prisci Sorbellini",
+      "credit": "3 November 2024 | Prisci Sorbellini",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54837.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54837-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54759-thumb.jpg",
+      "credit": "31 October 2024 | Malena Deviagge",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54759.jpg",
+      "caption": "31 October 2024 Courtesy of Malena Deviagge Monument sign panels installed",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54702.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54702-thumb.jpg",
+      "credit": "27 October 2024 | Viviana Santillán",
+      "caption": "27 October 2024 Courtesy of Viviana Santillán"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-53988-thumb.jpg",
+      "type": "photograph",
+      "caption": "13 October 2024 Courtesy of Jimena Mansilla",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-53988.jpg",
+      "subject": "construction",
+      "credit": "13 October 2024 | Jimena Mansilla"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54089.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54089-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "7 October 2024 | Mario R. Montani",
+      "caption": "7 October 2024 Courtesy of Mario R. Montani"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54090-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54090.jpg",
+      "caption": "7 October 2024 Courtesy of Mario R. Montani",
+      "credit": "7 October 2024 | Mario R. Montani",
+      "subject": "construction"
+    },
+    {
+      "caption": "7 October 2024 Courtesy of Mario R. Montani",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54091-thumb.jpg",
+      "type": "photograph",
+      "credit": "7 October 2024 | Mario R. Montani",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54091.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-53621-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "3 October 2024 Courtesy of Julián Mansilla",
+      "credit": "3 October 2024 | Julián Mansilla",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-53621.jpg"
+    },
+    {
+      "credit": "21 September 2024 | Tartagal Argentina District",
+      "caption": "21 September 2024 Courtesy of Tartagal Argentina District",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54076.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54076-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54077.jpg",
+      "credit": "21 September 2024 | Tartagal Argentina District",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54077-thumb.jpg",
+      "caption": "21 September 2024 Courtesy of Tartagal Argentina District"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54078-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54078.jpg",
+      "credit": "21 September 2024 | Tartagal Argentina District",
+      "subject": "construction",
+      "caption": "21 September 2024 Courtesy of Tartagal Argentina District"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54079.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54079-thumb.jpg",
+      "caption": "21 September 2024 Courtesy of Tartagal Argentina District",
+      "credit": "21 September 2024 | Tartagal Argentina District"
+    },
+    {
+      "subject": "construction",
+      "caption": "21 September 2024 Courtesy of Tartagal Argentina District",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54080.jpg",
+      "type": "photograph",
+      "credit": "21 September 2024 | Tartagal Argentina District",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54080-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "21 September 2024 | Tartagal Argentina District",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54081-thumb.jpg",
+      "caption": "21 September 2024 Courtesy of Tartagal Argentina District",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54081.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54082-thumb.jpg",
+      "credit": "21 September 2024 | Tartagal Argentina District",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54082.jpg",
+      "type": "photograph",
+      "caption": "21 September 2024 Courtesy of Tartagal Argentina District"
+    },
+    {
+      "caption": "21 September 2024 Courtesy of Tartagal Argentina District",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54083-thumb.jpg",
+      "credit": "21 September 2024 | Tartagal Argentina District",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54083.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "13 September 2024 Courtesy of Eduardo Pedersen",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-52911-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-52911.jpg",
+      "credit": "13 September 2024 | Eduardo Pedersen",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "caption": "13 September 2024 Courtesy of Eduardo Pedersen",
+      "type": "photograph",
+      "credit": "13 September 2024 | Eduardo Pedersen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-52912.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-52912-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "13 September 2024 | Eduardo Pedersen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-52913.jpg",
+      "caption": "13 September 2024 Courtesy of Eduardo Pedersen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-52913-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-52914.jpg",
+      "credit": "13 September 2024 | Eduardo Pedersen",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-52914-thumb.jpg",
+      "caption": "13 September 2024 Courtesy of Eduardo Pedersen"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-52915.jpg",
+      "credit": "13 September 2024 | Eduardo Pedersen",
+      "caption": "13 September 2024 Courtesy of Eduardo Pedersen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-52915-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-52916.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-52916-thumb.jpg",
+      "caption": "13 September 2024 Courtesy of Eduardo Pedersen",
+      "credit": "13 September 2024 | Eduardo Pedersen"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54085.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54085-thumb.jpg",
+      "subject": "construction",
+      "caption": "9 September 2024 Courtesy of Yanina Inostroza",
+      "credit": "9 September 2024 | Yanina Inostroza"
+    },
+    {
+      "credit": "9 September 2024 | Yanina Inostroza",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54086-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54086.jpg",
+      "subject": "construction",
+      "caption": "9 September 2024 Courtesy of Yanina Inostroza"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "9 September 2024 Courtesy of Yanina Inostroza",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54087.jpg",
+      "credit": "9 September 2024 | Yanina Inostroza",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54087-thumb.jpg"
+    },
+    {
+      "credit": "9 September 2024 | Yanina Inostroza",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54088.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54088-thumb.jpg",
+      "caption": "9 September 2024 Courtesy of Yanina Inostroza",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "caption": "4 September 2024 Courtesy of Emanuel Fernando Belogini",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54092-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54092.jpg",
+      "credit": "4 September 2024 | Emanuel Fernando Belogini"
+    },
+    {
+      "caption": "4 September 2024 Courtesy of Emanuel Fernando Belogini",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54093.jpg",
+      "type": "photograph",
+      "credit": "4 September 2024 | Emanuel Fernando Belogini",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54093-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54094.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54094-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "4 September 2024 Courtesy of Emanuel Fernando Belogini",
+      "credit": "4 September 2024 | Emanuel Fernando Belogini"
+    },
+    {
+      "type": "photograph",
+      "credit": "4 September 2024 | Emanuel Fernando Belogini",
+      "caption": "4 September 2024 Courtesy of Emanuel Fernando Belogini",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54095-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54095.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54096.jpg",
+      "type": "photograph",
+      "credit": "4 September 2024 | Emanuel Fernando Belogini",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54096-thumb.jpg",
+      "caption": "4 September 2024 Courtesy of Emanuel Fernando Belogini"
+    },
+    {
+      "subject": "construction",
+      "caption": "4 September 2024 Courtesy of Emanuel Fernando Belogini",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54097-thumb.jpg",
+      "credit": "4 September 2024 | Emanuel Fernando Belogini",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54097.jpg"
+    },
+    {
+      "caption": "4 September 2024 Courtesy of Emanuel Fernando Belogini",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54098.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "4 September 2024 | Emanuel Fernando Belogini",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54098-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54099.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54099-thumb.jpg",
+      "type": "photograph",
+      "credit": "4 September 2024 | Emanuel Fernando Belogini",
+      "subject": "construction",
+      "caption": "4 September 2024 Courtesy of Emanuel Fernando Belogini"
+    },
+    {
+      "credit": "4 September 2024 | Emanuel Fernando Belogini",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54100.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54100-thumb.jpg",
+      "caption": "4 September 2024 Courtesy of Emanuel Fernando Belogini",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "4 September 2024 Courtesy of Emanuel Fernando Belogini",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54101.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54101-thumb.jpg",
+      "credit": "4 September 2024 | Emanuel Fernando Belogini"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54102.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54102-thumb.jpg",
+      "subject": "construction",
+      "credit": "4 September 2024 | Emanuel Fernando Belogini",
+      "caption": "4 September 2024 Courtesy of Emanuel Fernando Belogini"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54103.jpg",
+      "subject": "construction",
+      "credit": "4 September 2024 | Emanuel Fernando Belogini",
+      "caption": "4 September 2024 Courtesy of Emanuel Fernando Belogini",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54103-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "4 September 2024 Courtesy of Emanuel Fernando Belogini",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54104.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-54104-thumb.jpg",
+      "credit": "4 September 2024 | Emanuel Fernando Belogini"
+    },
+    {
+      "thumb": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bahia-blanca-argentina-temple/bahia-blanca-argentina-temple-64758-main.jpg",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "subject": "unofficial",
+      "caption": null,
+      "type": "photograph"
+    },
+    {
+      "type": "video",
+      "subject": "3d model",
+      "caption": "3D Model created by Brian Olson",
+      "youtubeID": "sBvR3jvK1Lc"
+    },
+    {
+      "caption": "Groundbreaking video created by The Church of Jesus Christ of Latter-day Saints",
+      "subject": "other",
+      "youtubeID": "QpVBjQIQyEE",
+      "type": "video"
+    }
+  ]
+}

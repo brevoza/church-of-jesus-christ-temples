@@ -1,0 +1,943 @@
+{
+  "id": "the-gila-valley-arizona-temple",
+  "name": "The Gila Valley Arizona Temple",
+  "description": "The Gila Valley Arizona Temple is located at the base of Mount Graham in Central, Arizona, along Highway 70. This temple serves the faithful members of southeastern Arizona and southwestern New Mexico, significantly reducing travel distances for many who previously attended the Mesa Arizona Temple or the Albuquerque New Mexico Temple. It was the third temple established in Arizona, following the Mesa Arizona Temple and the Snowflake Arizona Temple. The groundbreaking took place on February 14, 2009, coinciding with the 97th anniversary of Arizona's statehood, and was presided over by Elder Neil L. Andersen. The temple features a single spire topped with a gold-leafed statue of the angel Moroni and is designed to accommodate approximately 32,000 members from seven stakes in the region.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:12.614970Z",
+  "__createTime": "2025-10-17T01:24:12.614970Z",
+  "info": {
+    "numberDedicated": 132,
+    "totalfloorarea": "18,561 square feet",
+    "site": "17 acres",
+    "rooms": {
+      "sealing": 2,
+      "baptistry": 1,
+      "instruction": 2
+    },
+    "elevation": "2,893 feet",
+    "height": "104 feet"
+  },
+  "location": {
+    "address": "5291 West Highway 70",
+    "phone": "(+1) 928-428-7243",
+    "city": "Central",
+    "officialLocation": "Central, Arizona, United States",
+    "country": "United States",
+    "longitude": -109.789974,
+    "state": "Arizona",
+    "latitude": 32.862971,
+    "postalCode": "85531"
+  },
+  "dedicatoryPrayer": {
+    "text": "Almighty God, Thou great Elohim, Creator of the heavens, the earth and all things thereon, we bow before Thee in reverent prayer on this sacred and blessed day.\nWe love Thee, Father, and we love and honor Thy Son, the Lord Jesus Christ — He who gave His life as a ransom for all, our Savior and our Redeemer, the anchor of our faith and the author of our salvation.\nWe are grateful for this sacred and hallowed structure. We are grateful for the purposes for which it has been built. We thank Thee for the faithful Saints who will use it.\nWe express our profound thanks for the Prophet Joseph Smith, to whom Thou didst reveal Thy will and Thine authority. Because of these revelations, there will be carried forward in this house a great work of redemption in behalf of those who have passed from this life, many of whom have waited long for these saving ordinances. May this be a day of rejoicing on both sides of the veil.\nWe pray for those whom thou hast called to lead Thy Church in these latter days. Bless them with the vitality, the wisdom and the spirituality necessary to accomplish Thy purposes.\nWe remember before Thee the missionaries of Thy Church. Bless them with Thy protecting care. May their testimonies ring as with Thy divine voice, that they may find and teach those who will accept the truth.\nOur Father, we ask Thee to open the doors of those nations which are now closed to Thy servants, that we may fulfill the commandment given by Thy Son to carry the gospel to every nation, kindred, tongue and people.\nWe ask Thee to bless all who seek to do Thy will, who walk in righteousness and faith and obedience to the commandments Thou hast given. Wilt Thou comfort them when they face adversity. Wilt Thou strengthen them when the winds of opposition blow against them. Wilt Thou bring joy and peace into their hearts and the assurance that Thou dost love them.\nMay we, with a spirit of true charity in our hearts, reach out to help Thy children throughout the world who know hunger, who have no shelter, and who face daily suffering.\nInasmuch as the family unit is under attack in the world today, and many things long held sacred are ridiculed, we ask Thee, our Father, to make us equal to the challenges we face, that we may stand strong for truth and righteousness. May our homes be havens of peace, of love and of spirituality.\nWe ask that Thou wilt bless the youth of Thy Church. They are surrounded with influences designed to distort their ideals and destroy their resolution. Build within them strength to resist the temptations of the world. Give them the will to walk in virtue and faith, to be prayerful and to look to Thee as their constant anchor.\nWe pray, Father, for the temple workers, for the presidency of the temple, for the matron and her assistants and for all who will serve in any way. Bless them with joy in their hearts as they assist in Thy sacred work.\nAnd now, acting in the authority of the Holy Priesthood, which Thou has vested in us, and in the sacred name of Jesus Christ, we dedicate unto Thee, our Father and our God, and to Thy Beloved Son this, The Gila Valley Arizona Temple of The Church of Jesus Christ of Latter-day Saints. We dedicate it as a house of baptism, a house of endowment, a house of sealing, a house of righteousness — for the living and for the dead.\nWilt Thou accept this edifice as a gift of Thy people to Thee. It has come of their consecration and love. Wilt Thou hallow this house and sanctify it. May Thy presence be felt here, and may Thy Holy Spirit abide constantly within its walls. May all who enter feel of that Spirit. May it be a house of prayer, a refuge from the cares of the world and a place of peace and love. May faith increase in the hearts of all who come, and may a knowledge of Thy eternal plan grow in the minds of those who here serve, be they workers or patrons.\nWe dedicate this beautiful temple, from the unseen footings to the majestic figure of Moroni crowning its highest point. We dedicate the ground on which it stands. May this edifice never be marred by careless or evil hands. May it stand strong against the winds and storms that will beat upon it.\nWe dedicate all of the rooms, the sacred altars, the baptistry and all which has been assembled together to make of this a sacred and holy structure.\nOur Father, as we dedicate this temple, we also rededicate our very lives to Thee and to Thy work. Shield us, we pray, from selfishness and sin and provide the power that we might rise above all that is sordid and below the dignity of Thy children.\nWe dedicate this temple as an abode for Thee, Father, and for Thy Son, our Savior Jesus Christ. We ask that Thou wilt place Thy ratifying seal of approval upon this dedicatory service and upon all we have done and will do here.\nFather, accept of our love. Let Thy blessings distill upon us as the dews from heaven. May all who enter this holy house feel of Thy spirit and be bathed in its marvelous, sanctifying influence.\nFor all of this we humbly pray, in the name of Thy son, even Jesus Christ, amen.",
+    "heading": "Dedicated 23 May 2010 by Thomas S. Monson"
+  },
+  "services": {
+    "visitorsCenter": false,
+    "templeHousing": false,
+    "distributionCenter": false,
+    "arrivalCenter": false,
+    "templeClothing": false
+  },
+  "more": {
+    "flag": "🇺🇸",
+    "FHECode": "GILAV",
+    "nativeName": "The Gila Valley Arizona Temple (English)"
+  },
+  "timeline": [
+    {
+      "date": "April 26, 2008",
+      "milestone": "Announced"
+    },
+    {
+      "date": "February 14, 2009",
+      "milestone": "Groundbreaking",
+      "by": "Neil L. Andersen"
+    },
+    {
+      "by": "Thomas S. Monson",
+      "milestone": "Dedicated",
+      "date": "May 23, 2010"
+    },
+    {
+      "milestone": "Open House",
+      "date": "23 April–15 May 2010"
+    }
+  ],
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Wednesday, November 26, 2025 - Thursday, November 27, 2025",
+      "Wednesday, December 24, 2025 - Friday, December 26, 2025",
+      "Wednesday, December 31, 2025"
+    ],
+    "2026": [
+      "Thursday, January 1, 2026",
+      "Monday, March 9, 2026 - Monday, March 23, 2026",
+      "Saturday, April 4, 2026",
+      "Saturday, July 4, 2026",
+      "Saturday, July 25, 2026",
+      "Monday, September 14, 2026 - Monday, September 28, 2026",
+      "Saturday, October 3, 2026",
+      "Wednesday, November 25, 2026 - Thursday, November 26, 2026",
+      "Thursday, December 24, 2026 - Saturday, December 26, 2026",
+      "Thursday, December 31, 2026"
+    ]
+  },
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/the-gila-valley-arizona-temple/",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/the-gila-valley-arizona-temple/2010-05-23?lang=eng",
+    "official": "https://www.churchofjesuschrist.org/temples/details/the-gila-valley-arizona-temple?lang=eng",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4004670"
+  },
+  "presidents": [
+    {
+      "president": "Brian James Kartchner",
+      "matron": "Lynda Gail Sherman Kartchner",
+      "years": "2024–2024"
+    },
+    {
+      "matron": "Marie Holt Stailey",
+      "president": "Gary Wayne Stailey",
+      "years": "2021–2024"
+    },
+    {
+      "president": "Paul Ben Kartchner",
+      "matron": "Susan Dee Blanchard Kartchner",
+      "years": "2018–2021"
+    },
+    {
+      "matron": "Nona Kay Udall Herrington",
+      "years": "2015–2018",
+      "president": "Mark Clayton Herrington"
+    },
+    {
+      "president": "Jay Glen Layton",
+      "matron": "Edith Diane Howard Layton",
+      "years": "2012–2015"
+    },
+    {
+      "president": "Keith Crockett",
+      "matron": "Kathleen McBride Crockett",
+      "years": "2010–2012"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Duncan Arizona Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Pima Arizona Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Safford Arizona Stake"
+    },
+    {
+      "name": "St David Arizona Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Thatcher Arizona Stake"
+    }
+  ],
+  "media": [
+    {
+      "subject": "cover",
+      "caption": "The Gila Valley Arizona Temple",
+      "type": "photograph",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/b4f5c9e373295ff90cf32369f5efbc13d73285d6/full/800%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "full": "https://www.churchofjesuschrist.org/imgs/b4f5c9e373295ff90cf32369f5efbc13d73285d6/full/1600%2C/0/default"
+    },
+    {
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-4015-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-4015.jpg",
+      "caption": "© 2010, Intellectual Reserve, Inc. Baptistry",
+      "credit": "2010 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "credit": "2010 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-4016.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-4016-thumb.jpg",
+      "caption": "© 2010, Intellectual Reserve, Inc. Bride's Room"
+    },
+    {
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-4017.jpg",
+      "credit": "2010 | Intellectual Reserve, Inc.",
+      "caption": "© 2010, Intellectual Reserve, Inc. Celestial Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-4017-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2010, Intellectual Reserve, Inc. Welcome Desk",
+      "subject": "official",
+      "credit": "2010 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-4018-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-4018.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "2010 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-4019.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-4019-thumb.jpg",
+      "caption": "© 2010, Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2010 | Intellectual Reserve, Inc.",
+      "caption": "© 2010, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-4020-thumb.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-4020.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "2010 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-4021-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-4021.jpg",
+      "caption": "© 2010, Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-4022.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-4022-thumb.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2010 | Intellectual Reserve, Inc.",
+      "caption": "© 2010, Intellectual Reserve, Inc. Hallway"
+    },
+    {
+      "credit": "2010 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-4023.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-4023-thumb.jpg",
+      "caption": "© 2010, Intellectual Reserve, Inc. Instruction Room"
+    },
+    {
+      "caption": "© 2010, Intellectual Reserve, Inc. Instruction Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-4024-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "credit": "2010 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-4024.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-4025.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "credit": "2010 | Intellectual Reserve, Inc.",
+      "caption": "© 2010, Intellectual Reserve, Inc. Instruction Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-4025-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-4026.jpg",
+      "caption": "© 2010, Intellectual Reserve, Inc. Sealing Room",
+      "subject": "official",
+      "credit": "2010 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-4026-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-4027-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-4027.jpg",
+      "credit": "2010 | Intellectual Reserve, Inc.",
+      "caption": "© 2010, Intellectual Reserve, Inc. Sealing Room"
+    },
+    {
+      "caption": "© 2010, Intellectual Reserve, Inc. Waiting Room",
+      "credit": "2010 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-4028.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-4028-thumb.jpg"
+    },
+    {
+      "caption": "© 2009, Intellectual Reserve, Inc. Exterior Rendering",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-37125-thumb.jpg",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-37125.jpg",
+      "credit": "2009 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-64423-thumb.jpg",
+      "subject": "gallery",
+      "credit": "14 September 2025 | Frank Lewis",
+      "caption": "© 14 September 2025, Frank Lewis. A sunny day in the desert at The Gila Valley Arizona Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-64423.jpg"
+    },
+    {
+      "caption": "© 14 September 2025, Frank Lewis. A sunny day in the desert at The Gila Valley Arizona Temple",
+      "credit": "14 September 2025 | Frank Lewis",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-64424.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-64424-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 14 September 2025, Frank Lewis. A sunny day in the desert at The Gila Valley Arizona Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-64425.jpg",
+      "credit": "14 September 2025 | Frank Lewis",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-64425-thumb.jpg"
+    },
+    {
+      "caption": "© 14 September 2025, Frank Lewis. A sunny day in the desert at The Gila Valley Arizona Temple",
+      "credit": "14 September 2025 | Frank Lewis",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-64426.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-64426-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-64427-thumb.jpg",
+      "caption": "© 14 September 2025, Frank Lewis. A sunny day in the desert at The Gila Valley Arizona Temple",
+      "credit": "14 September 2025 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-64427.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-64428-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-64428.jpg",
+      "credit": "14 September 2025 | Frank Lewis",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 14 September 2025, Frank Lewis. A sunny day in the desert at The Gila Valley Arizona Temple"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-63883.jpg",
+      "caption": "© 2 September 2025, Mike Petersen.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-63883-thumb.jpg",
+      "credit": "2 September 2025 | Mike Petersen",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-61669-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 24 June 2025, John Tapia Luepke.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-61669.jpg",
+      "credit": "24 June 2025 | John Tapia Luepke"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 24 June 2025, John Tapia Luepke.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-61670-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-61670.jpg",
+      "credit": "24 June 2025 | John Tapia Luepke"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-61671.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-61671-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "24 June 2025 | John Tapia Luepke",
+      "caption": "© 24 June 2025, John Tapia Luepke."
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-59451.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-59451-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 8 April 2025, Rick Satterfield.",
+      "credit": "8 April 2025 | Rick Satterfield"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-59452.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-59452-thumb.jpg",
+      "type": "photograph",
+      "credit": "8 April 2025 | Rick Satterfield",
+      "caption": "© 8 April 2025, Rick Satterfield."
+    },
+    {
+      "credit": "8 April 2025 | Rick Satterfield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-59453-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 8 April 2025, Rick Satterfield.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-59453.jpg",
+      "subject": "gallery"
+    },
+    {
+      "credit": "8 April 2025 | Rick Satterfield",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-59454-thumb.jpg",
+      "caption": "© 8 April 2025, Rick Satterfield.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-59454.jpg"
+    },
+    {
+      "caption": "© 8 April 2025, Rick Satterfield.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-59455-thumb.jpg",
+      "credit": "8 April 2025 | Rick Satterfield",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-59455.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-59456.jpg",
+      "caption": "© 8 April 2025, Rick Satterfield.",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "8 April 2025 | Rick Satterfield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-59456-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-59457.jpg",
+      "credit": "8 April 2025 | Rick Satterfield",
+      "caption": "© 8 April 2025, Rick Satterfield.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-59457-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-59458.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-59458-thumb.jpg",
+      "subject": "gallery",
+      "credit": "8 April 2025 | Rick Satterfield",
+      "caption": "© 8 April 2025, Rick Satterfield.",
+      "type": "photograph"
+    },
+    {
+      "credit": "8 April 2025 | Rick Satterfield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-59459-thumb.jpg",
+      "caption": "© 8 April 2025, Rick Satterfield.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-59459.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 8 April 2025, Rick Satterfield.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-59460-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-59460.jpg",
+      "credit": "8 April 2025 | Rick Satterfield",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53316.jpg",
+      "caption": "© 13 April 2024, Aaron Nuffer.",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "13 April 2024 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53316-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53317.jpg",
+      "type": "photograph",
+      "caption": "© 13 April 2024, Aaron Nuffer.",
+      "subject": "gallery",
+      "credit": "13 April 2024 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53317-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53318-thumb.jpg",
+      "credit": "13 April 2024 | Aaron Nuffer",
+      "type": "photograph",
+      "caption": "© 13 April 2024, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53318.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 13 April 2024, Aaron Nuffer.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53319-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53319.jpg",
+      "credit": "13 April 2024 | Aaron Nuffer"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53320.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53320-thumb.jpg",
+      "credit": "13 April 2024 | Aaron Nuffer",
+      "caption": "© 13 April 2024, Aaron Nuffer.",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53321-thumb.jpg",
+      "type": "photograph",
+      "credit": "13 April 2024 | Aaron Nuffer",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53321.jpg",
+      "caption": "© 13 April 2024, Aaron Nuffer."
+    },
+    {
+      "caption": "© 13 April 2024, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53322-thumb.jpg",
+      "credit": "13 April 2024 | Aaron Nuffer",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53322.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 13 April 2024, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53323-thumb.jpg",
+      "subject": "gallery",
+      "credit": "13 April 2024 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53323.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "credit": "13 April 2024 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53324-thumb.jpg",
+      "caption": "© 13 April 2024, Aaron Nuffer.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53324.jpg"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 13 April 2024, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53325.jpg",
+      "credit": "13 April 2024 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53325-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "credit": "13 April 2024 | Aaron Nuffer",
+      "type": "photograph",
+      "caption": "© 13 April 2024, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53326.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53326-thumb.jpg"
+    },
+    {
+      "credit": "13 April 2024 | Aaron Nuffer",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53327.jpg",
+      "caption": "© 13 April 2024, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53327-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53328.jpg",
+      "type": "photograph",
+      "credit": "12 April 2024 | Aaron Nuffer",
+      "caption": "© 12 April 2024, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53328-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53329.jpg",
+      "type": "photograph",
+      "caption": "© 12 April 2024, Aaron Nuffer.",
+      "credit": "12 April 2024 | Aaron Nuffer",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53329-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53330-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53330.jpg",
+      "credit": "12 April 2024 | Aaron Nuffer",
+      "type": "photograph",
+      "caption": "© 12 April 2024, Aaron Nuffer."
+    },
+    {
+      "credit": "12 April 2024 | Aaron Nuffer",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53331-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 12 April 2024, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53331.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53332.jpg",
+      "credit": "12 April 2024 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53332-thumb.jpg",
+      "caption": "© 12 April 2024, Aaron Nuffer."
+    },
+    {
+      "type": "photograph",
+      "credit": "12 April 2024 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53333.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53333-thumb.jpg",
+      "caption": "© 12 April 2024, Aaron Nuffer.",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53334.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53334-thumb.jpg",
+      "caption": "© 12 April 2024, Aaron Nuffer.",
+      "subject": "gallery",
+      "credit": "12 April 2024 | Aaron Nuffer",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 12 April 2024, Aaron Nuffer.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53335.jpg",
+      "subject": "gallery",
+      "credit": "12 April 2024 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-53335-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "5 April 2023 | R. Taylor Abegg",
+      "type": "photograph",
+      "caption": "© 5 April 2023, R. Taylor Abegg.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-35590.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-35590-thumb.jpg"
+    },
+    {
+      "caption": "© 5 April 2023, R. Taylor Abegg.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-35591-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-35591.jpg",
+      "credit": "5 April 2023 | R. Taylor Abegg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-35592-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "5 April 2023 | R. Taylor Abegg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-35592.jpg",
+      "caption": "© 5 April 2023, R. Taylor Abegg."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-55943-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-55943.jpg",
+      "caption": "© 3 March 2023, Mike Petersen.",
+      "credit": "3 March 2023 | Mike Petersen",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "credit": "3 January 2020 | Melissa Moon",
+      "caption": "© 3 January 2020, Melissa Moon.",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-47914.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-47914-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 3 January 2020, Melissa Moon.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-47915.jpg",
+      "credit": "3 January 2020 | Melissa Moon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-47915-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-55031.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-55031-thumb.jpg",
+      "caption": "© 21 November 2019, Steve Carter.",
+      "credit": "21 November 2019 | Steve Carter",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12787.jpg",
+      "credit": "2017 | Luckie Gordon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12787-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2017, Luckie Gordon."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12788.jpg",
+      "subject": "gallery",
+      "caption": "© 2017, Luckie Gordon.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12788-thumb.jpg",
+      "credit": "2017 | Luckie Gordon"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12789.jpg",
+      "caption": "© 2017, Luckie Gordon.",
+      "credit": "2017 | Luckie Gordon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12789-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12790-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12790.jpg",
+      "caption": "© 2017, Luckie Gordon.",
+      "credit": "2017 | Luckie Gordon",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12791.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12791-thumb.jpg",
+      "caption": "© 2017, Luckie Gordon.",
+      "credit": "2017 | Luckie Gordon",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "credit": "2 March 2015 | Joseph Plotz",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12792-thumb.jpg",
+      "caption": "© 2 March 2015, Joseph Plotz.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12792.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12778-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12778.jpg",
+      "caption": "© 15 December 2014, Zac Payne.",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "15 December 2014 | Zac Payne"
+    },
+    {
+      "credit": "21 October 2014 | Zac Payne",
+      "caption": "© 21 October 2014, Zac Payne.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12773-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12773.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12777-thumb.jpg",
+      "credit": "21 October 2014 | Zac Payne",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12777.jpg",
+      "type": "photograph",
+      "caption": "© 21 October 2014, Zac Payne."
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12775.jpg",
+      "caption": "© 12 September 2014, Zac Payne.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12775-thumb.jpg",
+      "credit": "12 September 2014 | Zac Payne"
+    },
+    {
+      "caption": "© 12 August 2014, Zac Payne.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12776.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "12 August 2014 | Zac Payne",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12776-thumb.jpg"
+    },
+    {
+      "credit": "13 June 2014 | Zac Payne",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12771-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 13 June 2014, Zac Payne.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12771.jpg"
+    },
+    {
+      "caption": "© 11 January 2013, Aaron Nuffer.",
+      "credit": "11 January 2013 | Aaron Nuffer",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12764-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12764.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12765-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12765.jpg",
+      "subject": "gallery",
+      "caption": "© 11 January 2013, Aaron Nuffer.",
+      "credit": "11 January 2013 | Aaron Nuffer"
+    },
+    {
+      "caption": "© 10 January 2013, Aaron Nuffer.",
+      "credit": "10 January 2013 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12766-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12766.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 10 January 2013, Aaron Nuffer.",
+      "credit": "10 January 2013 | Aaron Nuffer",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12767.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12767-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12768.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12768-thumb.jpg",
+      "type": "photograph",
+      "credit": "10 January 2013 | Aaron Nuffer",
+      "caption": "© 10 January 2013, Aaron Nuffer."
+    },
+    {
+      "caption": "© 10 January 2013, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12769-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12769.jpg",
+      "credit": "10 January 2013 | Aaron Nuffer",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12793.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12793-thumb.jpg",
+      "credit": "2013 | Jamie J. Allen",
+      "caption": "© 2013, Jamie J. Allen.",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 29 July 2012, Jamie J. Allen.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12794.jpg",
+      "type": "photograph",
+      "credit": "29 July 2012 | Jamie J. Allen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12794-thumb.jpg"
+    },
+    {
+      "credit": "26 July 2012 | Jamie J. Allen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12795-thumb.jpg",
+      "caption": "© 26 July 2012, Jamie J. Allen.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12795.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "credit": "26 July 2012 | Jamie J. Allen",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 26 July 2012, Jamie J. Allen.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12796.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12796-thumb.jpg"
+    },
+    {
+      "credit": "18 May 2012 | Zac Payne",
+      "caption": "© 18 May 2012, Zac Payne.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12772-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12772.jpg"
+    },
+    {
+      "credit": "19 March 2012 | Zac Payne",
+      "caption": "© 19 March 2012, Zac Payne.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12784-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12784.jpg",
+      "subject": "gallery"
+    },
+    {
+      "credit": "19 March 2012 | Zac Payne",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12785.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12785-thumb.jpg",
+      "caption": "© 19 March 2012, Zac Payne.",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "credit": "19 March 2012 | Zac Payne",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12786.jpg",
+      "caption": "© 19 March 2012, Zac Payne.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12786-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 2012, Michael Provard.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-2093.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-2093-thumb.jpg",
+      "credit": "2012 | Michael Provard"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-2094.jpg",
+      "subject": "gallery",
+      "caption": "© 2012, Michael Provard.",
+      "credit": "2012 | Michael Provard",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-2094-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 5 December 2011, Dennis Martin.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12818-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12818.jpg",
+      "credit": "5 December 2011 | Dennis Martin",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 26 November 2011, Zac Payne.",
+      "subject": "gallery",
+      "credit": "26 November 2011 | Zac Payne",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12781.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12781-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12783.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "26 November 2011 | Zac Payne",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12783-thumb.jpg",
+      "caption": "© 26 November 2011, Zac Payne."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12782-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12782.jpg",
+      "credit": "18 November 2011 | Zac Payne",
+      "caption": "© 18 November 2011, Zac Payne.",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "credit": "17 November 2011 | Zac Payne",
+      "caption": "© 17 November 2011, Zac Payne.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12780.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12780-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/the-gila-valley-arizona-temple/the-gila-valley-arizona-temple-12777-main.jpg",
+      "caption": null,
+      "thumb": null,
+      "credit": "© Zac Payne. All rights reserved.",
+      "subject": "unofficial",
+      "type": "photograph"
+    },
+    {
+      "type": "video",
+      "youtubeID": "lNdblFCl_bk",
+      "caption": "3D Model created by Brian Olson",
+      "subject": "3d model"
+    },
+    {
+      "type": "video",
+      "caption": "Virtual Tour created by Church News",
+      "subject": "virtual tour",
+      "youtubeID": "aPvfk-RH5LE"
+    },
+    {
+      "type": "video",
+      "youtubeID": "f-aPcuXO6b0",
+      "caption": "Video Presentation created by Temple Aerials",
+      "subject": "other"
+    }
+  ]
+}

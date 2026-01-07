@@ -1,0 +1,105 @@
+{
+  "id": "cape-town-south-africa-temple",
+  "name": "Cape Town South Africa Temple",
+  "description": "The Cape Town South Africa Temple will have its groundbreaking ceremony presided over by Elder Carlos A. Godoy, Africa South Area President, on Saturday, October 25, 2025. This single-story temple will cover approximately 9,500 square feet and will be built on a 3.79-acre site adjacent to the mission office in the Observatory neighborhood of Cape Town. In addition to the temple, an arrival center and meetinghouse will also be constructed on the property. The announcement for the temple's location was made on December 7, 2021, following President Russell M. Nelson's announcement of its construction plans during the 191st Annual General Conference on April 4, 2021. This temple will be the third in South Africa, joining the Johannesburg South Africa Temple and the Durban South Africa Temple.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:04.952190Z",
+  "__createTime": "2025-10-17T01:24:04.952190Z",
+  "info": {
+    "rooms": {
+      "instruction": 1,
+      "sealing": 1,
+      "baptistry": 1
+    },
+    "totalfloorarea": "9,500 square feet",
+    "elevation": "27 feet",
+    "site": "3.79 acres"
+  },
+  "location": {
+    "latitude": -33.94114387,
+    "officialLocation": "South Africa",
+    "address": "3 Liesbeek Ave Observatory",
+    "postalCode": null,
+    "country": "South Africa",
+    "phone": null,
+    "longitude": 18.4797749,
+    "state": null,
+    "city": "Cape Town"
+  },
+  "closures": {},
+  "dedicatoryPrayer": {},
+  "services": {
+    "cafeteria": false,
+    "arrivalCenter": false,
+    "templeClothing": false,
+    "templeHousing": false,
+    "distributionCenter": false
+  },
+  "more": {
+    "nativeName": "Templo de Cidade do Cabo, África do Sul (English)",
+    "flag": "🇿🇦",
+    "FHECode": "CAPET"
+  },
+  "links": {
+    "dedicatoryPrayer": null,
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/cape-town-south-africa-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/cape-town-south-africa-temple?lang=eng"
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 4, 2021"
+    }
+  ],
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://churchofjesuschrist.org/imgs/d45d952e583a11ec8730eeeeac1ef8ed58640819/full/800%2C/0/default",
+      "full": "https://churchofjesuschrist.org/imgs/d45d952e583a11ec8730eeeeac1ef8ed58640819/full/1600%2C/0/default",
+      "caption": "Cape Town South Africa Temple",
+      "type": "photograph"
+    },
+    {
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cape-town-south-africa-temple/cape-town-south-africa-temple-64609-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cape-town-south-africa-temple/cape-town-south-africa-temple-64609.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Exterior rendering"
+    },
+    {
+      "credit": "2021 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cape-town-south-africa-temple/cape-town-south-africa-temple-23846.jpg",
+      "caption": "© 2021, Intellectual Reserve, Inc. Original exterior rendering",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cape-town-south-africa-temple/cape-town-south-africa-temple-23846-thumb.jpg",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cape-town-south-africa-temple/cape-town-south-africa-temple-63339.jpg",
+      "credit": "30 September 2024 | Pam Cerff",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cape-town-south-africa-temple/cape-town-south-africa-temple-63339-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "30 September 2024 Courtesy of Pam Cerff Temple site"
+    },
+    {
+      "thumb": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cape-town-south-africa-temple/cape-town-south-africa-temple-64609-main.jpg",
+      "caption": null,
+      "type": "photograph",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "subject": "unofficial"
+    },
+    {
+      "type": "video",
+      "caption": "3D Model created by Brian Olson",
+      "youtubeID": "JjueygMWSyo",
+      "subject": "3d model"
+    }
+  ]
+}

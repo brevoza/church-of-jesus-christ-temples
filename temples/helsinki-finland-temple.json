@@ -1,0 +1,878 @@
+{
+  "id": "helsinki-finland-temple",
+  "name": "Helsinki Finland Temple",
+  "description": "The Helsinki Finland Temple is situated on a rocky hillside near the highway to Turku, in the suburb of Espoo, about 7 miles northwest of downtown Helsinki. The site also includes a patron housing facility for members of the extensive temple district. The temple grounds are beautifully landscaped and open to visitors throughout the year. It was the tenth temple established in Europe and the third in the Nordic region, following the Stockholm Sweden Temple and the Copenhagen Denmark Temple. Dedicated on January 27, 2008, by President Gordon B. Hinckley, the temple features an exterior of Olympia white granite from Italy and brown granite from Finland, along with a distinctive spire topped by a gold-leafed statue of the angel Moroni.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:14.304230Z",
+  "__createTime": "2025-10-17T01:24:14.304230Z",
+  "info": {
+    "totalfloorarea": "16,350 square feet",
+    "site": "7.4 acres",
+    "rooms": {
+      "instruction": 2,
+      "baptistry": 1,
+      "sealing": 2
+    },
+    "height": "139 feet",
+    "elevation": "87 feet",
+    "numberDedicated": 124
+  },
+  "location": {
+    "address": "Leppäsillantie 3",
+    "city": "Espoo",
+    "state": null,
+    "longitude": 24.781785,
+    "officialLocation": "Espoo, Uusimaa, Finland",
+    "phone": "(+358) 9-849-37110",
+    "latitude": 60.225193,
+    "postalCode": "FI-02620",
+    "country": "Finland"
+  },
+  "more": {
+    "nativeName": "Helsinki Finland Temple (English)",
+    "flag": "🇫🇮",
+    "FHECode": "HELSI"
+  },
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/helsinki-finland-temple/",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=43203",
+    "official": "https://www.churchofjesuschrist.org/temples/details/helsinki-finland-temple?lang=eng",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/helsinki-finland-temple/2006-10-22?lang=eng"
+  },
+  "dedicatoryPrayer": {
+    "text": "O God, our Eternal Father, Thou great Elohim, the Governor of the universe, hear our prayer, offered in the name of Thine Only Begotten Son.\nWe come unto Thee with unbounded gratitude for Thy generous blessings upon us.\nFather, we thank Thee for this remarkable season when we are alive. We thank Thee that Thou hast parted the curtains and revealed Thyself and Thy Son to open this, the dispensation of the fulness of times. We thank Thee for the incomparable vision given the boy Joseph Smith.\nWe are grateful for the coming forth of the Book of Mormon as another testament, speaking from the dust in witness of the divinity of Thy Son. We thank Thee for the restoration of the holy priesthood, with all of the authority and powers and keys appurtenant thereto.\nAnd now, in the exercise of that priesthood and in the name of Jesus Christ, we dedicate and consecrate this, the Helsinki Finland Temple, to Thee and Thy Beloved Son as Thy holy house, Thy sacred abode. Wilt Thou accept it as our offering unto Thee. Let Thy watchful care be over it.\nWe dedicate the ground on which it stands with all of the trees, shrubbery, and flowers found thereon. We dedicate the footings and foundation of the building, the walls and windows and roof, reaching up to the figure of Moroni.\nWe dedicate the beautiful baptistry wherein ordinances for the blessing of the deceased may occur. May the young people, particularly, take advantage of the great opportunity to here be baptized in behalf of those beyond the veil of death.\nWe consecrate and dedicate the ordinance rooms, the sealing rooms, and the crowning jewel, the celestial room. We dedicate the offices, the halls, the dressing rooms, and all other spaces and facilities in this sacred and holy house. We likewise dedicate and consecrate the other structures associated with this temple — the patron housing, the missionary quarters, the president''s residence, and other facilities.\nO God, we are so deeply grateful to those who have come to this land as Thy servants to preach the everlasting gospel. We thank Thee that they were able to learn the language and speak it with fluency. We are grateful for their dedication and their desire to represent Thee in a proper and efficacious manner. We are grateful for the presence of some of them this day, knowing that all who have served here would wish to be present with us.\nWe invoke Thy blessings upon the presidency of the temple and the matron and her assistants. Give them strength and vitality to carry forward the rigorous work that will occur here.\nWe pray for Thy faithful people throughout the world who have made this temple possible through the payment of their tithes and offerings. Open the windows of heaven and shower down blessings upon them.\nWe thank Thee for our presence here this day, that Thou hast afforded us the strength and vitality to make the long journey to this land. Bless us, strengthen us and fortify us against the darts of the adversary.\nBless Thy work in all the earth, wherever it is established. We pray for peace among the nations and that the way may be opened whereby Thy cause may be established in distant lands where today we have no presence.\nWe pray for this great nation of Finland. May it ever be respected and honored among the nations of the earth. Bless its neighbor nations of Russia, Lithuania, Latvia, and Estonia, from which Saints will come to serve in this temple. May they have no difficulty in crossing the borders into this land when they come to work in this, Thy holy house.\nNow, dear Father, accept of our thanks for every blessing and continue Thy blessings upon us, we pray humbly and gratefully, in the hallowed and sacred name of Thy Beloved Son, even the Lord Jesus Christ, amen.",
+    "heading": "Dedicated 22 October 2006 by Gordon B. Hinckley"
+  },
+  "services": {
+    "templeHousing": true,
+    "visitorsCenter": false,
+    "arrivalCenter": false,
+    "templeClothing": false,
+    "distributionCenter": true
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Wednesday, December 24, 2025 - Friday, December 26, 2025"
+    ],
+    "2026": [
+      "Saturday, April 4, 2026",
+      "Monday, April 20, 2026 - Monday, May 4, 2026",
+      "Friday, June 19, 2026 - Saturday, June 20, 2026",
+      "Monday, September 21, 2026 - Monday, October 5, 2026",
+      "Thursday, December 24, 2026 - Sunday, December 27, 2026"
+    ]
+  },
+  "timeline": [
+    {
+      "date": "April 2, 2000",
+      "milestone": "Announced"
+    },
+    {
+      "date": "March 29, 2003",
+      "by": "D. Lee Tobler",
+      "milestone": "Groundbreaking"
+    },
+    {
+      "by": "Gordon B. Hinckley",
+      "date": "October 22, 2006",
+      "milestone": "Dedicated"
+    },
+    {
+      "milestone": "Open House",
+      "date": "21 September–7 October 2006"
+    }
+  ],
+  "presidents": [
+    {
+      "president": "Ville Yrjö Mikael Kervinen",
+      "years": "2024–2024",
+      "matron": "Leena Kaarina Hannula Kervinen"
+    },
+    {
+      "matron": "Tarja Holopainen",
+      "years": "2023–2024",
+      "president": "Pekka Holopainen"
+    },
+    {
+      "president": "Ismo Uljas Määttä",
+      "years": "2021–2023",
+      "matron": "Erja Sisko Birgitta Määttä"
+    },
+    {
+      "matron": "Anne-Mari Helena Torpo Jouttenus",
+      "president": "Matti Tapani Jouttenus",
+      "years": "2018–2021"
+    },
+    {
+      "matron": "Kirsti Annikki Markkanen Syvänen",
+      "president": "Seppo Olavi Syvänen",
+      "years": "2015–2018"
+    },
+    {
+      "matron": "Anna-Kaarina Tuppurainen Roto",
+      "president": "Olli Pekka Roto",
+      "years": "2012–2015"
+    },
+    {
+      "president": "Kari Juhani Aslak Haikkola",
+      "years": "2009–2012",
+      "matron": "Auli Anita Nurmi Haikkola"
+    },
+    {
+      "years": "2006–2009",
+      "president": "Melvin Joseph Luthy",
+      "matron": "Anne-Maj Savstrand Luthy"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Helsinki Finland Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Jyväskylä Finland Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Tampere Finland Stake",
+      "type": "stake"
+    }
+  ],
+  "media": [
+    {
+      "caption": "Helsinki Finland Temple",
+      "type": "photograph",
+      "subject": "cover",
+      "full": "https://www.churchofjesuschrist.org/imgs/f46bd40ab80c3371019f5f4ecc78680b4660e1c2/full/1600%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/f46bd40ab80c3371019f5f4ecc78680b4660e1c2/full/800%2C/0/default"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-4187-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-4187.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2006 | Intellectual Reserve, Inc.",
+      "caption": "© 2006, Intellectual Reserve, Inc. Instruction Room"
+    },
+    {
+      "caption": "© 2006, Intellectual Reserve, Inc. Bride's Room",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-4188-thumb.jpg",
+      "credit": "2006 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-4188.jpg",
+      "subject": "official"
+    },
+    {
+      "credit": "2006 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-4189.jpg",
+      "subject": "official",
+      "caption": "© 2006, Intellectual Reserve, Inc. Bride's Room Window",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-4189-thumb.jpg"
+    },
+    {
+      "credit": "2006 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-4190-thumb.jpg",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-4190.jpg",
+      "caption": "© 2006, Intellectual Reserve, Inc. Celestial Room",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2006, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-4191.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2006 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-4191-thumb.jpg"
+    },
+    {
+      "credit": "2006 | Intellectual Reserve, Inc.",
+      "caption": "© 2006, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-4192.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-4192-thumb.jpg"
+    },
+    {
+      "caption": "© 2006, Intellectual Reserve, Inc. Baptistry",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-4193.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2006 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-4193-thumb.jpg"
+    },
+    {
+      "credit": "2006 | Intellectual Reserve, Inc.",
+      "caption": "© 2006, Intellectual Reserve, Inc. Sealing Room",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-4194.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-4194-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-4195.jpg",
+      "credit": "2006 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-4195-thumb.jpg",
+      "caption": "© 2006, Intellectual Reserve, Inc. Lobby",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50705.jpg",
+      "credit": "17 December 2023 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50705-thumb.jpg",
+      "caption": "© 17 December 2023, Aaron Nuffer."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50706-thumb.jpg",
+      "subject": "gallery",
+      "credit": "17 December 2023 | Aaron Nuffer",
+      "type": "photograph",
+      "caption": "© 17 December 2023, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50706.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50727.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 17 December 2023, Aaron Nuffer.",
+      "credit": "17 December 2023 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50727-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50728-thumb.jpg",
+      "credit": "17 December 2023 | Aaron Nuffer",
+      "type": "photograph",
+      "caption": "© 17 December 2023, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50728.jpg",
+      "subject": "gallery"
+    },
+    {
+      "credit": "17 December 2023 | Aaron Nuffer",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50743.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50743-thumb.jpg",
+      "caption": "© 17 December 2023, Aaron Nuffer.",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50744-thumb.jpg",
+      "credit": "17 December 2023 | Aaron Nuffer",
+      "caption": "© 17 December 2023, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50744.jpg"
+    },
+    {
+      "credit": "17 December 2023 | Aaron Nuffer",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50745-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50745.jpg",
+      "caption": "© 17 December 2023, Aaron Nuffer."
+    },
+    {
+      "credit": "17 December 2023 | Aaron Nuffer",
+      "type": "photograph",
+      "caption": "© 17 December 2023, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50746-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50746.jpg",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50747-thumb.jpg",
+      "credit": "17 December 2023 | Aaron Nuffer",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 17 December 2023, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50747.jpg"
+    },
+    {
+      "credit": "17 December 2023 | Aaron Nuffer",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50748.jpg",
+      "subject": "gallery",
+      "caption": "© 17 December 2023, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50748-thumb.jpg"
+    },
+    {
+      "credit": "17 December 2023 | Aaron Nuffer",
+      "subject": "gallery",
+      "caption": "© 17 December 2023, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50749-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50749.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50750-thumb.jpg",
+      "type": "photograph",
+      "credit": "17 December 2023 | Aaron Nuffer",
+      "subject": "gallery",
+      "caption": "© 17 December 2023, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50750.jpg"
+    },
+    {
+      "credit": "17 December 2023 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50751-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 17 December 2023, Aaron Nuffer.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50751.jpg"
+    },
+    {
+      "credit": "17 December 2023 | Aaron Nuffer",
+      "caption": "© 17 December 2023, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50752.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50752-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 17 December 2023, Aaron Nuffer.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50753.jpg",
+      "credit": "17 December 2023 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50753-thumb.jpg"
+    },
+    {
+      "credit": "17 December 2023 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50754.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50754-thumb.jpg",
+      "caption": "© 17 December 2023, Aaron Nuffer.",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50755-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 17 December 2023, Aaron Nuffer.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50755.jpg",
+      "credit": "17 December 2023 | Aaron Nuffer"
+    },
+    {
+      "caption": "© 17 December 2023, Aaron Nuffer.",
+      "type": "photograph",
+      "credit": "17 December 2023 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50756.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50756-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 17 December 2023, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50757-thumb.jpg",
+      "credit": "17 December 2023 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50757.jpg",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50725-thumb.jpg",
+      "credit": "15 December 2023 | Aaron Nuffer",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50725.jpg",
+      "caption": "© 15 December 2023, Aaron Nuffer."
+    },
+    {
+      "subject": "gallery",
+      "credit": "15 December 2023 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50726.jpg",
+      "caption": "© 15 December 2023, Aaron Nuffer.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50726-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50736-thumb.jpg",
+      "subject": "gallery",
+      "credit": "15 December 2023 | Aaron Nuffer",
+      "caption": "© 15 December 2023, Aaron Nuffer.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50736.jpg"
+    },
+    {
+      "credit": "15 December 2023 | Aaron Nuffer",
+      "caption": "© 15 December 2023, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50737.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50737-thumb.jpg"
+    },
+    {
+      "caption": "© 15 December 2023, Aaron Nuffer.",
+      "type": "photograph",
+      "credit": "15 December 2023 | Aaron Nuffer",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50738.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50738-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50739-thumb.jpg",
+      "credit": "15 December 2023 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50739.jpg",
+      "caption": "© 15 December 2023, Aaron Nuffer.",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50740.jpg",
+      "credit": "15 December 2023 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50740-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 15 December 2023, Aaron Nuffer."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50741-thumb.jpg",
+      "credit": "15 December 2023 | Aaron Nuffer",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50741.jpg",
+      "caption": "© 15 December 2023, Aaron Nuffer."
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 15 December 2023, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50742-thumb.jpg",
+      "type": "photograph",
+      "credit": "15 December 2023 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50742.jpg"
+    },
+    {
+      "credit": "11 December 2023 | Aaron Nuffer",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50729.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50729-thumb.jpg",
+      "caption": "© 11 December 2023, Aaron Nuffer."
+    },
+    {
+      "credit": "11 December 2023 | Aaron Nuffer",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50730.jpg",
+      "caption": "© 11 December 2023, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50730-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 11 December 2023, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50731.jpg",
+      "credit": "11 December 2023 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50731-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "11 December 2023 | Aaron Nuffer",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50732-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 11 December 2023, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50732.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50733.jpg",
+      "credit": "11 December 2023 | Aaron Nuffer",
+      "caption": "© 11 December 2023, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50733-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50734.jpg",
+      "credit": "11 December 2023 | Aaron Nuffer",
+      "caption": "© 11 December 2023, Aaron Nuffer.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50734-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50735.jpg",
+      "credit": "11 December 2023 | Aaron Nuffer",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50735-thumb.jpg",
+      "caption": "© 11 December 2023, Aaron Nuffer."
+    },
+    {
+      "credit": "9 December 2023 | Aaron Nuffer",
+      "caption": "© 9 December 2023, Aaron Nuffer.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-43508-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-43508.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "9 December 2023 | Aaron Nuffer",
+      "caption": "© 9 December 2023, Aaron Nuffer.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-43509-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-43509.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "9 December 2023 | Aaron Nuffer",
+      "caption": "© 9 December 2023, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-43510-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-43510.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-22169.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 28 September 2021, Vernon Parmley. Autumn colors at the temple",
+      "credit": "28 September 2021 | Vernon Parmley",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-22169-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50722.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50722-thumb.jpg",
+      "caption": "© 4 September 2021, Aaron Nuffer.",
+      "credit": "4 September 2021 | Aaron Nuffer"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 4 September 2021, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50723-thumb.jpg",
+      "credit": "4 September 2021 | Aaron Nuffer",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50723.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50724-thumb.jpg",
+      "caption": "© 4 September 2021, Aaron Nuffer.",
+      "credit": "4 September 2021 | Aaron Nuffer",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50724.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50704.jpg",
+      "credit": "3 September 2021 | Aaron Nuffer",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50704-thumb.jpg",
+      "caption": "© 3 September 2021, Aaron Nuffer."
+    },
+    {
+      "subject": "gallery",
+      "credit": "3 September 2021 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50707.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50707-thumb.jpg",
+      "caption": "© 3 September 2021, Aaron Nuffer."
+    },
+    {
+      "type": "photograph",
+      "credit": "3 September 2021 | Aaron Nuffer",
+      "caption": "© 3 September 2021, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50708.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50708-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50709.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50709-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 3 September 2021, Aaron Nuffer.",
+      "credit": "3 September 2021 | Aaron Nuffer",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50710.jpg",
+      "credit": "3 September 2021 | Aaron Nuffer",
+      "caption": "© 3 September 2021, Aaron Nuffer.",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50710-thumb.jpg"
+    },
+    {
+      "caption": "© 3 September 2021, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50711.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50711-thumb.jpg",
+      "credit": "3 September 2021 | Aaron Nuffer"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50712.jpg",
+      "credit": "3 September 2021 | Aaron Nuffer",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50712-thumb.jpg",
+      "caption": "© 3 September 2021, Aaron Nuffer."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50713.jpg",
+      "credit": "3 September 2021 | Aaron Nuffer",
+      "caption": "© 3 September 2021, Aaron Nuffer.",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50713-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50714.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 3 September 2021, Aaron Nuffer.",
+      "credit": "3 September 2021 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50714-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50715.jpg",
+      "caption": "© 3 September 2021, Aaron Nuffer.",
+      "credit": "3 September 2021 | Aaron Nuffer",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50715-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "3 September 2021 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50716.jpg",
+      "caption": "© 3 September 2021, Aaron Nuffer.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50716-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50717-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50717.jpg",
+      "credit": "3 September 2021 | Aaron Nuffer",
+      "caption": "© 3 September 2021, Aaron Nuffer.",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "credit": "3 September 2021 | Aaron Nuffer",
+      "subject": "gallery",
+      "caption": "© 3 September 2021, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50718-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50718.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50719.jpg",
+      "caption": "© 3 September 2021, Aaron Nuffer.",
+      "credit": "3 September 2021 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50719-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50720.jpg",
+      "caption": "© 3 September 2021, Aaron Nuffer.",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50720-thumb.jpg",
+      "credit": "3 September 2021 | Aaron Nuffer"
+    },
+    {
+      "credit": "3 September 2021 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50721-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 3 September 2021, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50721.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50698.jpg",
+      "caption": "© 30 August 2021, Aaron Nuffer.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50698-thumb.jpg",
+      "subject": "gallery",
+      "credit": "30 August 2021 | Aaron Nuffer"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50699.jpg",
+      "caption": "© 30 August 2021, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50699-thumb.jpg",
+      "credit": "30 August 2021 | Aaron Nuffer"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50700-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50700.jpg",
+      "subject": "gallery",
+      "caption": "© 30 August 2021, Aaron Nuffer.",
+      "credit": "30 August 2021 | Aaron Nuffer",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50701.jpg",
+      "subject": "gallery",
+      "caption": "© 30 August 2021, Aaron Nuffer.",
+      "credit": "30 August 2021 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50701-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50702-thumb.jpg",
+      "subject": "gallery",
+      "credit": "30 August 2021 | Aaron Nuffer",
+      "type": "photograph",
+      "caption": "© 30 August 2021, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50702.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50703-thumb.jpg",
+      "caption": "© 30 August 2021, Aaron Nuffer.",
+      "credit": "30 August 2021 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50703.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50697-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-50697.jpg",
+      "caption": "© 29 August 2021, Aaron Nuffer.",
+      "credit": "29 August 2021 | Aaron Nuffer",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "credit": "19 February 2021 | Vernon Parmley",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-17152-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-17152.jpg",
+      "type": "photograph",
+      "caption": "© 19 February 2021, Vernon Parmley. Nighttime winter scene at the temple"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 19 February 2021, Vernon Parmley. Wintertime at the temple",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-17151-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-17151.jpg",
+      "credit": "19 February 2021 | Vernon Parmley"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-6617-thumb.jpg",
+      "type": "photograph",
+      "credit": "September 2019 | John R. Lewis",
+      "caption": "© September 2019, John R. Lewis.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-6617.jpg"
+    },
+    {
+      "credit": "September 2019 | John R. Lewis",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-6618.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-6618-thumb.jpg",
+      "caption": "© September 2019, John R. Lewis.",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-6619-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-6619.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© September 2019, John R. Lewis.",
+      "credit": "September 2019 | John R. Lewis"
+    },
+    {
+      "credit": "27 September 2006 | Bruce Werner",
+      "caption": "© 27 September 2006, Bruce Werner.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-7794-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-7794.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-7795-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-7795.jpg",
+      "caption": "© 27 September 2006, Bruce Werner.",
+      "credit": "27 September 2006 | Bruce Werner",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-7796-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-7796.jpg",
+      "credit": "27 September 2006 | Bruce Werner",
+      "type": "photograph",
+      "caption": "© 27 September 2006, Bruce Werner."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-7797-thumb.jpg",
+      "type": "photograph",
+      "credit": "27 September 2006 | Bruce Werner",
+      "caption": "© 27 September 2006, Bruce Werner.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-7797.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "credit": "27 September 2006 | Bruce Werner",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-7798.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-7798-thumb.jpg",
+      "caption": "© 27 September 2006, Bruce Werner."
+    },
+    {
+      "type": "photograph",
+      "credit": "27 September 2006 | Bruce Werner",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-7799-thumb.jpg",
+      "caption": "© 27 September 2006, Bruce Werner.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-7799.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-7800-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 27 September 2006, Bruce Werner.",
+      "credit": "27 September 2006 | Bruce Werner",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-7800.jpg"
+    },
+    {
+      "caption": "© 27 September 2006, Bruce Werner.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-7801.jpg",
+      "subject": "gallery",
+      "credit": "27 September 2006 | Bruce Werner",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-7801-thumb.jpg"
+    },
+    {
+      "caption": "© 27 September 2006, Bruce Werner.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-7802-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-7802.jpg",
+      "subject": "gallery",
+      "credit": "27 September 2006 | Bruce Werner"
+    },
+    {
+      "credit": "27 September 2006 | Bruce Werner",
+      "type": "photograph",
+      "caption": "© 27 September 2006, Bruce Werner.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-7803.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-7803-thumb.jpg"
+    },
+    {
+      "credit": "© Vernon Parmley. All rights reserved.",
+      "subject": "unofficial",
+      "thumb": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helsinki-finland-temple/helsinki-finland-temple-22169-main.jpg",
+      "caption": null,
+      "type": "photograph"
+    },
+    {
+      "caption": "3D Model created by Brian Olson",
+      "subject": "3d model",
+      "youtubeID": "xp_ty82kfAk",
+      "type": "video"
+    }
+  ]
+}

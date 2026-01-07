@@ -1,0 +1,367 @@
+{
+  "id": "cordoba-argentina-temple",
+  "name": "Córdoba Argentina Temple",
+  "description": "The Córdoba Argentina Temple was officially announced by President Thomas S. Monson during the 178th Semiannual General Conference of The Church of Jesus Christ of Latter-day Saints. The groundbreaking ceremony took place on October 30, 2010, led by Elder Neil L. Andersen, along with other church leaders and local dignitaries. The temple, located near the Villa Belgrano meetinghouse, is Argentina's second temple, following the Buenos Aires Argentina Temple. The construction site was acquired in February 2010, after negotiations for a former sports complex. The temple features a light grey granite exterior and a gold-leafed statue of the angel Moroni atop its spire, with its dedication marking a significant milestone for church members in northern Argentina.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:08.516481Z",
+  "__createTime": "2025-10-17T01:24:08.516481Z",
+  "info": {
+    "totalfloorarea": "34,369 square feet",
+    "rooms": {
+      "baptistry": 1,
+      "instruction": 2,
+      "sealing": 2
+    },
+    "numberDedicated": 145,
+    "site": "5.18 acres",
+    "elevation": "1,447 feet"
+  },
+  "location": {
+    "address": "Avenida Pedro Laplace 5637",
+    "longitude": -64.245809,
+    "latitude": -31.358873,
+    "phone": "(+54) 354-340-6200",
+    "country": "Argentina",
+    "postalCode": "CP5021",
+    "state": null,
+    "city": "Córdoba",
+    "officialLocation": "Córdoba, Argentina"
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 17 May 2015 by Dieter F. Uchtdorf",
+    "text": "O God our Eternal Father, we approach Thee with thanksgiving and love on this day of dedication. Our hearts are jubilant and reach out to Thee in faith and prayer. We invite Thy Holy Spirit to attend us. We thank Thee for Thy Beloved Son, our Lord Jesus Christ. We thank Thee for the Prophet Joseph Smith through whom Thou hast restored Thy Holy Priesthood and eternal gospel principals, practices, and keys that will be exercised in Thy holy temple. We thank thee for a living prophet, even President Thomas S. Monson; we love him and we pray for him. We thank Thee for the progress of Thy work in this great nation of Argentina. We give thanks for all who have helped to make this beautiful temple possible.\nToday we recognize the missionaries and leaders who have served here, and we are grateful for their faith and the faith and dedication of our members. Wilt Thou bless them and all the leaders and the people of this nation for their friendliness to Thy Church. We pray for all who have an opportunity to listen and ponder the message of the restored gospel of Jesus Christ. Please touch their hearts and lives with Thy goodness. Hasten the miracle of conversion among the great and good people of this land. We thank Thee for the sacred record of Lehi, Nephi and Jacob, Alma and Mosiah, Benjamin and Mormon, and of Moroni. We thank Thee for this voice that has come from the dust to bear witness of the divinity of Thy Beloved Son, the Lord Jesus Christ. Thou has sent Thy prophet Elijah, to turn the hearts of the fathers to the children and the hearts of the children to their fathers. This holy temple opens the gates to eternity that these purposes may be fulfilled.\nDear Heavenly Father, forgive us our many shortcomings. Strengthen our faith and fortify us against weakness. Give us power to resist the many and clever deceits of the adversary. Increase our love for Thee and Thy Son in our hearts and in our lives. May this love be expressed in our compassion one for another, by our keeping Thy commandments and honoring the covenants made in Thy holy temple.\nNow, our beloved Father in Heaven, in the name of Jesus Christ and by authority of the everlasting priesthood, we dedicate the Cordoba Argentina Temple of The Church of Jesus Christ of Latter-day Saints. We dedicate it unto Thee as Thy hallowed dwelling place. We dedicate it unto Thy Son as a house of worship, a house of covenants, a house of faith, a house of God. We dedicate the grounds on which it stands with all its vegetation. We dedicate all the buildings and facilities that are on this temple property. We dedicate the temple form the footings to the top of the steeple with its crowning figure of Moroni; the walls and windows that they may stand against the storms of nature and be looked upon with reverence and respect; all the interior and exterior elements and rooms of this structure and its surroundings. Wilt Thou accept this temple as the gift of our hearts and hands. May a mantle of holiness come upon this sacred edifice. May it stand as a beacon of everlasting truth and light in this beautiful and unique part of Thy creation. Wilt Thou protect it from any who may be disposed to harm or defile it in any way.\nMay all who enter this temple do so worthily. Wilt Thou seal upon them an endowment of righteousness that will become a guardian throughout their lives. Bless the youth of Thy Church with an understanding of the temple and the divinity of Thy work. May they be true and faithful throughout their lives. Bless all who serve, work or attend this holy temple in any capacity. May Thy Spirit rest upon them, that the sacred covenants of Thy house be impressed upon their minds and hearts. We pray for the temple president and his counselors, for the wonderful matron and her assistants as they serve Thee in their sacred responsibilities.\nOur Father in heaven, we love Thee. We know that Thou lovest us. We love Thy Beloved Son who stands at Thy side. We thank Thee for His atoning sacrifice. All of the blessings of this temple rest upon that great divine act of the love of Thy Son, the Savior of all mankind. Dear Heavenly Father, accept our prayer as we dedicate this temple unto Thee, as we rededicate ourselves to Thee and Thy service. We ask this in the name of our Redeemer, even the Lord Jesus Christ, amen."
+  },
+  "timeline": [
+    {
+      "date": "October 4, 2008",
+      "milestone": "Announced"
+    },
+    {
+      "milestone": "Groundbreaking",
+      "date": "October 30, 2010",
+      "by": "Neil L. Andersen"
+    },
+    {
+      "by": "Dieter F. Uchtdorf",
+      "milestone": "Dedicated",
+      "date": "May 17, 2015"
+    },
+    {
+      "date": "17 April–2 May 2015",
+      "milestone": "Open House"
+    }
+  ],
+  "services": {
+    "arrivalCenter": true,
+    "templeHousing": true,
+    "visitorsCenter": false,
+    "distributionCenter": false,
+    "templeClothing": false
+  },
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/cordoba-argentina-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/cordoba-argentina-temple?lang=eng",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/cordoba-argentina-temple/2015-05-17?lang=eng",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4005412"
+  },
+  "more": {
+    "flag": "🇦🇷",
+    "nativeName": "Templo de Córdoba, Argentina (Spanish)",
+    "FHECode": "CORDO"
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Monday, November 3, 2025 - Monday, November 17, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025 - Thursday, January 1, 2026"
+    ],
+    "2026": [
+      "Sunday, April 5, 2026",
+      "Monday, May 4, 2026 - Monday, May 18, 2026",
+      "Thursday, July 9, 2026",
+      "Sunday, October 4, 2026",
+      "Monday, November 2, 2026 - Monday, November 16, 2026",
+      "Thursday, December 24, 2026 - Friday, December 25, 2026",
+      "Thursday, December 31, 2026 - Friday, January 1, 2027"
+    ]
+  },
+  "presidents": [
+    {
+      "years": "2024–2024",
+      "matron": "Adriana Mabel Salomón Detlefsen",
+      "president": "Jorge Esteban Detlefsen"
+    },
+    {
+      "president": "Ángel Licursi",
+      "years": "2021–2024",
+      "matron": "Graciela Eugenia Mouly Licursi"
+    },
+    {
+      "president": "Alberto Raúl Ferreyra",
+      "matron": "Juana Haydee Pohl de Ferreyra",
+      "years": "2018–2021"
+    },
+    {
+      "matron": "Vilma Marta Cattaneo de Romero",
+      "years": "2015–2018",
+      "president": "Mario Cecilio Cristóbal Romero"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Bell Ville Argentina Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Córdoba Argentina Chacabuco Stake"
+    },
+    {
+      "name": "Córdoba Argentina East Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Córdoba Argentina Patricios Stake"
+    },
+    {
+      "name": "Córdoba Argentina Sierras Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Córdoba Argentina South Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Córdoba Argentina West Stake"
+    },
+    {
+      "type": "stake",
+      "name": "La Rioja Argentina Stake"
+    },
+    {
+      "name": "Punilla Argentina District",
+      "type": "district"
+    },
+    {
+      "name": "Río Cuarto Argentina Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Santa Fe Argentina North Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Santa Fe Argentina Stake",
+      "type": "stake"
+    }
+  ],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "subject": "cover",
+      "caption": "Córdoba Argentina Temple",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/47f77971f2ad3eb7013b86d2f14e1e491333566c/full/800%2C/0/default",
+      "full": "https://www.churchofjesuschrist.org/imgs/47f77971f2ad3eb7013b86d2f14e1e491333566c/full/1600%2C/0/default"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-11093.jpg",
+      "credit": "2015 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-11093-thumb.jpg",
+      "caption": "© 2015, Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-11094-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-11094.jpg",
+      "type": "photograph",
+      "credit": "2015 | Intellectual Reserve, Inc.",
+      "caption": "© 2015, Intellectual Reserve, Inc. Baptismal Font",
+      "subject": "official"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-11095.jpg",
+      "caption": "© 2015, Intellectual Reserve, Inc. Bride's Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-11095-thumb.jpg",
+      "credit": "2015 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-11096-thumb.jpg",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-11096.jpg",
+      "caption": "© 2015, Intellectual Reserve, Inc.",
+      "credit": "2015 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "credit": "2015 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-11097.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-11097-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2015, Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2015, Intellectual Reserve, Inc. Baptistry",
+      "subject": "official",
+      "credit": "2015 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-3735.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-3735-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2015, Intellectual Reserve, Inc. Bride's Room Vanity",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-3736-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-3736.jpg",
+      "credit": "2015 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-3737.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-3737-thumb.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2015, Intellectual Reserve, Inc. Celestial Room",
+      "credit": "2015 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-3738-thumb.jpg",
+      "caption": "© 2015, Intellectual Reserve, Inc. Chapel",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-3738.jpg",
+      "credit": "2015 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-3739-thumb.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-3739.jpg",
+      "caption": "© 2015, Intellectual Reserve, Inc. Foyer",
+      "credit": "2015 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-3740.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-3740-thumb.jpg",
+      "credit": "2015 | Intellectual Reserve, Inc.",
+      "caption": "© 2015, Intellectual Reserve, Inc. Instruction Room",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2015, Intellectual Reserve, Inc. Instruction Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-3741.jpg",
+      "credit": "2015 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-3741-thumb.jpg",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2015, Intellectual Reserve, Inc.",
+      "credit": "2015 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-3742-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-3742.jpg"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2015, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-3743-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-3743.jpg",
+      "credit": "2015 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2015 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-3744.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-3744-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2015, Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2015, Intellectual Reserve, Inc. Sealing Room Altar",
+      "type": "photograph",
+      "credit": "2015 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-3745.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-3745-thumb.jpg"
+    },
+    {
+      "caption": "© 2015, Intellectual Reserve, Inc. Sealing Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-3746-thumb.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-3746.jpg",
+      "credit": "2015 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-15733-thumb.jpg",
+      "caption": "© 2010, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-15733.jpg",
+      "type": "photograph",
+      "credit": "2010 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2010 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-35225.jpg",
+      "caption": "© 2010, Intellectual Reserve, Inc. Concept site plan",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-35225-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-15734.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-15734-thumb.jpg",
+      "credit": "4 April 2015 | Craig Wall",
+      "caption": "© 4 April 2015, Craig Wall.",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-15735-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-15735.jpg",
+      "credit": "4 April 2015 | Craig Wall",
+      "caption": "© 4 April 2015, Craig Wall."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-15736-thumb.jpg",
+      "subject": "gallery",
+      "credit": "2015 | Jorge Rodriguez",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-15736.jpg",
+      "caption": "© 2015, Jorge Rodriguez.",
+      "type": "photograph"
+    },
+    {
+      "thumb": null,
+      "subject": "unofficial",
+      "type": "photograph",
+      "caption": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cordoba-argentina-temple/cordoba-argentina-temple-11093-main.jpg",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved."
+    },
+    {
+      "type": "video",
+      "subject": "3d model",
+      "youtubeID": "DCTKWc2tg68",
+      "caption": "3D Model created by Brian Olson"
+    },
+    {
+      "type": "video",
+      "subject": "virtual tour",
+      "caption": "Virtual Tour created by Daniel Smith",
+      "youtubeID": "dMq2mZHmmKU"
+    }
+  ]
+}

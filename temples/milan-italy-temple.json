@@ -1,0 +1,65 @@
+{
+  "id": "milan-italy-temple",
+  "name": "Milan Italy Temple",
+  "description": "The Milan Italy Temple is currently in the planning phase, with no groundbreaking date or official site location announced. President Russell M. Nelson revealed the plans for the temple during the 194th Semiannual General Conference on October 6, 2024. This temple will be the second house of the Lord in Italy, following the Rome Italy Temple, which was dedicated in 2019. Italy has over 28,000 Latter-day Saints across nearly 100 congregations. The first Latter-day Saint congregation in Italy was established in 1966, the same year the first Italian mission was opened in Florence.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:21.750382Z",
+  "__createTime": "2025-10-17T01:24:21.750382Z",
+  "location": {
+    "latitude": null,
+    "postalCode": null,
+    "address": null,
+    "country": "Italy",
+    "longitude": null,
+    "state": null,
+    "phone": null,
+    "city": "Milan",
+    "officialLocation": "Italy"
+  },
+  "timeline": [
+    {
+      "date": "October 6, 2024",
+      "milestone": "Announced"
+    }
+  ],
+  "closures": {},
+  "dedicatoryPrayer": {},
+  "more": {
+    "flag": "🇮🇹",
+    "nativeName": "Tempio di Milano (Italian)",
+    "FHECode": "MILAN"
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/milan-italy-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/milan-italy-temple/",
+    "dedicatoryPrayer": null,
+    "appointment": null
+  },
+  "services": {
+    "arrivalCenter": false,
+    "distributionCenter": false,
+    "templeClothing": false,
+    "cafeteria": false,
+    "templeHousing": false
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org",
+      "caption": "Milan Italy Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/milan-italy-temple/milan-italy-temple-53833.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/milan-italy-temple/milan-italy-temple-53833.jpg",
+      "subject": "cover"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/milan-italy-temple/milan-italy-temple-53833-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/milan-italy-temple/milan-italy-temple-53833.jpg",
+      "caption": "27 July 2023 Courtesy of Google",
+      "credit": "27 July 2023 | Google",
+      "type": "photograph"
+    }
+  ]
+}

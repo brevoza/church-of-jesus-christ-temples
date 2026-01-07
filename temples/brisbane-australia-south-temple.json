@@ -1,0 +1,65 @@
+{
+  "id": "brisbane-australia-south-temple",
+  "name": "Brisbane Australia South Temple",
+  "description": "The Brisbane Australia South Temple is currently in the planning phase, with no groundbreaking date or official site location announced. President Russell M. Nelson revealed the plans for the temple during the 194th Annual General Conference on April 7, 2024. This temple will be the second in the Brisbane area and the sixth in Australia, joining the existing Brisbane Australia Temple, which was dedicated in June 2003. At the time of the announcement, there were over 155,000 Church members in more than 300 congregations across Australia. The Brisbane Australia South Temple will mark Brisbane as the eleventh city worldwide to have multiple temples, and it will be the eighth metropolitan area outside the United States with more than one temple.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:02.907004Z",
+  "__createTime": "2025-10-17T01:24:02.907004Z",
+  "location": {
+    "city": "Brisbane",
+    "state": null,
+    "address": null,
+    "longitude": null,
+    "officialLocation": "Australia",
+    "postalCode": null,
+    "country": "Australia",
+    "phone": null,
+    "latitude": null
+  },
+  "timeline": [
+    {
+      "date": "April 7, 2024",
+      "milestone": "Announced"
+    }
+  ],
+  "closures": {},
+  "links": {
+    "appointment": null,
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/brisbane-australia-south-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/brisbane-australia-south-temple?lang=eng"
+  },
+  "dedicatoryPrayer": {},
+  "services": {
+    "cafeteria": false,
+    "templeClothing": false,
+    "distributionCenter": false,
+    "arrivalCenter": false,
+    "templeHousing": false
+  },
+  "more": {
+    "flag": "🇦🇺",
+    "nativeName": "Templo do Sul de Brisbane, Austrália (Portuguese)",
+    "FHECode": "SBRIS"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "caption": "Brisbane Australia South Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brisbane-australia-south-temple/brisbane-australia-south-temple-46862.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brisbane-australia-south-temple/brisbane-australia-south-temple-46862.jpg",
+      "credit": "churchofjesuschrist.org",
+      "subject": "cover",
+      "type": "photograph"
+    },
+    {
+      "caption": "27 May 2023 Courtesy of Google",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/brisbane-australia-south-temple/brisbane-australia-south-temple-46862-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/brisbane-australia-south-temple/brisbane-australia-south-temple-46862.jpg",
+      "subject": "construction",
+      "credit": "27 May 2023 | Google"
+    }
+  ]
+}

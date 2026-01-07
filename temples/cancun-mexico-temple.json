@@ -1,0 +1,73 @@
+{
+  "id": "cancun-mexico-temple",
+  "name": "Cancún Mexico Temple",
+  "description": "The Cancún Mexico Temple is in the planning phase, with no groundbreaking date or site location announced yet. President Russell M. Nelson revealed plans for the temple during the October 2023 General Conference. This temple will be the first in Quintana Roo and the 24th in Mexico. Currently, there are dedicated temples in various cities, including Mexico City and Guadalajara, along with others under construction or announced. Mexico has approximately 1.5 million Latter-day Saints across more than 1,800 congregations, with missionary work beginning in 1875.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:04.731983Z",
+  "__createTime": "2025-10-17T01:24:04.731983Z",
+  "location": {
+    "city": "Cancún",
+    "address": null,
+    "country": "Mexico",
+    "longitude": null,
+    "state": null,
+    "latitude": null,
+    "postalCode": null,
+    "officialLocation": "Mexico",
+    "phone": null
+  },
+  "more": {
+    "nativeName": "Templo de Cancún, México (Spanish)",
+    "flag": "🇲🇽",
+    "FHECode": "CANCU"
+  },
+  "closures": {},
+  "links": {
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/cancun-mexico-temple/",
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/cancun-mexico-temple?lang=eng"
+  },
+  "services": {
+    "cafeteria": false,
+    "templeHousing": false,
+    "distributionCenter": false,
+    "arrivalCenter": false,
+    "templeClothing": false
+  },
+  "dedicatoryPrayer": {},
+  "timeline": [
+    {
+      "date": "October 1, 2023",
+      "milestone": "Announced"
+    }
+  ],
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cancun-mexico-temple/cancun-mexico-temple-41347.jpg",
+      "caption": "Cancún Mexico Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cancun-mexico-temple/cancun-mexico-temple-41347.jpg",
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "credit": "7 June 2023 | Google",
+      "caption": "7 June 2023 Courtesy of Google",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cancun-mexico-temple/cancun-mexico-temple-41347.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cancun-mexico-temple/cancun-mexico-temple-41347-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "April 2022 Courtesy of Google A beautiful meetinghouse in Cancún",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "April 2022 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cancun-mexico-temple/cancun-mexico-temple-45448.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cancun-mexico-temple/cancun-mexico-temple-45448-thumb.jpg"
+    }
+  ]
+}

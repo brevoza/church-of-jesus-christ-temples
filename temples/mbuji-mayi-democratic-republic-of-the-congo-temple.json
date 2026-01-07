@@ -1,0 +1,64 @@
+{
+  "id": "mbuji-mayi-democratic-republic-of-the-congo-temple",
+  "name": "Mbuji-Mayi Democratic Republic of the Congo Temple",
+  "description": "The Mbuji-Mayi Democratic Republic of the Congo Temple is in the planning phase, with no groundbreaking date or site location announced yet. President Russell M. Nelson revealed the plans for this temple during the October 2023 General Conference. Mbuji-Mayi, the capital of Kasai-Oriental Province and the second largest city in the country, will host the fourth temple in the Democratic Republic of the Congo. The Kinshasa temple was dedicated in 2019, while a temple in Lubumbashi is under construction and another for Kananga was announced in October 2021. The Democratic Republic of the Congo has over 100,000 Latter-day Saints in approximately 270 congregations, with the first members joining the Church in Europe during the 1960s.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:20.454226Z",
+  "__createTime": "2025-10-17T01:24:20.454226Z",
+  "location": {
+    "latitude": null,
+    "officialLocation": "Democratic Republic of the Congo",
+    "address": null,
+    "phone": null,
+    "country": "Democratic Republic of the Congo",
+    "postalCode": null,
+    "city": "Mbuji-Mayi",
+    "longitude": null,
+    "state": null
+  },
+  "timeline": [
+    {
+      "date": "October 1, 2023",
+      "milestone": "Announced"
+    }
+  ],
+  "links": {
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/mbuji-mayi-democratic-republic-of-the-congo-temple/",
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/mbuji-mayi-democratic-republic-of-the-congo-temple?lang=eng"
+  },
+  "more": {
+    "flag": null,
+    "nativeName": "Templo de Mbuji-Mayi (French)"
+  },
+  "dedicatoryPrayer": {},
+  "closures": {},
+  "services": {
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "distributionCenter": false,
+    "cafeteria": false,
+    "templeClothing": false
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mbuji-mayi-democratic-republic-of-the-congo-temple/mbuji-mayi-democratic-republic-of-the-congo-temple-41356.jpg",
+      "caption": "Mbuji-Mayi Democratic Republic of the Congo Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mbuji-mayi-democratic-republic-of-the-congo-temple/mbuji-mayi-democratic-republic-of-the-congo-temple-41356.jpg",
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/mbuji-mayi-democratic-republic-of-the-congo-temple/mbuji-mayi-democratic-republic-of-the-congo-temple-41356.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/mbuji-mayi-democratic-republic-of-the-congo-temple/mbuji-mayi-democratic-republic-of-the-congo-temple-41356-thumb.jpg",
+      "subject": "construction",
+      "caption": "16 June 2023 Courtesy of Google",
+      "type": "photograph",
+      "credit": "16 June 2023 | Google"
+    }
+  ]
+}

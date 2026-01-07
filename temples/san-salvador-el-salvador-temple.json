@@ -1,0 +1,504 @@
+{
+  "id": "san-salvador-el-salvador-temple",
+  "name": "San Salvador El Salvador Temple",
+  "description": "The San Salvador El Salvador Temple is located in the affluent Antiguo Cuscatlán district, overlooking Avenida El Espino near the Multiplaza Panamericana Mall. It includes a meetinghouse, a patron housing facility, a residence for the temple president, a cafeteria, and Distribution Services. The temple is set amidst lush grounds that provide a peaceful retreat for the people of El Salvador. This temple was the first in El Salvador and the fourth in Central America, following the Guatemala City Guatemala Temple, the San José Costa Rica Temple, and the Panamá City Panamá Temple. Dedicated on the 84th birthday of President Thomas S. Monson, the temple features Spanish colonial architectural elements, including a central spire topped with an angel Moroni statue, and incorporates motifs of the Flor de Izote, the national flower of El Salvador.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:31.970221Z",
+  "__createTime": "2025-10-17T01:24:31.970221Z",
+  "info": {
+    "elevation": "2,710 feet",
+    "site": "6.5 acres",
+    "rooms": {
+      "sealing": 2,
+      "instruction": 2,
+      "baptistry": 1
+    },
+    "numberDedicated": 135,
+    "totalfloorarea": "27,986 square feet"
+  },
+  "location": {
+    "postalCode": "CP",
+    "latitude": 13.683347,
+    "longitude": -89.246822,
+    "officialLocation": "Antiguo Cuscatlán, La Libertad, El Salvador",
+    "state": "La Libertad",
+    "phone": "(+503) 2520-2631",
+    "city": "Antiguo Cuscatlán",
+    "address": "Avenida El Espino y Calle El Pedregal Colonia San Benito",
+    "country": "El Salvador"
+  },
+  "timeline": [
+    {
+      "date": "November 7, 2007",
+      "milestone": "Announced"
+    },
+    {
+      "date": "September 20, 2008",
+      "by": "Don R. Clarke",
+      "milestone": "Groundbreaking"
+    },
+    {
+      "milestone": "Dedicated",
+      "date": "August 21, 2011",
+      "by": "Henry B. Eyring"
+    },
+    {
+      "date": "1–23 July 2011",
+      "milestone": "Open House"
+    }
+  ],
+  "more": {
+    "nativeName": "Templo de San Salvador, El Salvador (Spanish)",
+    "flag": "🇸🇻",
+    "FHECode": "SANSA"
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 21 August 2011 by Henry B. Eyring",
+    "text": "O God, our Beloved Father in Heaven, Thou great Elohim, we come humbly unto Thee in the name of Thy Beloved Son, the Lord Jesus Christ, to dedicate Thy holy house. Acting in the authority of Thine eternal priesthood, and in the name of Jesus Christ, we dedicate this the San Salvador El Salvador Temple of The Church of Jesus Christ of Latter-day Saints unto Thee and unto Thy divine Son. Wilt Thou accept of it as the offering of Thy sons and daughters who love Thee and who seek to accomplish Thy purposes. Our hearts reach to Thee in gratitude for Thy wonderful blessings upon us. With the completion of this house Thou hast given to the Saints of El Salvador every blessing of the restored gospel of Jesus Christ.\nWe are grateful for the restoration of Thy Holy Priesthood through Thy Prophet Joseph Smith, which will be exercised in this, Thy house. We thank thee that the prophet Elijah was sent to restore the keys of salvation and exaltation for both the living and the dead.\nWe thank Thee for the inspiration given Thy servant in selecting this property on which to construct this sacred building. We thank Thee for all who have worked so diligently to obtain the permits authorizing the construction of this house, and for all who have labored to bring about its completion.\nNow we dedicate unto Thee and Thy Son this beautiful temple with all of its facilities and furnishings. We dedicate the grounds with the vegetation growing thereon which add beauty to this structure. We dedicate the temple from the foundation to the figure of Moroni which crowns its steeple. We dedicate the baptistry, the initiatory ordinance facilities, the endowment rooms, the celestial room, the sealing rooms with their altars, and every other part of this sacred house.\nWilt Thou watch over it and by Thy divine power preserve it from the elements of nature and any evil hand that might be inclined to deface it or defile it in any way. We ask that no unclean thing shall enter the portals of this Thy holy house. May it be sanctified to all who come, and may there be no inclination on the part of evil men or women to violate the sanctity of this temple.\nBless those who will preside here, the temple president and the matron, together with their counselors and assistants, and all those who serve here in administering the ordinances of Thy house. We pray that Thy Saints may gather here to carry forward the work of receiving their own ordinances, and offering these ordinances to those beyond the veil of death that Thine eternal purposes may be accomplished.\nAs we dedicate this temple we also dedicate the chapel nearby, its grounds, and all of its facilities. May all who use it recognize that building as a house of worship, a house of learning, and a house of sociality. May they keep it clean and attractive as a structure dedicated to the accomplishment of Thy work and the fruition of Thy purposes.\nWe likewise dedicate the ancillary structure with all of its facilities and furnishings.\nWe pray for Thy blessings to rest upon this nation of El Salvador. Touch the hearts of those who govern, that the people may be blessed with freedom and opportunity. May peace reign in the land.\nProsper Thy work in this land. May the gospel message touch the hearts of people throughout the nation. May they come into the waters of baptism, and remain faithful and true unto Thee. Bless Thy servants, the missionaries, and preserve them from harm and evil.\nBless Thy faithful Saints throughout the world whose consecrated offerings have made possible this holy house. Open the windows of heaven and shower down blessings upon them.\nNow, with grateful hearts, we dedicate and consecrate this hallowed structure and its surroundings to the accomplishment of Thy will and the fulfillment of Thine eternal work. We pray that its influence may be felt throughout the land as a light upon a hill. We ask it all in the name of Him whose redemption has blessed the human family and opened the way for Thy sons and daughters to go forward in eternity, even the Lord Jesus Christ, amen."
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025 - Thursday, January 1, 2026"
+    ],
+    "2026": [
+      "Monday, March 2, 2026 - Monday, March 16, 2026",
+      "Saturday, April 4, 2026 (Limited Operations)",
+      "Monday, August 31, 2026 - Monday, September 14, 2026",
+      "Saturday, October 3, 2026 (Limited Operations)",
+      "Thursday, December 24, 2026 - Friday, December 25, 2026",
+      "Thursday, December 31, 2026 - Friday, January 1, 2027 (Limited Operations)"
+    ]
+  },
+  "links": {
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4004669",
+    "official": "https://www.churchofjesuschrist.org/temples/details/san-salvador-el-salvador-temple?lang=eng",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/san-salvador-el-salvador-temple/2011-08-21?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/san-salvador-el-salvador-temple/"
+  },
+  "services": {
+    "arrivalCenter": true,
+    "visitorsCenter": false,
+    "templeHousing": false,
+    "templeClothing": false,
+    "distributionCenter": true
+  },
+  "presidents": [
+    {
+      "matron": "Maria Olimpia Portillo Chavez de Santos",
+      "president": "Emigdio Tiberio Santos Jimenez",
+      "years": "2023–2023"
+    },
+    {
+      "president": "Randy Jay Harris",
+      "years": "2020–2023",
+      "matron": "Donna Clara Dodge Harris"
+    },
+    {
+      "matron": "Silvia Margarita Quijano de Figueroa",
+      "president": "Alonso de Jesus Figueroa Moreno",
+      "years": "2017–2020"
+    },
+    {
+      "matron": "Julieta de los Ángeles León Vargas de Chaverri",
+      "president": "Luis Gerardo Chaverri Madrigal",
+      "years": "2014–2017"
+    },
+    {
+      "years": "2011–2014",
+      "president": "Walter Ray Petersen",
+      "matron": "Eileen Marie Albertson Petersen"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Ahuachapán El Salvador El Espino Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Ahuachapán El Salvador Stake"
+    },
+    {
+      "name": "Apopa El Salvador Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Atiquizaya El Salvador Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Chalchuapa El Salvador Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Juayua El Salvador Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Paraiso El Salvador Stake"
+    },
+    {
+      "name": "San Miguel El Salvador Stake",
+      "type": "stake"
+    },
+    {
+      "name": "San Salvador El Salvador Cuzcatlan Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "San Salvador El Salvador Ilopango Stake"
+    },
+    {
+      "name": "San Salvador El Salvador La Libertad Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "San Salvador El Salvador Layco Stake"
+    },
+    {
+      "name": "San Salvador El Salvador Los Heroes Stake",
+      "type": "stake"
+    },
+    {
+      "name": "San Salvador El Salvador Soyapango Stake",
+      "type": "stake"
+    },
+    {
+      "name": "San Salvador El Salvador Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "San Vicente El Salvador Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Santa Ana El Salvador Los Pinos Stake"
+    },
+    {
+      "name": "Santa Ana El Salvador Modelo Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Santa Ana El Salvador Molino Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Sonsonate El Salvador Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Sonzacate El Salvador Stake"
+    },
+    {
+      "name": "Usulután El Salvador Stake",
+      "type": "stake"
+    }
+  ],
+  "media": [
+    {
+      "thumb": "https://www.churchofjesuschrist.org/imgs/8c084fef6033bfd96c430cec43236af0b41740f5/full/800%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "subject": "cover",
+      "full": "https://www.churchofjesuschrist.org/imgs/8c084fef6033bfd96c430cec43236af0b41740f5/full/1600%2C/0/default",
+      "caption": "San Salvador El Salvador Temple",
+      "type": "photograph"
+    },
+    {
+      "credit": "2011 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3963-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2011, Intellectual Reserve, Inc. Bride's Room",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3963.jpg"
+    },
+    {
+      "credit": "2011 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3964.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3964-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2011, Intellectual Reserve, Inc. Welcome Desk"
+    },
+    {
+      "subject": "official",
+      "credit": "2011 | Intellectual Reserve, Inc.",
+      "caption": "© 2011, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3965.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3965-thumb.jpg"
+    },
+    {
+      "caption": "© 2011, Intellectual Reserve, Inc. Baptistry",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3966.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3966-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "credit": "2011 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2011, Intellectual Reserve, Inc. Baptismal Font",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3967-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3967.jpg",
+      "credit": "2011 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3968.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3968-thumb.jpg",
+      "caption": "© 2011, Intellectual Reserve, Inc. Celestial Room",
+      "credit": "2011 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2011 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3969.jpg",
+      "caption": "© 2011, Intellectual Reserve, Inc. Entrance to Celestial Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3969-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3970-thumb.jpg",
+      "subject": "official",
+      "credit": "2011 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3970.jpg",
+      "caption": "© 2011, Intellectual Reserve, Inc. Celestial Room"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3971.jpg",
+      "subject": "official",
+      "caption": "© 2011, Intellectual Reserve, Inc. Gold Leaf Detail",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3971-thumb.jpg",
+      "credit": "2011 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3972.jpg",
+      "credit": "2011 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3972-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2011, Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "subject": "official",
+      "credit": "2011 | Intellectual Reserve, Inc.",
+      "caption": "© 2011, Intellectual Reserve, Inc. Window Detail",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3973-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3973.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "2011 | Intellectual Reserve, Inc.",
+      "caption": "© 2011, Intellectual Reserve, Inc. Instruction Room",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3974.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3974-thumb.jpg"
+    },
+    {
+      "caption": "© 2011, Intellectual Reserve, Inc. Instruction Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3975-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3975.jpg",
+      "subject": "official",
+      "credit": "2011 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3976.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3976-thumb.jpg",
+      "caption": "© 2011, Intellectual Reserve, Inc. Waiting Room",
+      "subject": "official",
+      "credit": "2011 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3977-thumb.jpg",
+      "credit": "2011 | Intellectual Reserve, Inc.",
+      "caption": "© 2011, Intellectual Reserve, Inc. Instruction Room",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3977.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3978.jpg",
+      "credit": "2011 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3978-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2011, Intellectual Reserve, Inc. Instruction Room"
+    },
+    {
+      "caption": "© 2011, Intellectual Reserve, Inc. Sealing Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3979.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3979-thumb.jpg",
+      "credit": "2011 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3980.jpg",
+      "caption": "© 2011, Intellectual Reserve, Inc. Sealing Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3980-thumb.jpg",
+      "subject": "official",
+      "credit": "2011 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "credit": "2011 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3981.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-3981-thumb.jpg",
+      "caption": "© 2011, Intellectual Reserve, Inc. Wall Carving Detail"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-26892-thumb.jpg",
+      "caption": "© 2011, Intellectual Reserve, Inc. Grand Staircase",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-26892.jpg",
+      "credit": "2011 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2008, Intellectual Reserve, Inc.",
+      "credit": "2008 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-17499.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-17499-thumb.jpg",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "credit": "7 August 2021 | Wilson Privado",
+      "caption": "© 7 August 2021, Wilson Privado.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-34268-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-34268.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 12 December 2019, Corinne Hughes Silva.",
+      "credit": "12 December 2019 | Corinne Hughes Silva",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-28886.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-28886-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "12 December 2019 | Corinne Hughes Silva",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-28887-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-28887.jpg",
+      "caption": "© 12 December 2019, Corinne Hughes Silva."
+    },
+    {
+      "caption": "© 12 December 2019, Corinne Hughes Silva.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-28888-thumb.jpg",
+      "credit": "12 December 2019 | Corinne Hughes Silva",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-28888.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-7315.jpg",
+      "credit": "4 October 2012 | Aaron Nuffer",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-7315-thumb.jpg",
+      "caption": "© 4 October 2012, Aaron Nuffer.",
+      "subject": "gallery"
+    },
+    {
+      "credit": "4 October 2012 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-7316-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-7316.jpg",
+      "caption": "© 4 October 2012, Aaron Nuffer.",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-7317.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-7317-thumb.jpg",
+      "credit": "4 October 2012 | Aaron Nuffer",
+      "caption": "© 4 October 2012, Aaron Nuffer.",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 4 October 2012, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-7318-thumb.jpg",
+      "type": "photograph",
+      "credit": "4 October 2012 | Aaron Nuffer",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-7318.jpg"
+    },
+    {
+      "credit": "3 October 2012 | Aaron Nuffer",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-7311.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-7311-thumb.jpg",
+      "caption": "© 3 October 2012, Aaron Nuffer."
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 3 October 2012, Aaron Nuffer.",
+      "credit": "3 October 2012 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-7312-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-7312.jpg"
+    },
+    {
+      "credit": "3 October 2012 | Aaron Nuffer",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-7313.jpg",
+      "caption": "© 3 October 2012, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-7313-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-7314.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-salvador-el-salvador-temple/san-salvador-el-salvador-temple-7314-thumb.jpg",
+      "caption": "© 3 October 2012, Aaron Nuffer.",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "3 October 2012 | Aaron Nuffer"
+    },
+    {
+      "credit": "© 2011, Mauricio Garcia Abrego. All rights reserved.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/_temp/135-San-Salvador-El-Salvador-Temple.jpg",
+      "type": "photograph",
+      "caption": null,
+      "subject": "unofficial",
+      "thumb": null
+    },
+    {
+      "caption": "3D Model created by Brian Olson",
+      "subject": "3d model",
+      "type": "video",
+      "youtubeID": "rFM5IxbzzMQ"
+    },
+    {
+      "youtubeID": "CfD43PbpuVw",
+      "subject": "virtual tour",
+      "caption": "Virtual Tour created by Henry G. Lemus",
+      "type": "video"
+    },
+    {
+      "subject": "other",
+      "type": "video",
+      "caption": "Video Presentation created by The Church of Jesus Christ of Latter-day Saints",
+      "youtubeID": "JLWERGAIdD8"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "uturoa-french-polynesia-temple",
+  "name": "Uturoa French Polynesia Temple",
+  "description": "The Uturoa French Polynesia Temple is in the planning phase, with no groundbreaking date or official site location announced. President Russell M. Nelson revealed the construction plans during the 194th Annual General Conference on April 7, 2024. This temple will be the second in French Polynesia, joining the Papeete Tahiti Temple, which was dedicated in 1983 and rededicated in 2006 after expansion. At the time of the announcement, the Pacific Area was marking the 180th anniversary of the arrival of missionaries in Tahiti. There are nearly 30,000 Latter-day Saints across about 100 congregations in French Polynesia.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:37.287442Z",
+  "__createTime": "2025-10-17T01:24:37.287442Z",
+  "location": {
+    "longitude": null,
+    "state": "Ra'i?tea",
+    "address": null,
+    "officialLocation": "French Polynesia",
+    "phone": null,
+    "latitude": null,
+    "postalCode": null,
+    "country": "French Polynesia",
+    "city": "Uturoa"
+  },
+  "dedicatoryPrayer": {},
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/uturoa-french-polynesia-temple/",
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/uturoa-french-polynesia-temple?lang=eng",
+    "appointment": null
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 7, 2024"
+    }
+  ],
+  "more": {
+    "FHECode": "UTURO",
+    "nativeName": "Templo de Uturoa (French)",
+    "flag": "🇵🇫"
+  },
+  "closures": {},
+  "services": {
+    "templeHousing": false,
+    "arrivalCenter": false,
+    "templeClothing": false,
+    "distributionCenter": false,
+    "cafeteria": false
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "caption": "Uturoa French Polynesia Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/uturoa-french-polynesia-temple/uturoa-french-polynesia-temple-46857.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/uturoa-french-polynesia-temple/uturoa-french-polynesia-temple-46857.jpg",
+      "credit": "churchofjesuschrist.org",
+      "subject": "cover",
+      "type": "photograph"
+    },
+    {
+      "credit": "26 August 2023 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/uturoa-french-polynesia-temple/uturoa-french-polynesia-temple-46857.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/uturoa-french-polynesia-temple/uturoa-french-polynesia-temple-46857-thumb.jpg",
+      "subject": "construction",
+      "caption": "26 August 2023 Courtesy of Google"
+    }
+  ]
+}

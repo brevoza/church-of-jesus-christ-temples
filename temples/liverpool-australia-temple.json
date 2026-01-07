@@ -1,0 +1,65 @@
+{
+  "id": "liverpool-australia-temple",
+  "name": "Liverpool Australia Temple",
+  "description": "The Liverpool Australia Temple is currently in the planning phase, with no groundbreaking date or official site location announced. President Russell M. Nelson revealed plans for the temple during the 195th Annual General Conference on April 6, 2025. This temple will be the seventh in Australia and the second in Greater Sydney. At the time of the announcement, several temples were operational, including the Adelaide, Brisbane, Melbourne, Perth, and Sydney Australia Temples, while the Brisbane Australia South Temple was in planning. The Church of Jesus Christ of Latter-day Saints has a significant presence in Australia, with nearly 160,000 members in around 300 congregations.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:18.380226Z",
+  "__createTime": "2025-10-17T01:24:18.380226Z",
+  "location": {
+    "address": null,
+    "city": "Liverpool",
+    "latitude": null,
+    "officialLocation": "Australia",
+    "state": null,
+    "postalCode": null,
+    "longitude": null,
+    "country": "Australia",
+    "phone": null
+  },
+  "closures": {},
+  "dedicatoryPrayer": {},
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/liverpool-australia-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/liverpool-australia-temple?lang=eng",
+    "appointment": null,
+    "dedicatoryPrayer": null
+  },
+  "services": {
+    "distributionCenter": false,
+    "templeHousing": false,
+    "cafeteria": false,
+    "templeClothing": false,
+    "arrivalCenter": false
+  },
+  "more": {
+    "nativeName": "Liverpool Australia Temple (English)",
+    "flag": "🇦🇺",
+    "FHECode": "LPOOL"
+  },
+  "timeline": [
+    {
+      "date": "April 6, 2025",
+      "milestone": "Announced"
+    }
+  ],
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "subject": "cover",
+      "caption": "Liverpool Australia Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/liverpool-australia-temple/liverpool-australia-temple-59008.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/liverpool-australia-temple/liverpool-australia-temple-59008.jpg",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/liverpool-australia-temple/liverpool-australia-temple-59008.jpg",
+      "caption": "22 February 2025 Courtesy of Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/liverpool-australia-temple/liverpool-australia-temple-59008-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "22 February 2025 | Google"
+    }
+  ]
+}

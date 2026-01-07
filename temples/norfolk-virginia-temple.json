@@ -1,0 +1,65 @@
+{
+  "id": "norfolk-virginia-temple",
+  "name": "Norfolk Virginia Temple",
+  "description": "The Norfolk Virginia Temple is currently in the planning phase, with no groundbreaking date or official site location announced. An official rendering of the temple has not yet been made public. President Russell M. Nelson announced the construction plans for the Norfolk Virginia Temple during the 195th Annual General Conference on April 6, 2025. This temple will be the fourth in Virginia, joining the Richmond Virginia Temple, dedicated in May 2023, as well as the Roanoke and Winchester Virginia Temples, both announced in 2023. Virginia is home to approximately 100,000 Latter-day Saints across about 210 congregations.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:23.714138Z",
+  "__createTime": "2025-10-17T01:24:23.714138Z",
+  "location": {
+    "longitude": null,
+    "officialLocation": "Virginia, United States",
+    "latitude": null,
+    "phone": null,
+    "postalCode": null,
+    "address": null,
+    "city": "Norfolk",
+    "country": "United States",
+    "state": "Virginia"
+  },
+  "links": {
+    "dedicatoryPrayer": null,
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/norfolk-virginia-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/norfolk-virginia-temple/"
+  },
+  "more": {
+    "nativeName": "Norfolk Virginia Temple (English)",
+    "FHECode": "NORFO",
+    "flag": "🇺🇸"
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 6, 2025"
+    }
+  ],
+  "closures": {},
+  "services": {
+    "templeHousing": false,
+    "arrivalCenter": false,
+    "cafeteria": false,
+    "templeClothing": false,
+    "distributionCenter": false
+  },
+  "dedicatoryPrayer": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "type": "photograph",
+      "caption": "Norfolk Virginia Temple",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/norfolk-virginia-temple/norfolk-virginia-temple-59014.jpg",
+      "subject": "cover",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/norfolk-virginia-temple/norfolk-virginia-temple-59014.jpg"
+    },
+    {
+      "caption": "10 April 2023 Courtesy of Google",
+      "type": "photograph",
+      "credit": "10 April 2023 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/norfolk-virginia-temple/norfolk-virginia-temple-59014.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/norfolk-virginia-temple/norfolk-virginia-temple-59014-thumb.jpg",
+      "subject": "construction"
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "id": "ulaanbaatar-mongolia-temple",
+  "name": "Ulaanbaatar Mongolia Temple",
+  "description": "The Ulaanbaatar Mongolia Temple is in the planning phase, with no groundbreaking date set yet. On September 15, 2025, the temple's exterior rendering was made public, and its location was confirmed as an 11-acre site on Naadamchid Road in the 8th khoroo of the Khan Uul District, approximately 4.5 km east of the airport. The temple will be a single-story structure covering about 18,850 square feet, accompanied by a patron housing facility and a meetinghouse. This will be Mongolia's first temple, serving a growing community of over 12,000 Latter-day Saints across roughly 25 congregations since the arrival of missionaries in 1992. The nearest temple is currently located in Hong Kong, over 1,800 miles away.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:37.081755Z",
+  "__createTime": "2025-10-17T01:24:37.081755Z",
+  "info": {
+    "site": "11 acres",
+    "totalfloorarea": "18,850 square feet",
+    "rooms": {
+      "instruction": 1,
+      "baptistry": 1,
+      "sealing": 2
+    },
+    "elevation": "4,270 feet"
+  },
+  "location": {
+    "state": null,
+    "longitude": 106.8146598,
+    "city": "Ulaanbaatar",
+    "officialLocation": "Mongolia",
+    "phone": null,
+    "latitude": 47.86457353,
+    "postalCode": "17101",
+    "address": "Naadamchid Road Khan Uul District 8th khoroo",
+    "country": "Mongolia"
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/ulaanbaatar-mongolia-temple?lang=eng",
+    "dedicatoryPrayer": null,
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/ulaanbaatar-mongolia-temple/"
+  },
+  "services": {
+    "templeHousing": false,
+    "templeClothing": false,
+    "arrivalCenter": false,
+    "distributionCenter": false,
+    "cafeteria": false
+  },
+  "more": {
+    "flag": "🇲🇳",
+    "nativeName": "Ulaanbaatar Mongolia Temple (Mongolian)",
+    "FHECode": "ULAAN"
+  },
+  "dedicatoryPrayer": {},
+  "closures": {},
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "October 1, 2023"
+    }
+  ],
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ulaanbaatar-mongolia-temple/ulaanbaatar-mongolia-temple-64361.jpg",
+      "caption": "Ulaanbaatar Mongolia Temple",
+      "subject": "cover",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ulaanbaatar-mongolia-temple/ulaanbaatar-mongolia-temple-64361.jpg",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ulaanbaatar-mongolia-temple/ulaanbaatar-mongolia-temple-64361-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ulaanbaatar-mongolia-temple/ulaanbaatar-mongolia-temple-64361.jpg",
+      "type": "photograph",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "caption": "© 2025, Intellectual Reserve, Inc. Exterior rendering"
+    },
+    {
+      "credit": "18 September 2025 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ulaanbaatar-mongolia-temple/ulaanbaatar-mongolia-temple-64486.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ulaanbaatar-mongolia-temple/ulaanbaatar-mongolia-temple-64486-thumb.jpg",
+      "caption": "18 September 2025 Courtesy of Intellectual Reserve, Inc. Elder Andersen shares renderings of the temple at a member meeting"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ulaanbaatar-mongolia-temple/ulaanbaatar-mongolia-temple-64487.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ulaanbaatar-mongolia-temple/ulaanbaatar-mongolia-temple-64487-thumb.jpg",
+      "subject": "construction",
+      "credit": "18 September 2025 | Intellectual Reserve, Inc.",
+      "caption": "18 September 2025 Courtesy of Intellectual Reserve, Inc. Elder Andersen shares renderings of the temple at a member meeting"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ulaanbaatar-mongolia-temple/ulaanbaatar-mongolia-temple-64488.jpg",
+      "caption": "18 September 2025 Courtesy of Intellectual Reserve, Inc. Elder Andersen shares renderings of the temple at a member meeting",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ulaanbaatar-mongolia-temple/ulaanbaatar-mongolia-temple-64488-thumb.jpg",
+      "credit": "18 September 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "construction",
+      "credit": "18 September 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ulaanbaatar-mongolia-temple/ulaanbaatar-mongolia-temple-64489-thumb.jpg",
+      "type": "photograph",
+      "caption": "18 September 2025 Courtesy of Intellectual Reserve, Inc. Elder Andersen shares renderings of the temple at a member meeting",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ulaanbaatar-mongolia-temple/ulaanbaatar-mongolia-temple-64489.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "18 September 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ulaanbaatar-mongolia-temple/ulaanbaatar-mongolia-temple-64490-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ulaanbaatar-mongolia-temple/ulaanbaatar-mongolia-temple-64490.jpg",
+      "caption": "18 September 2025 Courtesy of Intellectual Reserve, Inc. Elder Andersen shares renderings of the temple at a member meeting"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ulaanbaatar-mongolia-temple/ulaanbaatar-mongolia-temple-64491-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "18 September 2025 Courtesy of Intellectual Reserve, Inc. Elder Andersen shares renderings of the temple at a member meeting",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ulaanbaatar-mongolia-temple/ulaanbaatar-mongolia-temple-64491.jpg",
+      "credit": "18 September 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ulaanbaatar-mongolia-temple/ulaanbaatar-mongolia-temple-64492-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ulaanbaatar-mongolia-temple/ulaanbaatar-mongolia-temple-64492.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "18 September 2025 Courtesy of Intellectual Reserve, Inc. Elder Andersen shares renderings of the temple at a member meeting",
+      "credit": "18 September 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "construction",
+      "caption": "18 September 2025 Courtesy of Intellectual Reserve, Inc. Elder Andersen shares renderings of the temple at a member meeting",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ulaanbaatar-mongolia-temple/ulaanbaatar-mongolia-temple-64493-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ulaanbaatar-mongolia-temple/ulaanbaatar-mongolia-temple-64493.jpg",
+      "credit": "18 September 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ulaanbaatar-mongolia-temple/ulaanbaatar-mongolia-temple-64494.jpg",
+      "credit": "18 September 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "18 September 2025 Courtesy of Intellectual Reserve, Inc. Elder Andersen shares renderings of the temple at a member meeting",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ulaanbaatar-mongolia-temple/ulaanbaatar-mongolia-temple-64494-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ulaanbaatar-mongolia-temple/ulaanbaatar-mongolia-temple-64495-thumb.jpg",
+      "caption": "18 September 2025 Courtesy of Intellectual Reserve, Inc. Elder Andersen shares renderings of the temple at a member meeting",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ulaanbaatar-mongolia-temple/ulaanbaatar-mongolia-temple-64495.jpg",
+      "credit": "18 September 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "construction",
+      "caption": "16 September 2025 Courtesy of Intellectual Reserve, Inc. Temple site",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/ulaanbaatar-mongolia-temple/ulaanbaatar-mongolia-temple-64485-thumb.jpg",
+      "credit": "16 September 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ulaanbaatar-mongolia-temple/ulaanbaatar-mongolia-temple-64485.jpg"
+    },
+    {
+      "thumb": null,
+      "subject": "unofficial",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/ulaanbaatar-mongolia-temple/ulaanbaatar-mongolia-temple-64361-main.jpg",
+      "caption": null
+    },
+    {
+      "youtubeID": "PEhA9n3uhvs",
+      "subject": "other",
+      "caption": "Elder Andersen temple news video created by The Church of Jesus Christ of Latter-day Saints",
+      "type": "video"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "id": "charlotte-north-carolina-temple",
+  "name": "Charlotte North Carolina Temple",
+  "description": "The Charlotte North Carolina Temple is currently in the planning phase, with no groundbreaking date set. The site, announced on May 30, 2023, is a 5.9-acre property located at 345 Providence Rd S in Weddington, south of Charlotte. The temple will be a single-story structure, approximately 30,000 square feet in size. President Russell M. Nelson revealed plans for the temple during the April 2023 General Conference, marking it as North Carolina's second temple. Charlotte, the state's largest city, has a population of nearly 900,000 and is home to over 94,000 Latter-day Saints across nearly 180 congregations.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:05.912066Z",
+  "__createTime": "2025-10-17T01:24:05.912066Z",
+  "info": {
+    "elevation": "705 feet",
+    "totalfloorarea": "30,000 square feet",
+    "site": "5.9 acres"
+  },
+  "location": {
+    "latitude": 35.00752312,
+    "address": "345 Providence Rd S",
+    "longitude": -80.76566731,
+    "city": "Weddington",
+    "state": "North Carolina",
+    "postalCode": null,
+    "phone": null,
+    "country": "United States",
+    "officialLocation": "North Carolina, United States"
+  },
+  "dedicatoryPrayer": {},
+  "closures": {},
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 2, 2023"
+    }
+  ],
+  "services": {
+    "templeClothing": false,
+    "cafeteria": false,
+    "distributionCenter": false,
+    "arrivalCenter": false,
+    "templeHousing": false
+  },
+  "more": {
+    "flag": "🇺🇸",
+    "FHECode": "CHARL",
+    "nativeName": "Charlotte North Carolina Temple (English)"
+  },
+  "links": {
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/charlotte-north-carolina-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/charlotte-north-carolina-temple/",
+    "dedicatoryPrayer": null
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "caption": "Charlotte North Carolina Temple",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/charlotte-north-carolina-temple/charlotte-north-carolina-temple-55931.jpg",
+      "credit": "churchofjesuschrist.org",
+      "subject": "cover",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/charlotte-north-carolina-temple/charlotte-north-carolina-temple-55931.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/charlotte-north-carolina-temple/charlotte-north-carolina-temple-55931.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/charlotte-north-carolina-temple/charlotte-north-carolina-temple-55931-thumb.jpg",
+      "caption": "14 December 2024 Courtesy of Evan Millett Temple site",
+      "type": "photograph",
+      "credit": "14 December 2024 | Evan Millett"
+    },
+    {
+      "type": "photograph",
+      "caption": "14 December 2024 Courtesy of Evan Millett Temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/charlotte-north-carolina-temple/charlotte-north-carolina-temple-55932-thumb.jpg",
+      "subject": "construction",
+      "credit": "14 December 2024 | Evan Millett",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/charlotte-north-carolina-temple/charlotte-north-carolina-temple-55932.jpg"
+    },
+    {
+      "caption": "14 December 2024 Courtesy of Evan Millett Temple site",
+      "credit": "14 December 2024 | Evan Millett",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/charlotte-north-carolina-temple/charlotte-north-carolina-temple-55933-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/charlotte-north-carolina-temple/charlotte-north-carolina-temple-55933.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/charlotte-north-carolina-temple/charlotte-north-carolina-temple-43763-thumb.jpg",
+      "caption": "19 December 2023 Courtesy of David Baldwin Some trees and debris have been cleared from the temple site",
+      "type": "photograph",
+      "credit": "19 December 2023 | David Baldwin",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/charlotte-north-carolina-temple/charlotte-north-carolina-temple-43763.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "19 December 2023 | David Baldwin",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/charlotte-north-carolina-temple/charlotte-north-carolina-temple-43764.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/charlotte-north-carolina-temple/charlotte-north-carolina-temple-43764-thumb.jpg",
+      "caption": "19 December 2023 Courtesy of David Baldwin Some trees and debris have been cleared from the temple site"
+    },
+    {
+      "credit": "20 September 2023 | David Baldwin",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/charlotte-north-carolina-temple/charlotte-north-carolina-temple-41015.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/charlotte-north-carolina-temple/charlotte-north-carolina-temple-41015-thumb.jpg",
+      "caption": "20 September 2023 Courtesy of David Baldwin Former home on site demolished",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": "20 September 2023 Courtesy of David Baldwin Former home on site demolished",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/charlotte-north-carolina-temple/charlotte-north-carolina-temple-41016.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/charlotte-north-carolina-temple/charlotte-north-carolina-temple-41016-thumb.jpg",
+      "subject": "construction",
+      "credit": "20 September 2023 | David Baldwin"
+    },
+    {
+      "caption": "7 June 2023 Courtesy of David Temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/charlotte-north-carolina-temple/charlotte-north-carolina-temple-38369-thumb.jpg",
+      "credit": "7 June 2023 | David",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/charlotte-north-carolina-temple/charlotte-north-carolina-temple-38369.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "7 June 2023 | David",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/charlotte-north-carolina-temple/charlotte-north-carolina-temple-38370.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/charlotte-north-carolina-temple/charlotte-north-carolina-temple-38370-thumb.jpg",
+      "subject": "construction",
+      "caption": "7 June 2023 Courtesy of David Temple site"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/charlotte-north-carolina-temple/charlotte-north-carolina-temple-38371-thumb.jpg",
+      "credit": "7 June 2023 | David",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/charlotte-north-carolina-temple/charlotte-north-carolina-temple-38371.jpg",
+      "caption": "7 June 2023 Courtesy of David Temple site"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/charlotte-north-carolina-temple/charlotte-north-carolina-temple-38372-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/charlotte-north-carolina-temple/charlotte-north-carolina-temple-38372.jpg",
+      "credit": "7 June 2023 | David",
+      "caption": "7 June 2023 Courtesy of David Temple site",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "credit": "May 2023 | Google",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/charlotte-north-carolina-temple/charlotte-north-carolina-temple-37385.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/charlotte-north-carolina-temple/charlotte-north-carolina-temple-37385-thumb.jpg",
+      "caption": "May 2023 Courtesy of Google",
+      "subject": "construction"
+    }
+  ]
+}

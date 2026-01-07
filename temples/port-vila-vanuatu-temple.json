@@ -1,0 +1,650 @@
+{
+  "id": "port-vila-vanuatu-temple",
+  "name": "Port Vila Vanuatu Temple",
+  "description": "The Port Vila Vanuatu Temple's groundbreaking ceremony is now set for Saturday, April 8, 2023, after being postponed from March 4 due to Cyclones Judy and Kevin. This temple will be built on a 1.62-acre site at the Blacksands meetinghouse and will feature a single-story structure of approximately 10,000 square feet with one spire. Additionally, a meetinghouse and an ancillary building will be constructed, which will include an arrival center, patron housing, and a distribution center. The temple's location was officially announced on May 19, 2021, and it will be the first temple in Vanuatu and the third in Melanesia. President Russell M. Nelson revealed plans for the temple on October 4, 2020.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:26.946189Z",
+  "__createTime": "2025-10-17T01:24:26.946189Z",
+  "info": {
+    "rooms": {
+      "instruction": 1,
+      "sealing": 1,
+      "baptistry": 1
+    },
+    "site": "1.62 acres",
+    "totalfloorarea": "10,000 square feet",
+    "elevation": "64 feet"
+  },
+  "location": {
+    "postalCode": null,
+    "latitude": -17.70379129,
+    "city": "Port Vila",
+    "address": "Blacksands",
+    "state": null,
+    "officialLocation": "Vanuatu",
+    "country": "Vanuatu",
+    "phone": null,
+    "longitude": 168.30421
+  },
+  "timeline": [
+    {
+      "date": "October 4, 2020",
+      "milestone": "Announced"
+    },
+    {
+      "date": "April 8, 2023",
+      "milestone": "Groundbreaking",
+      "by": "K. Brett Nattress"
+    }
+  ],
+  "dedicatoryPrayer": {},
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/port-vila-vanuatu-temple/",
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/port-vila-vanuatu-temple?lang=eng",
+    "appointment": null
+  },
+  "services": {
+    "distributionCenter": false,
+    "templeClothing": false,
+    "cafeteria": false,
+    "arrivalCenter": false,
+    "templeHousing": false
+  },
+  "closures": {},
+  "more": {
+    "FHECode": "PVILA",
+    "flag": "🇻🇺",
+    "nativeName": "Port Vila Vanuatu Temple (English)"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "caption": "Port Vila Vanuatu Temple",
+      "full": "https://www.churchofjesuschrist.org/imgs/1bff0e5551a7cd23dc301b2da3ea9ea21ebab89c/full/1600%2C/0/default",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/1bff0e5551a7cd23dc301b2da3ea9ea21ebab89c/full/800%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "subject": "cover"
+    },
+    {
+      "credit": "2021 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-19082-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-19082.jpg",
+      "caption": "© 2021, Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-62771-thumb.jpg",
+      "credit": "27 July 2025 | Jack Stickney",
+      "type": "photograph",
+      "caption": "27 July 2025 Courtesy of Jack Stickney",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-62771.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "27 July 2025 | Jack Stickney",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-62772.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-62772-thumb.jpg",
+      "caption": "27 July 2025 Courtesy of Jack Stickney"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64002.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64002-thumb.jpg",
+      "caption": "July 2025 Courtesy of Vanuatu Port Vila Mission",
+      "credit": "July 2025 | Vanuatu Port Vila Mission"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "19 July 2025 | Tifini Kester",
+      "caption": "19 July 2025 Courtesy of Tifini Kester",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64266.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64266-thumb.jpg"
+    },
+    {
+      "credit": "19 July 2025 | Tifini Kester",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64267-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64267.jpg",
+      "type": "photograph",
+      "caption": "19 July 2025 Courtesy of Tifini Kester"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64268.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64268-thumb.jpg",
+      "caption": "19 July 2025 Courtesy of Tifini Kester",
+      "credit": "19 July 2025 | Tifini Kester"
+    },
+    {
+      "caption": "19 July 2025 Courtesy of Tifini Kester",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "19 July 2025 | Tifini Kester",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64269.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64269-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64270.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64270-thumb.jpg",
+      "type": "photograph",
+      "caption": "19 July 2025 Courtesy of Tifini Kester",
+      "credit": "19 July 2025 | Tifini Kester"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64271-thumb.jpg",
+      "credit": "19 July 2025 | Tifini Kester",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64271.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "19 July 2025 Courtesy of Tifini Kester"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "19 July 2025 | Tifini Kester",
+      "caption": "19 July 2025 Courtesy of Tifini Kester",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64272-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64272.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64265.jpg",
+      "credit": "15 July 2025 | Tifini Kester",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64265-thumb.jpg",
+      "caption": "15 July 2025 Courtesy of Tifini Kester"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64264-thumb.jpg",
+      "subject": "construction",
+      "credit": "14 July 2025 | Tifini Kester",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64264.jpg",
+      "type": "photograph",
+      "caption": "14 July 2025 Courtesy of Tifini Kester"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-60842.jpg",
+      "caption": "30 May 2025 Courtesy of Carla Hampshire",
+      "credit": "30 May 2025 | Carla Hampshire",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-60842-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "5 May 2025 Courtesy of Alex Lamb",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-60607-thumb.jpg",
+      "credit": "5 May 2025 | Alex Lamb",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-60607.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-60608-thumb.jpg",
+      "credit": "5 May 2025 | Alex Lamb",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-60608.jpg",
+      "caption": "5 May 2025 Courtesy of Alex Lamb"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-56376.jpg",
+      "credit": "11 December 2024 | Walter Aitu",
+      "caption": "11 December 2024 Courtesy of Walter Aitu Accommodation Center",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-56376-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-56377.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-56377-thumb.jpg",
+      "subject": "construction",
+      "caption": "11 December 2024 Courtesy of Walter Aitu Temple modules",
+      "type": "photograph",
+      "credit": "11 December 2024 | Walter Aitu"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-56378-thumb.jpg",
+      "credit": "11 December 2024 | Walter Aitu",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-56378.jpg",
+      "caption": "11 December 2024 Courtesy of Walter Aitu Meetinghouse",
+      "subject": "construction"
+    },
+    {
+      "credit": "11 December 2024 | Walter Aitu",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-56379.jpg",
+      "subject": "construction",
+      "caption": "11 December 2024 Courtesy of Walter Aitu Temple modules",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-56379-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64207.jpg",
+      "subject": "construction",
+      "credit": "1 December 2024 | Cherie Dale Clark",
+      "caption": "1 December 2024 Courtesy of Cherie Dale Clark",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64207-thumb.jpg"
+    },
+    {
+      "credit": "1 December 2024 | Cherie Dale Clark",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64208-thumb.jpg",
+      "caption": "1 December 2024 Courtesy of Cherie Dale Clark",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64208.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64209-thumb.jpg",
+      "credit": "1 December 2024 | Cherie Dale Clark",
+      "caption": "1 December 2024 Courtesy of Cherie Dale Clark",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64209.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64210-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64210.jpg",
+      "type": "photograph",
+      "caption": "1 December 2024 Courtesy of Cherie Dale Clark",
+      "credit": "1 December 2024 | Cherie Dale Clark"
+    },
+    {
+      "caption": "1 December 2024 Courtesy of Cherie Dale Clark",
+      "credit": "1 December 2024 | Cherie Dale Clark",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64211-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64211.jpg"
+    },
+    {
+      "caption": "1 December 2024 Courtesy of Cherie Dale Clark",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64212.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64212-thumb.jpg",
+      "credit": "1 December 2024 | Cherie Dale Clark"
+    },
+    {
+      "credit": "1 December 2024 | Cherie Dale Clark",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64213-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-64213.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "1 December 2024 Courtesy of Cherie Dale Clark"
+    },
+    {
+      "type": "photograph",
+      "credit": "19 November 2024 | Kwevira Tokalolo",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-55160-thumb.jpg",
+      "caption": "19 November 2024 Courtesy of Kwevira Tokalolo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-55160.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-55161.jpg",
+      "credit": "19 November 2024 | Kwevira Tokalolo",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-55161-thumb.jpg",
+      "caption": "19 November 2024 Courtesy of Kwevira Tokalolo",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-55162.jpg",
+      "caption": "19 November 2024 Courtesy of Kwevira Tokalolo",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-55162-thumb.jpg",
+      "credit": "19 November 2024 | Kwevira Tokalolo"
+    },
+    {
+      "type": "photograph",
+      "credit": "19 November 2024 | Kwevira Tokalolo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-55163.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-55163-thumb.jpg",
+      "caption": "19 November 2024 Courtesy of Kwevira Tokalolo",
+      "subject": "construction"
+    },
+    {
+      "credit": "11 November 2024 | Kessy Sovuai",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-55055.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-55055-thumb.jpg",
+      "caption": "11 November 2024 Courtesy of Kessy Sovuai",
+      "subject": "construction"
+    },
+    {
+      "caption": "11 November 2024 Courtesy of Kessy Sovuai",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-55056.jpg",
+      "credit": "11 November 2024 | Kessy Sovuai",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-55056-thumb.jpg"
+    },
+    {
+      "caption": "11 November 2024 Courtesy of Kessy Sovuai",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-55057.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-55057-thumb.jpg",
+      "subject": "construction",
+      "credit": "11 November 2024 | Kessy Sovuai"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-55058.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-55058-thumb.jpg",
+      "credit": "11 November 2024 | Kessy Sovuai",
+      "caption": "11 November 2024 Courtesy of Kessy Sovuai",
+      "subject": "construction"
+    },
+    {
+      "credit": "11 November 2024 | Kessy Sovuai",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-55059-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-55059.jpg",
+      "caption": "11 November 2024 Courtesy of Kessy Sovuai"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-55060.jpg",
+      "credit": "11 November 2024 | Kessy Sovuai",
+      "caption": "11 November 2024 Courtesy of Kessy Sovuai",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-55060-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-55061-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-55061.jpg",
+      "subject": "construction",
+      "credit": "11 November 2024 | Kessy Sovuai",
+      "caption": "11 November 2024 Courtesy of Kessy Sovuai"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-54038-thumb.jpg",
+      "caption": "Late August 2024 Courtesy of Jaymee Nipio Kapalu",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-54038.jpg",
+      "credit": "Late August 2024 | Jaymee Nipio Kapalu",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "caption": "Late August 2024 Courtesy of Jaymee Nipio Kapalu",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-54039.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-54039-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "Late August 2024 | Jaymee Nipio Kapalu"
+    },
+    {
+      "type": "photograph",
+      "credit": "Late August 2024 | Vanuatu Port Vila Mission",
+      "caption": "Late August 2024 Courtesy of Vanuatu Port Vila Mission",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-52116.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-52116-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-51949.jpg",
+      "caption": "26 August 2024 Courtesy of Leipakoa Merilyn Prescilla Kakae",
+      "credit": "26 August 2024 | Leipakoa Merilyn Prescilla Kakae",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-51949-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "26 August 2024 Courtesy of Leipakoa Merilyn Prescilla Kakae",
+      "credit": "26 August 2024 | Leipakoa Merilyn Prescilla Kakae",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-51950-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-51950.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "26 August 2024 | Leipakoa Merilyn Prescilla Kakae",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-51966-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-51966.jpg",
+      "caption": "26 August 2024 Courtesy of Leipakoa Merilyn Prescilla Kakae"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-51951.jpg",
+      "subject": "construction",
+      "caption": "26 August 2024 Courtesy of Leipakoa Merilyn Prescilla Kakae",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-51951-thumb.jpg",
+      "credit": "26 August 2024 | Leipakoa Merilyn Prescilla Kakae"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-51952-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-51952.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "26 August 2024 | Leipakoa Merilyn Prescilla Kakae",
+      "caption": "26 August 2024 Courtesy of Leipakoa Merilyn Prescilla Kakae"
+    },
+    {
+      "credit": "26 August 2024 | Leipakoa Merilyn Prescilla Kakae",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-51953-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-51953.jpg",
+      "caption": "26 August 2024 Courtesy of Leipakoa Merilyn Prescilla Kakae",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "credit": "29 July 2024 | Janet Wainwright Reed",
+      "caption": "29 July 2024 Courtesy of Janet Wainwright Reed Welcome Center",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-51063-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-51063.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-40527-thumb.jpg",
+      "credit": "6 September 2023 | Keith Bond",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-40527.jpg",
+      "type": "photograph",
+      "caption": "6 September 2023 Courtesy of Keith Bond",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-45455-thumb.jpg",
+      "caption": "September 2023 Courtesy of Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-45455.jpg",
+      "credit": "September 2023 | Google",
+      "type": "photograph"
+    },
+    {
+      "caption": "4 May 2023 Courtesy of Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-39273.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-39273-thumb.jpg",
+      "type": "photograph",
+      "credit": "4 May 2023 | Google"
+    },
+    {
+      "caption": "8 April 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "8 April 2023 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-35636-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-35636.jpg"
+    },
+    {
+      "caption": "8 April 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "8 April 2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-35637.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-35637-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-35638.jpg",
+      "caption": "8 April 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph",
+      "credit": "8 April 2023 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-35638-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-35639.jpg",
+      "caption": "8 April 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-35639-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "8 April 2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-35640.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-35640-thumb.jpg",
+      "caption": "8 April 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "8 April 2023 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-35641.jpg",
+      "subject": "construction",
+      "credit": "8 April 2023 | Intellectual Reserve, Inc.",
+      "caption": "8 April 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-35641-thumb.jpg"
+    },
+    {
+      "credit": "8 April 2023 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "8 April 2023 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-35642.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-35642-thumb.jpg"
+    },
+    {
+      "caption": "25 February 2023 Courtesy of Olivia Natuman Mahit",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-34398-thumb.jpg",
+      "credit": "25 February 2023 | Olivia Natuman Mahit",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-34398.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "25 February 2023 | Olivia Natuman Mahit",
+      "caption": "25 February 2023 Courtesy of Olivia Natuman Mahit",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-34399.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-34399-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-34400.jpg",
+      "type": "photograph",
+      "caption": "25 February 2023 Courtesy of Olivia Natuman Mahit",
+      "credit": "25 February 2023 | Olivia Natuman Mahit",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-34400-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-34401.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-34401-thumb.jpg",
+      "caption": "25 February 2023 Courtesy of Olivia Natuman Mahit",
+      "credit": "25 February 2023 | Olivia Natuman Mahit",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "30 January 2023 | YSA Blacksand Ward 2023 Facebook page",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-46720-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-46720.jpg",
+      "caption": "30 January 2023 Courtesy of YSA Blacksand Ward 2023 Facebook page Disassembling the Blacksands meetinghouse"
+    },
+    {
+      "type": "photograph",
+      "credit": "21 January 2023 | YSA Blacksand Ward 2023 Facebook page",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-46721-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-46721.jpg",
+      "caption": "21 January 2023 Courtesy of YSA Blacksand Ward 2023 Facebook page Disassembling the Blacksands meetinghouse and preparing for the temple groundbreaking"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-46723-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-46723.jpg",
+      "credit": "21 January 2023 | YSA Blacksand Ward 2023 Facebook page",
+      "type": "photograph",
+      "caption": "21 January 2023 Courtesy of YSA Blacksand Ward 2023 Facebook page Disassembling the Blacksands meetinghouse and preparing for the temple groundbreaking",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-46722-thumb.jpg",
+      "caption": "21 January 2023 Courtesy of YSA Blacksand Ward 2023 Facebook page Disassembling the Blacksands meetinghouse and preparing for the temple groundbreaking",
+      "credit": "21 January 2023 | YSA Blacksand Ward 2023 Facebook page",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-46722.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-46793-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-46793.jpg",
+      "credit": "13 January 2023 | YSA Blacksand Ward 2023 Facebook page",
+      "caption": "13 January 2023 Courtesy of YSA Blacksand Ward 2023 Facebook page"
+    },
+    {
+      "type": "photograph",
+      "caption": "14 December 2022 Courtesy of Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-39274.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-39274-thumb.jpg",
+      "subject": "construction",
+      "credit": "14 December 2022 | Google"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-22673.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-22673-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "August 2021 Courtesy of Bradley James",
+      "credit": "August 2021 | Bradley James"
+    },
+    {
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "caption": null,
+      "thumb": null,
+      "type": "photograph",
+      "subject": "unofficial",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/port-vila-vanuatu-temple/port-vila-vanuatu-temple-19082-main.jpg"
+    },
+    {
+      "type": "video",
+      "subject": "3d model",
+      "caption": "3D Model created by Brian Olson",
+      "youtubeID": "YTA1kxYvgas"
+    },
+    {
+      "subject": "other",
+      "youtubeID": "zjM3zYk3Uks",
+      "caption": "Groundbreaking highlights video created by The Church of Jesus Christ of Latter-day Saints",
+      "type": "video"
+    },
+    {
+      "subject": "other",
+      "caption": "Groundbreaking video created by The Church of Jesus Christ of Latter-day Saints",
+      "type": "video",
+      "youtubeID": "QWovpMI3tTY"
+    }
+  ]
+}

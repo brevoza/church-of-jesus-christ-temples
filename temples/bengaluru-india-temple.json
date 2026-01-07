@@ -1,0 +1,653 @@
+{
+  "id": "bengaluru-india-temple",
+  "name": "Bengaluru India Temple",
+  "description": "The Bengaluru India Temple is set to be the first temple constructed in India. A groundbreaking ceremony took place on December 2, 2020, led by Elder Robert K. William, an Area Seventy. The temple will occupy a 1.62-acre site at 2-B Whitefield Main Road, Garudachar Palya, Mahadevapura, Bengaluru, and will feature a 38,670-square-foot structure with a prominent central spire and four smaller spires. In addition to the temple, the site will include a two-level meetinghouse, administrative offices, a distribution center, and a patron housing facility. The announcement for this temple was made by President Russell M. Nelson during the 188th Annual General Conference, marking a significant milestone for the Church in India.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:00.585960Z",
+  "__createTime": "2025-10-17T01:24:00.585960Z",
+  "info": {
+    "site": "1.62 acres",
+    "elevation": "2,958 feet",
+    "totalfloorarea": "38,670 square feet"
+  },
+  "location": {
+    "phone": null,
+    "city": "Bengaluru",
+    "address": "2-B ITPL Main Road Garudachar Palya Mahadevapura",
+    "latitude": 12.992096,
+    "longitude": 77.704714,
+    "postalCode": "560048",
+    "state": "Karnataka",
+    "country": "India",
+    "officialLocation": "Bangalore, India"
+  },
+  "closures": {},
+  "timeline": [
+    {
+      "date": "April 1, 2018",
+      "milestone": "Announced"
+    },
+    {
+      "by": "Robert K. William",
+      "date": "December 2, 2020",
+      "milestone": "Groundbreaking"
+    }
+  ],
+  "more": {
+    "flag": "🇮🇳",
+    "nativeName": "Templo de Bengaluru Índia (English)",
+    "FHECode": "BENGA"
+  },
+  "services": {
+    "templeClothing": false,
+    "cafeteria": false,
+    "arrivalCenter": false,
+    "distributionCenter": false,
+    "templeHousing": false
+  },
+  "links": {
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/bengaluru-india-temple?lang=eng",
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/bengaluru-india-temple/"
+  },
+  "dedicatoryPrayer": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "caption": "Bengaluru India Temple",
+      "full": "https://churchofjesuschrist.org/imgs/d66f180015b4ab9db41e6eee171152a4008d5cb1/full/1600%2C/0/default",
+      "subject": "cover",
+      "thumb": "https://churchofjesuschrist.org/imgs/d66f180015b4ab9db41e6eee171152a4008d5cb1/full/800%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2020, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-7886.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-7886-thumb.jpg",
+      "credit": "2020 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-58039-thumb.jpg",
+      "type": "photograph",
+      "credit": "7 March 2025 | Dave Judson",
+      "caption": "7 March 2025 Courtesy of Dave Judson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-58039.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "7 March 2025 | Dave Judson",
+      "caption": "7 March 2025 Courtesy of Dave Judson",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-58040-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-58040.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-58041-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-58041.jpg",
+      "caption": "7 March 2025 Courtesy of Dave Judson",
+      "subject": "construction",
+      "credit": "7 March 2025 | Dave Judson"
+    },
+    {
+      "caption": "7 March 2025 Courtesy of Dave Judson",
+      "type": "photograph",
+      "credit": "7 March 2025 | Dave Judson",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-58042.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-58042-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "7 March 2025 | Dave Judson",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-58043.jpg",
+      "caption": "7 March 2025 Courtesy of Dave Judson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-58043-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-58044.jpg",
+      "credit": "7 March 2025 | Dave Judson",
+      "caption": "7 March 2025 Courtesy of Dave Judson",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-58044-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "7 March 2025 Courtesy of Dave Judson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-58045.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-58045-thumb.jpg",
+      "type": "photograph",
+      "credit": "7 March 2025 | Dave Judson"
+    },
+    {
+      "caption": "7 March 2025 Courtesy of Dave Judson",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-58046.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-58046-thumb.jpg",
+      "subject": "construction",
+      "credit": "7 March 2025 | Dave Judson"
+    },
+    {
+      "caption": "21 February 2025 Courtesy of Google",
+      "credit": "21 February 2025 | Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-58781-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-58781.jpg"
+    },
+    {
+      "caption": "9 February 2025 Courtesy of Quinn Johnson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-57477-thumb.jpg",
+      "subject": "construction",
+      "credit": "9 February 2025 | Quinn Johnson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-57477.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-57482.jpg",
+      "subject": "construction",
+      "credit": "5 January 2025 | Google",
+      "caption": "5 January 2025 Courtesy of Google",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-57482-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "September 2024 | James Hadley",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-56090.jpg",
+      "caption": "September 2024 Courtesy of James Hadley",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-56090-thumb.jpg"
+    },
+    {
+      "credit": "29 August 2024 | Jamie Grace",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-52202-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-52202.jpg",
+      "caption": "29 August 2024 Courtesy of Jamie Grace"
+    },
+    {
+      "type": "photograph",
+      "credit": "17 June 2024 | Rebecca Paul McAllister",
+      "subject": "construction",
+      "caption": "17 June 2024 Courtesy of Rebecca Paul McAllister",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-50894-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-50894.jpg"
+    },
+    {
+      "credit": "13 May 2024 | Wilhelm Tell",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-56089-thumb.jpg",
+      "caption": "13 May 2024 Courtesy of Wilhelm Tell",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-56089.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-51090-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-51090.jpg",
+      "caption": "3 May 2024 Courtesy of Google",
+      "type": "photograph",
+      "credit": "3 May 2024 | Google",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-47229.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-47229-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "16 April 2024 | The Church of Jesus Christ of Latter-day Saints - India",
+      "caption": "16 April 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - India"
+    },
+    {
+      "caption": "16 April 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - India",
+      "credit": "16 April 2024 | The Church of Jesus Christ of Latter-day Saints - India",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-47230.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-47230-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-47231.jpg",
+      "subject": "construction",
+      "credit": "16 April 2024 | The Church of Jesus Christ of Latter-day Saints - India",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-47231-thumb.jpg",
+      "caption": "16 April 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - India"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-47232.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-47232-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "16 April 2024 Courtesy of The Church of Jesus Christ of Latter-day Saints - India",
+      "credit": "16 April 2024 | The Church of Jesus Christ of Latter-day Saints - India"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-44171.jpg",
+      "credit": "7 January 2024 | Barney Hadden",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-44171-thumb.jpg",
+      "caption": "7 January 2024 Courtesy of Barney Hadden",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-44172-thumb.jpg",
+      "type": "photograph",
+      "caption": "7 January 2024 Courtesy of Barney Hadden",
+      "credit": "7 January 2024 | Barney Hadden",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-44172.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-42925-thumb.jpg",
+      "caption": "16 November 2023 Courtesy of Colby Hatton",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-42925.jpg",
+      "type": "photograph",
+      "credit": "16 November 2023 | Colby Hatton"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-41794-thumb.jpg",
+      "caption": "15 October 2023 Courtesy of Scott T Watkins",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-41794.jpg",
+      "credit": "15 October 2023 | Scott T Watkins",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-41795-thumb.jpg",
+      "subject": "construction",
+      "credit": "15 October 2023 | Scott T Watkins",
+      "caption": "15 October 2023 Courtesy of Scott T Watkins",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-41795.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-40049-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-40049.jpg",
+      "caption": "August 2023 Courtesy of The Church of Jesus Christ of Latter-day Saints - India Temple",
+      "type": "photograph",
+      "credit": "August 2023 | The Church of Jesus Christ of Latter-day Saints - India",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-40050-thumb.jpg",
+      "credit": "August 2023 | The Church of Jesus Christ of Latter-day Saints - India",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-40050.jpg",
+      "caption": "August 2023 Courtesy of The Church of Jesus Christ of Latter-day Saints - India Multipurpose Church Facility",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-40051-thumb.jpg",
+      "caption": "August 2023 Courtesy of The Church of Jesus Christ of Latter-day Saints - India",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-40051.jpg",
+      "type": "photograph",
+      "credit": "August 2023 | The Church of Jesus Christ of Latter-day Saints - India",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-40052.jpg",
+      "caption": "August 2023 Courtesy of The Church of Jesus Christ of Latter-day Saints - India",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "August 2023 | The Church of Jesus Christ of Latter-day Saints - India",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-40052-thumb.jpg"
+    },
+    {
+      "credit": "15 May 2023 | Google",
+      "caption": "15 May 2023 Courtesy of Google",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-37650.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-37650-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-35841-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-35841.jpg",
+      "caption": "3 April 2023",
+      "subject": "construction",
+      "credit": "3 April 2023"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-34778.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-34778-thumb.jpg",
+      "caption": "19 March 2023 Courtesy of Patrick Cragun",
+      "credit": "19 March 2023 | Patrick Cragun",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-34779-thumb.jpg",
+      "credit": "19 March 2023 | Patrick Cragun",
+      "caption": "19 March 2023 Courtesy of Patrick Cragun",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-34779.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-34780.jpg",
+      "subject": "construction",
+      "caption": "19 March 2023 Courtesy of Patrick Cragun",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-34780-thumb.jpg",
+      "type": "photograph",
+      "credit": "19 March 2023 | Patrick Cragun"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-39920.jpg",
+      "subject": "construction",
+      "credit": "Early 2023 | The Church of Jesus Christ of Latter-day Saints - India",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-39920-thumb.jpg",
+      "caption": "Early 2023 Courtesy of The Church of Jesus Christ of Latter-day Saints - India"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-33196.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-33196-thumb.jpg",
+      "caption": "9 November 2022 Courtesy of Google",
+      "credit": "9 November 2022 | Google"
+    },
+    {
+      "credit": "12 July 2022 | Steve Kenny",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-29057-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-29057.jpg",
+      "caption": "12 July 2022 Courtesy of Steve Kenny",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "caption": "12 July 2022 Courtesy of Steve Kenny",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-29058.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-29058-thumb.jpg",
+      "type": "photograph",
+      "credit": "12 July 2022 | Steve Kenny"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-26927-thumb.jpg",
+      "type": "photograph",
+      "credit": "Early May 2022 | Felicia Wilson",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-26927.jpg",
+      "caption": "Early May 2022 Courtesy of Felicia Wilson"
+    },
+    {
+      "credit": "22 April 2022",
+      "caption": "22 April 2022",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-26993.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-26993-thumb.jpg"
+    },
+    {
+      "caption": "1 January 2022 Courtesy of Google",
+      "credit": "1 January 2022 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-29056.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-29056-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-29055.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-29055-thumb.jpg",
+      "caption": "December 2021 Courtesy of Google",
+      "credit": "December 2021 | Google",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-18062-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-18062.jpg",
+      "credit": "7 March 2021 | Google",
+      "type": "photograph",
+      "caption": "7 March 2021 Courtesy of Google Site clearing and preparation underway"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-15362.jpg",
+      "subject": "construction",
+      "caption": "2 December 2020 Courtesy of Intellectual Reserve, Inc. Groundbreaking ceremony",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-15362-thumb.jpg",
+      "credit": "2 December 2020 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "credit": "2 December 2020 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-15363.jpg",
+      "caption": "2 December 2020 Courtesy of Intellectual Reserve, Inc. Groundbreaking ceremony",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-15363-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-15364-thumb.jpg",
+      "caption": "2 December 2020 Courtesy of Intellectual Reserve, Inc. Groundbreaking ceremony",
+      "credit": "2 December 2020 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-15364.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "credit": "2 December 2020 | Intellectual Reserve, Inc.",
+      "caption": "2 December 2020 Courtesy of Intellectual Reserve, Inc. Groundbreaking ceremony",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-15365.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-15365-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-15366-thumb.jpg",
+      "type": "photograph",
+      "credit": "2 December 2020 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-15366.jpg",
+      "caption": "2 December 2020 Courtesy of Intellectual Reserve, Inc. Groundbreaking ceremony"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-15367.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-15367-thumb.jpg",
+      "subject": "construction",
+      "credit": "2 December 2020 | Intellectual Reserve, Inc.",
+      "caption": "2 December 2020 Courtesy of Intellectual Reserve, Inc. Groundbreaking ceremony"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-15368.jpg",
+      "subject": "construction",
+      "credit": "2 December 2020 | Intellectual Reserve, Inc.",
+      "caption": "2 December 2020 Courtesy of Intellectual Reserve, Inc. Groundbreaking ceremony",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-15368-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "2 December 2020 | Intellectual Reserve, Inc.",
+      "caption": "2 December 2020 Courtesy of Intellectual Reserve, Inc. Groundbreaking ceremony",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-15369.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-15369-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-15370.jpg",
+      "type": "photograph",
+      "caption": "2 December 2020 Courtesy of Intellectual Reserve, Inc. Groundbreaking ceremony",
+      "credit": "2 December 2020 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-15370-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-15371-thumb.jpg",
+      "caption": "2 December 2020 Courtesy of Intellectual Reserve, Inc. Groundbreaking ceremony",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-15371.jpg",
+      "credit": "2 December 2020 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "19 November 2020 | Google",
+      "caption": "19 November 2020 Courtesy of Google",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-16964-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-16964.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "27 February 2020 Courtesy of Google",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-9788-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-9788.jpg",
+      "credit": "27 February 2020 | Google"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "March 2019 | Chuck Castleton",
+      "caption": "March 2019 Courtesy of Chuck Castleton Bengaluru India Stake Center",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-5393-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-5393.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-5394.jpg",
+      "credit": "March 2019 | Chuck Castleton",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "March 2019 Courtesy of Chuck Castleton Bengaluru India Stake Center",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-5394-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "March 2019 Courtesy of Chuck Castleton Bengaluru India Stake Center",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-5395.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-5395-thumb.jpg",
+      "credit": "March 2019 | Chuck Castleton"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-71-thumb.jpg",
+      "caption": "19 April 2018 Courtesy of Jeffrey D. Allred | Deseret News President Russell M. Nelson and Elder Jeffrey R. Holland discuss sites for the first temple in India",
+      "type": "photograph",
+      "credit": "19 April 2018 | Jeffrey D. Allred | Deseret News",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-71.jpg"
+    },
+    {
+      "credit": "19 April 2018 | Jeffrey D. Allred | Deseret News",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-72.jpg",
+      "caption": "19 April 2018 Courtesy of Jeffrey D. Allred | Deseret News President Russell M. Nelson and Elder Jeffrey R. Holland discuss sites for the first temple in India",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-72-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "19 April 2018 | Jeffrey D. Allred | Deseret News",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-73-thumb.jpg",
+      "type": "photograph",
+      "caption": "19 April 2018 Courtesy of Jeffrey D. Allred | Deseret News President Russell M. Nelson and Elder Jeffrey R. Holland tour possible temple sites",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-73.jpg"
+    },
+    {
+      "caption": "Bengaluru India Stake Center",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-1771.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-1771-thumb.jpg",
+      "credit": null,
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-1772-thumb.jpg",
+      "credit": null,
+      "caption": "Bengaluru India Stake Center",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-1772.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-1773-thumb.jpg",
+      "caption": "Bengaluru India Stake Center",
+      "credit": null,
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-1773.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-1774.jpg",
+      "caption": "Bengaluru India Stake Center",
+      "credit": null,
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-1774-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-1775-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-1775.jpg",
+      "caption": "Bengaluru India Stake Center",
+      "subject": "construction",
+      "credit": null,
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": null,
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-1776-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-1776.jpg",
+      "caption": "India Service Centre",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-1777.jpg",
+      "caption": "India Service Centre",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-1777-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-5392.jpg",
+      "caption": "4 January 2014 India Service Centre",
+      "credit": "4 January 2014",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-5392-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "caption": null,
+      "thumb": null,
+      "type": "photograph",
+      "subject": "unofficial",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bengaluru-india-temple/bengaluru-india-temple-7886-main.jpg"
+    },
+    {
+      "caption": "3D Model created by Brian Olson",
+      "type": "video",
+      "youtubeID": "ZWf4tUXgPq8",
+      "subject": "3d model"
+    },
+    {
+      "subject": "other",
+      "youtubeID": "diyQWReWvtU",
+      "caption": "Groundbreaking video created by The Church of Jesus Christ of Latter-day Saints",
+      "type": "video"
+    },
+    {
+      "type": "video",
+      "caption": "Groundbreaking highlights video created by The Church of Jesus Christ of Latter-day Saints",
+      "youtubeID": "WvhimMSMOTE",
+      "subject": "other"
+    }
+  ]
+}

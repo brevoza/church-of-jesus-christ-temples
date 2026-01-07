@@ -1,0 +1,798 @@
+{
+  "id": "asuncion-paraguay-temple",
+  "name": "Asunción Paraguay Temple",
+  "description": "The Asunción Paraguay Temple is situated in the Mariscal López neighborhood of Asunción, at the intersection of Avenida España and Avenida Brasilia. The temple complex includes a meetinghouse, known locally as Capilla Moroni, which was built as an extension of a former residential mansion. This temple, dedicated in 2002 by President Gordon B. Hinckley, was the first in Paraguay and marked a significant milestone, as it ensured that every Spanish- and Portuguese-speaking nation in South America had an operating temple. The temple underwent a major renovation from October 29, 2017, to November 3, 2019, when it was rededicated. The exterior features light gray Asa Branca Brazilian granite and includes a single spire topped with a statue of the angel Moroni.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:23:58.539286Z",
+  "__createTime": "2025-10-17T01:23:58.539286Z",
+  "info": {
+    "site": "1.13 acres",
+    "rooms": {
+      "sealing": 2,
+      "baptistry": 1,
+      "instruction": 2
+    },
+    "totalfloorarea": "11,906 square feet",
+    "numberDedicated": 112,
+    "elevation": "356 feet",
+    "height": "71 feet 4 inches"
+  },
+  "location": {
+    "officialLocation": "Asunción, Alto Paraguay, Paraguay",
+    "address": "Avda Brasilia Esquina Avda España",
+    "country": "Paraguay",
+    "latitude": -25.287916,
+    "longitude": -57.602869,
+    "city": "Asunción",
+    "phone": "(+595) 21-216-9200",
+    "state": null,
+    "postalCode": null
+  },
+  "links": {
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=43204",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/asuncion-paraguay-temple/2002-05-19?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/asuncion-paraguay-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/asuncion-paraguay-temple?lang=eng"
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 19 May 2002 by Gordon B. Hinckley",
+    "text": "Dedicatory Prayer\n3 November 2019\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tAlmighty God, Father of us all, we come unto Thee in prayer as we dedicate Thy holy house this Sabbath day. Hear our prayer and accept of our thanks for Thy marvelous blessings upon us.\nWe are grateful that this Thy house has been constructed in this nation of Paraguay. Marvelous has been the growth of Thy work in this part of Thy vineyard. We thank Thee for the labors of missionaries who have taught the everlasting gospel. We thank Thee for all who with open hearts and open minds have accepted these teachings and entered the waters of baptism to become members of Thy Church. We thank Thee for the strength and power of Thy work. We are so grateful for the restoration of Thine everlasting gospel through the Prophet Joseph Smith. We thank Thee that Thou didst reveal Thyself and Thy Son to the boy Joseph in answer to his prayer offered in faith. We thank Thee for the coming of Moroni with the testament of the Book of Mormon. We thank Thee for the restoration of the priesthood under the hands of John the Baptist, and Peter, James, and John, with special priesthood keys later bestowed by Moses, Elias, and Elijah. We thank Thee that the hearts of the children have turned to their fathers with love and great service in Thy temples throughout the earth.\nAnd now, acting in the authority of Thy divine priesthood and in the name of the Lord Jesus Christ we dedicate to Thee and to Thy Son this the Asuncin Paraguay Temple of The Church of Jesus Christ of Latter-day Saints. We pray that Thou wilt accept it and hallow it and consecrate it as Thy holy house, even the House of the Lord.\nWe thank Thee for the beautiful grounds on which it stands and dedicate these with the vegetation which adorns them. We dedicate the structure from the footings to the figure of Moroni atop the steeple. We dedicate the interior room and features designed to accomplish Thy work—the baptistry, the facilities for the initiatory ordinances, the endowment rooms, the beautiful celestial room, the sealing rooms, and every other facility within this sacred structure. May they never be defiled. May all who look upon this structure regard it as a house of holiness. May all who enter its portals be clean of body and mind and worthy to serve in these sacred precincts. Bless the presidency of the temple and the matron and her assistants, and give them strength and energy to carry forward the work of this Thy house. Bless all who serve with them that a spirit of dedication may pervade all of their activity.\nWe pray for those who come as patrons that they may be touched by Thy holy Spirit. Let the solemnities of eternity rest upon them as they carry forward Thy work, a part of Thy great plan of happiness designed to bring to pass the immortality and eternal life of Thy sons and daughters of all generations.\nMay this temple stand as a crowning jewel to Thy work in this nation. May Thy Saints throughout the land look to this Thy holy house as a sanctuary to which they may come to make sacred covenants with Thee and partake of the great blessings which Thou hast prepared for Thy faithful children.\nWe pray for this nation, that its citizens may enjoy the blessings of peace and freedom.\nBless Thy people in all the world. Sustain them, watch over them, increase their faith and their love for Thee.\nAs we dedicate this temple we also dedicate the adjoining Moroni Chapel and all of its facilities. May all who use it recognize that it is a house of worship, a house of learning, and a house of sociality. May they keep it clean and attractive as a structure dedicated to the accomplishment of Thy work and the fruition of Thy purposes.\nProtect both the temple and the chapel from the storms of nature and any defilement from evil and destructive hands.\nBoth of these sacred structures have been made possible by the tithes of Thy faithful Saints throughout the earth. Bless and prosper them as they walk in obedience to Thy commandments.\nHoly Father, how we love Thee! How we love Thy beloved Son! Accept of our love as we consecrate ourselves to the advancement of Thy work, we pray in the sacred name of our Redeemer, Jesus Christ, amen."
+  },
+  "services": {
+    "templeHousing": true,
+    "templeClothing": false,
+    "visitorsCenter": false,
+    "distributionCenter": true,
+    "arrivalCenter": true
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Monday, October 13, 2025 - Monday, October 27, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025 - Thursday, January 1, 2026"
+    ],
+    "2026": [
+      "Saturday, April 4, 2026",
+      "Monday, April 20, 2026 - Monday, May 4, 2026",
+      "Saturday, October 3, 2026",
+      "Monday, October 19, 2026 - Monday, November 2, 2026",
+      "Thursday, December 24, 2026 - Friday, December 25, 2026",
+      "Thursday, December 31, 2026 - Friday, January 1, 2027"
+    ]
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 2, 2000"
+    },
+    {
+      "date": "February 3, 2001",
+      "by": "Jay E. Jensen",
+      "milestone": "Groundbreaking"
+    },
+    {
+      "milestone": "Dedicated",
+      "by": "Gordon B. Hinckley",
+      "date": "May 19, 2002"
+    },
+    {
+      "by": "D. Todd Christofferson",
+      "milestone": "Rededicated",
+      "date": "November 3, 2019"
+    },
+    {
+      "date": "12–19 October 2019",
+      "milestone": "Open House"
+    }
+  ],
+  "more": {
+    "nativeName": "Templo de Asunción, Paraguay (Spanish)",
+    "flag": "🇵🇾",
+    "FHECode": "ASUNC"
+  },
+  "presidents": [
+    {
+      "president": "Alcides Eduardo Colmán Martinez",
+      "matron": "Yolanda Edelira Valenzuela Colmán",
+      "years": "2025–2025"
+    },
+    {
+      "president": "Oscar Machuca Gonzalez",
+      "matron": "Maria Del Carmen Grau Razola de Machuca",
+      "years": "2022–2025"
+    },
+    {
+      "matron": "Mercedes Adriana Ojeda León Da Silva",
+      "years": "2018–2022",
+      "president": "Ernesto Antonio Da Silva Bornholdt"
+    },
+    {
+      "years": "2014–2018",
+      "matron": "Gloria Estela Tempone Díaz",
+      "president": "Heber Omar Díaz Outes"
+    },
+    {
+      "years": "2011–2014",
+      "president": "Stephen George Boyden",
+      "matron": "Patricia Shumway Boyden"
+    },
+    {
+      "president": "David K Udall",
+      "matron": "Wilda Louise Merrill Udall",
+      "years": "2008–2011"
+    },
+    {
+      "years": "2005–2008",
+      "president": "Richard Riley George",
+      "matron": "Jeannine Evans George"
+    },
+    {
+      "president": "John Jerome Whetten",
+      "years": "2002–2005",
+      "matron": "Louise Jorgenson Whetten"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Asuncion Paraguay North Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Asunción Paraguay Stake"
+    },
+    {
+      "type": "district",
+      "name": "Boquerón Paraguay District"
+    },
+    {
+      "name": "Caacupé Paraguay District",
+      "type": "district"
+    },
+    {
+      "name": "Caaguazú Paraguay District",
+      "type": "district"
+    },
+    {
+      "name": "Capiatá Paraguay Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Ciudad del Este Paraguay Stake",
+      "type": "stake"
+    },
+    {
+      "type": "district",
+      "name": "Concepción Paraguay District"
+    },
+    {
+      "name": "Encarnacion Paraguay District",
+      "type": "district"
+    },
+    {
+      "name": "Fernando de la Mora Paraguay South Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Fernando de la Mora Paraguay Stake"
+    },
+    {
+      "name": "La Paloma Paraguay District",
+      "type": "district"
+    },
+    {
+      "type": "stake",
+      "name": "Limpio Paraguay Stake"
+    },
+    {
+      "name": "Luque Paraguay South Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Luque Paraguay Stake"
+    },
+    {
+      "name": "Ñemby Paraguay Stake",
+      "type": "stake"
+    },
+    {
+      "type": "district",
+      "name": "Paraguarí Paraguay District"
+    },
+    {
+      "name": "Pedro Juan Caballero Paraguay District",
+      "type": "district"
+    },
+    {
+      "name": "Pilar Paraguay District",
+      "type": "district"
+    },
+    {
+      "name": "San Lorenzo Paraguay Stake",
+      "type": "stake"
+    }
+  ],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "caption": "Asunción Paraguay Temple",
+      "thumb": "https://churchofjesuschrist.org/imgs/68dfd881f93cb86e99828aa547eac056189c55ff/full/800%2C/0/default",
+      "subject": "cover",
+      "full": "https://churchofjesuschrist.org/imgs/68dfd881f93cb86e99828aa547eac056189c55ff/full/1600%2C/0/default",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6947.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6947-thumb.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Art Glass Windows"
+    },
+    {
+      "caption": "© 2019, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6948-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6948.jpg",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2019, Intellectual Reserve, Inc. Sealing Room",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6949.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6949-thumb.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2019, Intellectual Reserve, Inc. Baptistry",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6950-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6950.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6951.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6951-thumb.jpg",
+      "subject": "official",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "caption": "© 2019, Intellectual Reserve, Inc. Instruction Room"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6952.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6952-thumb.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2019, Intellectual Reserve, Inc.",
+      "credit": "2019 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "caption": "© 2019, Intellectual Reserve, Inc. Instruction Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6953-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6953.jpg",
+      "subject": "official"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6954-thumb.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Waiting Area",
+      "subject": "official",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6954.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6955-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6955.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Bride's Room",
+      "credit": "2019 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "caption": "© 2019, Intellectual Reserve, Inc. Celestial Room",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6956.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6956-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6957-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6957.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc.",
+      "credit": "2019 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6958.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Furniture Grouping",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6958-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6959.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6959-thumb.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2019, Intellectual Reserve, Inc. Welcome Desk"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6960-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6960.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Sealing Room",
+      "credit": "2019 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6961.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2019, Intellectual Reserve, Inc. Instruction Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6961-thumb.jpg"
+    },
+    {
+      "caption": "© 10 October 2019, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6962.jpg",
+      "credit": "10 October 2019 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6962-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6963.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "caption": "© 2019, Intellectual Reserve, Inc. Gold Leaf Detail",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6963-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6964.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6964-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 10 October 2019, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "credit": "10 October 2019 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6965-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6965.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Instruction Room",
+      "subject": "official",
+      "credit": "2019 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6966-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6966.jpg",
+      "subject": "official",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "caption": "© 2019, Intellectual Reserve, Inc. Celestial Room"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6967-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6967.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "caption": "© 2019, Intellectual Reserve, Inc. Sealing Room",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6968.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc. Celestial Room Chandelier",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6968-thumb.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6969.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6969-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6970-thumb.jpg",
+      "caption": "© 2019, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6970.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6971-thumb.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "caption": "© 2019, Intellectual Reserve, Inc. Instruction Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6971.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6972.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6972-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2019, Intellectual Reserve, Inc. Door detail"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6973.jpg",
+      "credit": "2019 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2019, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6973-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-62312-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 4 July 2025, David Dayhuff.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-62312.jpg",
+      "credit": "4 July 2025 | David Dayhuff"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-62474.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-62474-thumb.jpg",
+      "caption": "© 25 April 2025, Burk Bradshaw.",
+      "type": "photograph",
+      "credit": "25 April 2025 | Burk Bradshaw"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 25 April 2025, Burk Bradshaw.",
+      "subject": "gallery",
+      "credit": "25 April 2025 | Burk Bradshaw",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-62475.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-62475-thumb.jpg"
+    },
+    {
+      "credit": "26 October 2017 | Oscar Medina",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-2415-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-2415.jpg",
+      "caption": "© 26 October 2017, Oscar Medina.",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 26 October 2017, Oscar Medina.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-2417.jpg",
+      "credit": "26 October 2017 | Oscar Medina",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-2417-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-13907-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "21 June 2009 | F. Dean Lee",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-13907.jpg",
+      "caption": "© 21 June 2009, F. Dean Lee."
+    },
+    {
+      "credit": "14 March 2009 | Guillermo Ariel Agüero",
+      "caption": "© 14 March 2009, Guillermo Ariel Agüero.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-13908-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-13908.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 27 March 2008, Corey Anderson.",
+      "credit": "27 March 2008 | Corey Anderson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-252-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-252.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "credit": "4 August 2006 | Richard George",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-13910-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-13910.jpg",
+      "caption": "© 4 August 2006, Richard George.",
+      "type": "photograph"
+    },
+    {
+      "credit": "4 August 2006 | Richard George",
+      "caption": "© 4 August 2006, Richard George.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-13911.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-13911-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-13909-thumb.jpg",
+      "credit": "2004 | Paraguay Asunción Mission",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-13909.jpg",
+      "caption": "© 2004, Paraguay Asunción Mission."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-7202-thumb.jpg",
+      "subject": "construction",
+      "caption": "3 November 2019 Courtesy of Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-7202.jpg",
+      "type": "photograph",
+      "credit": "3 November 2019 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-7203.jpg",
+      "caption": "3 November 2019 Courtesy of Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-7203-thumb.jpg",
+      "credit": "3 November 2019 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-7204-thumb.jpg",
+      "credit": "3 November 2019 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "3 November 2019 Courtesy of Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-7204.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "3 November 2019 | Intellectual Reserve, Inc.",
+      "caption": "3 November 2019 Courtesy of Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-7205-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-7205.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-7206.jpg",
+      "type": "photograph",
+      "caption": "3 November 2019 Courtesy of Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-7206-thumb.jpg",
+      "credit": "3 November 2019 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-7207.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-7207-thumb.jpg",
+      "subject": "construction",
+      "credit": "3 November 2019 | Intellectual Reserve, Inc.",
+      "caption": "3 November 2019 Courtesy of Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-7208.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-7208-thumb.jpg",
+      "type": "photograph",
+      "caption": "3 November 2019 Courtesy of Intellectual Reserve, Inc.",
+      "credit": "3 November 2019 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-7209.jpg",
+      "credit": "3 November 2019 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "3 November 2019 Courtesy of Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-7209-thumb.jpg"
+    },
+    {
+      "credit": "3 November 2019 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-7210-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-7210.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "3 November 2019 Courtesy of Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "3 November 2019 Courtesy of Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-7211-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-7211.jpg",
+      "credit": "3 November 2019 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-7212.jpg",
+      "type": "photograph",
+      "caption": "3 November 2019 Courtesy of Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-7212-thumb.jpg",
+      "credit": "3 November 2019 | Intellectual Reserve, Inc.",
+      "subject": "construction"
+    },
+    {
+      "credit": "3 November 2019 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-7213-thumb.jpg",
+      "subject": "construction",
+      "caption": "3 November 2019 Courtesy of Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-7213.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-7214.jpg",
+      "caption": "3 November 2019 Courtesy of Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-7214-thumb.jpg",
+      "type": "photograph",
+      "credit": "3 November 2019 | Intellectual Reserve, Inc.",
+      "subject": "construction"
+    },
+    {
+      "credit": "3 November 2019 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "caption": "3 November 2019 Courtesy of Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-7215-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-7215.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "August 2019 Courtesy of Estaca Capiatá - Paraguay",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6913-thumb.jpg",
+      "subject": "construction",
+      "credit": "August 2019 | Estaca Capiatá - Paraguay",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6913.jpg"
+    },
+    {
+      "caption": "27 May 2019 Courtesy of Estaca Capiatá - Paraguay",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6912.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6912-thumb.jpg",
+      "credit": "27 May 2019 | Estaca Capiatá - Paraguay",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6155.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6155-thumb.jpg",
+      "credit": "21 May 2019 | Jazmin Ramos Ruiz Diaz",
+      "caption": "21 May 2019 Courtesy of Jazmin Ramos Ruiz Diaz"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-5537.jpg",
+      "credit": "21 May 2019 | Ulisses José Alberto Villalba Paredes",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-5537-thumb.jpg",
+      "type": "photograph",
+      "caption": "21 May 2019 Courtesy of Ulisses José Alberto Villalba Paredes",
+      "subject": "construction"
+    },
+    {
+      "credit": "18 January 2019 | Vitor A. Machado",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6156-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6156.jpg",
+      "type": "photograph",
+      "caption": "18 January 2019 Courtesy of Vitor A. Machado"
+    },
+    {
+      "type": "photograph",
+      "credit": "18 January 2019 | Vitor A. Machado",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6157-thumb.jpg",
+      "subject": "construction",
+      "caption": "18 January 2019 Courtesy of Vitor A. Machado",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6157.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "2 January 2019 | Cameron Tidwell",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-5294-thumb.jpg",
+      "caption": "2 January 2019 Courtesy of Cameron Tidwell",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-5294.jpg"
+    },
+    {
+      "credit": "17 December 2018 | Jane Perez Bulaqui",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-5293-thumb.jpg",
+      "type": "photograph",
+      "caption": "17 December 2018 Courtesy of Jane Perez Bulaqui",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-5293.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-2589.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-2589-thumb.jpg",
+      "credit": "22 November 2018 | Sonia Hermosilla Reyes",
+      "subject": "construction",
+      "caption": "22 November 2018 Courtesy of Sonia Hermosilla Reyes"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-2590-thumb.jpg",
+      "caption": "22 November 2018 Courtesy of Sonia Hermosilla Reyes",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-2590.jpg",
+      "credit": "22 November 2018 | Sonia Hermosilla Reyes"
+    },
+    {
+      "subject": "construction",
+      "caption": "22 November 2018 Courtesy of Sonia Hermosilla Reyes",
+      "type": "photograph",
+      "credit": "22 November 2018 | Sonia Hermosilla Reyes",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-2591-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-2591.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-2592-thumb.jpg",
+      "credit": "22 November 2018 | Sonia Hermosilla Reyes",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-2592.jpg",
+      "caption": "22 November 2018 Courtesy of Sonia Hermosilla Reyes",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-2593.jpg",
+      "credit": "22 November 2018 | Sonia Hermosilla Reyes",
+      "subject": "construction",
+      "caption": "22 November 2018 Courtesy of Sonia Hermosilla Reyes",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-2593-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-2594.jpg",
+      "subject": "construction",
+      "credit": "22 November 2018 | Sonia Hermosilla Reyes",
+      "type": "photograph",
+      "caption": "22 November 2018 Courtesy of Sonia Hermosilla Reyes",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-2594-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "21 October 2017 | Sonia Hermosilla Reyes",
+      "caption": "21 October 2017 Courtesy of Sonia Hermosilla Reyes",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-2595.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-2595-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-2947.jpg",
+      "caption": "November 2001 Courtesy of South America South Area",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-2947-thumb.jpg",
+      "type": "photograph",
+      "credit": "November 2001 | South America South Area"
+    },
+    {
+      "caption": null,
+      "type": "photograph",
+      "subject": "unofficial",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/asuncion-paraguay-temple/asuncion-paraguay-temple-6969-main.jpg",
+      "thumb": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved."
+    },
+    {
+      "subject": "3d model",
+      "type": "video",
+      "youtubeID": "LjCzhY64GVw",
+      "caption": "3D Model created by Brian Olson"
+    },
+    {
+      "youtubeID": "weCIm6dViJQ",
+      "type": "video",
+      "subject": "3d model",
+      "caption": "Historic Reference 3D Model created by Brian Olson"
+    },
+    {
+      "youtubeID": "7vru9T3Fgi4",
+      "subject": "other",
+      "type": "video",
+      "caption": "Video Presentation created by The Church of Jesus Christ of Latter-day Saints"
+    }
+  ]
+}

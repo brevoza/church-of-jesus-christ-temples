@@ -1,0 +1,480 @@
+{
+  "id": "suva-fiji-temple",
+  "name": "Suva Fiji Temple",
+  "description": "The Suva Fiji Temple is situated near the Samabula Chapel, just a short distance from downtown Suva, the capital of Fiji. Perched on one of the city's highest points, it offers views of the Pacific Ocean on three sides. This temple was the first to be established in Melanesia, serving the 12,000 members from Viti Levu and nearby islands who previously traveled to temples in Tonga, Samoa, or New Zealand. The groundbreaking took place on May 8, 1999, with Elder Earl M. Monson presiding. After significant renovations due to water damage, the temple was rededicated by President Henry B. Eyring on February 21, 2016, following an open house that attracted around 22,000 visitors.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:34.596484Z",
+  "__createTime": "2025-10-17T01:24:34.596484Z",
+  "info": {
+    "site": "4.7 acres",
+    "elevation": "308 feet",
+    "rooms": {
+      "sealing": 2,
+      "baptistry": 1,
+      "instruction": 2
+    },
+    "totalfloorarea": "12,755 square feet",
+    "height": "72 feet",
+    "numberDedicated": 91
+  },
+  "location": {
+    "officialLocation": "Samabula, Suva, Fiji",
+    "longitude": 178.438559,
+    "address": "LOT 2-20 Lakeba St",
+    "latitude": -18.119705,
+    "phone": "(+679) 338-8949",
+    "postalCode": null,
+    "country": "Fiji",
+    "state": "Suva",
+    "city": "Samabula"
+  },
+  "more": {
+    "flag": "🇫🇯",
+    "nativeName": "Suva Fiji Temple (English)",
+    "FHECode": "SUVA"
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 18 June 2000 by Gordon B. Hinckley",
+    "text": "Dedicatory Prayer\n21 February 2016\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tAlmighty Father, Thou great Elohim, Thou who presides in the heavens and is the Father of all mankind, we Thy thankful children bow in reverence before Thee.\nWe are grateful for this day of dedication, that Thou hast favored us with a temple in this island nation. No longer will we have to travel far across the seas to do that work which Thou hast established as sacred and necessary for Thy Saints in this latter-day dispensation. Thou hast heard our prayers and hearkened to our entreaties that this blessing might come to us. How beautiful is Thy house, O Lord. How wonderful is the great plan of happiness for Thy children.\nIn the authority of the holy priesthood and in the name of Jesus Christ, we dedicate this the Suva Fiji Temple of The Church of Jesus Christ of Latter-day Saints unto Thee and unto Him. We consecrate unto Thee the grounds on which this temple stands. We consecrate the structure from the footings to the figure of Moroni. We consecrate the beautiful baptistry, the ordinance rooms, the beautiful celestial room, the sealing rooms with their sacred altars, and every other space and facility of Thy house. Protect it from intrusion by those who would defile it in any way. May it be a house of peace, a house of holiness, a house of God, sacred to all who look upon it.\nPlease, dear Father, accept it as the gift of our hands and our hearts. It is made possible through the faithful consecrations of Thy people throughout the world, and to each of them we express our gratitude. May our offerings help to establish other temples wherever they may be needed, that Thy people may partake of the ordinances of these holy houses, ordinances which are sacred, which are divine in their nature, and which are everlasting in their consequences.\nBless Thy faithful Saints everywhere. O Lord, deliver thy people from strife and contention. Prosper them in their affairs. Protect them from harm and evil.\nEndow with power those who go forth from this house as Thine authorized servants to carry the message of the eternal gospel to the people of the world. Let Thy inspiration rest upon them. May the Holy Ghost be their companion. May they speak words of truth with great power. May they be protected from harm and evil.\nBless those who will serve in this house, receiving the eternal ordinances which will be administered here. May families here be sealed together for all eternity and may a knowledge of Thy divine purposes rest upon them and guide them in their labors. May they in very deed become saviors on Mount Zion.\nWe pray for those who direct the work here, the temple presidency and the matron and her assistants. May they not weary in the great responsibility that is theirs, but be granted strength and vitality to carry forward the work here to be performed. Bless all who labor with them as workers that each may be granted a spirit of service and consecration as they assist Thee in Thy great work of bringing immortality and eternal life unto Thy children of all generations.\nWe pray dear Father that these beautiful islands may be blessed with peace, that there shall be no abridgement of the great freedom of worship afforded by the government of this land. May Thy Saints be recognized as good citizens and may Thy work grow and flourish in this favored part of Thy vineyard.\nForgive our shortcomings of the past, and help us to rise above them as men and women of the covenant.\nAlmighty God, we acknowledge Thee as the giver of every good gift. We thank Thee. We pledge to Thee our love and service. We love Thee, our Eternal Father. We love Thy Divine Son, who gave His life for each of us. May we go forward as those who have taken upon ourselves His holy name with a pledge to keep His commandments, we humbly pray in the name of Jesus Christ, amen."
+  },
+  "services": {
+    "templeClothing": false,
+    "visitorsCenter": false,
+    "arrivalCenter": true,
+    "distributionCenter": true,
+    "templeHousing": true
+  },
+  "closures": {
+    "2025": [
+      "Friday, October 10, 2025",
+      "Saturday, October 11, 2025",
+      "Tuesday, October 21, 2025",
+      "Monday, October 27, 2025 - Monday, November 10, 2025",
+      "Thursday, December 25, 2025",
+      "Friday, December 26, 2025"
+    ],
+    "2026": [
+      "Thursday, January 1, 2026",
+      "Monday, September 7, 2026"
+    ]
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/suva-fiji-temple?lang=eng",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=36569",
+    "unofficial": "https://churchofjesuschristtemples.org/suva-fiji-temple/",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/suva-fiji-temple/2000-06-18?lang=eng"
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "May 7, 1998"
+    },
+    {
+      "by": "Earl M. Monson",
+      "milestone": "Groundbreaking",
+      "date": "May 8, 1999"
+    },
+    {
+      "by": "Gordon B. Hinckley",
+      "milestone": "Dedicated",
+      "date": "June 18, 2000"
+    },
+    {
+      "milestone": "Rededicated",
+      "date": "February 21, 2016",
+      "by": "Henry B. Eyring"
+    },
+    {
+      "milestone": "Open House",
+      "date": "25 January–6 February 2016"
+    }
+  ],
+  "presidents": [
+    {
+      "president": "Paul Bunker Whippy",
+      "matron": "Olive May Hennings Whippy",
+      "years": "2025–2025"
+    },
+    {
+      "matron": "Irene Louise Lobendahn Lesuma",
+      "years": "2022–2025",
+      "president": "Meli Ulayawa Lesuma"
+    },
+    {
+      "matron": "Kanisia Vuki Bhan",
+      "years": "2019–2022",
+      "president": "Sutikhchan Anil Bhan"
+    },
+    {
+      "years": "2018–2019",
+      "president": "Alipate Tagidugu",
+      "matron": "Anaisi Ratauvata Toaca Tagidugu"
+    },
+    {
+      "president": "Jackson Christopher Yee",
+      "years": "2015–2018",
+      "matron": "Mele Seniteteva Germaine Kiso Yee"
+    },
+    {
+      "years": "2011–2015",
+      "matron": "Linda Susanna Campbell Davis",
+      "president": "Ebbie LaVar Davis"
+    },
+    {
+      "matron": "Elizabeth Hollister Sheppard Woolley",
+      "years": "2008–2011",
+      "president": "LaRon Palmer Woolley"
+    },
+    {
+      "years": "2005–2008",
+      "president": "Richard Woolley Wells",
+      "matron": "Helen Beckstrand Wells"
+    },
+    {
+      "matron": "Jenet Aloha Turuhira Watene Spencer",
+      "president": "Orlo Kae Spencer",
+      "years": "2002–2005"
+    },
+    {
+      "matron": "Vasiti Ratukalou Cava Bale",
+      "years": "2000–2002",
+      "president": "Sitiveni Weleilakeba Bale"
+    }
+  ],
+  "districts": [
+    {
+      "type": "stake",
+      "name": "Daru Papua New Guinea Stake"
+    },
+    {
+      "name": "Gerehu Papua New Guinea District",
+      "type": "district"
+    },
+    {
+      "name": "Goroka Papua New Guinea District",
+      "type": "district"
+    },
+    {
+      "name": "Isumo Papua New Guinea District",
+      "type": "district"
+    },
+    {
+      "type": "stake",
+      "name": "Lae Papua New Guinea Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Madang Papua New Guinea Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Minj Papua New Guinea Stake"
+    },
+    {
+      "type": "district",
+      "name": "Moveave Papua New Guinea District"
+    },
+    {
+      "type": "stake",
+      "name": "Oro Papua New Guinea Stake"
+    },
+    {
+      "name": "Port Moresby Papua New Guinea Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Rigo Papua New Guinea District",
+      "type": "district"
+    },
+    {
+      "type": "district",
+      "name": "Sepik River Papua New Guinea District"
+    },
+    {
+      "type": "district",
+      "name": "Sogere Papua New Guinea District"
+    },
+    {
+      "type": "district",
+      "name": "Suki Papua New Guinea District"
+    }
+  ],
+  "media": [
+    {
+      "full": "https://www.churchofjesuschrist.org/imgs/dd095f798970c078795b19c71be29794f273561c/full/1600%2C/0/default",
+      "subject": "cover",
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org",
+      "caption": "Suva Fiji Temple",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/dd095f798970c078795b19c71be29794f273561c/full/800%2C/0/default"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-4624.jpg",
+      "caption": "© 2016, Intellectual Reserve, Inc. Baptistry",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-4624-thumb.jpg",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-4625-thumb.jpg",
+      "caption": "© 2016, Intellectual Reserve, Inc. Bride's Room",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-4625.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-4626.jpg",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "caption": "© 2016, Intellectual Reserve, Inc. Celestial Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-4626-thumb.jpg"
+    },
+    {
+      "caption": "© 2016, Intellectual Reserve, Inc. Bride's Room Rug",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-4627.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-4627-thumb.jpg",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-4628-thumb.jpg",
+      "subject": "official",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-4628.jpg",
+      "caption": "© 2016, Intellectual Reserve, Inc. Altar Detail",
+      "type": "photograph"
+    },
+    {
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-4629.jpg",
+      "caption": "© 2016, Intellectual Reserve, Inc. Chair Detail",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-4629-thumb.jpg",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2016, Intellectual Reserve, Inc. Welcome Desk",
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-4630.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-4630-thumb.jpg",
+      "credit": "2016 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-4631.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-4631-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2016, Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-4632.jpg",
+      "caption": "© 2016, Intellectual Reserve, Inc. Instruction Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-4632-thumb.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2016 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-4633-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-4633.jpg",
+      "caption": "© 2016, Intellectual Reserve, Inc. Instruction Room",
+      "credit": "2016 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-4634-thumb.jpg",
+      "subject": "official",
+      "credit": "2016 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-4634.jpg",
+      "caption": "© 2016, Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-4635-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2016, Intellectual Reserve, Inc. Sealing Room",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-4635.jpg",
+      "credit": "2016 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2 March 2025, Jimmy Narayan Kuboutawa.",
+      "credit": "2 March 2025 | Jimmy Narayan Kuboutawa",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-58020.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-58020-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8564-thumb.jpg",
+      "credit": "4 December 2015 | Jeremy Jenkins",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8564.jpg",
+      "caption": "© 4 December 2015, Jeremy Jenkins."
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8565.jpg",
+      "type": "photograph",
+      "credit": "4 December 2015 | Jeremy Jenkins",
+      "caption": "© 4 December 2015, Jeremy Jenkins.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8565-thumb.jpg"
+    },
+    {
+      "credit": "13 November 2015 | John R Lewis",
+      "subject": "gallery",
+      "caption": "© 13 November 2015, John R Lewis.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8560.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8560-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8561.jpg",
+      "type": "photograph",
+      "credit": "10 November 2015 | John R Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8561-thumb.jpg",
+      "caption": "© 10 November 2015, John R Lewis.",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8566-thumb.jpg",
+      "subject": "gallery",
+      "credit": "| Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8566.jpg"
+    },
+    {
+      "caption": "© Intellectual Reserve, Inc.",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "| Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8567.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8567-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8568-thumb.jpg",
+      "caption": "© Intellectual Reserve, Inc.",
+      "credit": "| Intellectual Reserve, Inc.",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8568.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8569.jpg",
+      "caption": "© Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8569-thumb.jpg",
+      "credit": "| Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "| Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8570.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8570-thumb.jpg",
+      "caption": "© Intellectual Reserve, Inc.",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "caption": "© Intellectual Reserve, Inc.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8571.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8571-thumb.jpg",
+      "credit": "| Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© Intellectual Reserve, Inc.",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8572.jpg",
+      "credit": "| Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8572-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "15 April 2014 | Richard N. Crichton",
+      "caption": "© 15 April 2014, Richard N. Crichton.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8555.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8555-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 15 April 2014, Richard N. Crichton.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8556.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8556-thumb.jpg",
+      "credit": "15 April 2014 | Richard N. Crichton"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8557.jpg",
+      "credit": "15 April 2014 | Richard N. Crichton",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8557-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 15 April 2014, Richard N. Crichton."
+    },
+    {
+      "credit": "15 April 2014 | Richard N. Crichton",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 15 April 2014, Richard N. Crichton.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8558.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8558-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8559-thumb.jpg",
+      "credit": "15 April 2014 | Richard N. Crichton",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8559.jpg",
+      "caption": "© 15 April 2014, Richard N. Crichton."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8562.jpg",
+      "type": "photograph",
+      "caption": "© 29 April 2009, Anthony Kingsford.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8562-thumb.jpg",
+      "credit": "29 April 2009 | Anthony Kingsford",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8563.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8563-thumb.jpg",
+      "type": "photograph",
+      "credit": "28 April 2009 | Anthony Kingsford",
+      "subject": "gallery",
+      "caption": "© 28 April 2009, Anthony Kingsford."
+    },
+    {
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "subject": "unofficial",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/suva-fiji-temple/suva-fiji-temple-8571-main.jpg",
+      "thumb": null,
+      "caption": null
+    },
+    {
+      "caption": "3D Model created by Brian Olson",
+      "subject": "3d model",
+      "type": "video",
+      "youtubeID": "7cujmzPuG4Y"
+    },
+    {
+      "caption": "Virtual Tour created by Daniel Smith",
+      "subject": "virtual tour",
+      "youtubeID": "CKQtOpMcWr4",
+      "type": "video"
+    }
+  ]
+}

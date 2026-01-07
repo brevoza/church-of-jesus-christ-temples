@@ -1,0 +1,844 @@
+{
+  "id": "albuquerque-new-mexico-temple",
+  "name": "Albuquerque New Mexico Temple",
+  "description": "The Albuquerque New Mexico Temple is a striking presence in the arid landscape of northeastern Albuquerque, located in the North Albuquerque Acres neighborhood. Its grounds feature lush greenery and a variety of native plants, complemented by a stunning water feature at the entrance. The temple's exterior is adorned with celestial symbols, including moons, stars, and suns, arranged in their astronomical order. Dedicated on March 5, 2000, by President Gordon B. Hinckley, the temple serves as a sanctuary for peace and contemplation. It was the first temple established in New Mexico, following missionary efforts that began in the 1860s among the Zuni Indians.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:23:57.608794Z",
+  "__createTime": "2025-10-17T01:23:57.608794Z",
+  "info": {
+    "rooms": {
+      "sealing": 3,
+      "baptistry": 1,
+      "instruction": 2
+    },
+    "site": "8.5 acres",
+    "elevation": "5,729 feet",
+    "numberDedicated": 73,
+    "totalfloorarea": "34,245 square feet"
+  },
+  "location": {
+    "address": "10301 San Francisco Rd NE",
+    "state": "New Mexico",
+    "longitude": -106.525301,
+    "latitude": 35.167684,
+    "phone": "(+1) 505-822-5110",
+    "city": "Albuquerque",
+    "officialLocation": "Albuquerque, New Mexico, United States",
+    "country": "United States",
+    "postalCode": "87122-3437"
+  },
+  "links": {
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/albuquerque-new-mexico-temple/2000-03-05?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/albuquerque-new-mexico-temple/",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=36550",
+    "official": "https://www.churchofjesuschrist.org/temples/details/albuquerque-new-mexico-temple?lang=eng"
+  },
+  "services": {
+    "templeClothing": true,
+    "distributionCenter": true,
+    "arrivalCenter": false,
+    "visitorsCenter": false,
+    "templeHousing": false
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 5 March 2000 by Gordon B. Hinckley",
+    "text": "O God our Eternal Father, we approach Thee in solemn prayer on this historic day.\nWe are met to dedicate this Thy house, erected by Thy Saints to honor Thee and Thy Son, and to carry forward the sacred ordinances peculiar to the house of the Lord.\nIn the name of our Redeemer, even the Lord Jesus Christ, and in the authority of Thy divine priesthood, we dedicate and consecrate to Thee and to Him this the Albuquerque New Mexico Temple of The Church of Jesus Christ of Latter-day Saints.\nWe present this sacred and beautiful structure as our gift and pray that Thou wilt accept it with our love and gratitude. May Thy Holy Spirit dwell here, and may its influence be felt by all who come within these portals.\nWe dedicate the ground on which it stands with all of its vegetation. We dedicate the structure, its footings and foundation, its walls and roof, its stately spire and the crowning figure of Moroni, the Baptistry, and all of the rooms and facilities used in the ordinances of Thy house, including the sacred altars of the sealing rooms. May it stand against the storm and be regarded as sacred by all who look upon it.\nLet it be a sanctuary of peace, a refuge from the noise of the world. May it be a house of quiet contemplation concerning the eternal nature of life and of Thy divine plan for Thy sons and daughters as they walk the road of immortality and eternal life.\nBless all who serve here, be they officiators or patrons, that they may do so with reverence and with respect and love for Thee. May the incomparable Atonement of Thy Beloved Son come to have greater meaning and may their understanding increase as they pursue the work of salvation which is based on the gift of Thy Son in behalf of all mankind. May their minds be lifted to visions of eternity and of Thy great plan of happiness for Thy children.\nMay there be recognized in this Thy house, as there was in Kirtland, \"a great and glorious vision. . .\" of \"Elijah the prophet\" who said,\n\"Behold, the time has fully come, which was spoken of by the mouth of Malachi testifying that he [Elijah] should be sent, before the great and dreadful day of the Lord come\n\"To turn the hearts of the fathers to the children, and the children to the fathers, lest the whole earth be smitten with a curse \" (D&amp;C 110:13-15)\nMay Thy people with greater diligence search for their kindred dead. May the hearts of the children turn to their fathers, and when they have identified them may they perform a great and wondrous vicarious service in their behalf in this Thy sacred house.\nDear Father, please bless those who preside and serve here that they shall not weary in carrying forward the great work for which this house has been designed. Pour out Thy blessings and open the hands of Thy bounty in behalf of all who observe the ancient law of the tithe which has made possible this magnificent structure.\nBless Thy people everywhere and Thy work wherever it is established. Let Thy watch care and Thy guiding influence rest upon Thy servants the missionaries. Keep them from harm and evil. Lead them to those whose hearts and minds are open to eternal truth.\nMove Thy kingdom forward as a great tidal wave crosses the sea. May faith and testimony of Thy work grow in the hearts of Thy children everywhere. May they lift their voices in praise unto Thee and in songs of thanksgiving.\nWe are grateful for the hospitality of this historic city and pray that it may be blessed by the very presence of Thy house. May the light of the gospel that emanates from this holy temple be felt throughout the community.\nNow Thou our Almighty Father, Thou great Elohim, we look to Thee with love and to Thy precious Son, our divine Redeemer. Wilt Thou hear and answer our prayers. May we draw near to Thee and hearken to the whisperings of Thy Holy Spirit. May Thy sweet peace rest upon us, we humbly pray in the sacred name of our Savior, Thine only Begotten Son, even the Lord Jesus Christ, amen."
+  },
+  "more": {
+    "flag": "🇺🇸",
+    "nativeName": "Albuquerque New Mexico Temple (English)",
+    "FHECode": "ALBUQ"
+  },
+  "timeline": [
+    {
+      "date": "April 4, 1997",
+      "milestone": "Announced"
+    },
+    {
+      "by": "Lynn A. Mickelsen",
+      "date": "June 20, 1998",
+      "milestone": "Groundbreaking"
+    },
+    {
+      "date": "March 5, 2000",
+      "by": "Gordon B. Hinckley",
+      "milestone": "Dedicated"
+    },
+    {
+      "date": "17–26 February 2000",
+      "milestone": "Open House"
+    }
+  ],
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Monday, October 6, 2025 - Monday, October 20, 2025",
+      "Wednesday, November 26, 2025 - Thursday, November 27, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025 - Thursday, January 1, 2026"
+    ],
+    "2026": [
+      "Saturday, April 4, 2026",
+      "Monday, April 6, 2026 - Monday, April 20, 2026",
+      "Saturday, July 4, 2026",
+      "Saturday, October 3, 2026",
+      "Monday, October 5, 2026 - Monday, November 2, 2026",
+      "Wednesday, November 25, 2026 - Thursday, November 26, 2026",
+      "Thursday, December 24, 2026 - Friday, December 25, 2026",
+      "Thursday, December 31, 2026 - Friday, January 1, 2027"
+    ]
+  },
+  "presidents": [
+    {
+      "president": "Ben Murphy Allen",
+      "years": "2024–2024",
+      "matron": "Monica Ann Allen"
+    },
+    {
+      "president": "Robert Clare Rhien",
+      "matron": "Rebecca Anne Taylor Rhien",
+      "years": "2021–2024"
+    },
+    {
+      "president": "Perry Max Webb",
+      "years": "2018–2021",
+      "matron": "Cindi Turner Webb"
+    },
+    {
+      "matron": "Donna Tayler Kearns",
+      "president": "William James Kearns",
+      "years": "2015–2018"
+    },
+    {
+      "years": "2012–2015",
+      "matron": "Yerda Ruth Mason Payne",
+      "president": "Harry Vern Payne"
+    },
+    {
+      "years": "2009–2012",
+      "matron": "Dixie Ann Jarvis Shumway",
+      "president": "Wilford Douglas Shumway"
+    },
+    {
+      "years": "2006–2009",
+      "matron": "Annette Young Waddoups",
+      "president": "Ivan Gary Waddoups"
+    },
+    {
+      "years": "2003–2006",
+      "president": "Allen E. Litster",
+      "matron": "Janice Louise Morley Litster"
+    },
+    {
+      "president": "Emerson Wayne Pratt",
+      "matron": "Myrna Jean Frazer Pratt",
+      "years": "2000–2003"
+    }
+  ],
+  "districts": [
+    {
+      "type": "stake",
+      "name": "Alamosa Colorado Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Albuquerque New Mexico East Stake"
+    },
+    {
+      "name": "Albuquerque New Mexico North Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Albuquerque New Mexico Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Albuquerque New Mexico West Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Las Cruces New Mexico Stake"
+    },
+    {
+      "name": "Los Lunas New Mexico Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Manassa Colorado Stake"
+    },
+    {
+      "name": "Rio Rancho New Mexico Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Santa Fe New Mexico Stake",
+      "type": "stake"
+    }
+  ],
+  "media": [
+    {
+      "type": "photograph",
+      "full": "https://www.churchofjesuschrist.org/imgs/d7744ff190d8fec7615a2f5b0d5e2b1813ba32d6/full/1600%2C/0/default",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/d7744ff190d8fec7615a2f5b0d5e2b1813ba32d6/full/800%2C/0/default",
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org",
+      "caption": "Albuquerque New Mexico Temple"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64222-thumb.jpg",
+      "credit": "4 September 2025 | Mike Petersen",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 4 September 2025, Mike Petersen.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64222.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64223.jpg",
+      "type": "photograph",
+      "caption": "© 4 September 2025, Mike Petersen.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64223-thumb.jpg",
+      "subject": "gallery",
+      "credit": "4 September 2025 | Mike Petersen"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64224.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64224-thumb.jpg",
+      "caption": "© 4 September 2025, Mike Petersen.",
+      "credit": "4 September 2025 | Mike Petersen"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64225-thumb.jpg",
+      "credit": "4 September 2025 | Mike Petersen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64225.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 4 September 2025, Mike Petersen."
+    },
+    {
+      "caption": "© 4 September 2025, Mike Petersen.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64226.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64226-thumb.jpg",
+      "subject": "gallery",
+      "credit": "4 September 2025 | Mike Petersen"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64227.jpg",
+      "caption": "© 4 September 2025, Mike Petersen.",
+      "credit": "4 September 2025 | Mike Petersen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64227-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 4 September 2025, Mike Petersen.",
+      "type": "photograph",
+      "credit": "4 September 2025 | Mike Petersen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64228.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64228-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "27 December 2024 | Greg Farley",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-56335-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-56335.jpg",
+      "caption": "© 27 December 2024, Greg Farley."
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64647-thumb.jpg",
+      "caption": "© 8 December 2024, Aaron Nuffer.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64647.jpg",
+      "credit": "8 December 2024 | Aaron Nuffer"
+    },
+    {
+      "credit": "8 December 2024 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64648-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 8 December 2024, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64648.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64649.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64649-thumb.jpg",
+      "credit": "8 December 2024 | Aaron Nuffer",
+      "caption": "© 8 December 2024, Aaron Nuffer.",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64650-thumb.jpg",
+      "caption": "© 8 December 2024, Aaron Nuffer.",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "8 December 2024 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64650.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64651-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 8 December 2024, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64651.jpg",
+      "type": "photograph",
+      "credit": "8 December 2024 | Aaron Nuffer"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64652-thumb.jpg",
+      "credit": "8 December 2024 | Aaron Nuffer",
+      "caption": "© 8 December 2024, Aaron Nuffer.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64652.jpg"
+    },
+    {
+      "credit": "8 December 2024 | Aaron Nuffer",
+      "caption": "© 8 December 2024, Aaron Nuffer.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64653-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64653.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64654.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64654-thumb.jpg",
+      "credit": "8 December 2024 | Aaron Nuffer",
+      "caption": "© 8 December 2024, Aaron Nuffer."
+    },
+    {
+      "credit": "8 December 2024 | Aaron Nuffer",
+      "type": "photograph",
+      "caption": "© 8 December 2024, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64655.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64655-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64656.jpg",
+      "caption": "© 8 December 2024, Aaron Nuffer.",
+      "subject": "gallery",
+      "credit": "8 December 2024 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64656-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "credit": "8 December 2024 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64657.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64657-thumb.jpg",
+      "caption": "© 8 December 2024, Aaron Nuffer."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64658.jpg",
+      "subject": "gallery",
+      "credit": "8 December 2024 | Aaron Nuffer",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64658-thumb.jpg",
+      "caption": "© 8 December 2024, Aaron Nuffer."
+    },
+    {
+      "credit": "8 December 2024 | Aaron Nuffer",
+      "caption": "© 8 December 2024, Aaron Nuffer.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64659-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-64659.jpg",
+      "subject": "gallery"
+    },
+    {
+      "credit": "9 August 2024 | Larry Gunn",
+      "caption": "© 9 August 2024, Larry Gunn. Albuquerque New Mexico Temple under a rainbow",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-55799.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-55799-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 28 July 2024, Jeffrey Dahl.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-50973.jpg",
+      "type": "photograph",
+      "credit": "28 July 2024 | Jeffrey Dahl",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-50973-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "credit": "28 July 2024 | Jeffrey Dahl",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-50974.jpg",
+      "caption": "© 28 July 2024, Jeffrey Dahl.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-50974-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-50975.jpg",
+      "credit": "28 July 2024 | Jeffrey Dahl",
+      "caption": "© 28 July 2024, Jeffrey Dahl.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-50975-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-50976-thumb.jpg",
+      "caption": "© 28 July 2024, Jeffrey Dahl.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-50976.jpg",
+      "credit": "28 July 2024 | Jeffrey Dahl",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-49760.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-49760-thumb.jpg",
+      "credit": "1 June 2024 | Mark Sowards",
+      "subject": "gallery",
+      "caption": "© 1 June 2024, Mark Sowards.",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 24 May 2024, William Acton.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-50252-thumb.jpg",
+      "type": "photograph",
+      "credit": "24 May 2024 | William Acton",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-50252.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-50253-thumb.jpg",
+      "caption": "© 24 May 2024, William Acton.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-50253.jpg",
+      "credit": "24 May 2024 | William Acton"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-50254-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-50254.jpg",
+      "credit": "24 May 2024 | William Acton",
+      "caption": "© 24 May 2024, William Acton.",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 4 June 2023, Greg Farley.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-39351.jpg",
+      "credit": "4 June 2023 | Greg Farley",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-39351-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-32912-thumb.jpg",
+      "caption": "© 23 December 2022, Karin Lee Turner.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-32912.jpg",
+      "subject": "gallery",
+      "credit": "23 December 2022 | Karin Lee Turner"
+    },
+    {
+      "credit": "23 October 2022 | Larry Gunn",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-55798-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-55798.jpg",
+      "caption": "© 23 October 2022, Larry Gunn. Fall colors at the Albuquerque New Mexico Temple"
+    },
+    {
+      "caption": "© 25 January 2022, Sarah Koontz.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-25453.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-25453-thumb.jpg",
+      "subject": "gallery",
+      "credit": "25 January 2022 | Sarah Koontz"
+    },
+    {
+      "credit": "7 September 2021 | Samuel Polendo Villegas",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-21895-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-21895.jpg",
+      "caption": "© 7 September 2021, Samuel Polendo Villegas.",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 6 August 2021, Mason Rock.",
+      "credit": "6 August 2021 | Mason Rock",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-51352-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-51352.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "credit": "6 August 2021 | Mason Rock",
+      "caption": "© 6 August 2021, Mason Rock.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-51353.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-51353-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-19215-thumb.jpg",
+      "credit": "27 May 2021 | Danielle Searle",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-19215.jpg",
+      "caption": "© 27 May 2021, Danielle Searle. One Way to Our Heavenly Home"
+    },
+    {
+      "credit": "22 January 2020 | Melissa Moon",
+      "caption": "© 22 January 2020, Melissa Moon.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-47916.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-47916-thumb.jpg"
+    },
+    {
+      "credit": "22 January 2020 | Melissa Moon",
+      "caption": "© 22 January 2020, Melissa Moon.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-47917.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-47917-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-47918-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-47918.jpg",
+      "subject": "gallery",
+      "credit": "22 January 2020 | Melissa Moon",
+      "type": "photograph",
+      "caption": "© 22 January 2020, Melissa Moon."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-47919.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-47919-thumb.jpg",
+      "credit": "22 January 2020 | Melissa Moon",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 22 January 2020, Melissa Moon."
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 5 March 2019, Uziel Nuñez.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-3429.jpg",
+      "credit": "5 March 2019 | Uziel Nuñez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-3429-thumb.jpg"
+    },
+    {
+      "caption": "© 5 March 2019, Uziel Nuñez.",
+      "subject": "gallery",
+      "credit": "5 March 2019 | Uziel Nuñez",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-3430.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-3430-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-3431.jpg",
+      "caption": "© 5 March 2019, Uziel Nuñez.",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "5 March 2019 | Uziel Nuñez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-3431-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 5 March 2019, Uziel Nuñez.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-3432-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-3432.jpg",
+      "type": "photograph",
+      "credit": "5 March 2019 | Uziel Nuñez"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-5911.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-5911-thumb.jpg",
+      "credit": "11 August 2018 | Kyle Sheffer - The Sky's the Limit Photography",
+      "caption": "© 11 August 2018, Kyle Sheffer - The Sky's the Limit Photography. The Sandia Crest plays backdrop to temple at sunset",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-17835.jpg",
+      "subject": "gallery",
+      "credit": "24 March 2018 | Sandra Spohn",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-17835-thumb.jpg",
+      "caption": "© 24 March 2018, Sandra Spohn."
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-35820.jpg",
+      "credit": "17 September 2015 | Neal Hendricks",
+      "type": "photograph",
+      "caption": "© 17 September 2015, Neal Hendricks.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-35820-thumb.jpg"
+    },
+    {
+      "caption": "© 17 September 2015, Neal Hendricks.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-35821-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "17 September 2015 | Neal Hendricks",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-35821.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-35822-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-35822.jpg",
+      "caption": "© 17 September 2015, Neal Hendricks.",
+      "credit": "17 September 2015 | Neal Hendricks"
+    },
+    {
+      "caption": "© 17 September 2015, Neal Hendricks.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-35823-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-35823.jpg",
+      "credit": "17 September 2015 | Neal Hendricks",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13852.jpg",
+      "credit": "8 April 2013 | Gerald D Benally",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13852-thumb.jpg",
+      "caption": "© 8 April 2013, Gerald D Benally.",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13853-thumb.jpg",
+      "credit": "8 April 2013 | Gerald D Benally",
+      "caption": "© 8 April 2013, Gerald D Benally.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13853.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13854-thumb.jpg",
+      "caption": "© 8 April 2013, Gerald D Benally.",
+      "credit": "8 April 2013 | Gerald D Benally",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13854.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13855-thumb.jpg",
+      "credit": "6 April 2013 | Gerald D Benally",
+      "caption": "© 6 April 2013, Gerald D Benally.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13855.jpg"
+    },
+    {
+      "credit": "4 April 2013 | Gerald D Benally",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13836.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13836-thumb.jpg",
+      "caption": "© 4 April 2013, Gerald D Benally."
+    },
+    {
+      "type": "photograph",
+      "caption": "© 3 April 2013, Gerald D Benally.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13869.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13869-thumb.jpg",
+      "credit": "3 April 2013 | Gerald D Benally"
+    },
+    {
+      "caption": "© 1 April 2013, Gerald D Benally.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13839-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13839.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "1 April 2013 | Gerald D Benally"
+    },
+    {
+      "credit": "24 March 2013 | Gerald D Benally",
+      "caption": "© 24 March 2013, Gerald D Benally.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13843.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13843-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13840.jpg",
+      "caption": "© 22 March 2013, Gerald D Benally.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13840-thumb.jpg",
+      "credit": "22 March 2013 | Gerald D Benally",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13866-thumb.jpg",
+      "caption": "© 18 March 2013, Gerald D Benally.",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "18 March 2013 | Gerald D Benally",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13866.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 16 March 2013, Gerald D Benally.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13865.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13865-thumb.jpg",
+      "credit": "16 March 2013 | Gerald D Benally"
+    },
+    {
+      "caption": "© 15 March 2013, Gerald D Benally.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13850-thumb.jpg",
+      "credit": "15 March 2013 | Gerald D Benally",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13850.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13864.jpg",
+      "credit": "8 March 2013 | Gerald D Benally",
+      "caption": "© 8 March 2013, Gerald D Benally.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13864-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "23 February 2013 | Gerald D Benally",
+      "subject": "gallery",
+      "caption": "© 23 February 2013, Gerald D Benally.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13862-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13862.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13861.jpg",
+      "type": "photograph",
+      "credit": "22 February 2013 | Gerald D Benally",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13861-thumb.jpg",
+      "caption": "© 22 February 2013, Gerald D Benally."
+    },
+    {
+      "caption": "© 20 February 2013, Gerald D Benally.",
+      "type": "photograph",
+      "credit": "20 February 2013 | Gerald D Benally",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13849-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13849.jpg",
+      "subject": "gallery"
+    },
+    {
+      "credit": "20 February 2013 | Gerald D Benally",
+      "caption": "© 20 February 2013, Gerald D Benally.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13860.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13860-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 12 February 2013, Gerald D Benally.",
+      "credit": "12 February 2013 | Gerald D Benally",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13848-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13848.jpg"
+    },
+    {
+      "credit": "7 February 2013 | Gerald D Benally",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13847-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13847.jpg",
+      "caption": "© 7 February 2013, Gerald D Benally."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13846-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13846.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "6 February 2013 | Gerald D Benally",
+      "caption": "© 6 February 2013, Gerald D Benally."
+    },
+    {
+      "type": "photograph",
+      "credit": "5 February 2013 | Gerald D Benally",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13838.jpg",
+      "caption": "© 5 February 2013, Gerald D Benally.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13838-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 3 February 2013, Gerald D Benally.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13845.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13845-thumb.jpg",
+      "credit": "3 February 2013 | Gerald D Benally"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13858-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13858.jpg",
+      "caption": "© 3 February 2013, Gerald D Benally.",
+      "credit": "3 February 2013 | Gerald D Benally",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 23 January 2013, Gerald D Benally.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13842.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13842-thumb.jpg",
+      "credit": "23 January 2013 | Gerald D Benally"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13837.jpg",
+      "credit": "18 January 2013 | Gerald D Benally",
+      "caption": "© 18 January 2013, Gerald D Benally.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13837-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13857.jpg",
+      "caption": "© 13 January 2013, Gerald D Benally.",
+      "subject": "gallery",
+      "credit": "13 January 2013 | Gerald D Benally",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13857-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13841-thumb.jpg",
+      "caption": "© 10 January 2013, Gerald D Benally.",
+      "subject": "gallery",
+      "credit": "10 January 2013 | Gerald D Benally",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13841.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13795.jpg",
+      "caption": "© 24 December 2012, Gerald D Benally.",
+      "credit": "24 December 2012 | Gerald D Benally",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-13795-thumb.jpg"
+    },
+    {
+      "caption": null,
+      "subject": "unofficial",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/albuquerque-new-mexico-temple/albuquerque-new-mexico-temple-56335-main.jpg",
+      "thumb": null,
+      "type": "photograph",
+      "credit": "© Greg Farley. All rights reserved."
+    },
+    {
+      "type": "video",
+      "subject": "3d model",
+      "caption": "3D Model created by Brian Olson",
+      "youtubeID": "wu2tmtS5sR4"
+    }
+  ]
+}

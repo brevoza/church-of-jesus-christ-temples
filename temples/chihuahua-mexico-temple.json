@@ -1,0 +1,91 @@
+{
+  "id": "chihuahua-mexico-temple",
+  "name": "Chihuahua Mexico Temple",
+  "description": "The Chihuahua Mexico Temple is in the planning phase, with no groundbreaking date set yet. On June 9, 2025, the temple's exterior rendering was made public, and its location was confirmed as a 5.87-acre site at the intersection of Avenida de la Cantera and Avenida Real Escondido in the Reserva Territorial la Hacienda neighborhood. President Russell M. Nelson announced the construction plans during the 194th Annual General Conference on April 7, 2024. This temple will be the 25th in Mexico, which has over 1.5 million Latter-day Saints across more than 1,875 congregations. The country is home to several dedicated temples and others that are either under construction or announced.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:06.217591Z",
+  "__createTime": "2025-10-17T01:24:06.217591Z",
+  "info": {
+    "rooms": {
+      "sealing": 2,
+      "baptistry": 1,
+      "instruction": 1
+    },
+    "site": "5.87 acres",
+    "totalfloorarea": "19,000 square feet",
+    "elevation": "5,043 feet"
+  },
+  "location": {
+    "officialLocation": "Mexico",
+    "latitude": 28.64373023,
+    "postalCode": "31216",
+    "state": "Chihuahua",
+    "longitude": -106.14986,
+    "phone": null,
+    "country": "Mexico",
+    "address": "Avenida de la Cantera and Avenida Real Escondido Reserva Territorial la Hacienda",
+    "city": "Chihuahua"
+  },
+  "closures": {},
+  "timeline": [
+    {
+      "date": "April 7, 2024",
+      "milestone": "Announced"
+    }
+  ],
+  "dedicatoryPrayer": {},
+  "more": {
+    "FHECode": "CHIHU",
+    "nativeName": "Templo de Chihuahua (Spanish)",
+    "flag": "🇲🇽"
+  },
+  "services": {
+    "distributionCenter": false,
+    "templeHousing": false,
+    "cafeteria": false,
+    "templeClothing": false,
+    "arrivalCenter": false
+  },
+  "links": {
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/chihuahua-mexico-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/chihuahua-mexico-temple/",
+    "appointment": null
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org",
+      "full": "https://www.churchofjesuschrist.org/imgs/cler3ehe1x7yujukbgb838g0fft6tl28kbcv9vh3/full/1600%2C/0/default",
+      "caption": "Chihuahua Mexico Temple",
+      "subject": "cover",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/cler3ehe1x7yujukbgb838g0fft6tl28kbcv9vh3/full/800%2C/0/default"
+    },
+    {
+      "type": "photograph",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/chihuahua-mexico-temple/chihuahua-mexico-temple-61079-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/chihuahua-mexico-temple/chihuahua-mexico-temple-61079.jpg"
+    },
+    {
+      "caption": "January 2025 Courtesy of Google Temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/chihuahua-mexico-temple/chihuahua-mexico-temple-61080-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/chihuahua-mexico-temple/chihuahua-mexico-temple-61080.jpg",
+      "subject": "construction",
+      "credit": "January 2025 | Google",
+      "type": "photograph"
+    },
+    {
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "subject": "unofficial",
+      "caption": null,
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/chihuahua-mexico-temple/chihuahua-mexico-temple-61079-main.jpg",
+      "thumb": null
+    }
+  ]
+}

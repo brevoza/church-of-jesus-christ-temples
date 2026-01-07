@@ -1,0 +1,73 @@
+{
+  "id": "summit-new-jersey-temple",
+  "name": "Summit New Jersey Temple",
+  "description": "The Summit New Jersey Temple is in the planning phase, with no groundbreaking date or site location announced yet. President Russell M. Nelson revealed the intention to build this temple during the 194th Semiannual General Conference on October 6, 2024. It will be the first temple in New Jersey, serving approximately 35,000 Latter-day Saints across more than 60 congregations. The earliest missionary efforts in New Jersey began in 1832. Currently, the nearest temples for local members are the Manhattan New York Temple and the Philadelphia Pennsylvania Temple.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:34.506165Z",
+  "__createTime": "2025-10-17T01:24:34.506165Z",
+  "location": {
+    "latitude": null,
+    "country": "United States",
+    "postalCode": null,
+    "phone": null,
+    "city": "Summit",
+    "officialLocation": "New Jersey, United States",
+    "longitude": null,
+    "address": null,
+    "state": "New Jersey"
+  },
+  "services": {
+    "cafeteria": false,
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "templeClothing": false,
+    "distributionCenter": false
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "October 6, 2024"
+    }
+  ],
+  "closures": {},
+  "dedicatoryPrayer": {},
+  "more": {
+    "FHECode": "SUMMI",
+    "nativeName": "Summit New Jersey Temple (English)",
+    "flag": "🇺🇸"
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/summit-new-jersey-temple?lang=eng",
+    "dedicatoryPrayer": null,
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/summit-new-jersey-temple/"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "type": "photograph",
+      "subject": "cover",
+      "caption": "Summit New Jersey Temple",
+      "credit": "churchofjesuschrist.org",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/summit-new-jersey-temple/summit-new-jersey-temple-53853.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/summit-new-jersey-temple/summit-new-jersey-temple-53853.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "June 2023 Courtesy of Google A beautiful New Jersey meetinghouse near Summit",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/summit-new-jersey-temple/summit-new-jersey-temple-53853.jpg",
+      "credit": "June 2023 | Google",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/summit-new-jersey-temple/summit-new-jersey-temple-53853-thumb.jpg"
+    },
+    {
+      "credit": "19 June 2022 | Google",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "19 June 2022 Courtesy of Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/summit-new-jersey-temple/summit-new-jersey-temple-53842-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/summit-new-jersey-temple/summit-new-jersey-temple-53842.jpg"
+    }
+  ]
+}

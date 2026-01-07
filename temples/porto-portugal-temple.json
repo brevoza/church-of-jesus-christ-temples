@@ -1,0 +1,65 @@
+{
+  "id": "porto-portugal-temple",
+  "name": "Porto Portugal Temple",
+  "description": "The Porto Portugal Temple is currently in the planning phase, with no groundbreaking date or site location announced. An official rendering of the temple has not yet been made public. President Russell M. Nelson revealed the plans for the Porto Portugal Temple during the 195th Annual General Conference on April 6, 2025. Porto, the second-largest city in Portugal with around 1.3 million residents, is home to nearly 48,000 Latter-day Saints across more than 60 congregations. This temple will be the second in Portugal, following the Lisbon Portugal Temple, which was dedicated in 1975.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:27.342293Z",
+  "__createTime": "2025-10-17T01:24:27.342293Z",
+  "location": {
+    "longitude": null,
+    "state": null,
+    "postalCode": null,
+    "latitude": null,
+    "officialLocation": "Portugal",
+    "address": null,
+    "phone": null,
+    "city": "Porto",
+    "country": "Portugal"
+  },
+  "dedicatoryPrayer": {},
+  "services": {
+    "distributionCenter": false,
+    "arrivalCenter": false,
+    "templeClothing": false,
+    "templeHousing": false,
+    "cafeteria": false
+  },
+  "more": {
+    "FHECode": "PORTO",
+    "flag": "🇵🇹",
+    "nativeName": "Templo de Porto (Portuguese)"
+  },
+  "timeline": [
+    {
+      "date": "April 6, 2025",
+      "milestone": "Announced"
+    }
+  ],
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/porto-portugal-temple?lang=eng",
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/porto-portugal-temple/",
+    "appointment": null
+  },
+  "closures": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-portugal-temple/porto-portugal-temple-59004.jpg",
+      "credit": "churchofjesuschrist.org",
+      "subject": "cover",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-portugal-temple/porto-portugal-temple-59004.jpg",
+      "caption": "Porto Portugal Temple",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "3 August 2024 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/porto-portugal-temple/porto-portugal-temple-59004.jpg",
+      "caption": "3 August 2024 Courtesy of Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/porto-portugal-temple/porto-portugal-temple-59004-thumb.jpg",
+      "subject": "construction"
+    }
+  ]
+}

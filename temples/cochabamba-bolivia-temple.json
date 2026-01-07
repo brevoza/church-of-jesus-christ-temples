@@ -1,0 +1,839 @@
+{
+  "id": "cochabamba-bolivia-temple",
+  "name": "Cochabamba Bolivia Temple",
+  "description": "The Cochabamba Bolivia Temple is the first temple established in Bolivia. Prominently visible from its grounds is the Cristo de la Concordia statue on San Pedro hill, which is the largest statue of Christ globally, slightly taller than the Cristo Redentor in Rio de Janeiro. Both statues stand at 33 meters, symbolizing the years of Christ's life. During the groundbreaking ceremony, President Gordon B. Hinckley encouraged members to obtain a temple recommend and prepare for the temple's dedication. The temple, featuring a blend of hand-hewn Comanche granite and plaster, includes a central tower with four smaller towers and an angel Moroni statue.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:07.107945Z",
+  "__createTime": "2025-10-17T01:24:07.107945Z",
+  "info": {
+    "rooms": {
+      "baptistry": 1,
+      "instruction": 2,
+      "sealing": 3
+    },
+    "totalfloorarea": "35,500 square feet",
+    "site": "6.51 acres",
+    "numberDedicated": 82,
+    "elevation": "8,697 feet"
+  },
+  "location": {
+    "postalCode": null,
+    "longitude": -66.147644,
+    "state": null,
+    "officialLocation": "Alto Queru Queru, Cochabamba, Bolivia",
+    "phone": "(+591) 4-429-3161",
+    "latitude": -17.363644,
+    "address": "Av. Melchor Urquidi 1500 Alto Queru Queru",
+    "country": "Bolivia",
+    "city": "Cochabamba"
+  },
+  "services": {
+    "arrivalCenter": true,
+    "visitorsCenter": false,
+    "templeClothing": true,
+    "distributionCenter": true,
+    "templeHousing": true
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 30 April 2000 by Gordon B. Hinckley",
+    "text": "O God, our Eternal Father, Thou great Judge of the nations, we come unto Thee in solemn prayer.\nOur hearts are filled with thanksgiving on this historic day when we meet to dedicate this Thy holy house in Bolivia. How thankful we are for it. It is the fulfillment of our dreams, our hopes, our prayers, our faith.\nFather, it is beautiful to look upon. Its purposes are profound in their meaning. Here the higher ordinances of the gospel will be administered. Here the fulness of the priesthood will be exercised.\nIn this sacred edifice, as well as in other temples, will be carried forward a work unequaled in all the earth in behalf of those of Thy children who have lived and passed on to immortality. How wondrous are Thy works. How great Thy plan, O God. It is all possible because of the gift of Thy Son, who gave His life in an atoning sacrifice in behalf of all who have walked or will yet walk the earth.\nAnd now in the authority of the Holy Priesthood in us vested and in the name of Thine Only Begotten Son, we consecrate and dedicate to Thee and to Him this the Cochabamba Bolivia Temple of The Church of Jesus Christ of Latter-day Saints together with its associated structures.\nThis temple is Thy house, the House of the Lord. It is our gift, dear Father. We present it with love for Thee and for Thy divine Son.\nPlease accept of it and cause that Thy Holy Spirit may dwell here and be felt by all who come within these walls.\nFather, we dedicate the beautiful grounds on which this complex stands. May they ever speak of the wonders of Thy creation. We dedicate the footings, the foundation, the walls and windows, the roof and the figure of Moroni atop the steeple. We dedicate the Baptistry, the halls and offices, the endowment rooms, the celestial room, and the sealing rooms with their sacred altars. May this temple, together with its auxiliary structures, all be combined into a sacred complex built to assist the on-rolling of Thy work in this great nation of Bolivia.\nThis nation is named for Simon Bolivar, the great liberator of much of South America, who died the year Thy Restored Church was organized. May the incomparable principle of democracy be preserved forever in this republic. Bless the land and its people. May Thy work grow and prosper in this area of Thy vineyard.\nWe remember before Thee the sons and daughters of Father Lehi. Wilt Thou keep Thine ancient promises in their behalf. Lift from their shoulders the burdens of poverty and cause the shackles of darkness to fall from their eyes. May they rise to the glories of the past. May they recognize their Redeemer and be faithful and true Saints of the Most High. May they seek learning out of the best books (see D&amp;C 88:118). May the enlightenment of education bring new and wonderful opportunities into their lives.\nMay all who look upon Thy house do so with respect. May it be regarded as a sanctified and holy structure. May it never be defiled by unclean and mischievous hands.\nBless all who use it that they may be worthy before Thee. We pray for the temple presidency and for the matron and her associates. We pray for all who will serve here in any capacity as officers, workers, or patrons that this house may be sacred to each.\nLet Thy Holy Spirit touch the hearts of all who govern in the nations of the earth that they may be hospitable to Thy servants, that Thy work may prosper and Thy sons and daughters everywhere have cause to rejoice in their knowledge of the everlasting gospel.\nWe pray for the faithful tithe payers throughout the world. It is their consecrations which have made this holy temple possible. Bless them as Thou hast promised, and open the windows of heaven and shower down blessings upon them.\nNow, gracious Father, unto Thee we ascribe the honor and the praise and the glory, now and forevermore, and to Thy Beloved Son, our Redeemer, we lift our voices in love and gratitude as we pray unto Thee this day of dedication in His Holy Name, even that of Jesus Christ, amen."
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Monday, October 6, 2025 - Monday, October 20, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025 - Thursday, January 1, 2026"
+    ],
+    "2026": [
+      "Tuesday, February 17, 2026",
+      "Saturday, April 4, 2026",
+      "Monday, April 6, 2026 - Monday, April 20, 2026",
+      "Thursday, August 6, 2026",
+      "Saturday, October 3, 2026",
+      "Monday, October 5, 2026 - Monday, October 19, 2026",
+      "Thursday, December 24, 2026 - Friday, December 25, 2026"
+    ]
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/cochabamba-bolivia-temple?lang=eng",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/cochabamba-bolivia-temple/2000-04-30?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/cochabamba-bolivia-temple/",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=56"
+  },
+  "more": {
+    "nativeName": "Templo de Cochabamba (Spanish)",
+    "FHECode": "COCHA",
+    "flag": null
+  },
+  "timeline": [
+    {
+      "date": "January 13, 1995",
+      "milestone": "Announced"
+    },
+    {
+      "milestone": "Groundbreaking",
+      "by": "Gordon B. Hinckley",
+      "date": "November 10, 1996"
+    },
+    {
+      "milestone": "Dedicated",
+      "date": "April 30, 2000",
+      "by": "Gordon B. Hinckley"
+    },
+    {
+      "milestone": "Open House",
+      "date": "18–22 April 2000"
+    }
+  ],
+  "presidents": [
+    {
+      "president": "Rene Juan Cabrera Balanza",
+      "years": "2025–2025",
+      "matron": "Teresa de Perales Vizcarra de Cabrera"
+    },
+    {
+      "matron": "Blanca Vargas Alarcon de Coca",
+      "president": "Rogelio Coca Aldunate",
+      "years": "2022–2025"
+    },
+    {
+      "president": "Juan Carlos Mogrovejo Rocabado",
+      "years": "2019–2022",
+      "matron": "Deyzi Eusebia Cerruto Bozo de Mogrovejo"
+    },
+    {
+      "president": "Luis García Dávila",
+      "years": "2016–2019",
+      "matron": "María del Rosario Villarroel Ayala de García"
+    },
+    {
+      "matron": "Lona Lee Child Jensen",
+      "years": "2013–2016",
+      "president": "Jay Edwin Jensen"
+    },
+    {
+      "president": "Lee William Crayk",
+      "matron": "Connie Charlene Greenwall Crayk",
+      "years": "2010–2013"
+    },
+    {
+      "matron": "Elsa Bibiana Paz Soldan Estrada de González",
+      "president": "Abel Telesforo González Rebaza",
+      "years": "2007–2010"
+    },
+    {
+      "years": "2004–2007",
+      "matron": "Silvia Lunt Heywood",
+      "president": "David Evans Heywood"
+    },
+    {
+      "matron": "Joanne Arcella Davey Hardy",
+      "president": "Richard Wayne Hardy",
+      "years": "2002–2004"
+    },
+    {
+      "years": "2000–2002",
+      "president": "VerNon Arch Bingham",
+      "matron": "Bernice Powell Bingham"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Achacachi Bolivia District",
+      "type": "district"
+    },
+    {
+      "name": "Cobija Bolivia District",
+      "type": "district"
+    },
+    {
+      "type": "stake",
+      "name": "Cochabamba Bolivia Aeropuerto Stake"
+    },
+    {
+      "name": "Cochabamba Bolivia Alalay Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Cochabamba Bolivia Blanco Galindo Stake"
+    },
+    {
+      "name": "Cochabamba Bolivia Quillacollo Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Cochabamba Bolivia Sacaba Stake"
+    },
+    {
+      "name": "Cochabamba Bolivia Sarco Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Cochabamba Bolivia Universidad Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "El Alto Bolivia Litoral Stake"
+    },
+    {
+      "name": "El Alto Bolivia Los Andes Stake",
+      "type": "stake"
+    },
+    {
+      "name": "El Alto Bolivia Satélite Stake",
+      "type": "stake"
+    },
+    {
+      "name": "El Alto Bolivia Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Guayaramerín Bolivia District",
+      "type": "district"
+    },
+    {
+      "name": "La Paz Bolivia Alto San Pedro Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "La Paz Bolivia Calacoto Stake"
+    },
+    {
+      "type": "stake",
+      "name": "La Paz Bolivia Constitución Stake"
+    },
+    {
+      "name": "La Paz Bolivia Copacabana Stake",
+      "type": "stake"
+    },
+    {
+      "name": "La Paz Bolivia Miraflores Stake",
+      "type": "stake"
+    },
+    {
+      "type": "district",
+      "name": "Llallagua Bolivia District"
+    },
+    {
+      "name": "Montero Bolivia Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Oruro Bolivia Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Potosí Bolivia Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Riberalta Bolivia District",
+      "type": "district"
+    },
+    {
+      "type": "stake",
+      "name": "Santa Cruz Bolivia Abundancia Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Santa Cruz Bolivia Central Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Santa Cruz Bolivia El Bajío Stake"
+    },
+    {
+      "name": "Santa Cruz Bolivia Equipetrol Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Santa Cruz Bolivia La Colorada Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Santa Cruz Bolivia La Libertad Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Santa Cruz Bolivia La Merced Stake"
+    },
+    {
+      "name": "Santa Cruz Bolivia La Pampa Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Santa Cruz Bolivia Paraíso Stake"
+    },
+    {
+      "name": "Santa Cruz Bolivia Viru Viru Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Sucre Bolivia Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Trinidad Bolivia Stake",
+      "type": "stake"
+    }
+  ],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/e012ebb4075dc7976a314471fc0a3b3058e37c1a/full/800%2C/0/default",
+      "full": "https://www.churchofjesuschrist.org/imgs/e012ebb4075dc7976a314471fc0a3b3058e37c1a/full/1600%2C/0/default",
+      "caption": "Cochabamba Bolivia Temple",
+      "subject": "cover"
+    },
+    {
+      "caption": "© 2000, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13638-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13638.jpg",
+      "credit": "2000 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13640.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13640-thumb.jpg",
+      "subject": "official",
+      "credit": "2000 | Intellectual Reserve, Inc.",
+      "caption": "© 2000, Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13641-thumb.jpg",
+      "credit": "2000 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13641.jpg",
+      "caption": "© 2000, Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13642.jpg",
+      "credit": "2000 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13642-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2000, Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13658-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "credit": "1996 | Intellectual Reserve, Inc.",
+      "caption": "© 1996, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13658.jpg"
+    },
+    {
+      "caption": "© 4 March 2023, Erick Angel Chavez Mariscal.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-35560.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-35560-thumb.jpg",
+      "credit": "4 March 2023 | Erick Angel Chavez Mariscal",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-35561.jpg",
+      "credit": "4 March 2023 | Erick Angel Chavez Mariscal",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-35561-thumb.jpg",
+      "caption": "© 4 March 2023, Erick Angel Chavez Mariscal.",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "credit": "4 March 2023 | Erick Angel Chavez Mariscal",
+      "caption": "© 4 March 2023, Erick Angel Chavez Mariscal.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-35562-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-35562.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-35563.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-35563-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 4 March 2023, Erick Angel Chavez Mariscal.",
+      "credit": "4 March 2023 | Erick Angel Chavez Mariscal",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13701.jpg",
+      "credit": "9 December 2017 | Fredy C. Apaza Ramirez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13701-thumb.jpg",
+      "caption": "© 9 December 2017, Fredy C. Apaza Ramirez."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13699.jpg",
+      "type": "photograph",
+      "caption": "© 21 December 2016, Fredy C. Apaza Ramirez.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13699-thumb.jpg",
+      "credit": "21 December 2016 | Fredy C. Apaza Ramirez",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 22 October 2016, Fredy C. Apaza Ramirez.",
+      "credit": "22 October 2016 | Fredy C. Apaza Ramirez",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13700.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13700-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13703.jpg",
+      "credit": "22 October 2016 | Fredy C. Apaza Ramirez",
+      "caption": "© 22 October 2016, Fredy C. Apaza Ramirez.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13703-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "credit": "9 August 2016 | Fredy C. Apaza Ramirez",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13702.jpg",
+      "caption": "© 9 August 2016, Fredy C. Apaza Ramirez.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13702-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13675.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13675-thumb.jpg",
+      "credit": "16 June 2016 | Andrew Kelly Nelson",
+      "caption": "© 16 June 2016, Andrew Kelly Nelson.",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13685-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 13 December 2015, Charles R. Lyon.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13685.jpg",
+      "type": "photograph",
+      "credit": "13 December 2015 | Charles R. Lyon"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13677.jpg",
+      "caption": "© 25 July 2015, Andrew Kelly Nelson.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13677-thumb.jpg",
+      "type": "photograph",
+      "credit": "25 July 2015 | Andrew Kelly Nelson"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13678.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13678-thumb.jpg",
+      "subject": "gallery",
+      "credit": "25 July 2015 | Andrew Kelly Nelson",
+      "type": "photograph",
+      "caption": "© 25 July 2015, Andrew Kelly Nelson."
+    },
+    {
+      "type": "photograph",
+      "credit": "25 July 2015 | Andrew Kelly Nelson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13679-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13679.jpg",
+      "caption": "© 25 July 2015, Andrew Kelly Nelson."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13680.jpg",
+      "caption": "© 25 July 2015, Andrew Kelly Nelson.",
+      "credit": "25 July 2015 | Andrew Kelly Nelson",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13680-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13681.jpg",
+      "credit": "25 July 2015 | Andrew Kelly Nelson",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13681-thumb.jpg",
+      "caption": "© 25 July 2015, Andrew Kelly Nelson."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13682-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 25 July 2015, Andrew Kelly Nelson.",
+      "credit": "25 July 2015 | Andrew Kelly Nelson",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13682.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13683-thumb.jpg",
+      "credit": "25 July 2015 | Andrew Kelly Nelson",
+      "caption": "© 25 July 2015, Andrew Kelly Nelson.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13683.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13684.jpg",
+      "credit": "25 July 2015 | Andrew Kelly Nelson",
+      "caption": "© 25 July 2015, Andrew Kelly Nelson.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13684-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "credit": "4 July 2015 | Fredy C. Apaza Ramirez",
+      "caption": "© 4 July 2015, Fredy C. Apaza Ramirez.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13706-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13706.jpg",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13707.jpg",
+      "subject": "gallery",
+      "credit": "4 July 2015 | Fredy C. Apaza Ramirez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13707-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 4 July 2015, Fredy C. Apaza Ramirez."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13704.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13704-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 1 May 2015, Fredy C. Apaza Ramirez.",
+      "credit": "1 May 2015 | Fredy C. Apaza Ramirez",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 1 May 2015, Fredy C. Apaza Ramirez.",
+      "credit": "1 May 2015 | Fredy C. Apaza Ramirez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13705-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13705.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 10 January 2015, Fredy C. Apaza Ramirez.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13708.jpg",
+      "credit": "10 January 2015 | Fredy C. Apaza Ramirez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13708-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13709.jpg",
+      "caption": "© 10 January 2015, Fredy C. Apaza Ramirez.",
+      "credit": "10 January 2015 | Fredy C. Apaza Ramirez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13709-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 27 March 2013, Fredy C. Apaza Ramirez.",
+      "subject": "gallery",
+      "credit": "27 March 2013 | Fredy C. Apaza Ramirez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13723-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13723.jpg"
+    },
+    {
+      "credit": "5 December 2010 | Adhemar Arrazola",
+      "type": "photograph",
+      "caption": "© 5 December 2010, Adhemar Arrazola.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13696-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13696.jpg"
+    },
+    {
+      "caption": "© 5 December 2010, Adhemar Arrazola.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13697-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13697.jpg",
+      "credit": "5 December 2010 | Adhemar Arrazola"
+    },
+    {
+      "credit": "5 December 2010 | Adhemar Arrazola",
+      "caption": "© 5 December 2010, Adhemar Arrazola.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13698.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13698-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "credit": "31 July 2010 | Sara E. Apaza Gutierrez",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13659.jpg",
+      "caption": "© 31 July 2010, Sara E. Apaza Gutierrez.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13659-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13725.jpg",
+      "credit": "31 July 2010 | Fredy C. Apaza Ramirez",
+      "subject": "gallery",
+      "caption": "© 31 July 2010, Fredy C. Apaza Ramirez.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13725-thumb.jpg"
+    },
+    {
+      "caption": "© 10 April 2009, Fredy C. Apaza Ramirez.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13718-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13718.jpg",
+      "credit": "10 April 2009 | Fredy C. Apaza Ramirez",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13719-thumb.jpg",
+      "caption": "© 10 April 2009, Fredy C. Apaza Ramirez.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13719.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "10 April 2009 | Fredy C. Apaza Ramirez"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13720.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13720-thumb.jpg",
+      "type": "photograph",
+      "credit": "10 April 2009 | Fredy C. Apaza Ramirez",
+      "subject": "gallery",
+      "caption": "© 10 April 2009, Fredy C. Apaza Ramirez."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13716.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13716-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 9 April 2009, Fredy C. Apaza Ramirez.",
+      "type": "photograph",
+      "credit": "9 April 2009 | Fredy C. Apaza Ramirez"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 13 March 2009, Cristiano Moreira.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13665-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13665.jpg",
+      "credit": "13 March 2009 | Cristiano Moreira"
+    },
+    {
+      "caption": "© 13 March 2009, Cristiano Moreira.",
+      "credit": "13 March 2009 | Cristiano Moreira",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13666-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13666.jpg"
+    },
+    {
+      "credit": "12 March 2009 | Cristiano Moreira",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13660.jpg",
+      "caption": "© 12 March 2009, Cristiano Moreira.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13660-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13661-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 12 March 2009, Cristiano Moreira.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13661.jpg",
+      "credit": "12 March 2009 | Cristiano Moreira"
+    },
+    {
+      "caption": "© 12 March 2009, Cristiano Moreira.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13662-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13662.jpg",
+      "credit": "12 March 2009 | Cristiano Moreira",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "credit": "12 March 2009 | Cristiano Moreira",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13663-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13663.jpg",
+      "caption": "© 12 March 2009, Cristiano Moreira.",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13664-thumb.jpg",
+      "caption": "© 12 March 2009, Cristiano Moreira.",
+      "credit": "12 March 2009 | Cristiano Moreira",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13664.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13667.jpg",
+      "credit": "12 March 2009 | Cristiano Moreira",
+      "subject": "gallery",
+      "caption": "© 12 March 2009, Cristiano Moreira.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13667-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13668-thumb.jpg",
+      "caption": "© 12 March 2009, Cristiano Moreira.",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "12 March 2009 | Cristiano Moreira",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13668.jpg"
+    },
+    {
+      "credit": "12 March 2009 | Cristiano Moreira",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13669-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13669.jpg",
+      "subject": "gallery",
+      "caption": "© 12 March 2009, Cristiano Moreira."
+    },
+    {
+      "caption": "© 12 March 2009, Cristiano Moreira.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13670.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13670-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "12 March 2009 | Cristiano Moreira"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13671.jpg",
+      "credit": "12 March 2009 | Cristiano Moreira",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13671-thumb.jpg",
+      "caption": "© 12 March 2009, Cristiano Moreira.",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13721-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13721.jpg",
+      "caption": "© 9 January 2009, Fredy C. Apaza Ramirez.",
+      "credit": "9 January 2009 | Fredy C. Apaza Ramirez"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13724.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13724-thumb.jpg",
+      "caption": "© 21 October 2008, Juan Carlos Angulo.",
+      "credit": "21 October 2008 | Juan Carlos Angulo",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13714-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13714.jpg",
+      "credit": "21 March 2008 | Fredy C. Apaza Ramirez",
+      "caption": "© 21 March 2008, Fredy C. Apaza Ramirez.",
+      "subject": "gallery"
+    },
+    {
+      "credit": "20 March 2008 | Fredy C. Apaza Ramirez",
+      "type": "photograph",
+      "caption": "© 20 March 2008, Fredy C. Apaza Ramirez.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13722-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13722.jpg"
+    },
+    {
+      "caption": "© 26 February 2008, Aldo Horacio Castillo.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13672.jpg",
+      "credit": "26 February 2008 | Aldo Horacio Castillo",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13672-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13694-thumb.jpg",
+      "credit": "11 January 2008 | Adhemar Arrazola",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13694.jpg",
+      "caption": "© 11 January 2008, Adhemar Arrazola."
+    },
+    {
+      "subject": "gallery",
+      "credit": "11 January 2008 | Adhemar Arrazola",
+      "type": "photograph",
+      "caption": "© 11 January 2008, Adhemar Arrazola.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13695.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13695-thumb.jpg"
+    },
+    {
+      "caption": "© 11 December 2007, Aldo Horacio Castillo.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13673.jpg",
+      "credit": "11 December 2007 | Aldo Horacio Castillo",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13673-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13674.jpg",
+      "credit": "11 December 2007 | Aldo Horacio Castillo",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13674-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 11 December 2007, Aldo Horacio Castillo.",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 18 July 2007, Adhemar Arrazola.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13686.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13686-thumb.jpg",
+      "credit": "18 July 2007 | Adhemar Arrazola"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13689-thumb.jpg",
+      "credit": "18 July 2007 | Adhemar Arrazola",
+      "subject": "gallery",
+      "caption": "© 18 July 2007, Adhemar Arrazola.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13689.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13692.jpg",
+      "credit": "18 July 2007 | Adhemar Arrazola",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13692-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 18 July 2007, Adhemar Arrazola."
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 18 July 2007, Adhemar Arrazola.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13693.jpg",
+      "credit": "18 July 2007 | Adhemar Arrazola",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13693-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13710-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 4 December 2005, Edwin A. Padilla.",
+      "type": "photograph",
+      "credit": "4 December 2005 | Edwin A. Padilla",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13710.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cochabamba-bolivia-temple/cochabamba-bolivia-temple-13721-main.jpg",
+      "caption": null,
+      "thumb": null,
+      "credit": "© Fredy C. Apaza Ramirez. All rights reserved.",
+      "subject": "unofficial",
+      "type": "photograph"
+    },
+    {
+      "subject": "3d model",
+      "youtubeID": "MVRhZGUlDec",
+      "caption": "3D Model created by Brian Olson",
+      "type": "video"
+    }
+  ]
+}

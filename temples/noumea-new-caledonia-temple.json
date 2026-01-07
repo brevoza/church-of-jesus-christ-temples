@@ -1,0 +1,65 @@
+{
+  "id": "noumea-new-caledonia-temple",
+  "name": "Nouméa New Caledonia Temple",
+  "description": "The Nouméa New Caledonia Temple is in the planning phase, with no groundbreaking date or official site location announced. President Russell M. Nelson revealed the intention to build this temple during the 195th Annual General Conference on April 6, 2025. This temple will be the first for New Caledonia, which is home to over 2,500 members of The Church of Jesus Christ of Latter-day Saints. Nouméa, the capital, has a population of around 100,000. The first stake in New Caledonia was established in 2012, following the arrival of the first church members from Tahiti.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:23.778973Z",
+  "__createTime": "2025-10-17T01:24:23.778973Z",
+  "location": {
+    "phone": null,
+    "postalCode": null,
+    "officialLocation": "New Caledonia",
+    "latitude": null,
+    "longitude": null,
+    "address": null,
+    "country": "New Caledonia",
+    "state": null,
+    "city": "Nouméa"
+  },
+  "more": {
+    "nativeName": "Templo de Nouméa (French)",
+    "flag": "🇳🇨",
+    "FHECode": "NOUME"
+  },
+  "dedicatoryPrayer": {},
+  "services": {
+    "templeClothing": false,
+    "distributionCenter": false,
+    "templeHousing": false,
+    "cafeteria": false,
+    "arrivalCenter": false
+  },
+  "closures": {},
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 6, 2025"
+    }
+  ],
+  "links": {
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/noumea-new-caledonia-temple/",
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/noumea-new-caledonia-temple?lang=eng"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "caption": "Nouméa New Caledonia Temple",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/noumea-new-caledonia-temple/noumea-new-caledonia-temple-59007.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/noumea-new-caledonia-temple/noumea-new-caledonia-temple-59007.jpg",
+      "subject": "cover"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/noumea-new-caledonia-temple/noumea-new-caledonia-temple-59007-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/noumea-new-caledonia-temple/noumea-new-caledonia-temple-59007.jpg",
+      "subject": "construction",
+      "caption": "5 June 2024 Courtesy of Google",
+      "credit": "5 June 2024 | Google",
+      "type": "photograph"
+    }
+  ]
+}

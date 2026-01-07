@@ -1,0 +1,65 @@
+{
+  "id": "uyo-nigeria-temple",
+  "name": "Uyo Nigeria Temple",
+  "description": "The Uyo Nigeria Temple is in the planning phase, with no groundbreaking date or official site location announced yet. President Russell M. Nelson revealed the intention to build the temple during the 195th Annual General Conference on April 6, 2025. This temple will be the seventh in Nigeria, joining the operational Aba Nigeria Temple and five others currently in planning: Abuja, Benin City, Calabar, Eket, and Lagos. Nigeria has over 250,000 Latter-day Saints across nearly 850 congregations. The region is recognized as one of the fastest-growing areas for the Church globally.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:37.344853Z",
+  "__createTime": "2025-10-17T01:24:37.344853Z",
+  "location": {
+    "city": "Uyo",
+    "phone": null,
+    "officialLocation": "Nigeria",
+    "longitude": null,
+    "state": null,
+    "latitude": null,
+    "address": null,
+    "country": "Nigeria",
+    "postalCode": null
+  },
+  "closures": {},
+  "more": {
+    "flag": "🇳🇬",
+    "FHECode": "UYO",
+    "nativeName": "Uyo Nigeria Temple (English)"
+  },
+  "dedicatoryPrayer": {},
+  "services": {
+    "arrivalCenter": false,
+    "cafeteria": false,
+    "templeHousing": false,
+    "templeClothing": false,
+    "distributionCenter": false
+  },
+  "timeline": [
+    {
+      "date": "April 6, 2025",
+      "milestone": "Announced"
+    }
+  ],
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/uyo-nigeria-temple?lang=eng",
+    "appointment": null,
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/uyo-nigeria-temple/"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "caption": "Uyo Nigeria Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/uyo-nigeria-temple/uyo-nigeria-temple-59005.jpg",
+      "subject": "cover",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/uyo-nigeria-temple/uyo-nigeria-temple-59005.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/uyo-nigeria-temple/uyo-nigeria-temple-59005-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/uyo-nigeria-temple/uyo-nigeria-temple-59005.jpg",
+      "type": "photograph",
+      "credit": "14 March 2024 | Google",
+      "caption": "14 March 2024 Courtesy of Google",
+      "subject": "construction"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "toluca-mexico-temple",
+  "name": "Toluca Mexico Temple",
+  "description": "The Toluca Mexico Temple is in the planning phase, with no groundbreaking date set yet. The temple's location was announced on November 20, 2023, as a 4.87-acre site at the intersection of Calle Guadalupe Victoria and Calle Uruapan in the Colonia Las Jaras neighborhood of Metepec, southeast of Toluca. An official exterior rendering was made public on December 23, 2024. The design includes a single-story structure of approximately 19,000 square feet. President Russell M. Nelson revealed plans for the temple during the October 2022 General Conference.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:36.227353Z",
+  "__createTime": "2025-10-17T01:24:36.227353Z",
+  "info": {
+    "totalfloorarea": "19,000 square feet",
+    "elevation": "8,695 feet",
+    "site": "4.87 acres",
+    "rooms": {
+      "sealing": 2,
+      "instruction": 1,
+      "baptistry": 1
+    }
+  },
+  "location": {
+    "country": "Mexico",
+    "city": "Metepec",
+    "latitude": 19.25230253,
+    "address": "Calle Guadalupe Victória and Calle Uruapán Colonia Las Jaras",
+    "officialLocation": "Mexico",
+    "longitude": -99.626874,
+    "postalCode": "52166",
+    "phone": null,
+    "state": "Estado de Mexico"
+  },
+  "more": {
+    "flag": "🇲🇽",
+    "FHECode": "TOLUC",
+    "nativeName": "Templo de Toluca, México (Spanish)"
+  },
+  "services": {
+    "templeClothing": false,
+    "arrivalCenter": false,
+    "cafeteria": false,
+    "distributionCenter": false,
+    "templeHousing": false
+  },
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/toluca-mexico-temple/",
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/toluca-mexico-temple?lang=eng",
+    "appointment": null
+  },
+  "timeline": [
+    {
+      "date": "October 2, 2022",
+      "milestone": "Announced"
+    }
+  ],
+  "closures": {},
+  "dedicatoryPrayer": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "caption": "Toluca Mexico Temple",
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/iwtolueu7vtlimtwe4n7bqwiet5ok7cmgbmg8gor/full/800%2C/0/default",
+      "full": "https://www.churchofjesuschrist.org/imgs/iwtolueu7vtlimtwe4n7bqwiet5ok7cmgbmg8gor/full/1600%2C/0/default",
+      "subject": "cover"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/toluca-mexico-temple/toluca-mexico-temple-56185-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/toluca-mexico-temple/toluca-mexico-temple-56185.jpg",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "September 2019 Courtesy of Google Temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/toluca-mexico-temple/toluca-mexico-temple-43018-thumb.jpg",
+      "subject": "construction",
+      "credit": "September 2019 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/toluca-mexico-temple/toluca-mexico-temple-43018.jpg"
+    },
+    {
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "caption": null,
+      "type": "photograph",
+      "subject": "unofficial",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/toluca-mexico-temple/toluca-mexico-temple-56185-main.jpg",
+      "thumb": null
+    }
+  ]
+}

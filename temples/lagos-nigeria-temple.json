@@ -1,0 +1,286 @@
+{
+  "id": "lagos-nigeria-temple",
+  "name": "Lagos Nigeria Temple",
+  "description": "The Lagos Nigeria Temple will have its groundbreaking ceremony on May 10, 2025, presided over by Elder Alfred Kyungu, Africa West Area President. This temple will be built on a 2.7-acre site at the intersection of Rumens Road and Bourdillon Road in the Ikoyi neighborhood of Lagos. It will feature a single-level structure of approximately 19,800 square feet, along with an arrival center and patron housing. The announcement of the temple was made by President Russell M. Nelson during the 188th Semiannual General Conference, marking it as Nigeria's second temple after the Aba Nigeria Temple, which was dedicated in 2005. The Lagos Nigeria Temple will serve the growing community of 174,000 Latter-day Saints in Nigeria.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:17.187044Z",
+  "__createTime": "2025-10-17T01:24:17.187044Z",
+  "info": {
+    "rooms": {
+      "sealing": 2,
+      "instruction": 2,
+      "baptistry": 1
+    },
+    "elevation": "5 feet",
+    "site": "2.7 acres",
+    "totalfloorarea": "19,800 square feet"
+  },
+  "location": {
+    "postalCode": null,
+    "phone": null,
+    "officialLocation": "Nigeria",
+    "state": null,
+    "latitude": 6.44490729,
+    "address": "Rumens Road and Bourdillon Road Ikoyi",
+    "country": "Nigeria",
+    "longitude": 3.43138695,
+    "city": "Lagos"
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/lagos-nigeria-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/lagos-nigeria-temple/",
+    "dedicatoryPrayer": null,
+    "appointment": null
+  },
+  "services": {
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "templeClothing": false,
+    "cafeteria": false,
+    "distributionCenter": false
+  },
+  "closures": {},
+  "timeline": [
+    {
+      "date": "October 7, 2018",
+      "milestone": "Announced"
+    },
+    {
+      "milestone": "Groundbreaking",
+      "by": "Alfred Kyungu",
+      "date": "May 10, 2025"
+    }
+  ],
+  "dedicatoryPrayer": {},
+  "more": {
+    "FHECode": "LAGOS",
+    "flag": "🇳🇬",
+    "nativeName": "Templo de Lagos, Nigeria (English)"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "full": "https://www.churchofjesuschrist.org/imgs/h4e77fqjie32v5f5betgf47p00vllohkwof0fi3y/full/1600%2C/0/default",
+      "caption": "Lagos Nigeria Temple",
+      "type": "photograph",
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/h4e77fqjie32v5f5betgf47p00vllohkwof0fi3y/full/800%2C/0/default"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-58577.jpg",
+      "subject": "official",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-58577-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60141-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60141.jpg",
+      "type": "photograph",
+      "caption": "10 May 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Africa West Area Groundbreaking day",
+      "credit": "10 May 2025 | The Church of Jesus Christ of Latter-day Saints - Africa West Area",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60151-thumb.jpg",
+      "type": "photograph",
+      "credit": "10 May 2025 | The Church of Jesus Christ of Latter-day Saints - Africa West Area",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60151.jpg",
+      "caption": "10 May 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Africa West Area Groundbreaking day"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60144.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "10 May 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Africa West Area Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60144-thumb.jpg",
+      "credit": "10 May 2025 | The Church of Jesus Christ of Latter-day Saints - Africa West Area"
+    },
+    {
+      "caption": "10 May 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60212.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60212-thumb.jpg",
+      "credit": "10 May 2025 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "caption": "10 May 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60137-thumb.jpg",
+      "credit": "10 May 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60137.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "10 May 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Africa West Area Groundbreaking day",
+      "credit": "10 May 2025 | The Church of Jesus Christ of Latter-day Saints - Africa West Area",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60149.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60149-thumb.jpg"
+    },
+    {
+      "caption": "10 May 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Africa West Area Groundbreaking day",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60211-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60211.jpg",
+      "credit": "10 May 2025 | The Church of Jesus Christ of Latter-day Saints - Africa West Area",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60140-thumb.jpg",
+      "subject": "construction",
+      "credit": "10 May 2025 | The Church of Jesus Christ of Latter-day Saints - Africa West Area",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60140.jpg",
+      "caption": "10 May 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Africa West Area Groundbreaking day"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60143.jpg",
+      "type": "photograph",
+      "caption": "10 May 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Africa West Area Groundbreaking day",
+      "credit": "10 May 2025 | The Church of Jesus Christ of Latter-day Saints - Africa West Area",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60143-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60145-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60145.jpg",
+      "credit": "10 May 2025 | The Church of Jesus Christ of Latter-day Saints - Africa West Area",
+      "type": "photograph",
+      "caption": "10 May 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Africa West Area Groundbreaking day",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60146.jpg",
+      "caption": "10 May 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Africa West Area Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60146-thumb.jpg",
+      "credit": "10 May 2025 | The Church of Jesus Christ of Latter-day Saints - Africa West Area"
+    },
+    {
+      "caption": "10 May 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Africa West Area Groundbreaking day",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60148-thumb.jpg",
+      "type": "photograph",
+      "credit": "10 May 2025 | The Church of Jesus Christ of Latter-day Saints - Africa West Area",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60148.jpg"
+    },
+    {
+      "credit": "10 May 2025 | Intellectual Reserve, Inc.",
+      "caption": "10 May 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60210.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60210-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "caption": "10 May 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60209.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60209-thumb.jpg",
+      "credit": "10 May 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60138-thumb.jpg",
+      "caption": "10 May 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Africa West Area Groundbreaking day",
+      "subject": "construction",
+      "credit": "10 May 2025 | The Church of Jesus Christ of Latter-day Saints - Africa West Area",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60138.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60139-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60139.jpg",
+      "caption": "10 May 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Africa West Area Groundbreaking day",
+      "subject": "construction",
+      "credit": "10 May 2025 | The Church of Jesus Christ of Latter-day Saints - Africa West Area"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60142-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60142.jpg",
+      "subject": "construction",
+      "credit": "10 May 2025 | The Church of Jesus Christ of Latter-day Saints - Africa West Area",
+      "caption": "10 May 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Africa West Area Groundbreaking day"
+    },
+    {
+      "caption": "10 May 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Africa West Area Groundbreaking day",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60147-thumb.jpg",
+      "type": "photograph",
+      "credit": "10 May 2025 | The Church of Jesus Christ of Latter-day Saints - Africa West Area",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60147.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60150.jpg",
+      "subject": "construction",
+      "credit": "10 May 2025 | The Church of Jesus Christ of Latter-day Saints - Africa West Area",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60150-thumb.jpg",
+      "type": "photograph",
+      "caption": "10 May 2025 Courtesy of The Church of Jesus Christ of Latter-day Saints - Africa West Area Groundbreaking day"
+    },
+    {
+      "subject": "construction",
+      "credit": "10 May 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60207-thumb.jpg",
+      "type": "photograph",
+      "caption": "10 May 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60207.jpg"
+    },
+    {
+      "caption": "10 May 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60206-thumb.jpg",
+      "credit": "10 May 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60206.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60205.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60205-thumb.jpg",
+      "credit": "10 May 2025 | Intellectual Reserve, Inc.",
+      "caption": "10 May 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60208.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-60208-thumb.jpg",
+      "caption": "10 May 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "credit": "10 May 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-33755-thumb.jpg",
+      "caption": "July 2021 Courtesy of Google Temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-33755.jpg",
+      "type": "photograph",
+      "credit": "July 2021 | Google",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": null,
+      "subject": "unofficial",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lagos-nigeria-temple/lagos-nigeria-temple-58577-main.jpg",
+      "thumb": null
+    },
+    {
+      "type": "video",
+      "youtubeID": "WW7fAug7QX0",
+      "caption": "Groundbreaking ceremony video created by The Church of Jesus Christ of Latter-day Saints",
+      "subject": "other"
+    }
+  ]
+}

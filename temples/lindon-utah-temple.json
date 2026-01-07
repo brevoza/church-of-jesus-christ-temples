@@ -1,0 +1,810 @@
+{
+  "id": "lindon-utah-temple",
+  "name": "Lindon Utah Temple",
+  "description": "The Lindon Utah Temple's groundbreaking took place on April 23, 2022, in Lindon, Utah. Elder Kevin W. Pearson, president of the Utah Area, led the event, which included a dedicatory prayer for the temple's construction to benefit the community. The temple will be a three-story structure, approximately 81,000 square feet, featuring double spires and a granite exterior. It will include various ordinance spaces, a baptistry, and landscaping designed to reflect the area's agricultural heritage. Announced by President Russell M. Nelson on October 4, 2020, this temple will be the twenty-fifth in Utah and the seventh in Utah County.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:18.189045Z",
+  "__createTime": "2025-10-17T01:24:18.189045Z",
+  "info": {
+    "rooms": {
+      "sealing": 4,
+      "baptistry": 2,
+      "instruction": 4
+    },
+    "totalfloorarea": "87,005 square feet",
+    "site": "11.87 acres",
+    "elevation": "4,817 feet"
+  },
+  "location": {
+    "officialLocation": "Lindon, Utah, United States",
+    "phone": null,
+    "address": "Approximately 850 East Center Street",
+    "postalCode": null,
+    "city": "Lindon",
+    "longitude": -111.6953838,
+    "country": "United States",
+    "latitude": 40.33730438,
+    "state": "Utah"
+  },
+  "links": {
+    "dedicatoryPrayer": null,
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/lindon-utah-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/lindon-utah-temple/"
+  },
+  "services": {
+    "templeHousing": false,
+    "arrivalCenter": false,
+    "templeClothing": false,
+    "cafeteria": false,
+    "distributionCenter": false
+  },
+  "more": {
+    "FHECode": "LINDO",
+    "nativeName": "Lindon Utah Temple (English)",
+    "flag": "🇺🇸"
+  },
+  "dedicatoryPrayer": {},
+  "timeline": [
+    {
+      "date": "October 4, 2020",
+      "milestone": "Announced"
+    },
+    {
+      "by": "Kevin W. Pearson",
+      "date": "April 23, 2022",
+      "milestone": "Groundbreaking"
+    }
+  ],
+  "closures": {},
+  "presidents": [
+    {
+      "matron": "Elizabeth Ann Prestwich Brätt",
+      "president": "Lynn McKinlay Brätt",
+      "years": ""
+    }
+  ],
+  "districts": [],
+  "media": [
+    {
+      "subject": "cover",
+      "thumb": "https://churchofjesuschrist.org/imgs/a541357d82b811eca9f8eeeeac1e3637d46e53d8/full/800%2C/0/default",
+      "full": "https://churchofjesuschrist.org/imgs/a541357d82b811eca9f8eeeeac1e3637d46e53d8/full/1600%2C/0/default",
+      "caption": "Lindon Utah Temple",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2021, Lindon City (coloring added for effect). Concept site plan",
+      "credit": "2021 | Lindon City (coloring added for effect)",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-20389.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-20389-thumb.jpg",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "credit": "2021 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-19216.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-19216-thumb.jpg",
+      "caption": "© 2021, Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 30 September 2025, Dana Henriksen. Lindon Utah Temple with reflection",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-64804.jpg",
+      "credit": "30 September 2025 | Dana Henriksen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-64804-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "18 September 2025 | Greg Farley",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-64454-thumb.jpg",
+      "caption": "© 18 September 2025, Greg Farley.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-64454.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "17 September 2025 | Dana Henriksen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-64390.jpg",
+      "subject": "gallery",
+      "caption": "© 17 September 2025, Dana Henriksen. Cosmos and sunflowers with the Lindon Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-64390-thumb.jpg"
+    },
+    {
+      "caption": "© 8 September 2025, Andrea Burns. Sunflowers and sunset at the Lindon Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-64116.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-64116-thumb.jpg",
+      "type": "photograph",
+      "credit": "8 September 2025 | Andrea Burns"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-63318.jpg",
+      "type": "photograph",
+      "caption": "© 16 August 2025, Brent R.",
+      "subject": "gallery",
+      "credit": "16 August 2025 | Brent R.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-63318-thumb.jpg"
+    },
+    {
+      "credit": "6 August 2025 | Christian Peay",
+      "type": "photograph",
+      "caption": "© 6 August 2025, Christian Peay.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62939-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62939.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62011.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62011-thumb.jpg",
+      "type": "photograph",
+      "credit": "3 July 2025 | Greg Farley",
+      "caption": "© 3 July 2025, Greg Farley."
+    },
+    {
+      "caption": "15 September 2025 Courtesy of Jake Booth Lindon Utah Temple at sunset",
+      "credit": "15 September 2025 | Jake Booth",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-64397.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-64397-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "14 September 2025 | Stephen Kent Ehat",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-64334.jpg",
+      "caption": "14 September 2025 Courtesy of Stephen Kent Ehat View of wildflowers now growing outside east wall and fence",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-64334-thumb.jpg"
+    },
+    {
+      "credit": "13 September 2025 | Merrill Ranstrom",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-64327.jpg",
+      "caption": "13 September 2025 Courtesy of Merrill Ranstrom View of the Lindon Utah Temple from Big Baldy Mountain",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-64327-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-64129.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-64129-thumb.jpg",
+      "caption": "8 September 2025 Courtesy of Gretchen Smoot",
+      "type": "photograph",
+      "credit": "8 September 2025 | Gretchen Smoot"
+    },
+    {
+      "caption": "2 September 2025 Courtesy of Gretchen Smoot",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-64130-thumb.jpg",
+      "credit": "2 September 2025 | Gretchen Smoot",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-64130.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-64131-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-64131.jpg",
+      "credit": "2 September 2025 | Gretchen Smoot",
+      "caption": "2 September 2025 Courtesy of Gretchen Smoot"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "2 September 2025 | Jenee Ricks",
+      "caption": "2 September 2025 Courtesy of Jenee Ricks",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-63911-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-63911.jpg"
+    },
+    {
+      "caption": "1 September 2025 Courtesy of Deanna Fulcher",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-63817-thumb.jpg",
+      "subject": "construction",
+      "credit": "1 September 2025 | Deanna Fulcher",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-63817.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-63611.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-63611-thumb.jpg",
+      "caption": "28 August 2025 Courtesy of Dana Henriksen Lindon Utah Temple with reflection after morning rain showers",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "28 August 2025 | Dana Henriksen"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-63612-thumb.jpg",
+      "type": "photograph",
+      "caption": "28 August 2025 Courtesy of Dana Henriksen Lindon Utah Temple with reflection after morning rain showers",
+      "credit": "28 August 2025 | Dana Henriksen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-63612.jpg"
+    },
+    {
+      "credit": "22 August 2025 | Bonnie Andersen",
+      "subject": "construction",
+      "caption": "22 August 2025 Courtesy of Bonnie Andersen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-63523-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-63523.jpg"
+    },
+    {
+      "credit": "22 August 2025 | Bonnie Andersen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-63524.jpg",
+      "subject": "construction",
+      "caption": "22 August 2025 Courtesy of Bonnie Andersen",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-63524-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "22 August 2025 Courtesy of Bonnie Andersen",
+      "type": "photograph",
+      "credit": "22 August 2025 | Bonnie Andersen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-63526.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-63526-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-64128.jpg",
+      "credit": "22 August 2025 | Gretchen Smoot",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-64128-thumb.jpg",
+      "caption": "22 August 2025 Courtesy of Gretchen Smoot",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "credit": "13 August 2025 | Jenee Ricks",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-63208-thumb.jpg",
+      "type": "photograph",
+      "caption": "13 August 2025 Courtesy of Jenee Ricks",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-63208.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-63211-thumb.jpg",
+      "caption": "13 August 2025 Courtesy of Jenee Ricks",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-63211.jpg",
+      "type": "photograph",
+      "credit": "13 August 2025 | Jenee Ricks"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "9 August 2025 Courtesy of Stephen Kent Ehat The moon over Utah Lake and the Lindon Utah Temple at 5:30 a.m.",
+      "credit": "9 August 2025 | Stephen Kent Ehat",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-63056.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-63056-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62766.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62766-thumb.jpg",
+      "caption": "30 July 2025 Courtesy of Rob Moon",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "30 July 2025 | Rob Moon"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62884-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62884.jpg",
+      "credit": "30 July 2025 | Jenee Ricks",
+      "caption": "30 July 2025 Courtesy of Jenee Ricks",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "credit": "29 July 2025 | Brent R.",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62737.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62737-thumb.jpg",
+      "caption": "29 July 2025 Courtesy of Brent R."
+    },
+    {
+      "credit": "29 July 2025 | Gretchen Smoot",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62754-thumb.jpg",
+      "caption": "29 July 2025 Courtesy of Gretchen Smoot",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62754.jpg"
+    },
+    {
+      "caption": "29 July 2025 Courtesy of Gretchen Smoot",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62755-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62755.jpg",
+      "credit": "29 July 2025 | Gretchen Smoot"
+    },
+    {
+      "caption": "29 July 2025 Courtesy of Gretchen Smoot",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62756.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62756-thumb.jpg",
+      "credit": "29 July 2025 | Gretchen Smoot"
+    },
+    {
+      "credit": "29 July 2025 | Gretchen Smoot",
+      "caption": "29 July 2025 Courtesy of Gretchen Smoot",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62757.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62757-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "28 July 2025 | John Bozung",
+      "caption": "28 July 2025 Courtesy of John Bozung",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62730-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62730.jpg"
+    },
+    {
+      "caption": "27 July 2025 Courtesy of Brent R.",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62727-thumb.jpg",
+      "credit": "27 July 2025 | Brent R.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62727.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62728.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62728-thumb.jpg",
+      "caption": "27 July 2025 Courtesy of Brent R.",
+      "credit": "27 July 2025 | Brent R."
+    },
+    {
+      "caption": "27 July 2025 Courtesy of Brent R.",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62729.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62729-thumb.jpg",
+      "type": "photograph",
+      "credit": "27 July 2025 | Brent R."
+    },
+    {
+      "subject": "construction",
+      "caption": "24 July 2025 Courtesy of Brent R.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62641-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62641.jpg",
+      "type": "photograph",
+      "credit": "24 July 2025 | Brent R."
+    },
+    {
+      "credit": "24 July 2025 | Brent R.",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62642-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62642.jpg",
+      "caption": "24 July 2025 Courtesy of Brent R."
+    },
+    {
+      "caption": "24 July 2025 Courtesy of Brent R.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62643-thumb.jpg",
+      "credit": "24 July 2025 | Brent R.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62643.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62894-thumb.jpg",
+      "subject": "construction",
+      "credit": "22 July 2025 | Jenee Ricks",
+      "caption": "22 July 2025 Courtesy of Jenee Ricks",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62894.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62663.jpg",
+      "credit": "12 July 2025 | Clayton Holbrook",
+      "caption": "12 July 2025 Courtesy of Clayton Holbrook View from photographer's front porch",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62663-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62895-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62895.jpg",
+      "subject": "construction",
+      "caption": "8 July 2025 Courtesy of Jenee Ricks",
+      "credit": "8 July 2025 | Jenee Ricks",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "credit": "5 July 2025 | Brady Hanks",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62043-thumb.jpg",
+      "caption": "5 July 2025 Courtesy of Brady Hanks Dusk at the Lindon Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62043.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "5 July 2025 Courtesy of Brent R. Temple at dusk",
+      "credit": "5 July 2025 | Brent R.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62050.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62050-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62051-thumb.jpg",
+      "caption": "5 July 2025 Courtesy of Brent R. Temple at dusk",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62051.jpg",
+      "type": "photograph",
+      "credit": "5 July 2025 | Brent R.",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62099-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "5 July 2025 Courtesy of Benjamin D Brandt",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62099.jpg",
+      "credit": "5 July 2025 | Benjamin D Brandt"
+    },
+    {
+      "credit": "5 July 2025 | Benjamin D Brandt",
+      "caption": "5 July 2025 Courtesy of Benjamin D Brandt",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62100-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-62100.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61983-thumb.jpg",
+      "caption": "3 July 2025 Courtesy of Ralph Zobell",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61983.jpg",
+      "credit": "3 July 2025 | Ralph Zobell",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61962-thumb.jpg",
+      "type": "photograph",
+      "caption": "2 July 2025 Courtesy of Brent R. Semi trucks loaded with furniture arrive a temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61962.jpg",
+      "credit": "2 July 2025 | Brent R."
+    },
+    {
+      "caption": "2 July 2025 Courtesy of Brent R. Movers carefully unload and unpackage beautifully crafted chairs from their individual boxes",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "2 July 2025 | Brent R.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61994-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61994.jpg"
+    },
+    {
+      "credit": "2 July 2025 | Brent R.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61967.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61967-thumb.jpg",
+      "caption": "2 July 2025 Courtesy of Brent R. Beautiful view of the nearly completed temple in the early morning light",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61968-thumb.jpg",
+      "caption": "2 July 2025 Courtesy of Brent R. Beautiful view of the nearly completed temple in the early morning light",
+      "type": "photograph",
+      "credit": "2 July 2025 | Brent R.",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61968.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "2 July 2025 Courtesy of Brent R. Beautiful view of the nearly completed temple in the early morning light",
+      "credit": "2 July 2025 | Brent R.",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61969.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61969-thumb.jpg"
+    },
+    {
+      "credit": "2 July 2025 | Brent R.",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61970-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61970.jpg",
+      "caption": "2 July 2025 Courtesy of Brent R. Beautiful view of the nearly completed temple in the early morning light",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61971-thumb.jpg",
+      "credit": "2 July 2025 | Brent R.",
+      "caption": "2 July 2025 Courtesy of Brent R. Beautiful view of the nearly completed temple in the early morning light",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61971.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "1 July 2025 | Todd Millett",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61930-thumb.jpg",
+      "caption": "1 July 2025 Courtesy of Todd Millett Delivering furniture",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61930.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61931.jpg",
+      "type": "photograph",
+      "caption": "1 July 2025 Courtesy of Todd Millett Delivering furniture",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61931-thumb.jpg",
+      "credit": "1 July 2025 | Todd Millett"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61639.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61639-thumb.jpg",
+      "credit": "26 June 2025 | Pam Burt",
+      "caption": "26 June 2025 Courtesy of Pam Burt",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "credit": "26 June 2025 | Pam Burt",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61640-thumb.jpg",
+      "subject": "construction",
+      "caption": "26 June 2025 Courtesy of Pam Burt",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61640.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61641-thumb.jpg",
+      "credit": "26 June 2025 | Pam Burt",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61641.jpg",
+      "caption": "26 June 2025 Courtesy of Pam Burt"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61642.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61642-thumb.jpg",
+      "caption": "26 June 2025 Courtesy of Pam Burt",
+      "credit": "26 June 2025 | Pam Burt",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61643-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61643.jpg",
+      "credit": "26 June 2025 | Pam Burt",
+      "subject": "construction",
+      "caption": "26 June 2025 Courtesy of Pam Burt",
+      "type": "photograph"
+    },
+    {
+      "caption": "26 June 2025 Courtesy of Pam Burt",
+      "credit": "26 June 2025 | Pam Burt",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61644.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61644-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61645.jpg",
+      "caption": "26 June 2025 Courtesy of Pam Burt",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61645-thumb.jpg",
+      "credit": "26 June 2025 | Pam Burt"
+    },
+    {
+      "subject": "construction",
+      "caption": "25 June 2025 Courtesy of Jonas Scoubes View of the Lindon Utah Temple as seen from Saratoga Springs, Utah",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61598-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61598.jpg",
+      "credit": "25 June 2025 | Jonas Scoubes"
+    },
+    {
+      "subject": "construction",
+      "caption": "20 June 2025 Courtesy of Paul Miller Summer solstice sunrise over the Lindon Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61496-thumb.jpg",
+      "credit": "20 June 2025 | Paul Miller",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61496.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61499.jpg",
+      "credit": "20 June 2025 | Paul Miller",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61499-thumb.jpg",
+      "subject": "construction",
+      "caption": "20 June 2025 Courtesy of Paul Miller Summer solstice sunrise over the Lindon Utah Temple"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61500-thumb.jpg",
+      "caption": "20 June 2025 Courtesy of Paul Miller Summer solstice sunrise over the Lindon Utah Temple",
+      "credit": "20 June 2025 | Paul Miller",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61500.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "20 June 2025 | Paul Miller",
+      "caption": "20 June 2025 Courtesy of Paul Miller Summer solstice sunrise over the Lindon Utah Temple",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61501-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61501.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61401-thumb.jpg",
+      "caption": "19 June 2025 Courtesy of Kenny Larsen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61401.jpg",
+      "credit": "19 June 2025 | Kenny Larsen",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "caption": "19 June 2025 Courtesy of Kenny Larsen",
+      "type": "photograph",
+      "credit": "19 June 2025 | Kenny Larsen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61402-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61402.jpg"
+    },
+    {
+      "caption": "19 June 2025 Courtesy of Kenny Larsen",
+      "credit": "19 June 2025 | Kenny Larsen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61403-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61403.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61106.jpg",
+      "subject": "construction",
+      "caption": "11 June 2025 Courtesy of Stephen Kent Ehat Full moon (\"Strawberry Moon\") over the Lindon Utah Temple",
+      "credit": "11 June 2025 | Stephen Kent Ehat",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61106-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61074.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61074-thumb.jpg",
+      "credit": "9 June 2025 | Brent R.",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "9 June 2025 Courtesy of Brent R. Asphalt parking stripes have been painted"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61075.jpg",
+      "type": "photograph",
+      "credit": "9 June 2025 | Brent R.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61075-thumb.jpg",
+      "caption": "9 June 2025 Courtesy of Brent R. Asphalt parking stripes have been painted"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61076-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61076.jpg",
+      "caption": "9 June 2025 Courtesy of Brent R. Asphalt parking stripes have been painted",
+      "credit": "9 June 2025 | Brent R."
+    },
+    {
+      "credit": "9 June 2025 | Brent R.",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "9 June 2025 Courtesy of Brent R. Asphalt parking stripes have been painted",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61077-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61077.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61083-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61083.jpg",
+      "credit": "9 June 2025 | Reed E",
+      "caption": "9 June 2025 Courtesy of Reed E"
+    },
+    {
+      "subject": "construction",
+      "caption": "9 June 2025 Courtesy of Reed E",
+      "type": "photograph",
+      "credit": "9 June 2025 | Reed E",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61084-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61084.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "9 June 2025 Courtesy of Reed E",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61085-thumb.jpg",
+      "credit": "9 June 2025 | Reed E",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61085.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "9 June 2025 Courtesy of Reed E",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61086-thumb.jpg",
+      "credit": "9 June 2025 | Reed E",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61086.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "credit": "9 June 2025 | Reed E",
+      "caption": "9 June 2025 Courtesy of Reed E",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61088.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61088-thumb.jpg"
+    },
+    {
+      "credit": "9 June 2025 | Reed E",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61090-thumb.jpg",
+      "caption": "9 June 2025 Courtesy of Reed E",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-61090.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-60992.jpg",
+      "caption": "7 June 2025 Courtesy of Brayden Barney",
+      "subject": "construction",
+      "credit": "7 June 2025 | Brayden Barney",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-60992-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "6 June 2025 Courtesy of Brent R. Slurry seal applied to the asphalt in preparation to paint parking stripes",
+      "credit": "6 June 2025 | Brent R.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-60953.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-60953-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-60954.jpg",
+      "caption": "6 June 2025 Courtesy of Brent R. Slurry seal applied to the asphalt in preparation to paint parking stripes",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-60954-thumb.jpg",
+      "credit": "6 June 2025 | Brent R.",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-60955-thumb.jpg",
+      "credit": "6 June 2025 | Brent R.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-60955.jpg",
+      "subject": "construction",
+      "caption": "6 June 2025 Courtesy of Brent R. Slurry seal applied to the asphalt in preparation to paint parking stripes"
+    },
+    {
+      "type": "photograph",
+      "caption": "24 May 2025 Courtesy of Rob Moon",
+      "subject": "construction",
+      "credit": "24 May 2025 | Rob Moon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-60877-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-60877.jpg"
+    },
+    {
+      "caption": null,
+      "subject": "unofficial",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/lindon-utah-temple/lindon-utah-temple-64454-main.jpg",
+      "type": "photograph",
+      "thumb": null,
+      "credit": "© Greg Farley. All rights reserved."
+    },
+    {
+      "youtubeID": "K4mmBlvf5tM",
+      "type": "video",
+      "caption": "3D Model created by Brian Olson",
+      "subject": "3d model"
+    },
+    {
+      "caption": "Groundbreaking video created by The Church of Jesus Christ of Latter-day Saints",
+      "subject": "other",
+      "type": "video",
+      "youtubeID": "a37hHZKybms"
+    }
+  ]
+}

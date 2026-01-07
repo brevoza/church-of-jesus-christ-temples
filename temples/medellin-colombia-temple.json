@@ -1,0 +1,65 @@
+{
+  "id": "medellin-colombia-temple",
+  "name": "Medellín Colombia Temple",
+  "description": "The Medellín Colombia Temple is in the planning phase, with no groundbreaking date or official site location announced. President Russell M. Nelson revealed the intention to build this temple during the 194th Semiannual General Conference on October 6, 2024. Once completed, it will be the fourth temple in Colombia, joining the Barranquilla, Bogotá, and Cali temples. Medellín is Colombia's second largest city, and the country currently has over 215,000 Latter-day Saints across nearly 260 congregations. Missionaries first arrived in Colombia in 1966.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:20.687058Z",
+  "__createTime": "2025-10-17T01:24:20.687058Z",
+  "location": {
+    "postalCode": null,
+    "city": "Medellín",
+    "phone": null,
+    "latitude": null,
+    "officialLocation": "Colombia",
+    "longitude": null,
+    "address": null,
+    "country": "Colombia",
+    "state": null
+  },
+  "closures": {},
+  "more": {
+    "nativeName": "Templo de Medellín (Spanish)",
+    "flag": "🇨🇴",
+    "FHECode": "MEDEL"
+  },
+  "dedicatoryPrayer": {},
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "October 6, 2024"
+    }
+  ],
+  "services": {
+    "arrivalCenter": false,
+    "cafeteria": false,
+    "templeHousing": false,
+    "distributionCenter": false,
+    "templeClothing": false
+  },
+  "links": {
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/medellin-colombia-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/medellin-colombia-temple/",
+    "appointment": null
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "caption": "Medellín Colombia Temple",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medellin-colombia-temple/medellin-colombia-temple-53829.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medellin-colombia-temple/medellin-colombia-temple-53829.jpg",
+      "subject": "cover"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/medellin-colombia-temple/medellin-colombia-temple-53829.jpg",
+      "subject": "construction",
+      "caption": "14 February 2024 Courtesy of Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/medellin-colombia-temple/medellin-colombia-temple-53829-thumb.jpg",
+      "credit": "14 February 2024 | Google",
+      "type": "photograph"
+    }
+  ]
+}

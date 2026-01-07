@@ -1,0 +1,139 @@
+{
+  "id": "oslo-norway-temple",
+  "name": "Oslo Norway Temple",
+  "description": "The Oslo Norway Temple is currently in the planning phase, with no groundbreaking date set. On May 1, 2023, the official exterior rendering was made public, and the temple will be situated on an 8-acre site at the intersection of Smedsvingen and Ravnsborgveien roads in Hvalstad, Norway. The design includes a single-story structure of approximately 10,800 square feet, featuring patron housing and arrival facilities. President Russell M. Nelson announced the construction plans during the 191st Annual General Conference on April 4, 2021. This temple will be the first in Norway, which has around 5,000 Latter-day Saints.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:25.130965Z",
+  "__createTime": "2025-10-17T01:24:25.130965Z",
+  "info": {
+    "elevation": "110 feet",
+    "totalfloorarea": "10,800 square feet",
+    "site": "8 acres",
+    "rooms": {
+      "instruction": 1,
+      "sealing": 1,
+      "baptistry": 1
+    }
+  },
+  "location": {
+    "country": "Norway",
+    "city": "Hvalstad",
+    "latitude": 59.85795039,
+    "longitude": 10.48033456,
+    "phone": null,
+    "state": null,
+    "postalCode": null,
+    "address": "Smedsvingen and Ravnsborgveien",
+    "officialLocation": "Norway"
+  },
+  "more": {
+    "FHECode": "OSLO",
+    "flag": "🇳🇴",
+    "nativeName": "Oslo Norge Tempel (Norwegian)"
+  },
+  "dedicatoryPrayer": {},
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 4, 2021"
+    }
+  ],
+  "services": {
+    "templeHousing": false,
+    "templeClothing": false,
+    "cafeteria": false,
+    "distributionCenter": false,
+    "arrivalCenter": false
+  },
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/oslo-norway-temple/",
+    "appointment": null,
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/oslo-norway-temple?lang=eng"
+  },
+  "closures": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "caption": "Oslo Norway Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/oslo-norway-temple/oslo-norway-temple-36303.jpg",
+      "subject": "cover",
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/oslo-norway-temple/oslo-norway-temple-36303.jpg"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/oslo-norway-temple/oslo-norway-temple-36303.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/oslo-norway-temple/oslo-norway-temple-36303-thumb.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "caption": "© 2023, Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "17 July 2024 Courtesy of Daniel Looking out toward the temple site",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/oslo-norway-temple/oslo-norway-temple-57522.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/oslo-norway-temple/oslo-norway-temple-57522-thumb.jpg",
+      "type": "photograph",
+      "credit": "17 July 2024 | Daniel"
+    },
+    {
+      "caption": "18 June 2023 Courtesy of Aaron Nuffer",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/oslo-norway-temple/oslo-norway-temple-38101.jpg",
+      "credit": "18 June 2023 | Aaron Nuffer",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/oslo-norway-temple/oslo-norway-temple-38101-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/oslo-norway-temple/oslo-norway-temple-38102.jpg",
+      "credit": "18 June 2023 | Aaron Nuffer",
+      "caption": "18 June 2023 Courtesy of Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/oslo-norway-temple/oslo-norway-temple-38102-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "18 June 2023 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/oslo-norway-temple/oslo-norway-temple-38103.jpg",
+      "caption": "18 June 2023 Courtesy of Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/oslo-norway-temple/oslo-norway-temple-38103-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "2 May 2023 Courtesy of Stein Pedersen Temple site",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/oslo-norway-temple/oslo-norway-temple-36428-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/oslo-norway-temple/oslo-norway-temple-36428.jpg",
+      "credit": "2 May 2023 | Stein Pedersen"
+    },
+    {
+      "credit": "2 May 2023 | Stein Pedersen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/oslo-norway-temple/oslo-norway-temple-36429.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "2 May 2023 Courtesy of Stein Pedersen Temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/oslo-norway-temple/oslo-norway-temple-36429-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/oslo-norway-temple/oslo-norway-temple-36304-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/oslo-norway-temple/oslo-norway-temple-36304.jpg",
+      "caption": "July 2022 Courtesy of Google Temple site",
+      "type": "photograph",
+      "credit": "July 2022 | Google",
+      "subject": "construction"
+    },
+    {
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/oslo-norway-temple/oslo-norway-temple-36303-main.jpg",
+      "caption": null,
+      "thumb": null,
+      "subject": "unofficial",
+      "type": "photograph"
+    }
+  ]
+}

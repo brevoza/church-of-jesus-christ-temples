@@ -1,0 +1,65 @@
+{
+  "id": "kampala-uganda-temple",
+  "name": "Kampala Uganda Temple",
+  "description": "The Kampala Uganda Temple is in the planning phase, with no groundbreaking date or official site location announced. President Russell M. Nelson revealed plans for the temple during the 194th Semiannual General Conference on October 6, 2024. This temple will be the first in Uganda, situated in east-central Africa, where over 22,000 Latter-day Saints gather in approximately 40 congregations. Kampala, the capital city, is located on the East African Plateau. The first official congregation in Uganda was established in the early 1990s, following earlier meetings held by expatriate Latter-day Saints in the 1960s.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:16.146136Z",
+  "__createTime": "2025-10-17T01:24:16.146136Z",
+  "location": {
+    "address": null,
+    "officialLocation": "Uganda",
+    "latitude": null,
+    "city": "Kampala",
+    "longitude": null,
+    "country": "Uganda",
+    "state": null,
+    "postalCode": null,
+    "phone": null
+  },
+  "more": {
+    "flag": "🇺🇬",
+    "nativeName": "Templo de Kampala (English)",
+    "FHECode": "KAMPA"
+  },
+  "dedicatoryPrayer": {},
+  "closures": {},
+  "services": {
+    "templeClothing": false,
+    "templeHousing": false,
+    "arrivalCenter": false,
+    "distributionCenter": false,
+    "cafeteria": false
+  },
+  "timeline": [
+    {
+      "date": "October 6, 2024",
+      "milestone": "Announced"
+    }
+  ],
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/kampala-uganda-temple/",
+    "appointment": null,
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/kampala-uganda-temple?lang=eng"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org",
+      "caption": "Kampala Uganda Temple",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kampala-uganda-temple/kampala-uganda-temple-53835.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kampala-uganda-temple/kampala-uganda-temple-53835.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "12 October 2023 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kampala-uganda-temple/kampala-uganda-temple-53835.jpg",
+      "caption": "12 October 2023 Courtesy of Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kampala-uganda-temple/kampala-uganda-temple-53835-thumb.jpg"
+    }
+  ]
+}

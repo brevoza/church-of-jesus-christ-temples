@@ -1,0 +1,757 @@
+{
+  "id": "alabang-philippines-temple",
+  "name": "Alabang Philippines Temple",
+  "description": "The Alabang Philippines Temple will hold an open house starting with a media day on November 17, 2025, followed by tours for invited guests. The public can visit from November 21 to December 13, 2025, excluding Sundays. Elder David A. Bednar of the Quorum of the Twelve Apostles will dedicate the temple on January 18, 2026, with the session broadcast to local congregations. This temple, located in Alabang, Muntinlupa City, will be the fourth in the Philippines and is designed as a two-story granite building with a tapering spire. It aims to serve the nearly 750,000 Latter-day Saints in the country, providing a closer option for those in southern Metro Manila.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:23:57.446067Z",
+  "__createTime": "2025-10-17T01:23:57.446067Z",
+  "info": {
+    "elevation": "57 feet",
+    "site": "2.6 acres"
+  },
+  "location": {
+    "country": "Philippines",
+    "state": "Metro Manila",
+    "city": "Muntinlupa",
+    "phone": null,
+    "address": "Filinvest Avenue and Corporate Avenue Alabang",
+    "latitude": 14.412913,
+    "officialLocation": "Philippines",
+    "postalCode": null,
+    "longitude": 121.037838
+  },
+  "services": {
+    "cafeteria": false,
+    "templeHousing": false,
+    "distributionCenter": false,
+    "arrivalCenter": false,
+    "templeClothing": false
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/alabang-philippines-temple?lang=eng",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/alabang-philippines-temple/2026-01-18?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/alabang-philippines-temple/",
+    "appointment": null
+  },
+  "closures": {},
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 2, 2017"
+    },
+    {
+      "by": "Evan A. Schmutz",
+      "milestone": "Groundbreaking",
+      "date": "June 4, 2020"
+    },
+    {
+      "date": "January 18, 2026",
+      "milestone": "Dedicated",
+      "by": "David A. Bednar"
+    },
+    {
+      "milestone": "Open House",
+      "date": "21 November–13 December 2025"
+    }
+  ],
+  "dedicatoryPrayer": {},
+  "more": {
+    "FHECode": "ALABA",
+    "nativeName": "Templo de Alabang, Filipinas (Spanish)",
+    "flag": null
+  },
+  "presidents": [
+    {
+      "years": "2025–2025",
+      "president": "Romeo Sindingan Elisan Jr.",
+      "matron": "Jocelyn Sinoy Dumaup Elisan"
+    }
+  ],
+  "districts": [],
+  "media": [
+    {
+      "full": "https://www.churchofjesuschrist.org/imgs/2cr3d0ah18yg08jyhl9vxg8cte1ge96z7q4h8c98/full/1600%2C/0/default",
+      "caption": "Alabang Philippines Temple",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/2cr3d0ah18yg08jyhl9vxg8cte1ge96z7q4h8c98/full/800%2C/0/default",
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org",
+      "subject": "cover"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-64760-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-64760.jpg"
+    },
+    {
+      "caption": "© 2020, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-8191.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-8191-thumb.jpg",
+      "credit": "2020 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-64557-thumb.jpg",
+      "caption": "10 September 2025 Courtesy of Gea Canary Garnado",
+      "credit": "10 September 2025 | Gea Canary Garnado",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-64557.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-64105-thumb.jpg",
+      "caption": "9 September 2025 Courtesy of John Mark Manuel View of the Alabang Philippines Temple at dawn",
+      "credit": "9 September 2025 | John Mark Manuel",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-64105.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-64106.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-64106-thumb.jpg",
+      "credit": "9 September 2025 | John Mark Manuel",
+      "caption": "9 September 2025 Courtesy of John Mark Manuel View of the Alabang Philippines Temple at dawn",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "caption": "9 September 2025 Courtesy of John Mark Manuel View of the Alabang Philippines Temple at dawn",
+      "credit": "9 September 2025 | John Mark Manuel",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-64108.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-64108-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "9 September 2025 | John Mark Manuel",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-64109.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-64109-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "9 September 2025 Courtesy of John Mark Manuel View of the Alabang Philippines Temple at dawn"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-64110-thumb.jpg",
+      "subject": "construction",
+      "credit": "9 September 2025 | John Mark Manuel",
+      "type": "photograph",
+      "caption": "9 September 2025 Courtesy of John Mark Manuel View of the Alabang Philippines Temple at dawn",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-64110.jpg"
+    },
+    {
+      "credit": "9 September 2025 | John Mark Manuel",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-64111-thumb.jpg",
+      "subject": "construction",
+      "caption": "9 September 2025 Courtesy of John Mark Manuel View of the Alabang Philippines Temple at dawn",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-64111.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-64112-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-64112.jpg",
+      "credit": "9 September 2025 | John Mark Manuel",
+      "subject": "construction",
+      "caption": "9 September 2025 Courtesy of John Mark Manuel View of the Alabang Philippines Temple at dawn",
+      "type": "photograph"
+    },
+    {
+      "caption": "9 September 2025 Courtesy of John Mark Manuel View of the Alabang Philippines Temple at dawn",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-64113.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-64113-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "9 September 2025 | John Mark Manuel"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-64558.jpg",
+      "caption": "28 August 2025 Courtesy of Alabang Philippines Temple Facebook page",
+      "credit": "28 August 2025 | Alabang Philippines Temple Facebook page",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-64558-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-63176-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-63176.jpg",
+      "subject": "construction",
+      "caption": "10 August 2025 Courtesy of LhexiMont",
+      "credit": "10 August 2025 | LhexiMont"
+    },
+    {
+      "subject": "construction",
+      "credit": "10 August 2025 | LhexiMont",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-63177.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-63177-thumb.jpg",
+      "caption": "10 August 2025 Courtesy of LhexiMont",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "31 July 2025 | Jeric Elisan",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-62762-thumb.jpg",
+      "caption": "31 July 2025 Courtesy of Jeric Elisan Philippine flag hoisted",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-62762.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "31 July 2025 | Jeric Elisan",
+      "type": "photograph",
+      "caption": "31 July 2025 Courtesy of Jeric Elisan Philippine flag hoisted",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-62763-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-62763.jpg"
+    },
+    {
+      "credit": "31 July 2025 | Jeric Elisan",
+      "caption": "31 July 2025 Courtesy of Jeric Elisan Philippine flag hoisted",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-62764.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-62764-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-62739.jpg",
+      "credit": "12 July 2025 | Damortis Ward",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-62739-thumb.jpg",
+      "subject": "construction",
+      "caption": "12 July 2025 Courtesy of Damortis Ward Youth and young single adults visit the temple site"
+    },
+    {
+      "credit": "4 July 2025 | Sheila Escalera-Bordeos",
+      "caption": "4 July 2025 Courtesy of Sheila Escalera-Bordeos",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-61996-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-61996.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-61901.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-61901-thumb.jpg",
+      "credit": "22 June 2025 | LhexiMont",
+      "caption": "22 June 2025 Courtesy of LhexiMont"
+    },
+    {
+      "credit": "22 June 2025 | LhexiMont",
+      "caption": "22 June 2025 Courtesy of LhexiMont",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-61902-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-61902.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-61903.jpg",
+      "credit": "22 June 2025 | LhexiMont",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-61903-thumb.jpg",
+      "type": "photograph",
+      "caption": "22 June 2025 Courtesy of LhexiMont"
+    },
+    {
+      "credit": "20 June 2025 | John Mark Manuel",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-61407.jpg",
+      "caption": "20 June 2025 Courtesy of John Mark Manuel Exterior lighting operational; Philippines flag hoisted",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-61407-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-61409.jpg",
+      "credit": "20 June 2025 | John Mark Manuel",
+      "type": "photograph",
+      "caption": "20 June 2025 Courtesy of John Mark Manuel Exterior lighting operational; Philippines flag hoisted",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-61409-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-61410-thumb.jpg",
+      "caption": "20 June 2025 Courtesy of John Mark Manuel Exterior lighting operational; Philippines flag hoisted",
+      "credit": "20 June 2025 | John Mark Manuel",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-61410.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "20 June 2025 Courtesy of John Mark Manuel Exterior lighting operational; Philippines flag hoisted",
+      "subject": "construction",
+      "credit": "20 June 2025 | John Mark Manuel",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-61413-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-61413.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-61414.jpg",
+      "subject": "construction",
+      "caption": "20 June 2025 Courtesy of John Mark Manuel Exterior lighting operational; Philippines flag hoisted",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-61414-thumb.jpg",
+      "credit": "20 June 2025 | John Mark Manuel"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-61415-thumb.jpg",
+      "credit": "20 June 2025 | John Mark Manuel",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-61415.jpg",
+      "caption": "20 June 2025 Courtesy of John Mark Manuel Exterior lighting operational; Philippines flag hoisted",
+      "type": "photograph"
+    },
+    {
+      "credit": "20 June 2025 | John Mark Manuel",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-61416-thumb.jpg",
+      "caption": "20 June 2025 Courtesy of John Mark Manuel Exterior lighting operational; Philippines flag hoisted",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-61416.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "20 June 2025 | John Mark Manuel",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-61417-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-61417.jpg",
+      "caption": "20 June 2025 Courtesy of John Mark Manuel Exterior lighting operational; Philippines flag hoisted"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-60934.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-60934-thumb.jpg",
+      "caption": "7 June 2025 Courtesy of Ezra Jansen Almoguerra Alburo",
+      "subject": "construction",
+      "credit": "7 June 2025 | Ezra Jansen Almoguerra Alburo"
+    },
+    {
+      "subject": "construction",
+      "caption": "7 June 2025 Courtesy of Ezra Jansen Almoguerra Alburo",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-60935-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-60935.jpg",
+      "credit": "7 June 2025 | Ezra Jansen Almoguerra Alburo"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-60867.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "1 June 2025 Courtesy of Ezra Jansen Almoguerra Alburo",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-60867-thumb.jpg",
+      "credit": "1 June 2025 | Ezra Jansen Almoguerra Alburo"
+    },
+    {
+      "type": "photograph",
+      "caption": "1 June 2025 Courtesy of Ezra Jansen Almoguerra Alburo",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-60868.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-60868-thumb.jpg",
+      "credit": "1 June 2025 | Ezra Jansen Almoguerra Alburo"
+    },
+    {
+      "subject": "construction",
+      "credit": "22 May 2025 | John Clarence Baesa",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-61255.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-61255-thumb.jpg",
+      "type": "photograph",
+      "caption": "22 May 2025 Courtesy of John Clarence Baesa"
+    },
+    {
+      "subject": "construction",
+      "caption": "22 May 2025 Courtesy of John Clarence Baesa",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-61256.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-61256-thumb.jpg",
+      "credit": "22 May 2025 | John Clarence Baesa"
+    },
+    {
+      "caption": "22 May 2025 Courtesy of John Clarence Baesa",
+      "credit": "22 May 2025 | John Clarence Baesa",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-61257.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-61257-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-60826.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-60826-thumb.jpg",
+      "credit": "20 May 2025 | John Clarence Baesa",
+      "type": "photograph",
+      "caption": "20 May 2025 Courtesy of John Clarence Baesa",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": "20 May 2025 Courtesy of John Clarence Baesa",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-60827.jpg",
+      "credit": "20 May 2025 | John Clarence Baesa",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-60827-thumb.jpg"
+    },
+    {
+      "credit": "20 May 2025 | John Clarence Baesa",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-60828-thumb.jpg",
+      "caption": "20 May 2025 Courtesy of John Clarence Baesa",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-60828.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-59994-thumb.jpg",
+      "credit": "3 May 2025 | LhexiMont",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "3 May 2025 Courtesy of LhexiMont",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-59994.jpg"
+    },
+    {
+      "credit": "3 May 2025 | LhexiMont",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-59995.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-59995-thumb.jpg",
+      "caption": "3 May 2025 Courtesy of LhexiMont"
+    },
+    {
+      "caption": "3 May 2025 Courtesy of LhexiMont",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "3 May 2025 | LhexiMont",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-59996-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-59996.jpg"
+    },
+    {
+      "credit": "3 May 2025 | LhexiMont",
+      "caption": "3 May 2025 Courtesy of LhexiMont",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-59997.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-59997-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-59998-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-59998.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "3 May 2025 Courtesy of LhexiMont",
+      "credit": "3 May 2025 | LhexiMont"
+    },
+    {
+      "caption": "3 May 2025 Courtesy of LhexiMont",
+      "credit": "3 May 2025 | LhexiMont",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-59999-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-59999.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "3 May 2025 Courtesy of LhexiMont",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-60000-thumb.jpg",
+      "subject": "construction",
+      "credit": "3 May 2025 | LhexiMont",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-60000.jpg"
+    },
+    {
+      "caption": "3 May 2025 Courtesy of LhexiMont",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-60001.jpg",
+      "credit": "3 May 2025 | LhexiMont",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-60001-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-60002-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-60002.jpg",
+      "caption": "3 May 2025 Courtesy of LhexiMont",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "3 May 2025 | LhexiMont"
+    },
+    {
+      "credit": "6 April 2025 | LhexiMont",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-59017-thumb.jpg",
+      "caption": "6 April 2025 Courtesy of LhexiMont",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-59017.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-59018.jpg",
+      "subject": "construction",
+      "caption": "6 April 2025 Courtesy of LhexiMont",
+      "type": "photograph",
+      "credit": "6 April 2025 | LhexiMont",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-59018-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-59019-thumb.jpg",
+      "credit": "6 April 2025 | LhexiMont",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-59019.jpg",
+      "caption": "6 April 2025 Courtesy of LhexiMont",
+      "type": "photograph"
+    },
+    {
+      "caption": "6 April 2025 Courtesy of LhexiMont",
+      "subject": "construction",
+      "credit": "6 April 2025 | LhexiMont",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-59020-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-59020.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-59021.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-59021-thumb.jpg",
+      "credit": "6 April 2025 | LhexiMont",
+      "type": "photograph",
+      "caption": "6 April 2025 Courtesy of LhexiMont",
+      "subject": "construction"
+    },
+    {
+      "caption": "14 March 2025 Courtesy of Ezra Jansen Almoguerra Alburo",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58272.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58272-thumb.jpg",
+      "credit": "14 March 2025 | Ezra Jansen Almoguerra Alburo"
+    },
+    {
+      "subject": "construction",
+      "credit": "14 March 2025 | Ezra Jansen Almoguerra Alburo",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58273-thumb.jpg",
+      "caption": "14 March 2025 Courtesy of Ezra Jansen Almoguerra Alburo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58273.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58249-thumb.jpg",
+      "subject": "construction",
+      "caption": "14 March 2025 Courtesy of Alexander Castillo",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58249.jpg",
+      "credit": "14 March 2025 | Alexander Castillo"
+    },
+    {
+      "caption": "14 March 2025 Courtesy of Alexander Castillo",
+      "credit": "14 March 2025 | Alexander Castillo",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58250-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58250.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58426-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58426.jpg",
+      "credit": "8 March 2025 | LhexiMont",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "8 March 2025 Courtesy of LhexiMont"
+    },
+    {
+      "caption": "8 March 2025 Courtesy of LhexiMont",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58427-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58427.jpg",
+      "subject": "construction",
+      "credit": "8 March 2025 | LhexiMont"
+    },
+    {
+      "subject": "construction",
+      "credit": "8 March 2025 | LhexiMont",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58428.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58428-thumb.jpg",
+      "caption": "8 March 2025 Courtesy of LhexiMont"
+    },
+    {
+      "credit": "8 March 2025 | LhexiMont",
+      "subject": "construction",
+      "caption": "8 March 2025 Courtesy of LhexiMont",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58429-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58429.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "8 March 2025 Courtesy of LhexiMont",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58430-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58430.jpg",
+      "credit": "8 March 2025 | LhexiMont",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58431.jpg",
+      "credit": "8 March 2025 | LhexiMont",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58431-thumb.jpg",
+      "caption": "8 March 2025 Courtesy of LhexiMont"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58432.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58432-thumb.jpg",
+      "credit": "8 March 2025 | LhexiMont",
+      "caption": "8 March 2025 Courtesy of LhexiMont",
+      "type": "photograph"
+    },
+    {
+      "caption": "5 March 2025 Courtesy of John Mark Manuel",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-60707.jpg",
+      "credit": "5 March 2025 | John Mark Manuel",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-60707-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58026.jpg",
+      "credit": "27 February 2025 | Mark Anthony Foster Biñas",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58026-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "27 February 2025 Courtesy of Mark Anthony Foster Biñas"
+    },
+    {
+      "subject": "construction",
+      "caption": "19 February 2025 Courtesy of Mark Anthony Foster Biñas Sidewalks curing",
+      "credit": "19 February 2025 | Mark Anthony Foster Biñas",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58025.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58025-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "13 February 2025 | John Mark Manuel",
+      "caption": "13 February 2025 Courtesy of John Mark Manuel Construction barrier removed",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58032.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58032-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "13 February 2025 | John Mark Manuel",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58033-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58033.jpg",
+      "caption": "13 February 2025 Courtesy of John Mark Manuel Construction barrier removed"
+    },
+    {
+      "credit": "13 February 2025 | John Mark Manuel",
+      "caption": "13 February 2025 Courtesy of John Mark Manuel Construction barrier removed",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58034-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58034.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "13 February 2025 Courtesy of John Mark Manuel Construction barrier removed",
+      "subject": "construction",
+      "credit": "13 February 2025 | John Mark Manuel",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58035-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58035.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "13 February 2025 | John Mark Manuel",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58036.jpg",
+      "caption": "13 February 2025 Courtesy of John Mark Manuel Construction barrier removed",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58036-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58435.jpg",
+      "credit": "9 February 2025 | LhexiMont",
+      "type": "photograph",
+      "caption": "9 February 2025 Courtesy of LhexiMont",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58435-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58436.jpg",
+      "caption": "9 February 2025 Courtesy of LhexiMont",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58436-thumb.jpg",
+      "credit": "9 February 2025 | LhexiMont",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "credit": "9 February 2025 | LhexiMont",
+      "caption": "9 February 2025 Courtesy of LhexiMont",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58437.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58437-thumb.jpg"
+    },
+    {
+      "credit": "9 February 2025 | LhexiMont",
+      "caption": "9 February 2025 Courtesy of LhexiMont",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58438.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58438-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58439.jpg",
+      "caption": "9 February 2025 Courtesy of LhexiMont",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-58439-thumb.jpg",
+      "credit": "9 February 2025 | LhexiMont"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-57266.jpg",
+      "credit": "5 February 2025 | Alabang Philippines Temple Facebook page",
+      "caption": "5 February 2025 Courtesy of Alabang Philippines Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-57266-thumb.jpg"
+    },
+    {
+      "credit": "24 January 2025 | Elder Arsolacia",
+      "caption": "24 January 2025 Courtesy of Elder Arsolacia",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-57034.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-57034-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-57267.jpg",
+      "type": "photograph",
+      "credit": "23 January 2025 | Julius Decena",
+      "subject": "construction",
+      "caption": "23 January 2025 Courtesy of Julius Decena",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-57267-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-57268-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-57268.jpg",
+      "subject": "construction",
+      "caption": "23 January 2025 Courtesy of Julius Decena",
+      "credit": "23 January 2025 | Julius Decena"
+    },
+    {
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "type": "photograph",
+      "thumb": null,
+      "caption": null,
+      "subject": "unofficial",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/alabang-philippines-temple/alabang-philippines-temple-64760-main.jpg"
+    },
+    {
+      "caption": "3D Model created by Brian Olson",
+      "youtubeID": "OqkQeUJtqzk",
+      "type": "video",
+      "subject": "3d model"
+    },
+    {
+      "subject": "other",
+      "youtubeID": "dW5fGn-pYqI",
+      "type": "video",
+      "caption": "Groundbreaking highlights video created by The Church of Jesus Christ of Latter-day Saints"
+    }
+  ]
+}

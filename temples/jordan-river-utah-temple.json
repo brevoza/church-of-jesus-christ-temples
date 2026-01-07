@@ -1,0 +1,1027 @@
+{
+  "id": "jordan-river-utah-temple",
+  "name": "Jordan River Utah Temple",
+  "description": "The Jordan River Utah Temple is located in the southern Salt Lake Valley, two miles west of I-15. Named after the nearby Jordan River, the temple features a prominent water fountain surrounded by vibrant flowers and shrubs at its entrance. It was the seventh temple constructed in Utah and the second in the Salt Lake Valley, following the Salt Lake Temple. Dedicated by President Marion G. Romney, it is notable for having an angel Moroni statue holding the gold plates and for being one of four temples with six instruction rooms. The temple underwent extensive renovations starting on February 15, 2016, which included updates to its interior and exterior, as well as improvements to its mechanical systems and landscaping.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:15.941684Z",
+  "__createTime": "2025-10-17T01:24:15.941684Z",
+  "info": {
+    "height": "219 feet",
+    "totalfloorarea": "148,236 square feet",
+    "rooms": {
+      "baptistry": 1,
+      "instruction": 6,
+      "sealing": 16
+    },
+    "site": "15 acres",
+    "elevation": "4,438 feet",
+    "numberDedicated": 20
+  },
+  "location": {
+    "longitude": -111.931417,
+    "officialLocation": "South Jordan, Utah, United States",
+    "state": "Utah",
+    "postalCode": "84095-8814",
+    "phone": "(+1) 801-254-3003",
+    "country": "United States",
+    "address": "10200 S Temple Drive",
+    "city": "South Jordan",
+    "latitude": 40.566354
+  },
+  "services": {
+    "arrivalCenter": false,
+    "visitorsCenter": false,
+    "distributionCenter": false,
+    "templeHousing": false,
+    "templeClothing": true
+  },
+  "more": {
+    "FHECode": "JRIVE",
+    "flag": "🇺🇸",
+    "nativeName": "Jordan River Utah Temple (English)"
+  },
+  "dedicatoryPrayer": {
+    "text": "Dedicatory Prayer\n20 May 2018\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tO God our Eternal Father, Thou almighty Elohim who liveth and reigneth from everlasting to everlasting; in the name of Thy Beloved Son, Jesus Christ, we come before Thee this day in this beautiful edifice to dedicate it unto Thee, our Living God.\nWe are grateful for the knowledge Thou has given us that Thou art our Father, to whom we may go for inspiration and guidance, for revelation and strength in time of trouble and distress.\nO Father, wilt Thou grant unto us Thy guidance and Thy Holy Spirit while we are gathered in this solemn assembly. May the channels of communication between Thee and us be open, and wilt Thou smile upon us and cause us to feel and know that we are partakers of Thy divine Spirit. Overlook our follies and our weaknesses, cleanse our hearts of all evil, and let us come before Thee in sincerity of heart and purity of life, that what we say and do here will be in harmony with Thy mind and will.\nWe thank Thee for the gift of Thy Beloved Son who came into the world according to Thy divine plan, to establish on earth the way that men should live in order to come back into Thy presence as Thy sons and daughters.\nWe thank Thee for the infinite love manifested in the atoning sacrifice of Thy Son who gave Himself a ransom for all, who broke the bonds of death and opened the gates of salvation to all of Thy children. We praise His holy name, our Redeemer and our Lord.\nWe are grateful for the gift of the Comforter, the Holy Ghost, to lead us to a knowledge of Thine everlasting truth, and that as we accept and follow that truth and cleanse and perfect our lives we may become worthy to stand spotless before Thee at the last day.\nWe thank Thee for the ushering in of a new dispensation, even the dispensation of the fulness of times, by Thine own appearance and the appearance of Thy Beloved Son to the boy Joseph Smith. We are thankful for the message which he received, a message for the entire world, that Thou art our Living God and Thy Son is our Living Redeemer.\nWe are grateful that following Thy glorious revelation to the Prophet Joseph Smith, Thou didst restore, by heavenly messengers, the Aaronic Priesthood and the Melchizedek Priesthood, and subsequently didst restore all of the keys of the priesthood ever held by Thy prophets from the days of Adam through Abraham and Moses to Malachi. For this completeness and consistency of restoration of authority, we express gratitude and praise Thy holy name.\nWe give thanks to Thee for the men whom Thou hast chosen to lead the Church, from the Prophet Joseph Smith and his associates and successors through the years, down to the present General Authorities, the First Presidency, the Council of the Twelve Apostles, the First Quorum of the Seventy, and the Presiding Bishopric and the emeritus Brethren. We are grateful too for the leading sisters of the Church, who have rendered able and devoted service from the time of the restoration of the gospel to the present. Confer upon each of them a rich endowment of Thy Spirit.\nBless with health, wisdom, and revelation Thy servant whom Thou hast called to lead Thy Church in this day, even President Spencer W. Kimball. Continue to reveal to him Thy mind and will, as it pertains to the growth and advancement of Thy work among the children of men. Bless abundantly his counselors. May the First Presidency be united by the Spirit and power of God in all their labors. In every thought, word, and act, may they and all of the other General Authorities of the Church glorify Thy name, that they may work in unity and harmony, committed to the purpose of helping to prepare a people qualified and ready to receive Thy Beloved Son at His Second Coming.\nBless the presidencies of stakes, the high councils, the bishoprics of wards, the presidencies of branches, the presidencies of the Melchizedek and Aaronic Priesthood quorums, and the presidencies and general boards of auxiliary organizations and their local officers throughout the world. Guide them that they may be equal to the responsibilities placed upon them. Keep the officers of the quorums and auxiliary organizations united, we beseech Thee. Make them one as Thou and Thy Son are one.\nBless Thy servants who preside over the missions of the Church, together with all of the missionaries who have gone forth to proclaim to the peoples of the earth the restoration of the gospel and the plan of salvation. Protect them from all evil. Bless them with the gifts and powers of their ministry. Bless their families that they may be sustained in peace and comfort.\nLet Thy Spirit be poured out upon all who teach in Thy Church that they may build the faith and increase the understanding of those they instruct in the principles of the gospel.\nFrustrate the designs of the adversary against Thy people and Thy work, and may the efforts of all who fight against Zion come to naught. May Thy glorious work roll on in majesty and power to fill the whole earth, even as the waters cover the mighty deep.\nWe are thankful that Thou didst inspire Thy prophet, Brigham Young, to lead Thy people to this beautiful and peaceful valley; that Thou didst inspire him to plan the Salt Lake Temple, whose pointed spires, reaching toward heaven, symbolize the eternal quest of Thy children for the blessing of exaltation in Thy holy presence. We are thankful too that Thou didst inspire Thy prophet in this day to select the beautiful site for this edifice on which still another holy temple has been erected in this valley. We are grateful for those who, in their generosity, donated this site for this purpose, and for all who have given so generously of their means, their time, their skills, and their strength to make possible this sacred house.\nMay each contributor, whether of money or services or goods, rejoice in the opportunity to assist in Thy holy work. Wilt Thou open the windows of heaven and pour out blessings upon them. May they be assured of the gratitude of those uncounted millions who have passed beyond this life, for whom the prison doors may now be opened and deliverance proclaimed through the devoted service of Thy people in this and other sacred temples.\nWe are grateful, our Heavenly Father, for this land of America and for other lands of the earth where Thy children enjoy liberty and peace. We pray that Thou wilt bless the leaders of all nations, that they will have wisdom and the desire to save the world from devastating war. May they be enlightened and guided by Thy Spirit to maintain and uphold the glorious principles of human liberty for the blessing of Thy children throughout the earth.\nHelp all, O Father, to realize that only by obedience to the eternal principles and ordinances of the gospel of Jesus Christ may we become exalted. Increase our desire, therefore, we pray Thee, to put forth even greater effort towards the consummation of Thy declared purpose to bring to pass the immortality and eternal life of Thy children.\nWith these and many other glorious principles in mind we render unto Thee the thanks and gratitude of our hearts.\nAnd now, Father, according to the pattern Thou hast given, and in harmony with the course established by Thy servants who have gone before, and acting in the authority of that priesthood which is after the order of Thy Son and in His holy name, we dedicate this, the Jordan River Temple of The Church of Jesus Christ of Latter-day Saints, to Thee, our God.\nWe humbly pray, Father, that Thou wilt accept this holy edifice. Pour out Thy blessings upon it as a house to which Thou wilt come and in which Thy Spirit will direct all that is done, that it may be acceptable unto Thee. Let Thy influence and blessings attend and guide the temple president and matron and all others who officiate herein, that an atmosphere of holiness will prevail in every room in this, Thy house. May all who enter have clean hands and pure hearts, and may they participate with faith in the ordinances to be given herein, and depart with a feeling of peace, praising Thy holy name.\nWe dedicate the grounds on which this beautiful temple stands. We dedicate the foundation, the walls, the floors, the ceilings, the tower, and all other parts of the building. Protect this Thy house, we pray, from any devastating influence, from holocausts, hurricanes, storms, or destruction of any kind. Protect all the mechanical parts, lighting conduits and fixtures, ventilating system, elevators, escalators, and all things pertaining to this sacred edifice.\nWe dedicate the walks, the ornamental landscaping, the trees, the plants, the flowers, and the shrubbery that they may add beauty and fragrance to the surroundings.\nMay all that is done herein be done with an eye single to Thy glory and to the building of Thy kingdom here upon the earth.\nNow, gracious Father, permit us to praise Thy holy name forever in all nations, with all kindreds and tongues and people. Let them cry with a loud voice before Thy throne and before the Lamb of God, saying, \"Salvation to our God which sitteth upon the throne and to the Lamb,\" and let us in unison praise Thee, saying, \"Blessing and honor and glory and wisdom and thanksgiving, power, and might be unto our God and His Son forever and ever.\"\nIn the worthy name of Thy Beloved Son, Jesus Christ, our Redeemer, amen, amen, and amen.",
+    "heading": "Dedicated 16–20 November 1981 by Marion G. Romney"
+  },
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/jordan-river-utah-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/jordan-river-utah-temple?lang=eng",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=39",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/jordan-river-utah-temple/1981-11-16?lang=eng"
+  },
+  "timeline": [
+    {
+      "date": "February 3, 1978",
+      "milestone": "Announced"
+    },
+    {
+      "by": "Spencer W. Kimball",
+      "milestone": "Groundbreaking",
+      "date": "June 9, 1979"
+    },
+    {
+      "date": "November 16, 1981",
+      "by": "Marion G. Romney",
+      "milestone": "Dedicated"
+    },
+    {
+      "milestone": "Rededicated",
+      "date": "May 20, 2018",
+      "by": "Henry B. Eyring"
+    },
+    {
+      "milestone": "Open House",
+      "date": "17 March–28 April 2018"
+    }
+  ],
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Monday, October 6, 2025 - Wednesday, October 22, 2025",
+      "Wednesday, November 26, 2025 (Limited Operations)",
+      "Thursday, November 27, 2025",
+      "Wednesday, December 24, 2025",
+      "Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025"
+    ],
+    "2026": [
+      "Thursday, January 1, 2026",
+      "Monday, May 4, 2026 - Monday, May 18, 2026",
+      "Monday, October 12, 2026 - Monday, December 7, 2026"
+    ]
+  },
+  "presidents": [
+    {
+      "years": "2025–2025",
+      "matron": "Cheryl Berrett Hermansen",
+      "president": "David Nephi Hermansen"
+    },
+    {
+      "matron": "Laurie Hymas Lundberg",
+      "president": "James Scott Lundberg",
+      "years": "2022–2025"
+    },
+    {
+      "matron": "Linda Kjar Burton",
+      "president": "Craig Palmer Burton",
+      "years": "2019–2022"
+    },
+    {
+      "matron": "Sharon Lynn Bodily Schaefermeyer",
+      "president": "William Arthur Schaefermeyer",
+      "years": "2014–2019"
+    },
+    {
+      "matron": "Dorothy Lee Hurst Haight",
+      "president": "Robert Peter Haight",
+      "years": "2011–2014"
+    },
+    {
+      "years": "2008–2011",
+      "president": "Frank Wayne Chamberlain",
+      "matron": "Janet Lee Chamberlain"
+    },
+    {
+      "years": "2005–2008",
+      "president": "Robert LeGrand Backman",
+      "matron": "Janet Woodbury Backman"
+    },
+    {
+      "years": "2002–2005",
+      "matron": "Susan Kearnes Banks",
+      "president": "Benjamin Berry Banks"
+    },
+    {
+      "matron": "Martha Beatrice Kooyman Hampton",
+      "president": "Loring Merrill Hampton",
+      "years": "1999–2002"
+    },
+    {
+      "president": "LeGrand Raine Curtis Sr.",
+      "years": "1996–1999",
+      "matron": "Patricia Glade Curtis"
+    },
+    {
+      "matron": "Margaret Agnes Farnsworth Richards",
+      "years": "1993–1996",
+      "president": "Charles Elliott Richards"
+    },
+    {
+      "years": "1990–1993",
+      "president": "William Grant Bangerter",
+      "matron": "Geraldine Hamblin Bangerter"
+    },
+    {
+      "matron": "Lois Manwill Larsen",
+      "years": "1987–1990",
+      "president": "John Anderson Larsen"
+    },
+    {
+      "matron": "Brookie Mae Cardon Peterson",
+      "years": "1985–1987",
+      "president": "Harold Burke Peterson"
+    },
+    {
+      "matron": "Ada Strong Van Dam",
+      "years": "1981–1985",
+      "president": "Donovan Herbert Van Dam"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Bluffdale Utah Independence Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Bluffdale Utah South Stake"
+    },
+    {
+      "name": "Bluffdale Utah Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Draper Utah Crescent View Stake"
+    },
+    {
+      "name": "Draper Utah River View Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Midvale Utah Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Midvale Utah Union Fort Stake"
+    },
+    {
+      "name": "Midvale Utah Union Park Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Riverton Utah Central Stake"
+    },
+    {
+      "name": "Riverton Utah Copperview Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Riverton Utah North Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Riverton Utah South Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Riverton Utah Stake"
+    },
+    {
+      "name": "Riverton Utah Summerhill Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Riverton Utah YSA Stake"
+    },
+    {
+      "name": "Salt Lake Utah South Stake (Tongan)",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Salt Lake Utah Stake (Tongan)"
+    },
+    {
+      "name": "Sandy Utah Central Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Sandy Utah Crescent South Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Sandy Utah Dimple Dell Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Sandy Utah Hillcrest Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Sandy Utah Midvalley Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Sandy Utah Mount Jordan Stake"
+    },
+    {
+      "name": "Sandy Utah West Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "South Jordan Utah Country Park Stake"
+    },
+    {
+      "type": "stake",
+      "name": "South Jordan Utah Parkway Stake"
+    },
+    {
+      "name": "South Jordan Utah River Ridge Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "South Jordan Utah River Stake"
+    },
+    {
+      "name": "South Jordan Utah Stake",
+      "type": "stake"
+    },
+    {
+      "name": "West Jordan Utah Bingham Creek Stake",
+      "type": "stake"
+    },
+    {
+      "name": "West Jordan Utah Heritage Stake",
+      "type": "stake"
+    },
+    {
+      "name": "West Jordan Utah Jordan Oaks Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "West Jordan Utah Mountain Shadows Stake"
+    },
+    {
+      "name": "West Jordan Utah Mountain View Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "West Jordan Utah Oquirrh Point Stake"
+    },
+    {
+      "name": "West Jordan Utah Oquirrh Stake",
+      "type": "stake"
+    },
+    {
+      "name": "West Jordan Utah Park Stake",
+      "type": "stake"
+    },
+    {
+      "name": "West Jordan Utah Prairie Stake",
+      "type": "stake"
+    },
+    {
+      "name": "West Jordan Utah River Oaks Stake",
+      "type": "stake"
+    },
+    {
+      "name": "West Jordan Utah River Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "West Jordan Utah Stake"
+    },
+    {
+      "name": "West Jordan Utah Wasatch Meadows Stake (Spanish)",
+      "type": "stake"
+    },
+    {
+      "name": "West Jordan Utah Westbrook Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "West Jordan Utah Westland Stake"
+    },
+    {
+      "name": "West Jordan Utah YSA Stake",
+      "type": "stake"
+    }
+  ],
+  "media": [
+    {
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org",
+      "caption": "Jordan River Utah Temple",
+      "subject": "cover",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/87cb982259d1103385e7d2a0e07f41a0954eb4f8/full/800%2C/0/default",
+      "full": "https://www.churchofjesuschrist.org/imgs/87cb982259d1103385e7d2a0e07f41a0954eb4f8/full/1600%2C/0/default"
+    },
+    {
+      "caption": "© 2018, Intellectual Reserve, Inc. Bride's Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3436-thumb.jpg",
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3436.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3437.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3437-thumb.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "caption": "© 2018, Intellectual Reserve, Inc. Bride's Room Vanity"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2018, Intellectual Reserve, Inc. Baptistry",
+      "subject": "official",
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3438.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3438-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3439.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3439-thumb.jpg",
+      "caption": "© 2018, Intellectual Reserve, Inc. Baptismal Font",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2018 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2018, Intellectual Reserve, Inc. Baptismal Font Oxen",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3440.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3440-thumb.jpg",
+      "subject": "official",
+      "credit": "2018 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3441-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3441.jpg",
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2018, Intellectual Reserve, Inc. Artwork"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3442-thumb.jpg",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3442.jpg",
+      "caption": "© 2018, Intellectual Reserve, Inc. Railing Detail",
+      "type": "photograph",
+      "credit": "2018 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3443-thumb.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3443.jpg",
+      "caption": "© 2018, Intellectual Reserve, Inc. Railing Detail"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3444.jpg",
+      "subject": "official",
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "caption": "© 2018, Intellectual Reserve, Inc. Stained-Glass Detail",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3444-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3445.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3445-thumb.jpg",
+      "caption": "© 2018, Intellectual Reserve, Inc. Celestial Room Chandelier",
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2018, Intellectual Reserve, Inc. Floral Arrangement",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3446.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3446-thumb.jpg",
+      "credit": "2018 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3447.jpg",
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2018, Intellectual Reserve, Inc. Wood Paneling Detail",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3447-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2018, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3448-thumb.jpg",
+      "type": "photograph",
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3448.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3449-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3449.jpg",
+      "caption": "© 2018, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "credit": "2018 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2018, Intellectual Reserve, Inc. Mirror Detail",
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3450-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3450.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2018, Intellectual Reserve, Inc. Welcome Desk",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3451.jpg",
+      "subject": "official",
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3451-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3452.jpg",
+      "subject": "official",
+      "caption": "© 2018, Intellectual Reserve, Inc. Sealing Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3452-thumb.jpg",
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3453-thumb.jpg",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3453.jpg",
+      "type": "photograph",
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "caption": "© 2018, Intellectual Reserve, Inc. Chapel"
+    },
+    {
+      "caption": "© 2018, Intellectual Reserve, Inc. Sealing Room",
+      "subject": "official",
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3454.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3454-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2018, Intellectual Reserve, Inc. Celestial Room",
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3455.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3455-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3456.jpg",
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "caption": "© 2018, Intellectual Reserve, Inc. Instruction Room",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3456-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "caption": "© 2018, Intellectual Reserve, Inc. Instruction Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3457.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-3457-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 8 August 2025, Brayden Barney.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-63081-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-63081.jpg",
+      "type": "photograph",
+      "credit": "8 August 2025 | Brayden Barney"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-63082.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-63082-thumb.jpg",
+      "subject": "gallery",
+      "credit": "8 August 2025 | Brayden Barney",
+      "type": "photograph",
+      "caption": "© 8 August 2025, Brayden Barney."
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-63083.jpg",
+      "type": "photograph",
+      "credit": "8 August 2025 | Brayden Barney",
+      "caption": "© 8 August 2025, Brayden Barney.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-63083-thumb.jpg"
+    },
+    {
+      "credit": "8 July 2025 | Mike Petersen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-62146.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-62146-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 8 July 2025, Mike Petersen."
+    },
+    {
+      "credit": "17 June 2025 | Michael Provard",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-61349.jpg",
+      "type": "photograph",
+      "caption": "© 17 June 2025, Michael Provard. Near sunset",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-61349-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-59415-thumb.jpg",
+      "credit": "18 April 2025 | Jason Byram",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-59415.jpg",
+      "caption": "© 18 April 2025, Jason Byram."
+    },
+    {
+      "caption": "© 11 December 2024, Miles Belnap.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-55852-thumb.jpg",
+      "credit": "11 December 2024 | Miles Belnap",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-55852.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-55853-thumb.jpg",
+      "credit": "11 December 2024 | Miles Belnap",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-55853.jpg",
+      "subject": "gallery",
+      "caption": "© 11 December 2024, Miles Belnap."
+    },
+    {
+      "type": "photograph",
+      "caption": "© 11 December 2024, Miles Belnap.",
+      "subject": "gallery",
+      "credit": "11 December 2024 | Miles Belnap",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-60271.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-60271-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "11 September 2024 | Frank Lewis",
+      "caption": "© 11 September 2024, Frank Lewis. Illuminated by the haze of wildfire smoke at the Jordan River Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-52666-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-52666.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-52667.jpg",
+      "subject": "gallery",
+      "caption": "© 11 September 2024, Frank Lewis. 9/11: Always Remember – A Solemn Night at the Jordan River Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-52667-thumb.jpg",
+      "credit": "11 September 2024 | Frank Lewis",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 11 September 2024, Frank Lewis. God and Country: A Tribute on 9/11 at the Jordan River Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-52695-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-52695.jpg",
+      "type": "photograph",
+      "credit": "11 September 2024 | Frank Lewis"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 21 August 2024, Joseph Brems.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-51800.jpg",
+      "credit": "21 August 2024 | Joseph Brems",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-51800-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "13 August 2024 | Greg Farley",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-51608-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 13 August 2024, Greg Farley. After a hail storm and severe weather ended across the Wasatch front, the clouds cleared right before sunset and created an incredible golden glow behind the Jordan River Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-51608.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-51379-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-51379.jpg",
+      "caption": "© 9 August 2024, Frank Lewis. Sun rays burst through the dark clouds at the Jordan River Utah Temple",
+      "credit": "9 August 2024 | Frank Lewis",
+      "subject": "gallery"
+    },
+    {
+      "credit": "7 April 2024 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-46877-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-46877.jpg",
+      "caption": "© 7 April 2024, Frank Lewis. A sunset evening at the Jordan River Utah Temple"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 7 April 2024, Frank Lewis. A partial eclipse with the steeple of the Jordan River Utah Temple",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-46883.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-46883-thumb.jpg",
+      "credit": "7 April 2024 | Frank Lewis"
+    },
+    {
+      "caption": "© 23 March 2024, Fabio Fajardo.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-46421-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-46421.jpg",
+      "credit": "23 March 2024 | Fabio Fajardo"
+    },
+    {
+      "credit": "24 November 2023 | Louis Hillier",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-45337.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-45337-thumb.jpg",
+      "caption": "© 24 November 2023, Louis Hillier.",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 24 November 2023, Louis Hillier.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-45338.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-45338-thumb.jpg",
+      "credit": "24 November 2023 | Louis Hillier",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-45330-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-45330.jpg",
+      "subject": "gallery",
+      "credit": "20 October 2023 | Louis Hillier",
+      "caption": "© 20 October 2023, Louis Hillier.",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-40086-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 23 August 2023, Greg Farley.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-40086.jpg",
+      "credit": "23 August 2023 | Greg Farley"
+    },
+    {
+      "credit": "15 October 2022 | David Fullmer",
+      "subject": "gallery",
+      "caption": "© 15 October 2022, David Fullmer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-40510.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-40510-thumb.jpg"
+    },
+    {
+      "caption": "© 15 October 2022, David Fullmer.",
+      "credit": "15 October 2022 | David Fullmer",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-40511-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-40511.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "13 April 2022 | Alissa Bunker",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-26884-thumb.jpg",
+      "caption": "© 13 April 2022, Alissa Bunker.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-26884.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-23723-thumb.jpg",
+      "credit": "27 November 2021 | Kaitlyn Hill",
+      "caption": "© 27 November 2021, Kaitlyn Hill.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-23723.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-23725-thumb.jpg",
+      "credit": "27 November 2021 | Kaitlyn Hill",
+      "caption": "© 27 November 2021, Kaitlyn Hill.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-23725.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-21905-thumb.jpg",
+      "credit": "10 September 2021 | Samuel Polendo Villegas",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-21905.jpg",
+      "caption": "© 10 September 2021, Samuel Polendo Villegas."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-21974.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-21974-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 10 September 2021, Samuel Polendo Villegas.",
+      "credit": "10 September 2021 | Samuel Polendo Villegas"
+    },
+    {
+      "credit": "9 September 2021 | Andrew Earl",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-22850-thumb.jpg",
+      "caption": "© 9 September 2021, Andrew Earl.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-22850.jpg",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-22851.jpg",
+      "credit": "9 September 2021 | Andrew Earl",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-22851-thumb.jpg",
+      "caption": "© 9 September 2021, Andrew Earl."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-22852-thumb.jpg",
+      "credit": "9 September 2021 | Andrew Earl",
+      "type": "photograph",
+      "caption": "© 9 September 2021, Andrew Earl.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-22852.jpg"
+    },
+    {
+      "caption": "© 7 August 2021, Michael Provard.",
+      "credit": "7 August 2021 | Michael Provard",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-21007-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-21007.jpg",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 7 August 2021, Michael Provard.",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-21008.jpg",
+      "credit": "7 August 2021 | Michael Provard",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-21008-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-21009-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-21009.jpg",
+      "credit": "7 August 2021 | Michael Provard",
+      "caption": "© 7 August 2021, Michael Provard."
+    },
+    {
+      "credit": "28 June 2021 | Ivy Nelson",
+      "caption": "© 28 June 2021, Ivy Nelson.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-55743.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-55743-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-19934-thumb.jpg",
+      "caption": "© 24 June 2021, Michael Provard.",
+      "credit": "24 June 2021 | Michael Provard",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-19934.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-19020.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-19020-thumb.jpg",
+      "type": "photograph",
+      "credit": "15 May 2021 | Jeremy Hunt",
+      "caption": "© 15 May 2021, Jeremy Hunt."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-11474.jpg",
+      "credit": "30 August 2020 | Kathie Marsh",
+      "caption": "© 30 August 2020, Kathie Marsh.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-11474-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 29 May 2020, Aldo Horacio Castillo .",
+      "credit": "29 May 2020 | Aldo Horacio Castillo",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-25220-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-25220.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-7268-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-7268.jpg",
+      "subject": "gallery",
+      "caption": "© 10 November 2019, Allen Blodgett.",
+      "credit": "10 November 2019 | Allen Blodgett"
+    },
+    {
+      "type": "photograph",
+      "credit": "10 November 2019 | Allen Blodgett",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-7269-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-7269.jpg",
+      "subject": "gallery",
+      "caption": "© 10 November 2019, Allen Blodgett."
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-7270-thumb.jpg",
+      "credit": "10 November 2019 | Allen Blodgett",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-7270.jpg",
+      "caption": "© 10 November 2019, Allen Blodgett."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-7271.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-7271-thumb.jpg",
+      "credit": "10 November 2019 | Allen Blodgett",
+      "subject": "gallery",
+      "caption": "© 10 November 2019, Allen Blodgett.",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-9355-thumb.jpg",
+      "credit": "2019 | Henok Montoya",
+      "caption": "© 2019, Henok Montoya.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-9355.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-7321.jpg",
+      "caption": "© 2019, Michael Provard.",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-7321-thumb.jpg",
+      "credit": "2019 | Michael Provard"
+    },
+    {
+      "caption": "© 2018, Michael Provard.",
+      "credit": "2018 | Michael Provard",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-323-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-323.jpg",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© May 2018, Dan Bienz.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-1708.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-1708-thumb.jpg",
+      "type": "photograph",
+      "credit": "May 2018 | Dan Bienz"
+    },
+    {
+      "type": "photograph",
+      "credit": "May 2018 | Dan Bienz",
+      "caption": "© May 2018, Dan Bienz.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-1709.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-1709-thumb.jpg"
+    },
+    {
+      "caption": "© May 2018, Dan Bienz.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-1710-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-1710.jpg",
+      "type": "photograph",
+      "credit": "May 2018 | Dan Bienz"
+    },
+    {
+      "credit": "19 June 2015 | Michael Provard",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-28854-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-28854.jpg",
+      "caption": "© 19 June 2015, Michael Provard.",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-39566-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-39566.jpg",
+      "type": "photograph",
+      "caption": "© 25 September 2014, Tyler Kimball.",
+      "credit": "25 September 2014 | Tyler Kimball"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-10504.jpg",
+      "credit": "2012 | Kathie Marsh",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-10504-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 2012, Kathie Marsh.",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2012, Kathie Marsh.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-10505-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-10505.jpg",
+      "type": "photograph",
+      "credit": "2012 | Kathie Marsh"
+    },
+    {
+      "caption": "© 2012, Kathie Marsh.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-10506-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-10506.jpg",
+      "type": "photograph",
+      "credit": "2012 | Kathie Marsh"
+    },
+    {
+      "credit": "2012 | Maryann Watrous",
+      "subject": "gallery",
+      "caption": "© 2012, Maryann Watrous.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-4466.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-4466-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "2010 | Kathie Marsh",
+      "caption": "© 2010, Kathie Marsh.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-10636-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-10636.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": null,
+      "subject": "unofficial",
+      "caption": null,
+      "credit": "© Greg Farley. All rights reserved.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/jordan-river-utah-temple/jordan-river-utah-temple-51608-main.jpg"
+    },
+    {
+      "youtubeID": "K74Nqwos5Rk",
+      "subject": "3d model",
+      "type": "video",
+      "caption": "3D Model created by Brian Olson"
+    },
+    {
+      "caption": "Video Presentation created by The Church of Jesus Christ of Latter-day Saints",
+      "type": "video",
+      "youtubeID": "0xi3lUK-8BY",
+      "subject": "other"
+    },
+    {
+      "subject": "other",
+      "type": "video",
+      "youtubeID": "Jy_yKfr82gY",
+      "caption": "Video Presentation created by Temple Aerials"
+    },
+    {
+      "caption": "Video Presentation created by Branden Bingham",
+      "youtubeID": "QR474ciwAbI",
+      "type": "video",
+      "subject": "other"
+    }
+  ]
+}

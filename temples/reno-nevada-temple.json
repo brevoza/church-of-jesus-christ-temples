@@ -1,0 +1,851 @@
+{
+  "id": "reno-nevada-temple",
+  "name": "Reno Nevada Temple",
+  "description": "The Reno Nevada Temple is the second temple established in Nevada, after the Las Vegas Nevada Temple, which was completed in 1989. It was dedicated on the same day as the Memphis Tennessee Temple. Elder Rex D. Pinegar of the Seventy presided over the groundbreaking on Pioneer Day, emphasizing the importance of honoring the pioneers who faced significant challenges. He highlighted that the temple serves as a source of strength and a reminder of God's presence for Church members today. The temple features a gray granite exterior sourced from Sharon, Vermont, and includes a single spire topped with a statue of the angel Moroni.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:29.486181Z",
+  "__createTime": "2025-10-17T01:24:29.486181Z",
+  "info": {
+    "elevation": "5,195 feet",
+    "site": "7.9 acres",
+    "rooms": {
+      "sealing": 2,
+      "baptistry": 1,
+      "instruction": 2
+    },
+    "totalfloorarea": "10,700 square feet",
+    "numberDedicated": 81
+  },
+  "location": {
+    "postalCode": "89523",
+    "latitude": 39.534611,
+    "officialLocation": "Reno, Nevada, United States",
+    "state": "Nevada",
+    "address": "2000 Beaumont Pkwy",
+    "longitude": -119.898913,
+    "city": "Reno",
+    "phone": "(+1) 775-747-6688",
+    "country": "United States"
+  },
+  "links": {
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=38681",
+    "unofficial": "https://churchofjesuschristtemples.org/reno-nevada-temple/",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/reno-nevada-temple/2000-04-23?lang=eng",
+    "official": "https://www.churchofjesuschrist.org/temples/details/reno-nevada-temple?lang=eng"
+  },
+  "closures": {
+    "2025": [
+      "Monday, May 19, 2025 - Monday, December 1, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025 - Thursday, January 1, 2026"
+    ],
+    "2026": [
+      "Saturday, April 4, 2026",
+      "Monday, May 4, 2026 - Monday, May 18, 2026",
+      "Saturday, July 4, 2026",
+      "Saturday, October 3, 2026",
+      "Monday, November 2, 2026 - Monday, November 16, 2026",
+      "Wednesday, November 25, 2026 (Limited Operations)",
+      "Thursday, November 26, 2026",
+      "Friday, November 27, 2026 (Limited Operations)",
+      "Thursday, December 24, 2026 - Friday, December 25, 2026",
+      "Thursday, December 31, 2026 - Friday, January 1, 2027"
+    ]
+  },
+  "dedicatoryPrayer": {
+    "text": "Gracious Father, on this historic day we come unto Thee with thankful hearts and a profound feeling of reverence. We are met to dedicate this sacred temple. It is our offering, freely given, and with great appreciation for the opportunity to have this beautiful house in our midst.\nIn the authority of the holy priesthood, and in the name of Thy Beloved Son, we consecrate and dedicate unto Thee and unto Him this the Reno Nevada Temple of The Church of Jesus Christ of Latter-day Saints. Wilt Thou accept it as Thy house, and wilt Thou cause that Thy Holy Spirit may dwell here and that its presence may be felt by all who come here.\nWe dedicate every feature of this sacred structure including the grounds on which it stands. Their beauty speaks of Thy handiwork in the creation of the earth. We dedicate the structure from the footings to the figure of Moroni. We dedicate all of the interior facilities, including the beautiful baptistry, the endowment rooms, the Celestial Room, and the sealing rooms with their sacred alters. We dedicate the offices and all other facilities of this the House of the Lord.\nMay Thy watch care be over it. May it stand against the storms of nature. May no unholy hand defile it in any way. We pray that the divine presence of this house in this community may be felt by all who pass by, that it may be looked upon with respect and appreciation.\nBless all who enter the portals of this structure that they may be worthy to come here as Thy Saints. May they do so with reverence and with a desire to promote Thy work in behalf of Thy children of all generations. May the youth who come to be baptized in behalf of those who have passed beyond the veil of death feel of Thy Holy Spirit and never forget the importance of the sacred work which they perform. May it have a beneficent effect upon their lives.\nMay all who come to be endowed develop a more certain knowledge of Thine eternal purposes in the creation of the earth and in the importance of Thy sons and daughters in Thy grand design. Bless all who serve as proxies in behalf of the dead, that they may be touched by a spirit of unselfishness and of love for those who have gone beyond.\nWe pray for those who are sealed in this Thy house. May they ever hold sacred the obligations of marriage performed under the authority of the everlasting priesthood.\nDear Father, bless all who have made possible this beautiful structure. May they gain satisfaction from the knowledge that they have had a part in creating this sacred edifice. May they recognize that it is no longer simply a building, but rather a house consecrated unto Thee and Thy Beloved Son, a place of holiness, a sanctuary of faith.\nWe pray for the nations of the earth that there may be peace among them. We pray for this nation of which we are a part that it may remain a bastion of freedom and that the great purposes of the founding fathers may be realized in blessings upon the heads of its citizens.\nBless Thy work and bless all who serve Thy cause wherever it may be established. Open the homes of the people to Thy servants and open the doors of the nations to the on-rolling of Thy work.\nNow dear Father, our thoughts reach up to Thee. Our hearts are softened and are inclined to Thy Beloved Son who has, through the infinite Atonement, brought unto us unmeasured blessings for which we can never fully repay Him. We love Him and wish to do His will. We love Thee and desire to walk in the paths Thou hast laid out for us.\nAccept of our thanks, accept of our love, accept of our labors in this sacred temple we humbly pray in the name of Jesus Christ, the Redeemer of the world, amen.",
+    "heading": "Dedicated 23 April 2000 by Thomas S. Monson"
+  },
+  "more": {
+    "nativeName": "Reno Nevada Temple (English)",
+    "flag": "🇺🇸",
+    "FHECode": "RENO"
+  },
+  "services": {
+    "templeClothing": false,
+    "templeHousing": false,
+    "visitorsCenter": false,
+    "distributionCenter": true,
+    "arrivalCenter": false
+  },
+  "timeline": [
+    {
+      "date": "April 12, 1999",
+      "milestone": "Announced"
+    },
+    {
+      "by": "Rex D. Pinegar",
+      "date": "July 24, 1999",
+      "milestone": "Groundbreaking"
+    },
+    {
+      "by": "Thomas S. Monson",
+      "milestone": "Dedicated",
+      "date": "April 23, 2000"
+    },
+    {
+      "date": "8–15 April 2000",
+      "milestone": "Open House"
+    }
+  ],
+  "presidents": [
+    {
+      "president": "David Asa Haws",
+      "years": "2022–2022",
+      "matron": "Joani Myers Haws"
+    },
+    {
+      "years": "2019–2022",
+      "president": "George Marion Keele",
+      "matron": "Judy Dunreath Smith Keele"
+    },
+    {
+      "president": "Robert Floyd Weed",
+      "matron": "Rebecca Jean Herrod Weed",
+      "years": "2016–2019"
+    },
+    {
+      "years": "2013–2016",
+      "matron": "Sharon Miyako Kawahara Tsukamoto",
+      "president": "George Kenji Tsukamoto"
+    },
+    {
+      "matron": "Joyce Crook Wadsworth",
+      "president": "Franklin Brent Wadsworth",
+      "years": "2010–2013"
+    },
+    {
+      "matron": "Celia Ann Lowe Moyle",
+      "president": "Maurice Stanley Moyle",
+      "years": "2007–2010"
+    },
+    {
+      "president": "Oris Lorenzo Corbridge",
+      "years": "2004–2007",
+      "matron": "Alice Ashby Corbridge"
+    },
+    {
+      "president": "Wilford Darrell Foote",
+      "years": "2000–2004",
+      "matron": "Barbara Anne Brown Foote"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Carson City Nevada Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Fallon Nevada South Stake"
+    },
+    {
+      "name": "Fallon Nevada Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Reno Nevada Mount Rose Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Reno Nevada North Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Reno Nevada Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Sparks Nevada East Stake"
+    },
+    {
+      "name": "Sparks Nevada West Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Winnemucca Nevada Stake",
+      "type": "stake"
+    }
+  ],
+  "media": [
+    {
+      "caption": "Reno Nevada Temple",
+      "credit": "churchofjesuschrist.org",
+      "full": "https://churchofjesuschrist.org/imgs/bbe896255f1b696ee5b1ac7f1b40acf5a270a89d/full/1600%2C/0/default",
+      "thumb": "https://churchofjesuschrist.org/imgs/bbe896255f1b696ee5b1ac7f1b40acf5a270a89d/full/800%2C/0/default",
+      "subject": "cover",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "credit": "4 October 2024 | Miles Belnap",
+      "caption": "© 4 October 2024, Miles Belnap.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53669.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53669-thumb.jpg"
+    },
+    {
+      "caption": "© 4 October 2024, Miles Belnap.",
+      "type": "photograph",
+      "credit": "4 October 2024 | Miles Belnap",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53670-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53670.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "4 October 2024 | Miles Belnap",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53671-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53671.jpg",
+      "caption": "© 4 October 2024, Miles Belnap."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53672.jpg",
+      "caption": "© 4 October 2024, Miles Belnap.",
+      "type": "photograph",
+      "credit": "4 October 2024 | Miles Belnap",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53672-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 4 October 2024, Miles Belnap.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53673.jpg",
+      "subject": "gallery",
+      "credit": "4 October 2024 | Miles Belnap",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53673-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53674.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53674-thumb.jpg",
+      "caption": "© 4 October 2024, Miles Belnap.",
+      "credit": "4 October 2024 | Miles Belnap",
+      "type": "photograph"
+    },
+    {
+      "credit": "4 October 2024 | Miles Belnap",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53675.jpg",
+      "caption": "© 4 October 2024, Miles Belnap.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53675-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 25 September 2024, Rick Satterfield.",
+      "type": "photograph",
+      "credit": "25 September 2024 | Rick Satterfield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53491-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53491.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53492.jpg",
+      "caption": "© 25 September 2024, Rick Satterfield.",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53492-thumb.jpg",
+      "credit": "25 September 2024 | Rick Satterfield"
+    },
+    {
+      "credit": "25 September 2024 | Rick Satterfield",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53494.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53494-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 25 September 2024, Rick Satterfield."
+    },
+    {
+      "credit": "25 September 2024 | Rick Satterfield",
+      "caption": "© 25 September 2024, Rick Satterfield.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53495-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53495.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53496-thumb.jpg",
+      "credit": "25 September 2024 | Rick Satterfield",
+      "type": "photograph",
+      "caption": "© 25 September 2024, Rick Satterfield.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53496.jpg"
+    },
+    {
+      "credit": "25 September 2024 | Rick Satterfield",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53497.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53497-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 25 September 2024, Rick Satterfield."
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53498.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53498-thumb.jpg",
+      "caption": "© 25 September 2024, Rick Satterfield.",
+      "credit": "25 September 2024 | Rick Satterfield"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53499.jpg",
+      "caption": "© 25 September 2024, Rick Satterfield.",
+      "subject": "gallery",
+      "credit": "25 September 2024 | Rick Satterfield",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53499-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53500-thumb.jpg",
+      "caption": "© 25 September 2024, Rick Satterfield.",
+      "credit": "25 September 2024 | Rick Satterfield",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53500.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 25 September 2024, Rick Satterfield.",
+      "credit": "25 September 2024 | Rick Satterfield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53501-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53501.jpg"
+    },
+    {
+      "credit": "25 September 2024 | Rick Satterfield",
+      "caption": "© 25 September 2024, Rick Satterfield.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53502-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53502.jpg"
+    },
+    {
+      "credit": "25 September 2024 | Rick Satterfield",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53503.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-53503-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 25 September 2024, Rick Satterfield."
+    },
+    {
+      "caption": "© 9 May 2024, Isaac Zurita.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-48783.jpg",
+      "credit": "9 May 2024 | Isaac Zurita",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-48783-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-48782.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-48782-thumb.jpg",
+      "credit": "1 May 2024 | Isaac Zurita",
+      "caption": "© 1 May 2024, Isaac Zurita."
+    },
+    {
+      "subject": "gallery",
+      "credit": "23 April 2024 | Isaac Zurita",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-48218.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-48218-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 23 April 2024, Isaac Zurita."
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "17 April 2024 | Isaac Zurita",
+      "caption": "© 17 April 2024, Isaac Zurita.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-47527.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-47527-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-47105.jpg",
+      "type": "photograph",
+      "caption": "© 12 April 2024, Isaac Zurita.",
+      "subject": "gallery",
+      "credit": "12 April 2024 | Isaac Zurita",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-47105-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-47107-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 4 April 2024, Isaac Zurita.",
+      "type": "photograph",
+      "credit": "4 April 2024 | Isaac Zurita",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-47107.jpg"
+    },
+    {
+      "credit": "28 March 2024 | Isaac Zurita",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-47106.jpg",
+      "caption": "© 28 March 2024, Isaac Zurita.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-47106-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 21 March 2024, Isaac Zurita.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-46284.jpg",
+      "credit": "21 March 2024 | Isaac Zurita",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-46284-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-46245.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-46245-thumb.jpg",
+      "subject": "gallery",
+      "credit": "13 March 2024 | Isaac Zurita",
+      "caption": "© 13 March 2024, Isaac Zurita."
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-47183.jpg",
+      "credit": "9 March 2024 | Julia Wilson",
+      "caption": "© 9 March 2024, Julia Wilson.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-47183-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-45879.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-45879-thumb.jpg",
+      "credit": "7 March 2024 | Isaac Zurita",
+      "subject": "gallery",
+      "caption": "© 7 March 2024, Isaac Zurita."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-45584-thumb.jpg",
+      "caption": "© 2 March 2024, Isaac Zurita.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-45584.jpg",
+      "subject": "gallery",
+      "credit": "2 March 2024 | Isaac Zurita",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 22 February 2024, Isaac Zurita.",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "22 February 2024 | Isaac Zurita",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-45495.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-45495-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 16 February 2024, Isaac Zurita.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-45405.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-45405-thumb.jpg",
+      "credit": "16 February 2024 | Isaac Zurita"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 9 February 2024, Isaac Zurita.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-45404.jpg",
+      "credit": "9 February 2024 | Isaac Zurita",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-45404-thumb.jpg"
+    },
+    {
+      "caption": "© 1 February 2024, Isaac Zurita.",
+      "credit": "1 February 2024 | Isaac Zurita",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-45403.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-45403-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "credit": "23 January 2024 | Isaac Zurita",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-44810.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-44810-thumb.jpg",
+      "caption": "© 23 January 2024, Isaac Zurita.",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 16 January 2024, Isaac Zurita.",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-44399-thumb.jpg",
+      "credit": "16 January 2024 | Isaac Zurita",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-44399.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-44242.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-44242-thumb.jpg",
+      "caption": "© 11 January 2024, Isaac Zurita.",
+      "credit": "11 January 2024 | Isaac Zurita",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "credit": "2 January 2024 | Isaac Zurita",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-44173.jpg",
+      "caption": "© 2 January 2024, Isaac Zurita.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-44173-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-44012.jpg",
+      "credit": "27 December 2023 | Isaac Zurita",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-44012-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 27 December 2023, Isaac Zurita."
+    },
+    {
+      "caption": "© 21 December 2023, Isaac Zurita.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-43899-thumb.jpg",
+      "credit": "21 December 2023 | Isaac Zurita",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-43899.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-43852.jpg",
+      "credit": "20 December 2023 | Isaac Zurita",
+      "caption": "© 20 December 2023, Isaac Zurita.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-43852-thumb.jpg"
+    },
+    {
+      "credit": "18 December 2023 | Isaac Zurita",
+      "caption": "© 18 December 2023, Isaac Zurita.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-43877.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-43877-thumb.jpg"
+    },
+    {
+      "credit": "18 December 2023 | Isaac Zurita",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-43898.jpg",
+      "caption": "© 18 December 2023, Isaac Zurita.",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-43898-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-43647-thumb.jpg",
+      "caption": "© 8 December 2023, Isaac Zurita.",
+      "credit": "8 December 2023 | Isaac Zurita",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-43647.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-43502-thumb.jpg",
+      "credit": "5 December 2023 | Isaac Zurita",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-43502.jpg",
+      "caption": "© 5 December 2023, Isaac Zurita."
+    },
+    {
+      "credit": "28 November 2023 | Isaac Zurita",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-43331.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-43331-thumb.jpg",
+      "caption": "© 28 November 2023, Isaac Zurita.",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "22 November 2023 | Isaac Zurita",
+      "caption": "© 22 November 2023, Isaac Zurita.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-43122.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-43122-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 21 November 2023, Isaac Zurita.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-43080.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-43080-thumb.jpg",
+      "credit": "21 November 2023 | Isaac Zurita"
+    },
+    {
+      "caption": "© 14 November 2023, Isaac Zurita.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-42983.jpg",
+      "credit": "14 November 2023 | Isaac Zurita",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-42983-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "6 November 2023 | Isaac Zurita",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-42640.jpg",
+      "caption": "© 6 November 2023, Isaac Zurita.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-42640-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 6 November 2023, Isaac Zurita.",
+      "credit": "6 November 2023 | Isaac Zurita",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-42487.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-42487-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-42301.jpg",
+      "credit": "21 October 2023 | Isaac Zurita",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-42301-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 21 October 2023, Isaac Zurita."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-42303.jpg",
+      "subject": "gallery",
+      "credit": "15 October 2023 | Isaac Zurita",
+      "caption": "© 15 October 2023, Isaac Zurita.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-42303-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-42374.jpg",
+      "caption": "© 13 October 2023, Isaac Zurita.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-42374-thumb.jpg",
+      "type": "photograph",
+      "credit": "13 October 2023 | Isaac Zurita"
+    },
+    {
+      "credit": "6 October 2023 | Isaac Zurita",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-42373.jpg",
+      "subject": "gallery",
+      "caption": "© 6 October 2023, Isaac Zurita.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-42373-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-42897-thumb.jpg",
+      "credit": "18 September 2023 | Isaac Zurita",
+      "caption": "© 18 September 2023, Isaac Zurita.",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-42897.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "18 September 2023 | Isaac Zurita",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-42898.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-42898-thumb.jpg",
+      "caption": "© 18 September 2023, Isaac Zurita."
+    },
+    {
+      "credit": "17 August 2023 | Isaac Zurita",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-42899.jpg",
+      "caption": "© 17 August 2023, Isaac Zurita.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-42899-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 4 August 2023, Jonas Scoubes.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-39336.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-39336-thumb.jpg",
+      "credit": "4 August 2023 | Jonas Scoubes",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-39337.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-39337-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 4 August 2023, Jonas Scoubes.",
+      "credit": "4 August 2023 | Jonas Scoubes"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-39338-thumb.jpg",
+      "caption": "© 4 August 2023, Jonas Scoubes.",
+      "subject": "gallery",
+      "credit": "4 August 2023 | Jonas Scoubes",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-39338.jpg"
+    },
+    {
+      "caption": "© 4 August 2023, Jonas Scoubes.",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "4 August 2023 | Jonas Scoubes",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-39339.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-39339-thumb.jpg"
+    },
+    {
+      "credit": "5 November 2022 | Darren Foote",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-32185-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 5 November 2022, Darren Foote. Morning view of the temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-32185.jpg"
+    },
+    {
+      "credit": "25 September 2021 | Isaac Zurita",
+      "type": "photograph",
+      "caption": "© 25 September 2021, Isaac Zurita.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-22142.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-22142-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-22155.jpg",
+      "type": "photograph",
+      "caption": "© 18 September 2021, Isaac Zurita.",
+      "credit": "18 September 2021 | Isaac Zurita",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-22155-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-22156.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-22156-thumb.jpg",
+      "credit": "11 September 2021 | Isaac Zurita",
+      "caption": "© 11 September 2021, Isaac Zurita."
+    },
+    {
+      "caption": "© 4 September 2021, Isaac Zurita.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-22158-thumb.jpg",
+      "credit": "4 September 2021 | Isaac Zurita",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-22158.jpg"
+    },
+    {
+      "credit": "15 September 2020 | Isaac Zurita",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-12020-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-12020.jpg",
+      "subject": "gallery",
+      "caption": "© 15 September 2020, Isaac Zurita."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-12019-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 12 September 2020, Isaac Zurita.",
+      "credit": "12 September 2020 | Isaac Zurita",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-12019.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-12018.jpg",
+      "type": "photograph",
+      "credit": "5 September 2020 | Isaac Zurita",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-12018-thumb.jpg",
+      "caption": "© 5 September 2020, Isaac Zurita."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-11456.jpg",
+      "type": "photograph",
+      "caption": "© 29 August 2020, Isaac Zurita.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-11456-thumb.jpg",
+      "subject": "gallery",
+      "credit": "29 August 2020 | Isaac Zurita"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-11455-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 20 August 2020, Isaac Zurita.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-11455.jpg",
+      "credit": "20 August 2020 | Isaac Zurita"
+    },
+    {
+      "credit": "14 August 2020 | Isaac Zurita",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-11454.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-11454-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 14 August 2020, Isaac Zurita."
+    },
+    {
+      "caption": "© 9 August 2020, Isaac Zurita.",
+      "credit": "9 August 2020 | Isaac Zurita",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-11453-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-11453.jpg",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 31 July 2020, Isaac Zurita.",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-11122.jpg",
+      "credit": "31 July 2020 | Isaac Zurita",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-11122-thumb.jpg"
+    },
+    {
+      "caption": "© 25 July 2020, Isaac Zurita.",
+      "credit": "25 July 2020 | Isaac Zurita",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-11121.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-11121-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "16 July 2020 | Isaac Zurita",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-10830.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-10830-thumb.jpg",
+      "caption": "© 16 July 2020, Isaac Zurita."
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 10 July 2020, Isaac Zurita.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-10741.jpg",
+      "credit": "10 July 2020 | Isaac Zurita",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-10741-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 3 July 2020, Isaac Zurita.",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-10662.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-10662-thumb.jpg",
+      "credit": "3 July 2020 | Isaac Zurita"
+    },
+    {
+      "credit": "1 July 2025 | Lincoln Johnson",
+      "caption": "1 July 2025 Courtesy of Lincoln Johnson Stairs removed as part of renovation of the grounds",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-61932.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-61932-thumb.jpg"
+    },
+    {
+      "caption": "1 July 2025 Courtesy of Lincoln Johnson Stairs removed as part of renovation of the grounds",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-61933.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-61933-thumb.jpg",
+      "credit": "1 July 2025 | Lincoln Johnson"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/reno-nevada-temple/reno-nevada-temple-5681-main.jpg",
+      "subject": "unofficial",
+      "credit": "© Michael Provard. All rights reserved.",
+      "type": "photograph",
+      "caption": null,
+      "thumb": null
+    },
+    {
+      "youtubeID": "owlE_5IEZi4",
+      "subject": "3d model",
+      "type": "video",
+      "caption": "3D Model created by Brian Olson"
+    }
+  ]
+}

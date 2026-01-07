@@ -1,0 +1,943 @@
+{
+  "id": "okinawa-japan-temple",
+  "name": "Okinawa Japan Temple",
+  "description": "The Okinawa Japan Temple is situated in Okinawa City, close to the Kadena Air Base. Its design showcases Japanese architectural elements, including floral motifs inspired by local trees and details reminiscent of traditional Shibi roof tiles. This temple, the fourth in Japan, was announced by President Russell M. Nelson on April 7, 2019, and ground was broken on December 5, 2020. The temple spans 12,437 square feet and is designed to harmonize with its surroundings, providing a peaceful space for worship. It will be dedicated on November 12, 2023, serving the Latter-day Saints in Okinawa and nearby islands.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:24.413416Z",
+  "__createTime": "2025-10-17T01:24:24.413416Z",
+  "info": {
+    "site": "0.55 acres",
+    "height": "105 feet",
+    "elevation": "141 feet",
+    "rooms": {
+      "sealing": 1,
+      "baptistry": 1,
+      "instruction": 1
+    },
+    "totalfloorarea": "12,437 square feet",
+    "numberDedicated": 186
+  },
+  "location": {
+    "longitude": 127.801718,
+    "officialLocation": "Okinawa, Japan",
+    "country": "904-2151",
+    "city": "Okinawa-shi",
+    "phone": "Japan",
+    "postalCode": "Okinawa",
+    "address": "7-11-32 Matsumoto",
+    "state": "Okinawa-ken",
+    "latitude": 26.358285
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 11, 2025",
+      "Monday, October 13, 2025 - Monday, October 27, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Tuesday, December 30, 2025 - Wednesday, December 31, 2025"
+    ],
+    "2026": [
+      "Thursday, January 1, 2026 - Saturday, January 3, 2026"
+    ]
+  },
+  "timeline": [
+    {
+      "date": "April 7, 2019",
+      "milestone": "Announced"
+    },
+    {
+      "date": "December 5, 2020",
+      "milestone": "Groundbreaking",
+      "by": "Takashi Wada"
+    },
+    {
+      "milestone": "Dedicated",
+      "by": "Gary E. Stevenson",
+      "date": "November 12, 2023"
+    },
+    {
+      "milestone": "Open House",
+      "date": "23 September–7 October 2023"
+    }
+  ],
+  "dedicatoryPrayer": {
+    "text": "Our Beloved Father in Heaven, in reverence and humility we bow our heads before thee to dedicate the Okinawa Japan Temple, for its sacred work of salvation and exaltation. Gathered as members of the restored Church of Jesus Christ of Latter-day Saints, our hearts are full of gratitude for this Thy holy house and this historic day of its dedication.  \nHow grateful we are that Thy Kingdom on earth has been established with all its attendant blessings. We are thankful for the divine visitation of Thee and Thy Son, Jesus Christ, to Joseph Smith, followed by numerous other heavenly manifestations and the coming forth of the Book of Mormon. We thank Thee for the restoration of priesthood keys, commencing the gathering of Israel on both sides of the veil, renewing Thy covenant made with Abraham and to restoring the sealing keys that bind us to both our kindred dead and our posterity.\nWe offer our deepest measure of gratitude for living prophets of this dispensation, even our dear Prophet, President Russell M. Nelson whom we love, honor and sustain and under whose direction the dedication of this holy temple takes place. We ask Thee to bless him.\nWe stand on holy ground, on this island of Okinawa, consecrated by thousands of Thy children, many who suffered deprivation, hardship, even loss of life through the tragedy of war. Father, please accept our deepest expression of gratitude for the gift of peace and hope in Christ for each of them, their ancestors and posterity. We pray that through the great plan of happiness, and the infinite Atonement of Jesus Christ, all that is unfair will be made right for all of Thy children.\nWe gratefully stand on the shoulders of early Church pioneers, members and missionaries, who established the Church on this island of the sea as prophesied. They did so with great labor, sacrifice and devotion. We are grateful to enjoy the fruit of their labor as we dedicate the Okinawa Japan Temple and commence the sacred work of redeeming our beloved ancestors. \nWe pray that the close proximity of this temple will be a blessing to those who reside in the wards and branches of this temple district, and that Thou wilt bless each member and family with a desire to worship here often. We pray a special blessing upon the rising generation to stir in their hearts an eagerness to walk the covenant path to this Thy holy house. We pray that as they participate in Thy ordinances, the power of godliness will be manifest unto them.\nPlease bless the members of the Church who reside here to find joy in living the gospel of Jesus Christ, instilling in them a desire to “love, share and invite” friends in their neighborhoods and communities to come unto Christ, that Thy work may spread throughout this land. \nThe temple open house allowed many families, friends and neighbors who are not members of the Church to visit this temple. We pray they remember how we honor our ancestors by performing ancestral ordinances for them in Thy temples. May the Spirit of Elijah instill in their hearts a desire to return to this Thy holy house. \nWe ask Thee to bless the president and matron of this temple, the counselors and assistants to the matron and all those who will serve in these roles in the future. Bless the temple workers in their sacred duties and temple patrons in their sacred service. We pray that each patron of this temple taste the fruit of the gospel of Jesus Christ as they serve here. That diversity of language, culture and nationality knit their hearts together in unity. \nNow, our Beloved Father, as Thy servants, in the authority of the holy Melchizedek Priesthood and in the sacred name of Jesus Christ, we dedicate and consecrate unto Thee and Thy holy Son, this the Okinawa Japan Temple. We dedicate its entire structure, from its spire above to its footing and foundation below and the space around it. We dedicate each room for its respective sacred purpose: the baptistry, the instruction room, the celestial room and the sealing room and its sacred altar. We dedicate the furnishings and fixtures of this holy house. We dedicate the grounds upon which this temple stands, including the trees and flowers, grass and shrubs. Please bless that these premises be protected from ravages of nature, time and the hands of those who would do it harm.  \nWe close with an expression of our love, gratitude and devotion to Thee, as we rededicate ourselves and dedicate this, the Okinawa Japan Temple, as the “House of the Lord” with “Holiness to the Lord,” in the sacred name of Jesus Christ, amen.",
+    "heading": "Dedicated 12 November 2023 by Gary E. Stevenson"
+  },
+  "services": {
+    "distributionCenter": true,
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "templeClothing": false,
+    "visitorsCenter": false
+  },
+  "more": {
+    "nativeName": "沖縄神殿 (Japanese)",
+    "flag": null,
+    "FHECode": "OKINA"
+  },
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/okinawa-japan-temple/",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/okinawa-japan-temple/2023-11-12?lang=eng",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4119591",
+    "official": "https://www.churchofjesuschrist.org/temples/details/okinawa-japan-temple?lang=eng"
+  },
+  "presidents": [
+    {
+      "matron": "Takako Asato Kinjo",
+      "years": "2023–2023",
+      "president": "Hiroshi Kinjo"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Okinawa Japan Military District",
+      "type": "district"
+    },
+    {
+      "name": "Okinawa Japan Stake",
+      "type": "stake"
+    }
+  ],
+  "media": [
+    {
+      "full": "https://www.churchofjesuschrist.org/imgs/99f1e63f202511eeb116eeeeac1ef1e8603f51a8/full/1600%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/99f1e63f202511eeb116eeeeac1ef1e8603f51a8/full/800%2C/0/default",
+      "caption": "Okinawa Japan Temple",
+      "type": "photograph",
+      "subject": "cover"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40834-thumb.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Baptistry",
+      "subject": "official",
+      "type": "photograph",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40834.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40835.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40835-thumb.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "caption": "© 2023, Intellectual Reserve, Inc. Sealing Room"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40836.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40836-thumb.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Foyer",
+      "credit": "2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2023, Intellectual Reserve, Inc. Celestial Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40837-thumb.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40837.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40838-thumb.jpg",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40838.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Instruction Room",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40839-thumb.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "caption": "© 2023, Intellectual Reserve, Inc. Zen Garden",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40839.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40840-thumb.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Grounds",
+      "subject": "official",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40840.jpg"
+    },
+    {
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40841-thumb.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40841.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Exterior Stone Detail"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40842.jpg",
+      "subject": "official",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "caption": "© 2023, Intellectual Reserve, Inc. Grand Staircase",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40842-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2023, Intellectual Reserve, Inc. Floral Arrangement",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40843.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40843-thumb.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2023, Intellectual Reserve, Inc.",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40844-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40844.jpg",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40845-thumb.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "caption": "© 2023, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40845.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40846.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Baptistry",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40846-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2023, Intellectual Reserve, Inc. Newel Post",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40847.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40847-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40848.jpg",
+      "subject": "official",
+      "caption": "© 2023, Intellectual Reserve, Inc. Celestial Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40848-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40849.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40849-thumb.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2023, Intellectual Reserve, Inc. Altar"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2023, Intellectual Reserve, Inc. Instruction Room",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40850.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40850-thumb.jpg"
+    },
+    {
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40851.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2023, Intellectual Reserve, Inc. Welcome Desk",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40851-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40852-thumb.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Grand Staircase",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40852.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "credit": "2020 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-9974-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2020, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-9974.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42817-thumb.jpg",
+      "caption": "12 November 2023 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "credit": "12 November 2023 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42817.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42818.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42818-thumb.jpg",
+      "credit": "12 November 2023 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "12 November 2023 Courtesy of Intellectual Reserve, Inc. Dedication day"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42819-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42819.jpg",
+      "credit": "12 November 2023 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "12 November 2023 Courtesy of Intellectual Reserve, Inc. Dedication day"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42820-thumb.jpg",
+      "credit": "12 November 2023 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "12 November 2023 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42820.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "12 November 2023 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42821-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42821.jpg",
+      "credit": "12 November 2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "credit": "12 November 2023 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42822-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42822.jpg",
+      "caption": "12 November 2023 Courtesy of Intellectual Reserve, Inc. Dedication day"
+    },
+    {
+      "subject": "construction",
+      "credit": "12 November 2023 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42823-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42823.jpg",
+      "caption": "12 November 2023 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42782-thumb.jpg",
+      "caption": "12 November 2023 Courtesy of Okinawa Japan Temple Facebook page Dedication day",
+      "credit": "12 November 2023 | Okinawa Japan Temple Facebook page",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42782.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "12 November 2023 | Okinawa Japan Temple Facebook page",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42783.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42783-thumb.jpg",
+      "caption": "12 November 2023 Courtesy of Okinawa Japan Temple Facebook page Dedication day"
+    },
+    {
+      "caption": "12 November 2023 Courtesy of Okinawa Japan Temple Facebook page Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42784-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42784.jpg",
+      "credit": "12 November 2023 | Okinawa Japan Temple Facebook page",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42785.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42785-thumb.jpg",
+      "credit": "12 November 2023 | Okinawa Japan Temple Facebook page",
+      "type": "photograph",
+      "caption": "12 November 2023 Courtesy of Okinawa Japan Temple Facebook page Dedication day"
+    },
+    {
+      "credit": "12 November 2023 | Okinawa Japan Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42786-thumb.jpg",
+      "subject": "construction",
+      "caption": "12 November 2023 Courtesy of Okinawa Japan Temple Facebook page Dedication day",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42786.jpg"
+    },
+    {
+      "credit": "12 November 2023 | Okinawa Japan Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42787.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "12 November 2023 Courtesy of Okinawa Japan Temple Facebook page Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42787-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42788.jpg",
+      "credit": "12 November 2023 | Okinawa Japan Temple Facebook page",
+      "caption": "12 November 2023 Courtesy of Okinawa Japan Temple Facebook page Dedication day",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42788-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42789-thumb.jpg",
+      "type": "photograph",
+      "credit": "12 November 2023 | Okinawa Japan Temple Facebook page",
+      "caption": "12 November 2023 Courtesy of Okinawa Japan Temple Facebook page Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42789.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "12 November 2023 Courtesy of Okinawa Japan Temple Facebook page Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42790-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42790.jpg",
+      "credit": "12 November 2023 | Okinawa Japan Temple Facebook page",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42791.jpg",
+      "caption": "12 November 2023 Courtesy of Okinawa Japan Temple Facebook page Dedication day",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42791-thumb.jpg",
+      "credit": "12 November 2023 | Okinawa Japan Temple Facebook page"
+    },
+    {
+      "caption": "12 November 2023 Courtesy of Okinawa Japan Temple Facebook page Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42792.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42792-thumb.jpg",
+      "credit": "12 November 2023 | Okinawa Japan Temple Facebook page"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42793-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42793.jpg",
+      "caption": "12 November 2023 Courtesy of Okinawa Japan Temple Facebook page Dedication day",
+      "credit": "12 November 2023 | Okinawa Japan Temple Facebook page"
+    },
+    {
+      "credit": "12 November 2023 | Okinawa Japan Temple Facebook page",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42794-thumb.jpg",
+      "caption": "12 November 2023 Courtesy of Okinawa Japan Temple Facebook page Dedication day",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42794.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42795-thumb.jpg",
+      "credit": "12 November 2023 | Okinawa Japan Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42795.jpg",
+      "type": "photograph",
+      "caption": "12 November 2023 Courtesy of Okinawa Japan Temple Facebook page Dedication day",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42796.jpg",
+      "credit": "12 November 2023 | Okinawa Japan Temple Facebook page",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42796-thumb.jpg",
+      "caption": "12 November 2023 Courtesy of Okinawa Japan Temple Facebook page Dedication day"
+    },
+    {
+      "credit": "21 October 2023 | Okinawa Japan Temple Facebook page",
+      "caption": "21 October 2023 Courtesy of Okinawa Japan Temple Facebook page",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42190-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-42190.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-41426-thumb.jpg",
+      "caption": "20 September 2023 Courtesy of Okinawa Japan Temple Facebook page",
+      "credit": "20 September 2023 | Okinawa Japan Temple Facebook page",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-41426.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "13 September 2023 Courtesy of Okinawa Japan Temple Facebook page",
+      "credit": "13 September 2023 | Okinawa Japan Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40679-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40679.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40397-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40397.jpg",
+      "subject": "construction",
+      "credit": "6 September 2023 | Anneliese Roundy",
+      "caption": "6 September 2023 Courtesy of Anneliese Roundy",
+      "type": "photograph"
+    },
+    {
+      "credit": "6 September 2023 | Anneliese Roundy",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40398-thumb.jpg",
+      "caption": "6 September 2023 Courtesy of Anneliese Roundy",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40398.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "caption": "24 August 2023 Courtesy of Brooklyn Kratt",
+      "subject": "construction",
+      "credit": "24 August 2023 | Brooklyn Kratt",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40253-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40253.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "14 August 2023 | Arnie Chen",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40254-thumb.jpg",
+      "type": "photograph",
+      "caption": "14 August 2023 Courtesy of Arnie Chen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40254.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "14 August 2023 Courtesy of Arnie Chen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40255.jpg",
+      "credit": "14 August 2023 | Arnie Chen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40255-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "14 August 2023 Courtesy of Arnie Chen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40256-thumb.jpg",
+      "subject": "construction",
+      "credit": "14 August 2023 | Arnie Chen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40256.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40257.jpg",
+      "caption": "14 August 2023 Courtesy of Arnie Chen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40257-thumb.jpg",
+      "type": "photograph",
+      "credit": "14 August 2023 | Arnie Chen"
+    },
+    {
+      "caption": "30 July 2023 Courtesy of Okinawa Japan Temple Facebook page",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-39391-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-39391.jpg",
+      "credit": "30 July 2023 | Okinawa Japan Temple Facebook page"
+    },
+    {
+      "type": "photograph",
+      "credit": "29 July 2023 | Okinawa Japan Temple Facebook page",
+      "caption": "29 July 2023 Courtesy of Okinawa Japan Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-39390-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-39390.jpg"
+    },
+    {
+      "credit": "7 June 2023 | Okinawa Japan Temple Facebook page",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-39388-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-39388.jpg",
+      "caption": "7 June 2023 Courtesy of Okinawa Japan Temple Facebook page",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "10 May 2023 Courtesy of Robin Burchett",
+      "credit": "10 May 2023 | Robin Burchett",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-36940-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-36940.jpg"
+    },
+    {
+      "caption": "10 May 2023 Courtesy of Robin Burchett",
+      "subject": "construction",
+      "credit": "10 May 2023 | Robin Burchett",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-36941.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-36941-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "credit": "10 May 2023 | Robin Burchett",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-36942.jpg",
+      "caption": "10 May 2023 Courtesy of Robin Burchett",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-36942-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "10 May 2023 Courtesy of Robin Burchett",
+      "credit": "10 May 2023 | Robin Burchett",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-36943-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-36943.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-36944.jpg",
+      "caption": "10 May 2023 Courtesy of Robin Burchett",
+      "credit": "10 May 2023 | Robin Burchett",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-36944-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "caption": "5 May 2023 Courtesy of Okinawa Japan Temple Facebook page",
+      "credit": "5 May 2023 | Okinawa Japan Temple Facebook page",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-36742-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-36742.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-36600-thumb.jpg",
+      "credit": "17 April 2023 | Tuiluaai Vanisi",
+      "type": "photograph",
+      "caption": "17 April 2023 Courtesy of Tuiluaai Vanisi",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-36600.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-36601.jpg",
+      "caption": "17 April 2023 Courtesy of Tuiluaai Vanisi",
+      "credit": "17 April 2023 | Tuiluaai Vanisi",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-36601-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-36602.jpg",
+      "credit": "17 April 2023 | Tuiluaai Vanisi",
+      "caption": "17 April 2023 Courtesy of Tuiluaai Vanisi",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-36602-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "17 April 2023 | Tuiluaai Vanisi",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-36603-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-36603.jpg",
+      "caption": "17 April 2023 Courtesy of Tuiluaai Vanisi"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-35247-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-35247.jpg",
+      "credit": "2 April 2023 | Paul Grant",
+      "subject": "construction",
+      "caption": "2 April 2023 Courtesy of Paul Grant"
+    },
+    {
+      "credit": "2 April 2023 | Paul Grant",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-35248.jpg",
+      "caption": "2 April 2023 Courtesy of Paul Grant",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-35248-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-35249.jpg",
+      "credit": "2 April 2023 | Paul Grant",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-35249-thumb.jpg",
+      "caption": "2 April 2023 Courtesy of Paul Grant"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34416-thumb.jpg",
+      "credit": "15 March 2023 | Lanette Francis",
+      "subject": "construction",
+      "caption": "15 March 2023 Courtesy of Lanette Francis Colorful landscaping",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34416.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "15 March 2023 Courtesy of Lanette Francis Monument sign is uncovered",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34417-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34417.jpg",
+      "credit": "15 March 2023 | Lanette Francis"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "15 March 2023 Courtesy of Lanette Francis Monument sign is uncovered",
+      "credit": "15 March 2023 | Lanette Francis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34418.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34418-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34419-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34419.jpg",
+      "caption": "15 March 2023 Courtesy of Lanette Francis Monument sign is uncovered",
+      "type": "photograph",
+      "credit": "15 March 2023 | Lanette Francis",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34420-thumb.jpg",
+      "caption": "15 March 2023 Courtesy of Lanette Francis Monument sign is uncovered",
+      "credit": "15 March 2023 | Lanette Francis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34420.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "15 March 2023 | Lanette Francis",
+      "caption": "15 March 2023 Courtesy of Lanette Francis Colorful landscaping",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34421.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34421-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34422-thumb.jpg",
+      "subject": "construction",
+      "credit": "15 March 2023 | Lanette Francis",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34422.jpg",
+      "caption": "15 March 2023 Courtesy of Lanette Francis Walkway"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34426.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34426-thumb.jpg",
+      "credit": "15 February 2023 | Lanette Francis",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "15 February 2023 Courtesy of Lanette Francis"
+    },
+    {
+      "credit": "14 February 2023 | Kaori Shimabukuro Fong",
+      "type": "photograph",
+      "caption": "14 February 2023 Courtesy of Kaori Shimabukuro Fong",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34129-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34129.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34130-thumb.jpg",
+      "caption": "14 February 2023 Courtesy of Kaori Shimabukuro Fong",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34130.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "14 February 2023 | Kaori Shimabukuro Fong"
+    },
+    {
+      "credit": "9 February 2023 | Erika Ogata",
+      "caption": "9 February 2023 Courtesy of Erika Ogata",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-33922-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-33922.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34002-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34002.jpg",
+      "credit": "Mid-February 2023 | Tony Andrade",
+      "caption": "Mid-February 2023 Courtesy of Tony Andrade"
+    },
+    {
+      "credit": "Mid-February 2023 | Tony Andrade",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34003-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "Mid-February 2023 Courtesy of Tony Andrade",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34003.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34004.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34004-thumb.jpg",
+      "credit": "Mid-February 2023 | Tony Andrade",
+      "caption": "Mid-February 2023 Courtesy of Tony Andrade"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34005-thumb.jpg",
+      "credit": "Mid-February 2023 | Tony Andrade",
+      "caption": "Mid-February 2023 Courtesy of Tony Andrade",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34005.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34006.jpg",
+      "caption": "Mid-February 2023 Courtesy of Tony Andrade",
+      "subject": "construction",
+      "credit": "Mid-February 2023 | Tony Andrade",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34006-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34007-thumb.jpg",
+      "subject": "construction",
+      "caption": "Mid-February 2023 Courtesy of Tony Andrade",
+      "type": "photograph",
+      "credit": "Mid-February 2023 | Tony Andrade",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34007.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "Mid-February 2023 | Tony Andrade",
+      "type": "photograph",
+      "caption": "Mid-February 2023 Courtesy of Tony Andrade",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34008-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34008.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34009.jpg",
+      "caption": "Mid-February 2023 Courtesy of Tony Andrade",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34009-thumb.jpg",
+      "type": "photograph",
+      "credit": "Mid-February 2023 | Tony Andrade"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34010.jpg",
+      "subject": "construction",
+      "caption": "Mid-February 2023 Courtesy of Tony Andrade",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34010-thumb.jpg",
+      "type": "photograph",
+      "credit": "Mid-February 2023 | Tony Andrade"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34011-thumb.jpg",
+      "type": "photograph",
+      "caption": "Mid-February 2023 Courtesy of Tony Andrade",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34011.jpg",
+      "subject": "construction",
+      "credit": "Mid-February 2023 | Tony Andrade"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34012-thumb.jpg",
+      "type": "photograph",
+      "credit": "Mid-February 2023 | Tony Andrade",
+      "caption": "Mid-February 2023 Courtesy of Tony Andrade",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34012.jpg"
+    },
+    {
+      "caption": "Mid-February 2023 Courtesy of Tony Andrade",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34013.jpg",
+      "credit": "Mid-February 2023 | Tony Andrade",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-34013-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "credit": "28 January 2023 | Genevieve Ridderhoff-Garcia",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-33626.jpg",
+      "type": "photograph",
+      "caption": "28 January 2023 Courtesy of Genevieve Ridderhoff-Garcia",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-33626-thumb.jpg"
+    },
+    {
+      "caption": "28 January 2023 Courtesy of Genevieve Ridderhoff-Garcia",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-33628.jpg",
+      "credit": "28 January 2023 | Genevieve Ridderhoff-Garcia",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-33628-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "caption": "28 January 2023 Courtesy of Genevieve Ridderhoff-Garcia",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-33629-thumb.jpg",
+      "credit": "28 January 2023 | Genevieve Ridderhoff-Garcia",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-33629.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-33631-thumb.jpg",
+      "credit": "28 January 2023 | Genevieve Ridderhoff-Garcia",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-33631.jpg",
+      "caption": "28 January 2023 Courtesy of Genevieve Ridderhoff-Garcia"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-33633-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-33633.jpg",
+      "caption": "28 January 2023 Courtesy of Genevieve Ridderhoff-Garcia",
+      "type": "photograph",
+      "credit": "28 January 2023 | Genevieve Ridderhoff-Garcia"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-33634.jpg",
+      "caption": "28 January 2023 Courtesy of Genevieve Ridderhoff-Garcia",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-33634-thumb.jpg",
+      "credit": "28 January 2023 | Genevieve Ridderhoff-Garcia",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "credit": "12 January 2023 | Caroline P Trowbridge",
+      "caption": "12 January 2023 Courtesy of Caroline P Trowbridge",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-33255-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-33255.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-33256-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-33256.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "12 January 2023 | Caroline P Trowbridge",
+      "caption": "12 January 2023 Courtesy of Caroline P Trowbridge"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-33257.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-33257-thumb.jpg",
+      "subject": "construction",
+      "credit": "12 January 2023 | Caroline P Trowbridge",
+      "type": "photograph",
+      "caption": "12 January 2023 Courtesy of Caroline P Trowbridge"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/okinawa-japan-temple/okinawa-japan-temple-40845-main.jpg",
+      "caption": null,
+      "subject": "unofficial",
+      "thumb": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved."
+    },
+    {
+      "youtubeID": "NKO8PSO7PkY",
+      "type": "video",
+      "subject": "3d model",
+      "caption": "3D Model created by Brian Olson"
+    },
+    {
+      "youtubeID": "3e8mbYvspqo",
+      "subject": "other",
+      "type": "video",
+      "caption": "Blessings of the Temple video created by Church News"
+    },
+    {
+      "caption": "Groundbreaking highlights video created by The Church of Jesus Christ of Latter-day Saints",
+      "subject": "other",
+      "type": "video",
+      "youtubeID": "kNlwwn9OPG0"
+    },
+    {
+      "type": "video",
+      "subject": "other",
+      "youtubeID": "ENk7Be6RDQg",
+      "caption": "Groundbreaking (English) video created by The Church of Jesus Christ of Latter-day Saints"
+    }
+  ]
+}

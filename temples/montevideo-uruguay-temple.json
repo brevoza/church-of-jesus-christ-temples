@@ -1,0 +1,677 @@
+{
+  "id": "montevideo-uruguay-temple",
+  "name": "Montevideo Uruguay Temple",
+  "description": "The Montevideo Uruguay Temple is situated on a Church-owned city block in the upscale Carrasco neighborhood of Montevideo. This site includes a meetinghouse, patron housing, two mission homes, a regional service center, and a Distribution Services store. The temple grounds are adorned with palm trees, shrubs, and vibrant flowers. It was the first temple established in Uruguay, with the property acquired by the Church in the 1960s. The temple features a single attached spire topped with an angel Moroni statue and is the 103rd temple dedicated by the Church.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:22.316987Z",
+  "__createTime": "2025-10-17T01:24:22.316987Z",
+  "info": {
+    "numberDedicated": 103,
+    "totalfloorarea": "10,700 square feet",
+    "elevation": "41 feet",
+    "site": "1.59 acres",
+    "rooms": {
+      "instruction": 2,
+      "sealing": 2,
+      "baptistry": 1
+    }
+  },
+  "location": {
+    "phone": "(+598) 2604-7300",
+    "longitude": -56.074088,
+    "state": null,
+    "latitude": -34.888444,
+    "officialLocation": "Carrasco, Montevideo, Uruguay",
+    "address": "Bolonia 1722 Carrasco",
+    "postalCode": "11500",
+    "city": "Montevideo",
+    "country": "Uruguay"
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 18 March 2001 by Gordon B. Hinckley",
+    "text": "Our beloved Father in Heaven, Thou great Elohim than whom there is none greater, we come unto Thee in the name of Thy Beloved Son, on this day of dedication. We come with reverence and love and supplication.\nThou art our Father and our God. We have built this holy house to accomplish the purposes Thou hast outlined for the eternal blessing of Thy sons and daughters of all generations.\nHere we will carry forward a great work that will open the gates of eternal life and the richest blessings of exaltation. Here we will serve as proxies for those who have gone before us and who have not had the opportunity of accomplishing in their own behalf the ordinances which will permit them to move forward under Thy great and glorious plan. It is indeed a wondrous and marvelous thing, unequaled in its consequences for the blessing of Thy children.\nAll of this comes from the revelations and authority given to the Prophet Joseph Smith for whose life and work we are profoundly grateful. The Prophet Elijah appeared to him and conferred upon him the keys of the priesthood by which this work is accomplished. The hearts of the children are turning to their fathers with respect and love for them, and a great overpowering desire to do in their behalf that which they cannot do for themselves.\nAnd so, on this historic day, acting in the authority of the divine priesthood and in the name of Thy Beloved Son, the Lord Jesus Christ, we dedicate and consecrate unto Thee and unto Him this the Montevideo Uruguay Temple of The Church of Jesus Christ of Latter-day Saints. We dedicate it as Thy house to accomplish Thy divine purposes. We dedicate it as a place of holiness, the house of God, a place to which Thou might come and a place where Thy Holy Spirit may dwell at all times and under all circumstances. A place to which Thy children may gather with reverence to Thee and come to know of Thine eternal love as they serve in behalf of their forebears.\nDear Father, wilt Thou accept this temple as the gift of Thy sons and daughters. It has come through the faithful payment of tithing by Thy Saints across the world. May it grace this land. May the nation of Uruguay be blessed because of its presence on this soil. May it stand as a testimony to the world of the knowledge of Thy people concerning the eternal things of God.\nWe pray that Thou wilt protect it by Thy power, that Thy watch care may be over it and all of its facilities, from the footings to the figure of Moroni atop its steeple. Save it from the storms of nature and from any evil hand which might be inclined to deface or injure it in any way. We dedicate the interior facilities, the Baptistry, the endowment rooms, the beautiful celestial room, the sealing rooms with their sacred altars, and all of the other rooms, halls, and spaces which are a part of this sacred structure.\nWe pray that all who enter its portals may do so worthily and that Thou wilt bless them while they serve here, that Thou wilt bless them in their homes, in their work, in all aspects of their lives, that their faith may be abundantly rewarded.\nBless those called as missionaries that they may come to Thy temple to be endowed with power from on high before going into the nations as Thy consecrated messengers. Prosper their families as they sacrifice of their means to keep their sons and daughters in this sacred and divine work.\nWe pray for those who will preside here that they may have strength and energy to do that which is expected of them. We pray for all who serve that they may do so with a spirit of dedication and love. We pray for those who come as patrons, that they may be motivated by a living testimony of this Thy divine work.\nPour out Thy blessings upon Thy Church and kingdom wherever it may be established. May it grow and prosper across the world. Bless those called to serve in positions of general responsibility that their years of life may be multiplied and their faith become as living water, that water of which the Savior spoke when He walked the earth.\nNow, dear Father, we love Thee. We worship Thee in spirit and in truth. We seek to do Thy will. We love Thy Beloved Son, our Redeemer and Lord. We look to Him as our King and Leader.\nAnd now, on this day of dedication, we rededicate ourselves to Thy work, to the honor and glory of Thy holy name, and do it all in the name of our Master, even the Lord Jesus Christ, amen."
+  },
+  "links": {
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=36989",
+    "official": "https://www.churchofjesuschrist.org/temples/details/montevideo-uruguay-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/montevideo-uruguay-temple/",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/montevideo-uruguay-temple/2001-03-18?lang=eng"
+  },
+  "more": {
+    "nativeName": "Templo de Montevideo, Uruguay (Spanish)",
+    "flag": "🇺🇾",
+    "FHECode": "MNTVD"
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Monday, November 3, 2025 - Monday, November 17, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025"
+    ],
+    "2026": [
+      "Monday, May 4, 2026 - Monday, May 18, 2026",
+      "Monday, November 2, 2026 - Monday, November 16, 2026"
+    ]
+  },
+  "services": {
+    "templeHousing": true,
+    "arrivalCenter": true,
+    "distributionCenter": true,
+    "visitorsCenter": false,
+    "templeClothing": false
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "November 2, 1998"
+    },
+    {
+      "milestone": "Groundbreaking",
+      "date": "April 27, 1999",
+      "by": "Richard G. Scott"
+    },
+    {
+      "date": "March 18, 2001",
+      "milestone": "Dedicated",
+      "by": "Gordon B. Hinckley"
+    },
+    {
+      "milestone": "Open House",
+      "date": "28 February–10 March 2001"
+    }
+  ],
+  "presidents": [
+    {
+      "matron": "María Lydia Dominga Fiorina De Cunto",
+      "president": "Juan Carlos Pera Maidana",
+      "years": "2024–2024"
+    },
+    {
+      "president": "Raul Antonio Orlando",
+      "years": "2021–2024",
+      "matron": "Rosario Maria Bandinelli Orlando"
+    },
+    {
+      "matron": "Graciela María Franzia de Cappi",
+      "president": "Antonio Rodríguez Cappi",
+      "years": "2018–2021"
+    },
+    {
+      "matron": "María Angélica Casas Rosano de Hernández",
+      "president": "Alberto Exequiel Hernández Martínez",
+      "years": "2015–2018"
+    },
+    {
+      "president": "Jorge Washington Ventura Brignoli",
+      "years": "2012–2015",
+      "matron": "Lilian Fernandez O. Ventura"
+    },
+    {
+      "years": "2009–2012",
+      "matron": "Alma Don McArthur Shurtleff",
+      "president": "Lynn Richard Shurtleff"
+    },
+    {
+      "matron": "Margaret Ann Childers Hopkins",
+      "years": "2006–2009",
+      "president": "Nephi Gaylon Hopkins"
+    },
+    {
+      "matron": "Carmen Carolyn Gay Peters Driggs",
+      "president": "James Robert Driggs",
+      "years": "2003–2006"
+    },
+    {
+      "president": "Joseph Kay Brooks",
+      "years": "2000–2003",
+      "matron": "Ida Jean Lewis Taylor Brooks"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Artigas Uruguay Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Colonia Uruguay District",
+      "type": "district"
+    },
+    {
+      "type": "stake",
+      "name": "De La Costa Uruguay Stake"
+    },
+    {
+      "name": "Durazno Uruguay Stake",
+      "type": "stake"
+    },
+    {
+      "type": "district",
+      "name": "Florida Uruguay District"
+    },
+    {
+      "name": "Las Piedras Uruguay Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Maldonado Uruguay Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Melo Uruguay Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Mercedes Uruguay Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Montevideo Uruguay Cerro Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Montevideo Uruguay East Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Montevideo Uruguay Flores Stake"
+    },
+    {
+      "name": "Montevideo Uruguay Maroñas Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Montevideo Uruguay North Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Montevideo Uruguay West Stake"
+    },
+    {
+      "name": "Paysandu Uruguay Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Rivera Uruguay Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Salto Uruguay Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Tacuarembó Uruguay Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Treinta y Tres Uruguay Stake"
+    }
+  ],
+  "media": [
+    {
+      "type": "photograph",
+      "subject": "cover",
+      "full": "https://www.churchofjesuschrist.org/imgs/7dqbfpkm3mnualv3l4oiqk913qdq5460xrd98epx/full/1600%2C/0/default",
+      "caption": "Montevideo Uruguay Temple",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/7dqbfpkm3mnualv3l4oiqk913qdq5460xrd98epx/full/800%2C/0/default",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "caption": "© 23 August 2025, Martín Sánchez.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-63490-thumb.jpg",
+      "credit": "23 August 2025 | Martín Sánchez",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-63490.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "23 August 2025 | Martín Sánchez",
+      "caption": "© 23 August 2025, Martín Sánchez.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-63491.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-63491-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 23 August 2025, Martín Sánchez.",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "23 August 2025 | Martín Sánchez",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-63492.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-63492-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 23 August 2025, Martín Sánchez.",
+      "credit": "23 August 2025 | Martín Sánchez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-63494-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-63494.jpg",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "credit": "25 November 2024 | Martin Sánchez",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-55396.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-55396-thumb.jpg",
+      "caption": "© 25 November 2024, Martin Sánchez."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-55397.jpg",
+      "type": "photograph",
+      "credit": "25 November 2024 | Martin Sánchez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-55397-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 25 November 2024, Martin Sánchez."
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-54910-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-54910.jpg",
+      "caption": "© 18 October 2024, Martín Sánchez.",
+      "subject": "gallery",
+      "credit": "18 October 2024 | Martín Sánchez"
+    },
+    {
+      "caption": "© 18 October 2024, Martín Sánchez.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-54911.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-54911-thumb.jpg",
+      "subject": "gallery",
+      "credit": "18 October 2024 | Martín Sánchez",
+      "type": "photograph"
+    },
+    {
+      "credit": "18 October 2024 | Martín Sánchez",
+      "subject": "gallery",
+      "caption": "© 18 October 2024, Martín Sánchez.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-54912.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-54912-thumb.jpg"
+    },
+    {
+      "credit": "18 October 2024 | Martín Sánchez",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-54913.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-54913-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 18 October 2024, Martín Sánchez."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18474.jpg",
+      "caption": "© May 2017, Martin Sancri.",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "May 2017 | Martin Sancri",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18474-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "15 March 2014 | Martin Harris",
+      "caption": "© 15 March 2014, Martin Harris.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18475.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18475-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18506.jpg",
+      "credit": "24 January 2014 | Martin Harris",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18506-thumb.jpg",
+      "caption": "© 24 January 2014, Martin Harris.",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18507.jpg",
+      "caption": "© 24 January 2014, Martin Harris.",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18507-thumb.jpg",
+      "credit": "24 January 2014 | Martin Harris"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18505.jpg",
+      "caption": "© 3 November 2013, Martin Harris.",
+      "credit": "3 November 2013 | Martin Harris",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18505-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18534-thumb.jpg",
+      "caption": "© 23 December 2011, Kim Goates.",
+      "subject": "gallery",
+      "credit": "23 December 2011 | Kim Goates",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18534.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18531.jpg",
+      "subject": "gallery",
+      "credit": "20 December 2011 | Kim Goates",
+      "caption": "© 20 December 2011, Kim Goates.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18531-thumb.jpg"
+    },
+    {
+      "credit": "20 December 2011 | Kim Goates",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18535-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18535.jpg",
+      "caption": "© 20 December 2011, Kim Goates.",
+      "subject": "gallery"
+    },
+    {
+      "credit": "22 November 2011 | Kim Goates",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18529-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18529.jpg",
+      "caption": "© 22 November 2011, Kim Goates."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18527-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18527.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 21 November 2011, Kim Goates.",
+      "credit": "21 November 2011 | Kim Goates"
+    },
+    {
+      "caption": "© 21 November 2011, Kim Goates.",
+      "credit": "21 November 2011 | Kim Goates",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18532-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18532.jpg"
+    },
+    {
+      "credit": "21 November 2011 | Kim Goates",
+      "type": "photograph",
+      "caption": "© 21 November 2011, Kim Goates.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18533.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18533-thumb.jpg"
+    },
+    {
+      "caption": "© 3 September 2011, Kim Goates.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18528-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18528.jpg",
+      "credit": "3 September 2011 | Kim Goates",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18511-thumb.jpg",
+      "credit": "4 August 2011 | Kim Goates",
+      "caption": "© 4 August 2011, Kim Goates.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18511.jpg"
+    },
+    {
+      "credit": "9 April 2011 | Kim Goates",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18526-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18526.jpg",
+      "subject": "gallery",
+      "caption": "© 9 April 2011, Kim Goates.",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 8 March 2011, Kim Goates.",
+      "credit": "8 March 2011 | Kim Goates",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18510-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18510.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18508.jpg",
+      "caption": "© 3 March 2011, Kim Goates.",
+      "credit": "3 March 2011 | Kim Goates",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18508-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "3 March 2011 | Kim Goates",
+      "caption": "© 3 March 2011, Kim Goates.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18509-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18509.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "19 January 2011 | Kim Goates",
+      "caption": "© 19 January 2011, Kim Goates.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18518.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18518-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18520.jpg",
+      "caption": "© 19 January 2011, Kim Goates.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18520-thumb.jpg",
+      "credit": "19 January 2011 | Kim Goates",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 19 January 2011, Kim Goates.",
+      "credit": "19 January 2011 | Kim Goates",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18521-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18521.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18522.jpg",
+      "credit": "19 January 2011 | Kim Goates",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18522-thumb.jpg",
+      "caption": "© 19 January 2011, Kim Goates."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18523-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18523.jpg",
+      "credit": "19 January 2011 | Kim Goates",
+      "caption": "© 19 January 2011, Kim Goates."
+    },
+    {
+      "type": "photograph",
+      "credit": "19 January 2011 | Kim Goates",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18524.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18524-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 19 January 2011, Kim Goates."
+    },
+    {
+      "credit": "19 January 2011 | Kim Goates",
+      "caption": "© 19 January 2011, Kim Goates.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18525.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18525-thumb.jpg"
+    },
+    {
+      "credit": "10 November 2010 | Kim Goates",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18516.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18516-thumb.jpg",
+      "caption": "© 10 November 2010, Kim Goates."
+    },
+    {
+      "credit": "10 November 2010 | Kim Goates",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18517-thumb.jpg",
+      "caption": "© 10 November 2010, Kim Goates.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18517.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 13 August 2010, Kim Goates.",
+      "type": "photograph",
+      "credit": "13 August 2010 | Kim Goates",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18515.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18515-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18491.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18491-thumb.jpg",
+      "caption": "© 25 December 2008, Leonardo García Vera.",
+      "type": "photograph",
+      "credit": "25 December 2008 | Leonardo García Vera"
+    },
+    {
+      "caption": "© 25 December 2008, Leonardo García Vera.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18494-thumb.jpg",
+      "type": "photograph",
+      "credit": "25 December 2008 | Leonardo García Vera",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18494.jpg"
+    },
+    {
+      "credit": "25 December 2008 | Leonardo García Vera",
+      "caption": "© 25 December 2008, Leonardo García Vera.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18496.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18496-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "25 December 2008 | Leonardo García Vera",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18497-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18497.jpg",
+      "caption": "© 25 December 2008, Leonardo García Vera."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18498.jpg",
+      "subject": "gallery",
+      "caption": "© 25 December 2008, Leonardo García Vera.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18498-thumb.jpg",
+      "type": "photograph",
+      "credit": "25 December 2008 | Leonardo García Vera"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18499.jpg",
+      "credit": "25 December 2008 | Leonardo García Vera",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18499-thumb.jpg",
+      "caption": "© 25 December 2008, Leonardo García Vera.",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18537.jpg",
+      "caption": "© 11 December 2008, Santiago Ramón Alvarez.",
+      "credit": "11 December 2008 | Santiago Ramón Alvarez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18537-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 11 December 2008, Santiago Ramón Alvarez.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18538.jpg",
+      "credit": "11 December 2008 | Santiago Ramón Alvarez",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18538-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18539-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18539.jpg",
+      "caption": "© 11 December 2008, Santiago Ramón Alvarez.",
+      "credit": "11 December 2008 | Santiago Ramón Alvarez",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18476.jpg",
+      "type": "photograph",
+      "caption": "© 4 June 2008, Jeffrey R. Bondy.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18476-thumb.jpg",
+      "credit": "4 June 2008 | Jeffrey R. Bondy"
+    },
+    {
+      "caption": "© 2008, Leonardo García Vera.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18483-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18483.jpg",
+      "credit": "2008 | Leonardo García Vera"
+    },
+    {
+      "caption": "© 2008, Leonardo García Vera.",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18484.jpg",
+      "credit": "2008 | Leonardo García Vera",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18484-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18485.jpg",
+      "caption": "© 2008, Leonardo García Vera.",
+      "credit": "2008 | Leonardo García Vera",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18485-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18493-thumb.jpg",
+      "credit": "11 May 2007 | Leonardo García Vera",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18493.jpg",
+      "caption": "© 11 May 2007, Leonardo García Vera."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18492-thumb.jpg",
+      "caption": "© 10 February 2007, Leonardo García Vera.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18492.jpg",
+      "credit": "10 February 2007 | Leonardo García Vera",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "credit": "7 February 2007 | Leonardo García Vera",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18503-thumb.jpg",
+      "caption": "© 7 February 2007, Leonardo García Vera.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18503.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18504.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18504-thumb.jpg",
+      "credit": "7 February 2007 | Leonardo García Vera",
+      "caption": "© 7 February 2007, Leonardo García Vera."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/montevideo-uruguay-temple/montevideo-uruguay-temple-18474-main.jpg",
+      "caption": null,
+      "credit": "© Martin Sancri. All rights reserved.",
+      "subject": "unofficial",
+      "type": "photograph",
+      "thumb": null
+    },
+    {
+      "subject": "3d model",
+      "type": "video",
+      "youtubeID": "zzNnqpiqh-E",
+      "caption": "3D Model created by Brian Olson"
+    }
+  ]
+}

@@ -1,0 +1,1134 @@
+{
+  "id": "gilbert-arizona-temple",
+  "name": "Gilbert Arizona Temple",
+  "description": "The Gilbert Arizona Temple was the site of a significant event on May 15, 2012, when a large crowd gathered to see the gold-leafed angel Moroni statue placed atop its central spire. Students from a nearby grade school, along with their families, participated in the occasion, creating a memorable moment by singing a beloved temple song. The groundbreaking ceremony took place on November 13, 2010, led by Elder Claudio R. M. Costa, with thousands attending to witness the initial construction steps. The temple's design, overseen by Gregory B. Lambright of Architekton, features a height of 195 feet, with a detailed exterior and landscaped grounds. The Gilbert Arizona Temple, the fourth in Arizona, was dedicated by President Thomas S. Monson, following a month-long public open house that attracted over 400,000 visitors.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:12.756863Z",
+  "__createTime": "2025-10-17T01:24:12.756863Z",
+  "info": {
+    "elevation": "1,269 feet",
+    "site": "15.38 acres",
+    "totalfloorarea": "85,326 square feet",
+    "numberDedicated": 142,
+    "height": "195 feet",
+    "rooms": {
+      "baptistry": 1,
+      "sealing": 7,
+      "instruction": 3
+    }
+  },
+  "location": {
+    "longitude": -111.737365,
+    "latitude": 33.291378,
+    "address": "3301 S Greenfield Rd",
+    "city": "Gilbert",
+    "state": "Arizona",
+    "country": "United States",
+    "postalCode": "85297",
+    "phone": "(+1) 480-822-5000",
+    "officialLocation": "Gilbert, Arizona, United States"
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 2 March 2014 by Thomas S. Monson (read by Henry B. Eyring)",
+    "text": "Our Beloved Eternal Father, we bow before Thee this blessed and historic day with reverence and love. Our gratitude for the completion of this sacred and holy house fills our hearts to overflowing.\nWe ask that Thou wilt bless all who have made possible this magnificent temple, including architects and builders and the faithful members who have contributed their tithes and offerings.\nWe express gratitude for all who have participated in the preparations for this glorious day of dedication, as well as for those who made possible the successful open house event. We ask Thy blessings to attend that vast throng who walked within these sacred walls and felt stirring thoughts course through their minds and hearts. May the spirit of the temple continue with them.\nThis magnificent temple has come of our love for Thee and for Thy Son, that the great work of salvation may go forward, not only for the living, but also for unnumbered generations of those who have gone before us, as well as for those who will come after us.\nAll that takes place in this holy house will be in recognition of the immortality of the human soul. Because of the atoning sacrifice of Thy Beloved Son, the great gift of everlasting life is made available to all of mankind. Help us to live worthy of the blessings Thou hast promised those who walk in obedience to Thy commandments and who hold Thy name sacred before the world.\nFather, we thank Thee for the Restoration of the gospel through Thy Prophet, Joseph Smith, bringing back to the world the knowledge of Thee and Thy Son and Thy holy purposes.\nWe pray that Thou wilt bless with Thy guiding influence the president of this temple and his counselors, together with their wives and all others who will assist in any capacity.\nNow, our Beloved Father, acting in the authority of the Holy Priesthood and in the sacred name of Jesus Christ, we dedicate and consecrate to Thee and to Thy Son this, the Gilbert Arizona Temple of The Church of Jesus Christ of Latter-day Saints. We present this sacred and beautiful structure as our gift and pray that Thou wilt accept it and accept our love and gratitude. May Thy Holy Spirit dwell here, and may its influence be felt by all who come within these walls.\nWe dedicate the ground on which this temple stands. We dedicate this beautiful structure, from the unseen footings to the majestic figure of Moroni crowning its highest point. We dedicate the baptistry and all of the rooms and facilities used in the ordinances of Thy holy house, including the sacred altars of the sealing rooms. We dedicate all ancillary facilities and the beautiful grounds with their lawns, flowers, trees and shrubs. Protect all from any devastating influence, destruction or defacement. May none unworthily breach the portals of this holy house. It is Thy House, and we recognize that it must be maintained in holiness.\nMay this, Thy house, be a sanctuary of serenity, a refuge from the storms of life and the noise of the world. May it be a house of quiet contemplation concerning the eternal nature of life and of Thy divine plan for us.\nAs we dedicate this sacred edifice, we rededicate our very lives to Thee and to Thy work.\nShield us, we pray, from selfishness and sin and provide the power that we might rise above all that is below the dignity of Thy children. We desire righteousness for ourselves and our children and our children''s children.\nFather, we love Thee and Thy Son. Hear our prayer. Accept our thanks. Smile with favor upon us, we pray, in the name of our Savior and Redeemer, even Jesus Christ the Lord. Amen."
+  },
+  "more": {
+    "flag": "🇺🇸",
+    "FHECode": "GILBE",
+    "nativeName": "Gilbert Arizona Temple (English)"
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 10, 2008"
+    },
+    {
+      "date": "November 13, 2010",
+      "milestone": "Groundbreaking",
+      "by": "Claudio R. M. Costa"
+    },
+    {
+      "milestone": "Dedicated",
+      "by": "Thomas S. Monson (read by Henry B. Eyring)",
+      "date": "March 2, 2014"
+    },
+    {
+      "milestone": "Open House",
+      "date": "18 January–15 February 2014"
+    }
+  ],
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/gilbert-arizona-temple?lang=eng",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/gilbert-arizona-temple/2014-03-02?lang=eng",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4004671",
+    "unofficial": "https://churchofjesuschristtemples.org/gilbert-arizona-temple/"
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Monday, October 6, 2025 - Monday, October 20, 2025",
+      "Wednesday, November 26, 2025 (Limited Operations)",
+      "Thursday, November 27, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025"
+    ],
+    "2026": [
+      "Thursday, January 1, 2026",
+      "Saturday, April 4, 2026",
+      "Monday, April 6, 2026 - Monday, April 20, 2026",
+      "Saturday, July 4, 2026",
+      "Saturday, October 3, 2026",
+      "Monday, October 5, 2026 - Monday, October 19, 2026",
+      "Wednesday, November 25, 2026 - Thursday, November 26, 2026",
+      "Thursday, December 24, 2026 - Friday, December 25, 2026",
+      "Thursday, December 31, 2026 (Limited Operations)"
+    ]
+  },
+  "services": {
+    "distributionCenter": false,
+    "visitorsCenter": false,
+    "templeClothing": true,
+    "templeHousing": false,
+    "arrivalCenter": false
+  },
+  "presidents": [
+    {
+      "matron": "Julie Neville Greer",
+      "years": "2022–2022",
+      "president": "Leonard Dare Greer"
+    },
+    {
+      "years": "2019–2022",
+      "matron": "Janis Whiting Hall",
+      "president": "Gordon Jeffrey Hall"
+    },
+    {
+      "years": "2016–2019",
+      "matron": "Brenda Barney McClure",
+      "president": "Alyn Michael McClure"
+    },
+    {
+      "president": "David Ellsworth LeSueur",
+      "years": "2014–2016",
+      "matron": "Nancy Lee Rigby LeSueur"
+    }
+  ],
+  "districts": [
+    {
+      "type": "stake",
+      "name": "Casa Grande Arizona Stake"
+    },
+    {
+      "name": "Chandler Arizona East Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Chandler Arizona South Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Chandler Arizona Stake"
+    },
+    {
+      "name": "Chandler Arizona West Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Gilbert Arizona Gateway Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Gilbert Arizona Greenfield Stake"
+    },
+    {
+      "name": "Gilbert Arizona Highland East Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Gilbert Arizona Highland West Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Gilbert Arizona Higley Stake"
+    },
+    {
+      "name": "Gilbert Arizona San Tan Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Gilbert Arizona Seville Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Gilbert Arizona Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Gilbert Arizona Stapley Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Gilbert Arizona Superstition Springs Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Gilbert Arizona Val Vista Stake"
+    },
+    {
+      "name": "Gilbert Arizona Williams Field Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Gilbert Arizona YSA Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Globe Arizona Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Maricopa Arizona Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Mesa Arizona Alma Stake"
+    },
+    {
+      "name": "Mesa Arizona Boulder Creek Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Mesa Arizona Desert Ridge Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Mesa Arizona Eastmark Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Queen Creek Arizona Central Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Queen Creek Arizona East Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Queen Creek Arizona Empire Stake"
+    },
+    {
+      "name": "Queen Creek Arizona Heritage Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Queen Creek Arizona North Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Queen Creek Arizona Ocotillo Stake"
+    },
+    {
+      "name": "Queen Creek Arizona South Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Queen Creek Arizona Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Queen Creek Arizona West Stake",
+      "type": "stake"
+    },
+    {
+      "name": "San Tan Valley Arizona North Stake",
+      "type": "stake"
+    },
+    {
+      "name": "San Tan Valley Arizona Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Tempe Arizona South Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Tempe Arizona West Stake",
+      "type": "stake"
+    }
+  ],
+  "media": [
+    {
+      "full": "https://www.churchofjesuschrist.org/imgs/33e19ea3cba5f4aa250fab5e170af503d7bf667f/full/1600%2C/0/default",
+      "type": "photograph",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/33e19ea3cba5f4aa250fab5e170af503d7bf667f/full/800%2C/0/default",
+      "caption": "Gilbert Arizona Temple",
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-16311-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-16311.jpg",
+      "subject": "official",
+      "caption": "© 2014, Intellectual Reserve, Inc. Grand Staircase"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3798.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3798-thumb.jpg",
+      "caption": "© 2014, Intellectual Reserve, Inc. Baptistry",
+      "credit": "2014 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "caption": "© 2014, Intellectual Reserve, Inc. Bride's Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3799-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3799.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "caption": "© 2014, Intellectual Reserve, Inc. Celestial Room",
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3800-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3800.jpg"
+    },
+    {
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3801.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3801-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2014, Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3802-thumb.jpg",
+      "caption": "© 2014, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3802.jpg",
+      "subject": "official"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2014, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3803-thumb.jpg",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3803.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3804-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3804.jpg",
+      "caption": "© 2014, Intellectual Reserve, Inc. Entrance Doors",
+      "type": "photograph",
+      "credit": "2014 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2014, Intellectual Reserve, Inc. Art Glass Windows",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3805-thumb.jpg",
+      "subject": "official",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3805.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3806.jpg",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3806-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2014, Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2014, Intellectual Reserve, Inc. Instruction Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3807-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3807.jpg",
+      "type": "photograph",
+      "credit": "2014 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2014, Intellectual Reserve, Inc. Art Glass Detail",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3808-thumb.jpg",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3808.jpg",
+      "type": "photograph",
+      "credit": "2014 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3809.jpg",
+      "caption": "© 2014, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3809-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3810-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3810.jpg",
+      "caption": "© 2014, Intellectual Reserve, Inc.",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3811.jpg",
+      "subject": "official",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3811-thumb.jpg",
+      "caption": "© 2014, Intellectual Reserve, Inc. Portico"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3812-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3812.jpg",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "caption": "© 2014, Intellectual Reserve, Inc. Foyer"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3813.jpg",
+      "type": "photograph",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3813-thumb.jpg",
+      "caption": "© 2014, Intellectual Reserve, Inc. Sealing Room",
+      "subject": "official"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3814-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3814.jpg",
+      "caption": "© 2014, Intellectual Reserve, Inc.",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3815-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2014, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3815.jpg",
+      "credit": "2014 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2014, Intellectual Reserve, Inc. Waiting Area",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3816-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3816.jpg",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2014, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3817-thumb.jpg",
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3817.jpg"
+    },
+    {
+      "credit": "2014 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "© 2014, Intellectual Reserve, Inc. Water Feature",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3818-thumb.jpg",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3818.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-35354.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-35354-thumb.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2010 | Intellectual Reserve, Inc.",
+      "caption": "© 2010, Intellectual Reserve, Inc. Concept site plan"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-35917.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-35917-thumb.jpg",
+      "type": "photograph",
+      "credit": "2010 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2010, Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-64453.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-64453-thumb.jpg",
+      "caption": "© 14 October 2025, Frank Lewis. Early morning light reflecting off the water feature at the Gilbert Arizona Temple",
+      "credit": "14 October 2025 | Frank Lewis"
+    },
+    {
+      "caption": "© 27 September 2025, Frank Lewis. Olive trees and tall palm trees along the north side at the Gilbert Arizona Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-64737.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-64737-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "27 September 2025 | Frank Lewis"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 27 September 2025, Frank Lewis. Afternoon sunlight shining on the entry at the Gilbert Arizona Temple",
+      "credit": "27 September 2025 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-64739-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-64739.jpg"
+    },
+    {
+      "caption": "© 27 September 2025, Frank Lewis. Afternoon sunlight shining on the entry at the Gilbert Arizona Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-64741.jpg",
+      "type": "photograph",
+      "credit": "27 September 2025 | Frank Lewis",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-64741-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-64742.jpg",
+      "caption": "© 27 September 2025, Frank Lewis. Afternoon sunlight shining on the entry at the Gilbert Arizona Temple",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "27 September 2025 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-64742-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-64451-thumb.jpg",
+      "caption": "© 21 September 2025, Frank Lewis. Early morning light casting a golden glow across the Gilbert Arizona Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-64451.jpg",
+      "type": "photograph",
+      "credit": "21 September 2025 | Frank Lewis"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-64438-thumb.jpg",
+      "type": "photograph",
+      "credit": "14 September 2025 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-64438.jpg",
+      "caption": "© 14 September 2025, Frank Lewis. Early sunrise above the trees at the Gilbert Arizona Temple",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-64439.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-64439-thumb.jpg",
+      "caption": "© 14 September 2025, Frank Lewis. Early sunrise above the trees at the Gilbert Arizona Temple",
+      "subject": "gallery",
+      "credit": "14 September 2025 | Frank Lewis"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-64440.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "14 September 2025 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-64440-thumb.jpg",
+      "caption": "© 14 September 2025, Frank Lewis. The desert sunrise at the Gilbert Arizona Temple"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-63784-thumb.jpg",
+      "credit": "30 August 2025 | Mike Petersen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-63784.jpg",
+      "caption": "© 30 August 2025, Mike Petersen.",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 30 August 2025, Mike Petersen.",
+      "credit": "30 August 2025 | Mike Petersen",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-63785.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-63785-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 14 October 2024, Robyn Gael Ellsworth.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-54041-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-54041.jpg",
+      "credit": "14 October 2024 | Robyn Gael Ellsworth"
+    },
+    {
+      "credit": "14 October 2024 | Robyn Gael Ellsworth",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-54042.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-54042-thumb.jpg",
+      "caption": "© 14 October 2024, Robyn Gael Ellsworth."
+    },
+    {
+      "credit": "14 October 2024 | Robyn Gael Ellsworth",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-54043.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-54043-thumb.jpg",
+      "caption": "© 14 October 2024, Robyn Gael Ellsworth.",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 28 March 2024, Steven Dean Wade.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-46549-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-46549.jpg",
+      "credit": "28 March 2024 | Steven Dean Wade"
+    },
+    {
+      "caption": "© 28 March 2024, Steven Dean Wade.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-46550.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-46550-thumb.jpg",
+      "credit": "28 March 2024 | Steven Dean Wade",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-43236.jpg",
+      "caption": "© 28 November 2023, R. Taylor Abegg.",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "28 November 2023 | R. Taylor Abegg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-43236-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "28 November 2023 | R. Taylor Abegg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-43237-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-43237.jpg",
+      "caption": "© 28 November 2023, R. Taylor Abegg.",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 3 April 2023, Brian Olson.",
+      "credit": "3 April 2023 | Brian Olson",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-35404-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-35404.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "June 2022 | Michael Binch",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-31478.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-31478-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© June 2022, Michael Binch."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-31479-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-31479.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "June 2022 | Michael Binch",
+      "caption": "© June 2022, Michael Binch."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-31481.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-31481-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 15 February 2022, Michael Binch.",
+      "credit": "15 February 2022 | Michael Binch"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-31482.jpg",
+      "type": "photograph",
+      "caption": "© 15 February 2022, Michael Binch.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-31482-thumb.jpg",
+      "credit": "15 February 2022 | Michael Binch",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 14 January 2022, Justin McKeown.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-37045-thumb.jpg",
+      "credit": "14 January 2022 | Justin McKeown",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-37045.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-37046-thumb.jpg",
+      "type": "photograph",
+      "credit": "14 January 2022 | Justin McKeown",
+      "caption": "© 14 January 2022, Justin McKeown.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-37046.jpg"
+    },
+    {
+      "caption": "© 14 January 2022, Justin McKeown.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-37047.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-37047-thumb.jpg",
+      "credit": "14 January 2022 | Justin McKeown",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 14 January 2022, Justin McKeown.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-37048.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-37048-thumb.jpg",
+      "credit": "14 January 2022 | Justin McKeown",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 14 January 2022, Justin McKeown.",
+      "subject": "gallery",
+      "credit": "14 January 2022 | Justin McKeown",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-37049.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-37049-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "14 January 2022 | Justin McKeown",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-37050.jpg",
+      "caption": "© 14 January 2022, Justin McKeown.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-37050-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-19938-thumb.jpg",
+      "caption": "© 18 June 2021, Jeremy Hunt.",
+      "credit": "18 June 2021 | Jeremy Hunt",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-19938.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-20798.jpg",
+      "credit": "18 May 2021 | Jacob McCann",
+      "caption": "© 18 May 2021, Jacob McCann.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-20798-thumb.jpg"
+    },
+    {
+      "caption": "© 18 May 2021, Jacob McCann.",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-20800-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-20800.jpg",
+      "credit": "18 May 2021 | Jacob McCann"
+    },
+    {
+      "credit": "2 May 2021 | Jordan Hamann",
+      "caption": "© 2 May 2021, Jordan Hamann.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-18672-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-18672.jpg"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 5 October 2020, Daniel Bienz.",
+      "credit": "5 October 2020 | Daniel Bienz",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-12131-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-12131.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-12132-thumb.jpg",
+      "credit": "5 October 2020 | Daniel Bienz",
+      "caption": "© 5 October 2020, Daniel Bienz.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-12132.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-12133-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-12133.jpg",
+      "caption": "© 5 October 2020, Daniel Bienz.",
+      "credit": "5 October 2020 | Daniel Bienz",
+      "subject": "gallery"
+    },
+    {
+      "credit": "14 September 2020 | Frank Lewis",
+      "caption": "© 14 September 2020, Frank Lewis. Early morning light casting a golden glow across the Gilbert Arizona Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-64452.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-64452-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "28 December 2019 | Melissa Moon",
+      "caption": "© 28 December 2019, Melissa Moon.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-47905-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-47905.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "28 December 2019 | Melissa Moon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-47906.jpg",
+      "caption": "© 28 December 2019, Melissa Moon.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-47906-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "credit": "28 December 2019 | Melissa Moon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-47907.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-47907-thumb.jpg",
+      "caption": "© 28 December 2019, Melissa Moon."
+    },
+    {
+      "type": "photograph",
+      "caption": "© 28 December 2019, Melissa Moon.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-47908.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-47908-thumb.jpg",
+      "credit": "28 December 2019 | Melissa Moon",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-47909-thumb.jpg",
+      "credit": "28 December 2019 | Melissa Moon",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-47909.jpg",
+      "caption": "© 28 December 2019, Melissa Moon.",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-8935.jpg",
+      "credit": "14 September 2019 | Uziel Nuñez",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-8935-thumb.jpg",
+      "caption": "© 14 September 2019, Uziel Nuñez."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-8936-thumb.jpg",
+      "caption": "© 14 September 2019, Uziel Nuñez.",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-8936.jpg",
+      "credit": "14 September 2019 | Uziel Nuñez"
+    },
+    {
+      "caption": "© 14 September 2019, Uziel Nuñez.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-8937.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-8937-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "14 September 2019 | Uziel Nuñez"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 14 September 2019, Uziel Nuñez.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-8938-thumb.jpg",
+      "type": "photograph",
+      "credit": "14 September 2019 | Uziel Nuñez",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-8938.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-8939.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-8939-thumb.jpg",
+      "caption": "© 14 September 2019, Uziel Nuñez.",
+      "credit": "14 September 2019 | Uziel Nuñez",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-8940.jpg",
+      "credit": "14 September 2019 | Uziel Nuñez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-8940-thumb.jpg",
+      "caption": "© 14 September 2019, Uziel Nuñez."
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 11 August 2019, Marianne Michelle Overton.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-20900.jpg",
+      "credit": "11 August 2019 | Marianne Michelle Overton",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-20900-thumb.jpg"
+    },
+    {
+      "credit": "11 August 2019 | Marianne Michelle Overton",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-20901.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-20901-thumb.jpg",
+      "caption": "© 11 August 2019, Marianne Michelle Overton."
+    },
+    {
+      "credit": "11 August 2019 | Marianne Michelle Overton",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-20902-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-20902.jpg",
+      "caption": "© 11 August 2019, Marianne Michelle Overton."
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-20903.jpg",
+      "caption": "© 11 August 2019, Marianne Michelle Overton.",
+      "credit": "11 August 2019 | Marianne Michelle Overton",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-20903-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© July 2019, David Peters.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-6046.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-6046-thumb.jpg",
+      "type": "photograph",
+      "credit": "July 2019 | David Peters"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-6047.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-6047-thumb.jpg",
+      "type": "photograph",
+      "credit": "July 2019 | David Peters",
+      "caption": "© July 2019, David Peters."
+    },
+    {
+      "caption": "© July 2019, David Peters.",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-6048-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-6048.jpg",
+      "credit": "July 2019 | David Peters"
+    },
+    {
+      "credit": "July 2019 | David Peters",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-6049-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-6049.jpg",
+      "caption": "© July 2019, David Peters."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-6050-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "July 2019 | David Peters",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-6050.jpg",
+      "caption": "© July 2019, David Peters."
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-6051.jpg",
+      "credit": "July 2019 | David Peters",
+      "type": "photograph",
+      "caption": "© July 2019, David Peters.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-6051-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-6052.jpg",
+      "caption": "© July 2019, David Peters.",
+      "credit": "July 2019 | David Peters",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-6052-thumb.jpg"
+    },
+    {
+      "caption": "© 7 February 2019, R. Taylor Abegg.",
+      "type": "photograph",
+      "credit": "7 February 2019 | R. Taylor Abegg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-2982.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-2982-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-2983.jpg",
+      "caption": "© 7 February 2019, R. Taylor Abegg.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-2983-thumb.jpg",
+      "credit": "7 February 2019 | R. Taylor Abegg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "credit": "7 February 2019 | R. Taylor Abegg",
+      "caption": "© 7 February 2019, R. Taylor Abegg.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-2984-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-2984.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "7 February 2019 | R. Taylor Abegg",
+      "caption": "© 7 February 2019, R. Taylor Abegg.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-2985.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-2985-thumb.jpg"
+    },
+    {
+      "caption": "© 7 February 2019, R. Taylor Abegg.",
+      "credit": "7 February 2019 | R. Taylor Abegg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-2986.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-2986-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2019, Henok Montoya.",
+      "credit": "2019 | Henok Montoya",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-9343-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-9343.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-9344.jpg",
+      "type": "photograph",
+      "credit": "2019 | Henok Montoya",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-9344-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 2019, Henok Montoya."
+    },
+    {
+      "credit": "2019 | Henok Montoya",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-9345.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-9345-thumb.jpg",
+      "caption": "© 2019, Henok Montoya.",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-37286-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-37286.jpg",
+      "subject": "gallery",
+      "credit": "12 May 2018 | Neal Hendricks",
+      "caption": "© 12 May 2018, Neal Hendricks."
+    },
+    {
+      "subject": "gallery",
+      "credit": "12 May 2018 | Neal Hendricks",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-37287.jpg",
+      "caption": "© 12 May 2018, Neal Hendricks.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-37287-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-37288-thumb.jpg",
+      "caption": "© 12 May 2018, Neal Hendricks.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-37288.jpg",
+      "credit": "12 May 2018 | Neal Hendricks"
+    },
+    {
+      "credit": "4 November 2017 | Madison Grover",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-2718-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-2718.jpg",
+      "caption": "© 4 November 2017, Madison Grover .",
+      "type": "photograph"
+    },
+    {
+      "credit": "1 January 2016 | Tyler Kimball",
+      "type": "photograph",
+      "caption": "© 1 January 2016, Tyler Kimball.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-4979.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-4979-thumb.jpg"
+    },
+    {
+      "credit": "July 2014 | Henok Montoya",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-9322.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-9322-thumb.jpg",
+      "caption": "© July 2014, Henok Montoya."
+    },
+    {
+      "credit": "July 2014 | Henok Montoya",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-9323-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© July 2014, Henok Montoya.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-9323.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-9324-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-9324.jpg",
+      "caption": "© July 2014, Henok Montoya.",
+      "credit": "July 2014 | Henok Montoya",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© July 2014, Henok Montoya.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-9325.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-9325-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "July 2014 | Henok Montoya"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-9327.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-9327-thumb.jpg",
+      "caption": "© July 2014, Henok Montoya.",
+      "type": "photograph",
+      "credit": "July 2014 | Henok Montoya"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-9328.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-9328-thumb.jpg",
+      "credit": "July 2014 | Henok Montoya",
+      "type": "photograph",
+      "caption": "© July 2014, Henok Montoya."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-9329.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-9329-thumb.jpg",
+      "type": "photograph",
+      "caption": "© July 2014, Henok Montoya.",
+      "credit": "July 2014 | Henok Montoya"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© July 2014, Henok Montoya.",
+      "type": "photograph",
+      "credit": "July 2014 | Henok Montoya",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-9330.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-9330-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/gilbert-arizona-temple/gilbert-arizona-temple-3802-main.jpg",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "thumb": null,
+      "subject": "unofficial",
+      "type": "photograph",
+      "caption": null
+    },
+    {
+      "youtubeID": "5CDIg9XPfoQ",
+      "type": "video",
+      "caption": "3D Model created by Brian Olson",
+      "subject": "3d model"
+    },
+    {
+      "caption": "Virtual Tour created by Daniel Smith",
+      "subject": "virtual tour",
+      "type": "video",
+      "youtubeID": "ap7dFtQWaJg"
+    },
+    {
+      "subject": "other",
+      "caption": "Video Presentation created by Temple Aerials",
+      "youtubeID": "FFR3WKjvWB4",
+      "type": "video"
+    }
+  ]
+}

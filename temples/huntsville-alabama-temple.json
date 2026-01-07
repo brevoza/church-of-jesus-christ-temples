@@ -1,0 +1,95 @@
+{
+  "id": "huntsville-alabama-temple",
+  "name": "Huntsville Alabama Temple",
+  "description": "The Huntsville Alabama Temple is in the planning phase, with no groundbreaking date set. The temple's location was revealed on January 21, 2025, as a 21-acre site southeast of Gillespie Road and Browns Ferry Road in Madison, Alabama. An official exterior rendering was made public on April 22, 2025. The temple will be a single-story structure, approximately 30,000 square feet in size. Announced by President Russell M. Nelson during the 194th Semiannual General Conference on October 6, 2024, this temple will be the second in Alabama, complementing the Birmingham Alabama Temple.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:15.090139Z",
+  "__createTime": "2025-10-17T01:24:15.090139Z",
+  "info": {
+    "height": "122 feet 7 inches",
+    "elevation": "714 feet",
+    "totalfloorarea": "22,681 square feet",
+    "site": "10.97 acres"
+  },
+  "location": {
+    "city": "Madison",
+    "address": "Gillespie Road and Browns Ferry Road",
+    "latitude": 34.72763683,
+    "postalCode": null,
+    "country": "United States",
+    "phone": null,
+    "officialLocation": "Alabama, United States",
+    "state": "Alabama",
+    "longitude": -86.782548
+  },
+  "services": {
+    "arrivalCenter": false,
+    "distributionCenter": false,
+    "cafeteria": false,
+    "templeHousing": false,
+    "templeClothing": false
+  },
+  "links": {
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/huntsville-alabama-temple?lang=eng",
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/huntsville-alabama-temple/"
+  },
+  "timeline": [
+    {
+      "date": "October 6, 2024",
+      "milestone": "Announced"
+    }
+  ],
+  "closures": {},
+  "more": {
+    "nativeName": "Huntsville Alabama Temple (English)",
+    "flag": "🇺🇸",
+    "FHECode": "HUNTS"
+  },
+  "dedicatoryPrayer": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "thumb": "https://www.churchofjesuschrist.org/imgs/haw2r7wq03fzwk9ixzmwwnv1uk4glld5baosbq35/full/800%2C/0/default",
+      "type": "photograph",
+      "caption": "Huntsville Alabama Temple",
+      "subject": "cover",
+      "full": "https://www.churchofjesuschrist.org/imgs/haw2r7wq03fzwk9ixzmwwnv1uk4glld5baosbq35/full/1600%2C/0/default",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/huntsville-alabama-temple/huntsville-alabama-temple-62042.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/huntsville-alabama-temple/huntsville-alabama-temple-62042-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2025, Intellectual Reserve, Inc. Concept site plan",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/huntsville-alabama-temple/huntsville-alabama-temple-59414-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/huntsville-alabama-temple/huntsville-alabama-temple-59414.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/huntsville-alabama-temple/huntsville-alabama-temple-56847-thumb.jpg",
+      "type": "photograph",
+      "credit": "June 2023 | Google",
+      "subject": "construction",
+      "caption": "June 2023 Courtesy of Google Temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/huntsville-alabama-temple/huntsville-alabama-temple-56847.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": null,
+      "subject": "unofficial",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "caption": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/huntsville-alabama-temple/huntsville-alabama-temple-59414-main.jpg"
+    }
+  ]
+}

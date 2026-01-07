@@ -1,0 +1,65 @@
+{
+  "id": "huancayo-peru-temple",
+  "name": "Huancayo Peru Temple",
+  "description": "The Huancayo Peru Temple is currently in the planning phase, with no groundbreaking date or official site location announced. President Russell M. Nelson revealed plans for the temple during the October 2023 General Conference. This temple will be the first in the Junín Region and the ninth in Peru. Huancayo, the capital of Junín, is situated in the Peruvian highlands approximately 190 miles east of Lima. The name Huancayo translates to \"place of the rock\" in Quechua, and the first missionaries arrived in Peru in 1956.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:14.932136Z",
+  "__createTime": "2025-10-17T01:24:14.932136Z",
+  "location": {
+    "phone": null,
+    "longitude": null,
+    "latitude": null,
+    "postalCode": null,
+    "officialLocation": "Peru",
+    "city": "Huancayo",
+    "address": null,
+    "state": null,
+    "country": "Peru"
+  },
+  "services": {
+    "templeClothing": false,
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "distributionCenter": false,
+    "cafeteria": false
+  },
+  "timeline": [
+    {
+      "date": "October 1, 2023",
+      "milestone": "Announced"
+    }
+  ],
+  "dedicatoryPrayer": {},
+  "more": {
+    "nativeName": "Templo de Huancayo (Spanish)",
+    "FHECode": "HUANC",
+    "flag": "🇵🇪"
+  },
+  "closures": {},
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/huancayo-peru-temple?lang=eng",
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/huancayo-peru-temple/",
+    "appointment": null
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/huancayo-peru-temple/huancayo-peru-temple-41349.jpg",
+      "caption": "Huancayo Peru Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/huancayo-peru-temple/huancayo-peru-temple-41349.jpg",
+      "subject": "cover"
+    },
+    {
+      "type": "photograph",
+      "caption": "2 August 2023 Courtesy of Google",
+      "credit": "2 August 2023 | Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/huancayo-peru-temple/huancayo-peru-temple-41349-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/huancayo-peru-temple/huancayo-peru-temple-41349.jpg",
+      "subject": "construction"
+    }
+  ]
+}

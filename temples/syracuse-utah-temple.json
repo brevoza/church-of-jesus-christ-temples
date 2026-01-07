@@ -1,0 +1,1285 @@
+{
+  "id": "syracuse-utah-temple",
+  "name": "Syracuse Utah Temple",
+  "description": "The Syracuse Utah Temple is located on a 12-acre site amidst farmland, positioned between the Great Salt Lake and Interstate 15. The temple's design incorporates local flora, such as snowball sand-verbena and desert paintbrush, with art glass reflecting the lake's colors, highlighting Syracuse's identity as the \"Gateway to Antelope Island.\" Announced at the General Conference on April 5, 2020, by President Russell M. Nelson, it is the 24th temple in Utah and the third in Davis County, following the Bountiful and Layton temples. Groundbreaking took place on June 12, 2021, and the temple was dedicated on June 8, 2025, by President Nelson. The structure features a steel frame with a White Moncini granite exterior and spans approximately 89,000 square feet.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:34.811612Z",
+  "__createTime": "2025-10-17T01:24:34.811612Z",
+  "info": {
+    "rooms": {
+      "instruction": 4,
+      "baptistry": 2,
+      "sealing": 4
+    },
+    "height": "219 feet 8 inches",
+    "totalfloorarea": "90,526 square feet",
+    "site": "12.268 acres",
+    "elevation": "4,275 feet",
+    "numberDedicated": 206
+  },
+  "location": {
+    "address": "1098 South 2500 West",
+    "phone": "(+1) 385-383-2270",
+    "country": "United States",
+    "longitude": -112.076303,
+    "postalCode": "84075",
+    "state": "Utah",
+    "city": "Syracuse",
+    "officialLocation": "Syracuse, Utah, United States",
+    "latitude": 41.09907006
+  },
+  "more": {
+    "FHECode": "SYRAC",
+    "flag": "🇺🇸",
+    "nativeName": "Syracuse Utah Temple (English)"
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/syracuse-utah-temple?lang=eng",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/syracuse-utah-temple/2025-06-08?lang=eng",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4130690",
+    "unofficial": "https://churchofjesuschristtemples.org/syracuse-utah-temple/"
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Monday, October 20, 2025 - Monday, November 17, 2025",
+      "Wednesday, November 26, 2025 - Thursday, November 27, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025"
+    ]
+  },
+  "timeline": [
+    {
+      "date": "April 5, 2020",
+      "milestone": "Announced"
+    },
+    {
+      "milestone": "Groundbreaking",
+      "by": "Kevin R. Duncan",
+      "date": "June 12, 2021"
+    },
+    {
+      "date": "June 8, 2025",
+      "by": "Russell M. Nelson",
+      "milestone": "Dedicated"
+    },
+    {
+      "milestone": "Open House",
+      "date": "10–31 May 2025"
+    }
+  ],
+  "services": {
+    "visitorsCenter": false,
+    "templeClothing": true,
+    "templeHousing": false,
+    "arrivalCenter": false,
+    "distributionCenter": false
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 8 June 2025 by Russell M. Nelson",
+    "text": "O God, our Eternal Father, in the name of Jesus Christ, we are assembled to dedicate this, the Syracuse Utah Temple of The Church of Jesus Christ of Latter-day Saints.\nWe are grateful to be Thy covenant children. We thank Thee for Thy Beloved Son, Jesus Christ, our Savior and Redeemer. We are grateful that, because of His Atonement, we have the possibility of eternal life with Thee and with our loved ones. Heavenly Father, we praise Thee and honor Thee and Thy Beloved Son.\nWe are grateful for Joseph Smith, the Prophet of the Restoration. His faithfulness made it possible for the gospel to bless Thy children throughout the entire earth.\nWe are thankful for Thy faithful tithe payers throughout the world, who have helped to fund this temple.\nNow, invoking the keys of the holy apostleship vested in me, and through the authority of the holy Melchizedek Priesthood, I now dedicate to Thee and Thy Beloved Son, Jesus Christ, the Syracuse Utah Temple for its sacred purposes.\nWe dedicate this temple from its footings to its tower. We dedicate each room for its designated purpose. We dedicate the baptistries and the altars, where sacred covenants will be made. We dedicate the celestial room to be a place of personal revelation and peace for all who come here.\nWe ask Thee to bless the audiovisual equipment and all other essential systems. Please bless the sacred ground upon which this magnificent structure now stands.\nWe also dedicate the ancillary buildings with the grounds and facilities for their designated purposes.\nWilt Thou protect this house and its surroundings from the elements and from any who might approach these sacred premises with evil intent. May this holy house become a beacon of hope for all who see it.\nWe ask Thee to bless the temple presidency, the matron and her assistants and all those who will serve as temple workers.\nWe are grateful to be disciples of Jesus Christ and to know that He stands at the head of His Church. He directs His work through those whom we sustain as prophets, seers and revelators.\nWe pray that this temple may be a house of peace and personal revelation for all who are worthy to enter these doors. May their families be strengthened and protected as they serve here.\nPlease inspire our youth to attend Thy house often. Please bless them with a desire always to be worthy of a temple recommend. Please inspire all who enter Thy house to stand as witnesses of Thee and Thy Beloved Son.\nFor these blessings, and all else that Thou seest fit to grant unto us, we thank Thee.\nWe love Thee, dear Father, and we love Thy Beloved Son, Jesus Christ. Humbly, we offer this prayer of dedication in the sacred name of Jesus Christ, amen."
+  },
+  "presidents": [
+    {
+      "years": "2025–2025",
+      "president": "Val Dean Steel",
+      "matron": "Luann Kay Flint Steel"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Clearfield Utah North Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Clearfield Utah South Stake"
+    },
+    {
+      "name": "Clearfield Utah Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Clinton Utah North Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Clinton Utah Stake"
+    },
+    {
+      "name": "Clinton Utah West Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Sunset Utah Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Syracuse Utah Bluff Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Syracuse Utah Fremont Park Stake"
+    },
+    {
+      "name": "Syracuse Utah Lake View YSA Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Syracuse Utah Legacy Park Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Syracuse Utah South Stake"
+    },
+    {
+      "name": "Syracuse Utah Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Syracuse Utah West Stake",
+      "type": "stake"
+    },
+    {
+      "name": "West Point Utah Lakeside Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "West Point Utah Stake"
+    }
+  ],
+  "media": [
+    {
+      "thumb": "https://www.churchofjesuschrist.org/imgs/o3vkxs7q01j4fue0tmaurmboy67osfrdl2bkbgsj/full/800%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "caption": "Syracuse Utah Temple",
+      "full": "https://www.churchofjesuschrist.org/imgs/o3vkxs7q01j4fue0tmaurmboy67osfrdl2bkbgsj/full/1600%2C/0/default",
+      "type": "photograph",
+      "subject": "cover"
+    },
+    {
+      "caption": "© 2025, Intellectual Reserve, Inc. Bride's Room",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60026-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60026.jpg"
+    },
+    {
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2025, Intellectual Reserve, Inc. Stone Detail",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60027.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60027-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2025, Intellectual Reserve, Inc. Celestial Room",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60028.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60028-thumb.jpg",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60029.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60029-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Sealing Room",
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60030-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Sealing Room",
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60030.jpg"
+    },
+    {
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60031.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60031-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "caption": "© 2025, Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60032-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60032.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2025, Intellectual Reserve, Inc. Marriage Waiting Room",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60033.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60033-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60034-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Waiting Area",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60034.jpg",
+      "type": "photograph",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60035-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Baptistry",
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60035.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60036.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60036-thumb.jpg"
+    },
+    {
+      "caption": "© 2025, Intellectual Reserve, Inc. Chapel",
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60037.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60037-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60038.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60038-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60039-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2025, Intellectual Reserve, Inc. Grand Staircase",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60039.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60040.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60040-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Welcome Desk",
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60041.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60041-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2025, Intellectual Reserve, Inc. Baptismal Font"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60042-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Celestial Room",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60042.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60043.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60043-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60044-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60044.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Lobby",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2025, Intellectual Reserve, Inc. Foyer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60045.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60045-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60046.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60046-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60047.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2025, Intellectual Reserve, Inc. Waiting Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60047-thumb.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60048-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60048.jpg"
+    },
+    {
+      "subject": "official",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60049.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60049-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60050-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60050.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc.",
+      "credit": "2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60051-thumb.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. Instruction Room",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60051.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2021, Intellectual Reserve, Inc. Site plan",
+      "type": "photograph",
+      "credit": "2021 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-18436-thumb.jpg",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-18436.jpg"
+    },
+    {
+      "credit": "2021 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-17117.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-17117-thumb.jpg",
+      "caption": "© 2021, Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-64691.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-64691-thumb.jpg",
+      "caption": "© 3 September 2025, Frank Lewis. A colorful sunset behind the Syracuse Utah Temple",
+      "credit": "3 September 2025 | Frank Lewis"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 3 September 2025, Frank Lewis. A colorful sunset behind the Syracuse Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-64692.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-64692-thumb.jpg",
+      "subject": "gallery",
+      "credit": "3 September 2025 | Frank Lewis"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-64695.jpg",
+      "subject": "gallery",
+      "credit": "3 September 2025 | Frank Lewis",
+      "caption": "© 3 September 2025, Frank Lewis. From the upper terrace of the Syracuse Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-64695-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-64696.jpg",
+      "subject": "gallery",
+      "caption": "© 3 September 2025, Frank Lewis. From the upper terrace of the Syracuse Utah Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-64696-thumb.jpg",
+      "type": "photograph",
+      "credit": "3 September 2025 | Frank Lewis"
+    },
+    {
+      "credit": "25 August 2025 | Nicholas White",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-63587.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-63587-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 25 August 2025, Nicholas White."
+    },
+    {
+      "caption": "© 23 August 2025, Mike Petersen.",
+      "credit": "23 August 2025 | Mike Petersen",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-63433-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-63433.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "23 August 2025 | Mike Petersen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-63434-thumb.jpg",
+      "caption": "© 23 August 2025, Mike Petersen.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-63434.jpg"
+    },
+    {
+      "caption": "© 23 August 2025, Mike Petersen.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-63435.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-63435-thumb.jpg",
+      "credit": "23 August 2025 | Mike Petersen",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 12 July 2025, Everett Jones.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-64127-thumb.jpg",
+      "type": "photograph",
+      "credit": "12 July 2025 | Everett Jones",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-64127.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61831.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61831-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 29 June 2025, Tyler Lloyd . View of the Syracuse Utah Temple from Antelope Island",
+      "type": "photograph",
+      "credit": "29 June 2025 | Tyler Lloyd"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61309-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 8 June 2025, Mckinley Merritt.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61309.jpg",
+      "credit": "8 June 2025 | Mckinley Merritt"
+    },
+    {
+      "credit": "5 June 2025 | Daren Heslop",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60971.jpg",
+      "caption": "© 5 June 2025, Daren Heslop.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60971-thumb.jpg"
+    },
+    {
+      "caption": "© 30 May 2025, Frank Lewis. Looking straight up into the evening sky at the Syracuse Utah Temple",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60856-thumb.jpg",
+      "subject": "gallery",
+      "credit": "30 May 2025 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60856.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "19 May 2025 | Greg Farley",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60529.jpg",
+      "caption": "© 19 May 2025, Greg Farley.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60529-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "18 May 2025 | Greg Farley",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61023.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61023-thumb.jpg",
+      "caption": "© 18 May 2025, Greg Farley."
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 18 May 2025, Frank Lewis. Dramatic storm clouds rolling in over the Syracuse Utah Temple",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60538.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60538-thumb.jpg",
+      "credit": "18 May 2025 | Frank Lewis"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60540.jpg",
+      "caption": "© 18 May 2025, Frank Lewis. Stunning view of dramatic storm clouds over the Syracuse Utah Temple",
+      "credit": "18 May 2025 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60540-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60542-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60542.jpg",
+      "credit": "18 May 2025 | Frank Lewis",
+      "subject": "gallery",
+      "caption": "© 18 May 2025, Frank Lewis. A fiery glow of an epic sunset view of the Syracuse Utah Temple"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60543-thumb.jpg",
+      "caption": "© 18 May 2025, Frank Lewis. A fiery glow of an epic sunset view of the Syracuse Utah Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60543.jpg",
+      "credit": "18 May 2025 | Frank Lewis"
+    },
+    {
+      "type": "photograph",
+      "credit": "18 May 2025 | Frank Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60544.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60544-thumb.jpg",
+      "caption": "© 18 May 2025, Frank Lewis. Storm clouds linger after sunset at the Syracuse Utah Temple"
+    },
+    {
+      "subject": "gallery",
+      "credit": "18 May 2025 | Frank Lewis",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60545-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60545.jpg",
+      "type": "photograph",
+      "caption": "© 18 May 2025, Frank Lewis. After dark at the Syracuse Utah Temple"
+    },
+    {
+      "credit": "11 April 2025 | Greg Farley",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59129.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 11 April 2025, Greg Farley.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59129-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-58853.jpg",
+      "type": "photograph",
+      "credit": "4 April 2025 | Tyler Lloyd",
+      "caption": "© 4 April 2025, Tyler Lloyd .",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-58853-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-58854.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-58854-thumb.jpg",
+      "credit": "4 April 2025 | Tyler Lloyd",
+      "caption": "© 4 April 2025, Tyler Lloyd ."
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-58850.jpg",
+      "credit": "3 April 2025 | Greg",
+      "caption": "© 3 April 2025, Greg.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-58850-thumb.jpg"
+    },
+    {
+      "credit": "3 April 2025 | Greg",
+      "caption": "© 3 April 2025, Greg.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-58851.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-58851-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 3 April 2025, Todd Deitrick.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-58852.jpg",
+      "credit": "3 April 2025 | Todd Deitrick",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-58852-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 25 March 2025, Todd Deitrick.",
+      "type": "photograph",
+      "credit": "25 March 2025 | Todd Deitrick",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-58615.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-58615-thumb.jpg"
+    },
+    {
+      "credit": "11 July 2025 | Charles Schmalz",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-62197.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-62197-thumb.jpg",
+      "caption": "11 July 2025 Courtesy of Charles Schmalz Syracuse Temple open with a full parking lot",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61005.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61005-thumb.jpg",
+      "subject": "construction",
+      "caption": "8 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph",
+      "credit": "8 June 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61006-thumb.jpg",
+      "type": "photograph",
+      "caption": "8 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "credit": "8 June 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61006.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61007.jpg",
+      "subject": "construction",
+      "credit": "8 June 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61007-thumb.jpg",
+      "caption": "8 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61008-thumb.jpg",
+      "credit": "8 June 2025 | Intellectual Reserve, Inc.",
+      "caption": "8 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61008.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61009-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61009.jpg",
+      "subject": "construction",
+      "caption": "8 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "credit": "8 June 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "8 June 2025 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "caption": "8 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61010.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61010-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61011.jpg",
+      "credit": "8 June 2025 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61011-thumb.jpg",
+      "caption": "8 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "8 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "credit": "8 June 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61012.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61012-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61013.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61013-thumb.jpg",
+      "caption": "8 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "credit": "8 June 2025 | Intellectual Reserve, Inc.",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61014.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61014-thumb.jpg",
+      "type": "photograph",
+      "credit": "8 June 2025 | Intellectual Reserve, Inc.",
+      "caption": "8 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "caption": "8 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61015-thumb.jpg",
+      "credit": "8 June 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61015.jpg"
+    },
+    {
+      "caption": "8 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61016.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61016-thumb.jpg",
+      "type": "photograph",
+      "credit": "8 June 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "caption": "8 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61017.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61017-thumb.jpg",
+      "credit": "8 June 2025 | Intellectual Reserve, Inc.",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61018-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61018.jpg",
+      "caption": "8 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "credit": "8 June 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "8 June 2025 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61019-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61019.jpg",
+      "credit": "8 June 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "8 June 2025 Courtesy of Don Savage Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61024.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61024-thumb.jpg",
+      "credit": "8 June 2025 | Don Savage",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "8 June 2025 | Don Savage",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61025.jpg",
+      "caption": "8 June 2025 Courtesy of Don Savage Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61025-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "8 June 2025 Courtesy of Don Savage Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61026.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61026-thumb.jpg",
+      "subject": "construction",
+      "credit": "8 June 2025 | Don Savage"
+    },
+    {
+      "credit": "8 June 2025 | R D M Barnes",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61120.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61120-thumb.jpg",
+      "caption": "8 June 2025 Courtesy of R D M Barnes Dedication day"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61121.jpg",
+      "credit": "8 June 2025 | R D M Barnes",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61121-thumb.jpg",
+      "caption": "8 June 2025 Courtesy of R D M Barnes Dedication day",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "8 June 2025 Courtesy of Remi Just before the dedication",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60995.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60995-thumb.jpg",
+      "credit": "8 June 2025 | Remi"
+    },
+    {
+      "credit": "30 May 2025 | R D M Barnes",
+      "caption": "30 May 2025 Courtesy of R D M Barnes",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60879-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60879.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60751-thumb.jpg",
+      "type": "photograph",
+      "credit": "26 May 2025 | Brayden Barney",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60751.jpg",
+      "caption": "26 May 2025 Courtesy of Brayden Barney Open house"
+    },
+    {
+      "credit": "26 May 2025 | Brayden Barney",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60752.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60752-thumb.jpg",
+      "caption": "26 May 2025 Courtesy of Brayden Barney Open house"
+    },
+    {
+      "caption": "26 May 2025 Courtesy of Brayden Barney Open house",
+      "credit": "26 May 2025 | Brayden Barney",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60753.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60753-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60754.jpg",
+      "caption": "26 May 2025 Courtesy of Brayden Barney Open house",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60754-thumb.jpg",
+      "credit": "26 May 2025 | Brayden Barney"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60755-thumb.jpg",
+      "caption": "26 May 2025 Courtesy of Brayden Barney Open house",
+      "credit": "26 May 2025 | Brayden Barney",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60755.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "26 May 2025 Courtesy of Brayden Barney Open house",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60756.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60756-thumb.jpg",
+      "credit": "26 May 2025 | Brayden Barney",
+      "subject": "construction"
+    },
+    {
+      "caption": "19 May 2025 Courtesy of Brian Phillips",
+      "subject": "construction",
+      "credit": "19 May 2025 | Brian Phillips",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61575-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-61575.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60539.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60539-thumb.jpg",
+      "credit": "18 May 2025 | Frank Lewis",
+      "type": "photograph",
+      "caption": "18 May 2025 Courtesy of Frank Lewis Dramatic storm clouds rolling in over the Syracuse Utah Temple",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60541.jpg",
+      "caption": "18 May 2025 Courtesy of Frank Lewis Stunning view of dramatic storm clouds over the Syracuse Utah Temple",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60541-thumb.jpg",
+      "credit": "18 May 2025 | Frank Lewis",
+      "subject": "construction"
+    },
+    {
+      "credit": "10 May 2025 | Charlene Heslop",
+      "caption": "10 May 2025 Courtesy of Charlene Heslop Open house",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60279.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60279-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60280.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60280-thumb.jpg",
+      "type": "photograph",
+      "credit": "10 May 2025 | Charlene Heslop",
+      "caption": "10 May 2025 Courtesy of Charlene Heslop Open house"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-63357.jpg",
+      "subject": "construction",
+      "credit": "10 May 2025 | Melissa Staker",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-63357-thumb.jpg",
+      "type": "photograph",
+      "caption": "10 May 2025 Courtesy of Melissa Staker View of the Syracuse Utah Temple on the morning of the open house"
+    },
+    {
+      "subject": "construction",
+      "credit": "8 May 2025 | S. Ted Elder",
+      "caption": "8 May 2025 Courtesy of S. Ted Elder View of the east (front) side of the temple and the surrounding grounds",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60061-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60061.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60007-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60007.jpg",
+      "caption": "5 May 2025 Courtesy of Kevin Janes West side at sunset",
+      "credit": "5 May 2025 | Kevin Janes"
+    },
+    {
+      "subject": "construction",
+      "caption": "2 May 2025 Courtesy of Remi",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59915.jpg",
+      "credit": "2 May 2025 | Remi",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59915-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59916.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59916-thumb.jpg",
+      "caption": "2 May 2025 Courtesy of Remi",
+      "credit": "2 May 2025 | Remi"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "2 May 2025 Courtesy of Remi",
+      "credit": "2 May 2025 | Remi",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59917.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59917-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59919.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59919-thumb.jpg",
+      "caption": "2 May 2025 Courtesy of Remi",
+      "credit": "2 May 2025 | Remi"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "2 May 2025 Courtesy of Remi",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59920.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59920-thumb.jpg",
+      "credit": "2 May 2025 | Remi"
+    },
+    {
+      "caption": "2 May 2025 Courtesy of Remi",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59922-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59922.jpg",
+      "credit": "2 May 2025 | Remi"
+    },
+    {
+      "type": "photograph",
+      "credit": "2 May 2025 | Remi",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59923.jpg",
+      "caption": "2 May 2025 Courtesy of Remi",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59923-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "2 May 2025 Courtesy of Remi",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59924-thumb.jpg",
+      "type": "photograph",
+      "credit": "2 May 2025 | Remi",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59924.jpg"
+    },
+    {
+      "credit": "2 May 2025 | Remi",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59925.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59925-thumb.jpg",
+      "caption": "2 May 2025 Courtesy of Remi",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59926-thumb.jpg",
+      "credit": "2 May 2025 | Remi",
+      "caption": "2 May 2025 Courtesy of Remi",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59926.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "2 May 2025 Courtesy of Remi",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59927-thumb.jpg",
+      "credit": "2 May 2025 | Remi",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59927.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59929.jpg",
+      "subject": "construction",
+      "caption": "2 May 2025 Courtesy of Remi",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59929-thumb.jpg",
+      "credit": "2 May 2025 | Remi",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59931-thumb.jpg",
+      "caption": "2 May 2025 Courtesy of Remi",
+      "credit": "2 May 2025 | Remi",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59931.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59932.jpg",
+      "caption": "2 May 2025 Courtesy of Remi",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59932-thumb.jpg",
+      "subject": "construction",
+      "credit": "2 May 2025 | Remi",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59933-thumb.jpg",
+      "credit": "2 May 2025 | Remi",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "2 May 2025 Courtesy of Remi",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59933.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59934-thumb.jpg",
+      "credit": "2 May 2025 | Remi",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59934.jpg",
+      "caption": "2 May 2025 Courtesy of Remi"
+    },
+    {
+      "type": "photograph",
+      "credit": "2 May 2025 | Remi",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59935-thumb.jpg",
+      "subject": "construction",
+      "caption": "2 May 2025 Courtesy of Remi",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59935.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59936.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59936-thumb.jpg",
+      "caption": "2 May 2025 Courtesy of Remi",
+      "credit": "2 May 2025 | Remi"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59937.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59937-thumb.jpg",
+      "credit": "2 May 2025 | Remi",
+      "type": "photograph",
+      "caption": "2 May 2025 Courtesy of Remi",
+      "subject": "construction"
+    },
+    {
+      "credit": "24 April 2025 | Michelle",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59542.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59542-thumb.jpg",
+      "caption": "24 April 2025 Courtesy of Michelle",
+      "subject": "construction"
+    },
+    {
+      "credit": "22 April 2025 | Charlene Heslop",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59472.jpg",
+      "caption": "22 April 2025 Courtesy of Charlene Heslop Pathway to the house of the Lord",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59472-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "credit": "22 April 2025 | Charlene Heslop",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59473.jpg",
+      "caption": "22 April 2025 Courtesy of Charlene Heslop Pathway to the house of the Lord",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59473-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59441-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "22 April 2025 | Pam Burt",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59441.jpg",
+      "caption": "22 April 2025 Courtesy of Pam Burt"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59442.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59442-thumb.jpg",
+      "credit": "22 April 2025 | Pam Burt",
+      "subject": "construction",
+      "caption": "22 April 2025 Courtesy of Pam Burt"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59443-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59443.jpg",
+      "credit": "22 April 2025 | Pam Burt",
+      "caption": "22 April 2025 Courtesy of Pam Burt",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59444.jpg",
+      "credit": "22 April 2025 | Pam Burt",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59444-thumb.jpg",
+      "caption": "22 April 2025 Courtesy of Pam Burt",
+      "subject": "construction"
+    },
+    {
+      "credit": "22 April 2025 | Pam Burt",
+      "caption": "22 April 2025 Courtesy of Pam Burt",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59445-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59445.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "22 April 2025 Courtesy of Pam Burt",
+      "type": "photograph",
+      "credit": "22 April 2025 | Pam Burt",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59446-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59446.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59447-thumb.jpg",
+      "caption": "22 April 2025 Courtesy of Pam Burt",
+      "credit": "22 April 2025 | Pam Burt",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59447.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "22 April 2025 Courtesy of Pam Burt",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59448.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59448-thumb.jpg",
+      "credit": "22 April 2025 | Pam Burt"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59449.jpg",
+      "credit": "22 April 2025 | Pam Burt",
+      "caption": "22 April 2025 Courtesy of Pam Burt",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59449-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59450.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59450-thumb.jpg",
+      "credit": "22 April 2025 | Pam Burt",
+      "caption": "22 April 2025 Courtesy of Pam Burt",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59474-thumb.jpg",
+      "type": "photograph",
+      "credit": "22 April 2025 | Charlene Heslop",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59474.jpg",
+      "caption": "22 April 2025 Courtesy of Charlene Heslop"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59355-thumb.jpg",
+      "credit": "20 April 2025 | Scott P",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "20 April 2025 Courtesy of Scott P",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59355.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59356.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59356-thumb.jpg",
+      "caption": "20 April 2025 Courtesy of Scott P",
+      "credit": "20 April 2025 | Scott P"
+    },
+    {
+      "subject": "construction",
+      "caption": "20 April 2025 Courtesy of Scott P",
+      "credit": "20 April 2025 | Scott P",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59357-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59357.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "20 April 2025 | Scott P",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59358.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59358-thumb.jpg",
+      "caption": "20 April 2025 Courtesy of Scott P"
+    },
+    {
+      "caption": "23 March 2025 Courtesy of Remi Preparing the temple for the open house",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-58546.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "23 March 2025 | Remi",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-58546-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-58547.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-58547-thumb.jpg",
+      "subject": "construction",
+      "credit": "23 March 2025 | Remi",
+      "type": "photograph",
+      "caption": "23 March 2025 Courtesy of Remi Preparing the temple for the open house"
+    },
+    {
+      "credit": "23 March 2025 | Remi",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-58548-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-58548.jpg",
+      "type": "photograph",
+      "caption": "23 March 2025 Courtesy of Remi Preparing the temple for the open house"
+    },
+    {
+      "type": "photograph",
+      "credit": "20 March 2025 | Rick Vander Does",
+      "subject": "construction",
+      "caption": "20 March 2025 Courtesy of Rick Vander Does",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-58573-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-58573.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59185.jpg",
+      "caption": "15 March 2025 Courtesy of Andrea Baker",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59185-thumb.jpg",
+      "credit": "15 March 2025 | Andrea Baker"
+    },
+    {
+      "type": "photograph",
+      "credit": "15 March 2025 | Andrea Baker",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59187.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-59187-thumb.jpg",
+      "caption": "15 March 2025 Courtesy of Andrea Baker",
+      "subject": "construction"
+    },
+    {
+      "subject": "unofficial",
+      "caption": null,
+      "credit": "© Greg Farley. All rights reserved.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/syracuse-utah-temple/syracuse-utah-temple-60529-main.jpg",
+      "thumb": null
+    },
+    {
+      "youtubeID": "5fMBIsSm8_A",
+      "subject": "3d model",
+      "type": "video",
+      "caption": "3D Model created by Brian Olson"
+    },
+    {
+      "type": "video",
+      "subject": "virtual tour",
+      "caption": "Virtual Tour created by The Church of Jesus Christ of Latter-day Saints",
+      "youtubeID": "XSEQMWCujU4"
+    },
+    {
+      "subject": "other",
+      "caption": "Groundbreaking highlights video created by The Church of Jesus Christ of Latter-day Saints",
+      "type": "video",
+      "youtubeID": "iq-OwP-4K_k"
+    },
+    {
+      "youtubeID": "dhrt1_8XY0g",
+      "type": "video",
+      "subject": "other",
+      "caption": "Groundbreaking video created by The Church of Jesus Christ of Latter-day Saints"
+    }
+  ]
+}

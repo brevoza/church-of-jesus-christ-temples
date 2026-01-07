@@ -1,0 +1,739 @@
+{
+  "id": "miraflores-guatemala-city-guatemala-temple",
+  "name": "Miraflores Guatemala City Guatemala Temple",
+  "description": "The Miraflores Guatemala City Guatemala Temple's groundbreaking ceremony took place on December 3, 2022, led by Elder Patricio M. Giuffra. This temple will be built on a 1.5-acre site previously occupied by the Roosevelt Ward meetinghouse, located at the intersection of 13 Calle and 5A Avenida in Guatemala City. The two-story structure will cover approximately 30,000 square feet. Announced on July 1, 2022, it will be the fourth temple in Guatemala, joining the existing Guatemala City Guatemala Temple, Quetzaltenango Guatemala Temple, and the Cobán Guatemala Temple, which is currently under construction. The Miraflores temple will also make Guatemala City one of the few cities worldwide to have multiple temples.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:21.901530Z",
+  "__createTime": "2025-10-17T01:24:21.901530Z",
+  "info": {
+    "site": "1.5 acres",
+    "rooms": {
+      "sealing": 2,
+      "baptistry": 1,
+      "instruction": 2
+    },
+    "totalfloorarea": "30,000 square feet",
+    "elevation": "4,953 feet"
+  },
+  "location": {
+    "longitude": -90.544983,
+    "address": "13 Calle 5-56 Zona 11",
+    "city": "Guatemala City",
+    "phone": null,
+    "latitude": 14.60722327,
+    "officialLocation": "Guatemala",
+    "country": "Guatemala",
+    "postalCode": null,
+    "state": null
+  },
+  "dedicatoryPrayer": {},
+  "timeline": [
+    {
+      "date": "October 4, 2020",
+      "milestone": "Announced"
+    },
+    {
+      "date": "December 3, 2022",
+      "by": "Patricio M. Giuffra",
+      "milestone": "Groundbreaking"
+    }
+  ],
+  "closures": {},
+  "services": {
+    "cafeteria": false,
+    "templeClothing": false,
+    "arrivalCenter": false,
+    "distributionCenter": false,
+    "templeHousing": false
+  },
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/miraflores-guatemala-city-guatemala-temple/",
+    "appointment": null,
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/miraflores-guatemala-city-guatemala-temple?lang=eng"
+  },
+  "more": {
+    "flag": "🇬🇹",
+    "nativeName": "Templo de Miraflores, Ciudad de Guatemala (Spanish)"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "caption": "Miraflores Guatemala City Guatemala Temple",
+      "subject": "cover",
+      "full": "https://churchofjesuschrist.org/imgs/cec9d31d205e11ec86faeeeeac1e09d2a004a2cd/full/1600%2C/0/default",
+      "thumb": "https://churchofjesuschrist.org/imgs/cec9d31d205e11ec86faeeeeac1e09d2a004a2cd/full/800%2C/0/default",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2021, Intellectual Reserve, Inc.",
+      "credit": "2021 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-22102.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-22102-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "30 September 2025 | Dron Guatemala",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-64818.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-64818-thumb.jpg",
+      "caption": "30 September 2025 Courtesy of Dron Guatemala"
+    },
+    {
+      "caption": "26 September 2025 Courtesy of K Yury Velasquez",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-64723-thumb.jpg",
+      "type": "photograph",
+      "credit": "26 September 2025 | K Yury Velasquez",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-64723.jpg"
+    },
+    {
+      "caption": "11 August 2025 Courtesy of Misioneros SUD Facebook page",
+      "type": "photograph",
+      "credit": "11 August 2025 | Misioneros SUD Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-63178-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-63178.jpg"
+    },
+    {
+      "caption": "10 August 2025 Courtesy of Maricsa De Leon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-63994.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-63994-thumb.jpg",
+      "credit": "10 August 2025 | Maricsa De Leon",
+      "type": "photograph"
+    },
+    {
+      "credit": "3 August 2025 | Misioneros SUD Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62950.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62950-thumb.jpg",
+      "type": "photograph",
+      "caption": "3 August 2025 Courtesy of Misioneros SUD Facebook page"
+    },
+    {
+      "type": "photograph",
+      "caption": "3 August 2025 Courtesy of Misioneros SUD Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62951-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62951.jpg",
+      "credit": "3 August 2025 | Misioneros SUD Facebook page"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62949.jpg",
+      "subject": "construction",
+      "caption": "2 August 2025 Courtesy of Roger Jimenez",
+      "credit": "2 August 2025 | Roger Jimenez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62949-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62768.jpg",
+      "type": "photograph",
+      "caption": "30 July 2025 Courtesy of Namroy Vanegas",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62768-thumb.jpg",
+      "subject": "construction",
+      "credit": "30 July 2025 | Namroy Vanegas"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62589.jpg",
+      "credit": "23 July 2025 | Aldair Barrios",
+      "caption": "23 July 2025 Courtesy of Aldair Barrios",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62589-thumb.jpg"
+    },
+    {
+      "credit": "23 July 2025 | Aldair Barrios",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62590-thumb.jpg",
+      "subject": "construction",
+      "caption": "23 July 2025 Courtesy of Aldair Barrios",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62590.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "21 July 2025 | Família Tanchez",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62533.jpg",
+      "subject": "construction",
+      "caption": "21 July 2025 Courtesy of Família Tanchez",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62533-thumb.jpg"
+    },
+    {
+      "credit": "21 July 2025 | Família Tanchez",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62534.jpg",
+      "caption": "21 July 2025 Courtesy of Família Tanchez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62534-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62535.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62535-thumb.jpg",
+      "credit": "21 July 2025 | Família Tanchez",
+      "caption": "21 July 2025 Courtesy of Família Tanchez",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62328-thumb.jpg",
+      "credit": "15 July 2025 | Melvyn Ruíz",
+      "caption": "15 July 2025 Courtesy of Melvyn Ruíz",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62328.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "15 July 2025 Courtesy of Melvyn Ruíz",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62329.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62329-thumb.jpg",
+      "credit": "15 July 2025 | Melvyn Ruíz"
+    },
+    {
+      "credit": "15 July 2025 | Melvyn Ruíz",
+      "caption": "15 July 2025 Courtesy of Melvyn Ruíz",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62330-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62330.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "15 July 2025 | Melvyn Ruíz",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62331.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62331-thumb.jpg",
+      "caption": "15 July 2025 Courtesy of Melvyn Ruíz",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62332.jpg",
+      "caption": "15 July 2025 Courtesy of Melvyn Ruíz",
+      "subject": "construction",
+      "credit": "15 July 2025 | Melvyn Ruíz",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62332-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62333-thumb.jpg",
+      "credit": "15 July 2025 | Melvyn Ruíz",
+      "caption": "15 July 2025 Courtesy of Melvyn Ruíz",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62333.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "15 July 2025 Courtesy of Melvyn Ruíz",
+      "credit": "15 July 2025 | Melvyn Ruíz",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62334-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62334.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62158.jpg",
+      "credit": "10 July 2025 | Amilcar Lezana Rodas",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62158-thumb.jpg",
+      "caption": "10 July 2025 Courtesy of Amilcar Lezana Rodas"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62154.jpg",
+      "credit": "10 July 2025 | Jhordyn Noel Lezana",
+      "type": "photograph",
+      "caption": "10 July 2025 Courtesy of Jhordyn Noel Lezana",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62154-thumb.jpg"
+    },
+    {
+      "credit": "10 July 2025 | Jhordyn Noel Lezana",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62155.jpg",
+      "caption": "10 July 2025 Courtesy of Jhordyn Noel Lezana",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62155-thumb.jpg"
+    },
+    {
+      "credit": "10 July 2025 | Jhordyn Noel Lezana",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62156.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62156-thumb.jpg",
+      "subject": "construction",
+      "caption": "10 July 2025 Courtesy of Jhordyn Noel Lezana"
+    },
+    {
+      "caption": "10 July 2025 Courtesy of Jhordyn Noel Lezana",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62157.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-62157-thumb.jpg",
+      "type": "photograph",
+      "credit": "10 July 2025 | Jhordyn Noel Lezana"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-61134-thumb.jpg",
+      "caption": "11 June 2025 Courtesy of Aldair Barrios",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "11 June 2025 | Aldair Barrios",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-61134.jpg"
+    },
+    {
+      "caption": "30 May 2025 Courtesy of Amatitlán Guatemala Stake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-60837.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-60837-thumb.jpg",
+      "credit": "30 May 2025 | Amatitlán Guatemala Stake"
+    },
+    {
+      "credit": "18 May 2025 | Guatemala City Florida Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-60813-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-60813.jpg",
+      "caption": "18 May 2025 Courtesy of Guatemala City Florida Stake"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-59957-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-59957.jpg",
+      "credit": "3 May 2025 | Marco Tulio Monzón",
+      "caption": "3 May 2025 Courtesy of Marco Tulio Monzón"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-60282-thumb.jpg",
+      "caption": "30 April 2025 Courtesy of Verónica Margarita",
+      "credit": "30 April 2025 | Verónica Margarita",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-60282.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-59583.jpg",
+      "credit": "25 April 2025 | Luis Barrera",
+      "caption": "25 April 2025 Courtesy of Luis Barrera",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-59583-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-59584-thumb.jpg",
+      "caption": "25 April 2025 Courtesy of Luis Barrera",
+      "credit": "25 April 2025 | Luis Barrera",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-59584.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "25 April 2025 Courtesy of Luis Barrera",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-59585.jpg",
+      "credit": "25 April 2025 | Luis Barrera",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-59585-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "25 April 2025 Courtesy of Luis Barrera",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-59586.jpg",
+      "credit": "25 April 2025 | Luis Barrera",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-59586-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58880.jpg",
+      "type": "photograph",
+      "caption": "4 April 2025 Courtesy of eltico April sunset at the temple",
+      "subject": "construction",
+      "credit": "4 April 2025 | eltico",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58880-thumb.jpg"
+    },
+    {
+      "credit": "4 April 2025 | eltico",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58881.jpg",
+      "subject": "construction",
+      "caption": "4 April 2025 Courtesy of eltico April sunset at the temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58881-thumb.jpg"
+    },
+    {
+      "caption": "4 April 2025 Courtesy of eltico April sunset at the temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58882-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58882.jpg",
+      "subject": "construction",
+      "credit": "4 April 2025 | eltico"
+    },
+    {
+      "credit": "4 April 2025 | eltico",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58884.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58884-thumb.jpg",
+      "caption": "4 April 2025 Courtesy of eltico April sunset at the temple",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "4 April 2025 | eltico",
+      "caption": "4 April 2025 Courtesy of eltico April sunset at the temple",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58874.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58874-thumb.jpg"
+    },
+    {
+      "credit": "4 April 2025 | eltico",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58875-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58875.jpg",
+      "type": "photograph",
+      "caption": "4 April 2025 Courtesy of eltico April sunset at the temple"
+    },
+    {
+      "credit": "4 April 2025 | eltico",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58876-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "4 April 2025 Courtesy of eltico April sunset at the temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58876.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58877.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58877-thumb.jpg",
+      "credit": "4 April 2025 | eltico",
+      "caption": "4 April 2025 Courtesy of eltico April sunset at the temple",
+      "type": "photograph"
+    },
+    {
+      "caption": "4 April 2025 Courtesy of eltico April sunset at the temple",
+      "type": "photograph",
+      "credit": "4 April 2025 | eltico",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58878.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58878-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "14 March 2025 | Jhordyn Noel Lezana",
+      "caption": "14 March 2025 Courtesy of Jhordyn Noel Lezana",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-59093-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-59093.jpg"
+    },
+    {
+      "caption": "14 March 2025 Courtesy of Jhordyn Noel Lezana",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-59094.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-59094-thumb.jpg",
+      "subject": "construction",
+      "credit": "14 March 2025 | Jhordyn Noel Lezana"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-59095.jpg",
+      "caption": "14 March 2025 Courtesy of Jhordyn Noel Lezana",
+      "credit": "14 March 2025 | Jhordyn Noel Lezana",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-59095-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58501.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58501-thumb.jpg",
+      "credit": "10 March 2025 | Fernando López Martínez",
+      "caption": "10 March 2025 Courtesy of Fernando López Martínez",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "10 March 2025 | Fernando López Martínez",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58502.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58502-thumb.jpg",
+      "caption": "10 March 2025 Courtesy of Fernando López Martínez",
+      "subject": "construction"
+    },
+    {
+      "caption": "10 March 2025 Courtesy of Fernando López Martínez",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "10 March 2025 | Fernando López Martínez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58503-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58503.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58504-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "10 March 2025 Courtesy of Fernando López Martínez",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58504.jpg",
+      "credit": "10 March 2025 | Fernando López Martínez"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58505-thumb.jpg",
+      "caption": "10 March 2025 Courtesy of Fernando López Martínez",
+      "credit": "10 March 2025 | Fernando López Martínez",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58505.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "10 March 2025 Courtesy of Fernando López Martínez",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58506-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58506.jpg",
+      "credit": "10 March 2025 | Fernando López Martínez"
+    },
+    {
+      "credit": "7 March 2025 | Vinicio Meda",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58136-thumb.jpg",
+      "caption": "7 March 2025 Courtesy of Vinicio Meda",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58136.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58140.jpg",
+      "credit": "30 January 2025 | Marco Tulio Monzón Cruz",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-58140-thumb.jpg",
+      "caption": "30 January 2025 Courtesy of Marco Tulio Monzón Cruz"
+    },
+    {
+      "caption": "27 January 2025 Courtesy of Juan Pablo",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-59868.jpg",
+      "credit": "27 January 2025 | Juan Pablo",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-59868-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-56832-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-56832.jpg",
+      "subject": "construction",
+      "credit": "21 January 2025 | Melvyn Ruiz",
+      "caption": "21 January 2025 Courtesy of Melvyn Ruiz",
+      "type": "photograph"
+    },
+    {
+      "caption": "21 January 2025 Courtesy of Melvyn Ruiz",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-56833-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-56833.jpg",
+      "credit": "21 January 2025 | Melvyn Ruiz"
+    },
+    {
+      "caption": "21 January 2025 Courtesy of Melvyn Ruiz",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-56824-thumb.jpg",
+      "credit": "21 January 2025 | Melvyn Ruiz",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-56824.jpg"
+    },
+    {
+      "caption": "21 January 2025 Courtesy of Melvyn Ruiz",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-56825-thumb.jpg",
+      "credit": "21 January 2025 | Melvyn Ruiz",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-56825.jpg"
+    },
+    {
+      "credit": "21 January 2025 | Melvyn Ruiz",
+      "caption": "21 January 2025 Courtesy of Melvyn Ruiz",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-56826.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-56826-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "21 January 2025 Courtesy of Melvyn Ruiz",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-56827.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-56827-thumb.jpg",
+      "credit": "21 January 2025 | Melvyn Ruiz"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-56828.jpg",
+      "subject": "construction",
+      "caption": "21 January 2025 Courtesy of Melvyn Ruiz",
+      "credit": "21 January 2025 | Melvyn Ruiz",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-56828-thumb.jpg"
+    },
+    {
+      "credit": "21 January 2025 | Melvyn Ruiz",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-56829-thumb.jpg",
+      "type": "photograph",
+      "caption": "21 January 2025 Courtesy of Melvyn Ruiz",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-56829.jpg"
+    },
+    {
+      "caption": "21 January 2025 Courtesy of Melvyn Ruiz",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-56830-thumb.jpg",
+      "credit": "21 January 2025 | Melvyn Ruiz",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-56830.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-56831.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-56831-thumb.jpg",
+      "caption": "21 January 2025 Courtesy of Melvyn Ruiz",
+      "type": "photograph",
+      "credit": "21 January 2025 | Melvyn Ruiz"
+    },
+    {
+      "credit": "18 January 2025 | Juan Pablo",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-59895.jpg",
+      "caption": "18 January 2025 Courtesy of Juan Pablo",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-59895-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-56500.jpg",
+      "subject": "construction",
+      "caption": "11 January 2025 Courtesy of Derek Herrera",
+      "credit": "11 January 2025 | Derek Herrera",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-56500-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-56501-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-56501.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "11 January 2025 | Derek Herrera",
+      "caption": "11 January 2025 Courtesy of Derek Herrera"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-55653.jpg",
+      "credit": "2 December 2024 | Max Arriola",
+      "caption": "2 December 2024 Courtesy of Max Arriola",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-55653-thumb.jpg"
+    },
+    {
+      "credit": "2 December 2024 | Max Arriola",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-55654.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-55654-thumb.jpg",
+      "caption": "2 December 2024 Courtesy of Max Arriola",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "caption": "2 December 2024 Courtesy of Max Arriola",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-55655.jpg",
+      "credit": "2 December 2024 | Max Arriola",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-55655-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-55656.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-55656-thumb.jpg",
+      "caption": "2 December 2024 Courtesy of Max Arriola",
+      "credit": "2 December 2024 | Max Arriola"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-55671-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-55671.jpg",
+      "caption": "Late November 2024 Courtesy of Tony Valenzuela",
+      "credit": "Late November 2024 | Tony Valenzuela",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-55116.jpg",
+      "caption": "15 October 2024 Courtesy of Jorge Luis Lopez Mota",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-55116-thumb.jpg",
+      "credit": "15 October 2024 | Jorge Luis Lopez Mota"
+    },
+    {
+      "type": "photograph",
+      "caption": "8 October 2024 Courtesy of Proyectos y Urbanismo Guatemala Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-54368-thumb.jpg",
+      "credit": "8 October 2024 | Proyectos y Urbanismo Guatemala Facebook page",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-54368.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "8 October 2024 Courtesy of Proyectos y Urbanismo Guatemala Facebook page",
+      "credit": "8 October 2024 | Proyectos y Urbanismo Guatemala Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-54369.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-54369-thumb.jpg"
+    },
+    {
+      "credit": "8 October 2024 | Proyectos y Urbanismo Guatemala Facebook page",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-54370-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-54370.jpg",
+      "subject": "construction",
+      "caption": "8 October 2024 Courtesy of Proyectos y Urbanismo Guatemala Facebook page"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-53718.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-53718-thumb.jpg",
+      "credit": "4 October 2024 | Victor H. Vargas",
+      "caption": "4 October 2024 Courtesy of Victor H. Vargas"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-53719.jpg",
+      "caption": "4 October 2024 Courtesy of Victor H. Vargas",
+      "type": "photograph",
+      "credit": "4 October 2024 | Victor H. Vargas",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-53719-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-53720.jpg",
+      "credit": "4 October 2024 | Victor H. Vargas",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "4 October 2024 Courtesy of Victor H. Vargas",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-53720-thumb.jpg"
+    },
+    {
+      "subject": "unofficial",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "thumb": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/miraflores-guatemala-city-guatemala-temple/miraflores-guatemala-city-guatemala-temple-22102-main.jpg",
+      "type": "photograph",
+      "caption": null
+    },
+    {
+      "type": "video",
+      "caption": "3D Model created by Brian Olson",
+      "youtubeID": "8LlcadSrUDA",
+      "subject": "3d model"
+    },
+    {
+      "caption": "Groundbreaking video created by The Church of Jesus Christ of Latter-day Saints - Central America",
+      "type": "video",
+      "subject": "other",
+      "youtubeID": "P4m2rCpROAM"
+    }
+  ]
+}

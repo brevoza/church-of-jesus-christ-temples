@@ -1,0 +1,728 @@
+{
+  "id": "wichita-kansas-temple",
+  "name": "Wichita Kansas Temple",
+  "description": "The Wichita Kansas Temple held its groundbreaking ceremony on September 7, 2024, presided over by Elder Steven R. Bangerter, First Counselor in the North America Central Area Presidency. The temple will be situated on a 6.42-acre site on North Meridian Avenue in the Moorings Plaza development in northern Wichita. It will be a single-story structure covering approximately 9,950 square feet. President Russell M. Nelson announced the construction of the temple during the April 2022 General Conference, marking it as the first temple in Kansas. The state is home to over 38,000 Latter-day Saints across about 75 congregations, with Wichita being its largest city.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:38.630190Z",
+  "__createTime": "2025-10-17T01:24:38.630190Z",
+  "info": {
+    "totalfloorarea": "9,950 square feet",
+    "site": "6.42 acres",
+    "rooms": {
+      "instruction": 1,
+      "sealing": 1,
+      "baptistry": 1
+    },
+    "elevation": "1,327 feet"
+  },
+  "location": {
+    "latitude": 37.77509379,
+    "state": "Kansas",
+    "postalCode": "67204",
+    "address": "2550 W Harborlight St",
+    "phone": null,
+    "longitude": -97.373413,
+    "officialLocation": "Kansas, United States",
+    "country": "United States",
+    "city": "Wichita"
+  },
+  "dedicatoryPrayer": {},
+  "more": {
+    "flag": "🇺🇸",
+    "nativeName": "Wichita Kansas Temple (English)",
+    "FHECode": "WICHI"
+  },
+  "services": {
+    "templeClothing": false,
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "distributionCenter": false,
+    "cafeteria": false
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 3, 2022"
+    },
+    {
+      "by": "Steven R. Bangerter",
+      "date": "September 7, 2024",
+      "milestone": "Groundbreaking"
+    }
+  ],
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/wichita-kansas-temple/",
+    "dedicatoryPrayer": null,
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/wichita-kansas-temple?lang=eng"
+  },
+  "closures": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "full": "https://www.churchofjesuschrist.org/imgs/20nwtdvzu50e3kviph5br3t9zliz83bk2wbr9pvo/full/1600%2C/0/default",
+      "type": "photograph",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/20nwtdvzu50e3kviph5br3t9zliz83bk2wbr9pvo/full/800%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "caption": "Wichita Kansas Temple",
+      "subject": "cover"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-50775-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-50775.jpg",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "28 September 2025 Courtesy of Amy Hans Cupola installed atop the temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-64731.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "28 September 2025 | Amy Hans",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-64731-thumb.jpg"
+    },
+    {
+      "credit": "28 September 2025 | Amy Hans",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-64736.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-64736-thumb.jpg",
+      "caption": "28 September 2025 Courtesy of Amy Hans Monument sign"
+    },
+    {
+      "credit": "27 September 2025 | Pat Hall",
+      "caption": "27 September 2025 Courtesy of Pat Hall",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-64732.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-64732-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "27 September 2025 | Pat Hall",
+      "caption": "27 September 2025 Courtesy of Pat Hall",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-64733-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-64733.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "27 September 2025 | Pat Hall",
+      "caption": "27 September 2025 Courtesy of Pat Hall",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-64734.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-64734-thumb.jpg"
+    },
+    {
+      "credit": "27 September 2025 | Pat Hall",
+      "caption": "27 September 2025 Courtesy of Pat Hall",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-64735-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-64735.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "20 September 2025 Courtesy of Jesse Cottam",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-64441.jpg",
+      "credit": "20 September 2025 | Jesse Cottam",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-64441-thumb.jpg"
+    },
+    {
+      "caption": "15 September 2025 Courtesy of Rolly B Alonzo",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-64638-thumb.jpg",
+      "type": "photograph",
+      "credit": "15 September 2025 | Rolly B Alonzo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-64638.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-64640-thumb.jpg",
+      "credit": "15 September 2025 | Rolly B Alonzo",
+      "caption": "15 September 2025 Courtesy of Rolly B Alonzo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-64640.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "caption": "15 September 2025 Courtesy of Rolly B Alonzo",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-64641-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-64641.jpg",
+      "credit": "15 September 2025 | Rolly B Alonzo"
+    },
+    {
+      "credit": "15 September 2025 | Rolly B Alonzo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-64642.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-64642-thumb.jpg",
+      "caption": "15 September 2025 Courtesy of Rolly B Alonzo",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-64643.jpg",
+      "subject": "construction",
+      "credit": "15 September 2025 | Rolly B Alonzo",
+      "caption": "15 September 2025 Courtesy of Rolly B Alonzo",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-64643-thumb.jpg"
+    },
+    {
+      "caption": "15 September 2025 Courtesy of Rolly B Alonzo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-64645.jpg",
+      "credit": "15 September 2025 | Rolly B Alonzo",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-64645-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-63949.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-63949-thumb.jpg",
+      "credit": "4 September 2025 | Michael Dawson",
+      "subject": "construction",
+      "caption": "4 September 2025 Courtesy of Michael Dawson",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-63950.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-63950-thumb.jpg",
+      "credit": "4 September 2025 | Michael Dawson",
+      "caption": "4 September 2025 Courtesy of Michael Dawson"
+    },
+    {
+      "type": "photograph",
+      "caption": "4 September 2025 Courtesy of Michael Dawson",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-63951.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-63951-thumb.jpg",
+      "credit": "4 September 2025 | Michael Dawson"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-63953.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-63953-thumb.jpg",
+      "subject": "construction",
+      "caption": "4 September 2025 Courtesy of Michael Dawson",
+      "type": "photograph",
+      "credit": "4 September 2025 | Michael Dawson"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-63954-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-63954.jpg",
+      "type": "photograph",
+      "credit": "4 September 2025 | Michael Dawson",
+      "subject": "construction",
+      "caption": "4 September 2025 Courtesy of Michael Dawson Rylee and Caden Dawson from Andover, Kansas"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-63955.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-63955-thumb.jpg",
+      "caption": "4 September 2025 Courtesy of Michael Dawson",
+      "credit": "4 September 2025 | Michael Dawson"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-63956.jpg",
+      "caption": "4 September 2025 Courtesy of Michael Dawson",
+      "credit": "4 September 2025 | Michael Dawson",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-63956-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-63957.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "4 September 2025 | Michael Dawson",
+      "caption": "4 September 2025 Courtesy of Michael Dawson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-63957-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-63819-thumb.jpg",
+      "caption": "1 September 2025 Courtesy of Jonathan Elliott",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-63819.jpg",
+      "credit": "1 September 2025 | Jonathan Elliott",
+      "subject": "construction"
+    },
+    {
+      "caption": "1 September 2025 Courtesy of Jonathan Elliott",
+      "credit": "1 September 2025 | Jonathan Elliott",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-63820.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-63820-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-63821.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "1 September 2025 Courtesy of Jonathan Elliott",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-63821-thumb.jpg",
+      "credit": "1 September 2025 | Jonathan Elliott"
+    },
+    {
+      "credit": "1 September 2025 | Jessica Elliott",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-63822.jpg",
+      "caption": "1 September 2025 Courtesy of Jessica Elliott",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-63822-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "19 August 2025 Courtesy of Becky Ward Doty",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-63663-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-63663.jpg",
+      "credit": "19 August 2025 | Becky Ward Doty"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-63299-thumb.jpg",
+      "type": "photograph",
+      "caption": "9 August 2025 Courtesy of Jonathan Elliott",
+      "credit": "9 August 2025 | Jonathan Elliott",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-63299.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62767-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62767.jpg",
+      "credit": "31 July 2025 | Sam Jossie",
+      "caption": "31 July 2025 Courtesy of Sam Jossie",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62679.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62679-thumb.jpg",
+      "caption": "26 July 2025 Courtesy of Joshua Young",
+      "credit": "26 July 2025 | Joshua Young",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62680-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62680.jpg",
+      "credit": "26 July 2025 | Joshua Young",
+      "caption": "26 July 2025 Courtesy of Joshua Young"
+    },
+    {
+      "credit": "24 July 2025 | Stephen and Sadie Gant",
+      "type": "photograph",
+      "caption": "24 July 2025 Courtesy of Stephen and Sadie Gant",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62626-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62626.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62442.jpg",
+      "subject": "construction",
+      "caption": "18 July 2025 Courtesy of Randy Veach",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62442-thumb.jpg",
+      "credit": "18 July 2025 | Randy Veach"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62443-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62443.jpg",
+      "caption": "18 July 2025 Courtesy of Randy Veach",
+      "type": "photograph",
+      "credit": "18 July 2025 | Randy Veach",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62444-thumb.jpg",
+      "caption": "18 July 2025 Courtesy of Randy Veach",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62444.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "18 July 2025 | Randy Veach"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62445-thumb.jpg",
+      "subject": "construction",
+      "credit": "18 July 2025 | Randy Veach",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62445.jpg",
+      "caption": "18 July 2025 Courtesy of Randy Veach"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62448.jpg",
+      "type": "photograph",
+      "credit": "18 July 2025 | Randy Veach",
+      "subject": "construction",
+      "caption": "18 July 2025 Courtesy of Randy Veach",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62448-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "18 July 2025 | Randy Veach",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62449.jpg",
+      "type": "photograph",
+      "caption": "18 July 2025 Courtesy of Randy Veach",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62449-thumb.jpg"
+    },
+    {
+      "credit": "8 July 2025 | Because of Christ - Kansas Facebook page",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62578.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62578-thumb.jpg",
+      "caption": "8 July 2025 Courtesy of Because of Christ - Kansas Facebook page"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62052-thumb.jpg",
+      "credit": "6 July 2025 | Jonathan Elliott",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62052.jpg",
+      "caption": "6 July 2025 Courtesy of Jonathan Elliott"
+    },
+    {
+      "credit": "6 July 2025 | Jonathan Elliott",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62053-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62053.jpg",
+      "type": "photograph",
+      "caption": "6 July 2025 Courtesy of Jonathan Elliott"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62054-thumb.jpg",
+      "credit": "6 July 2025 | Jonathan Elliott",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62054.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "6 July 2025 Courtesy of Jonathan Elliott"
+    },
+    {
+      "caption": "6 July 2025 Courtesy of Jonathan Elliott",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62055-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62055.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "6 July 2025 | Jonathan Elliott"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62056.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "6 July 2025 | Jonathan Elliott",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62056-thumb.jpg",
+      "caption": "6 July 2025 Courtesy of Jonathan Elliott"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "6 July 2025 | Jonathan Elliott",
+      "caption": "6 July 2025 Courtesy of Jonathan Elliott",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62057-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62057.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "4 July 2025 | David Thompson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62678.jpg",
+      "caption": "4 July 2025 Courtesy of David Thompson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-62678-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "22 June 2025 Courtesy of Jesse Cottam",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61546.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61546-thumb.jpg",
+      "credit": "22 June 2025 | Jesse Cottam"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61547-thumb.jpg",
+      "credit": "22 June 2025 | Jesse Cottam",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61547.jpg",
+      "caption": "22 June 2025 Courtesy of Jesse Cottam",
+      "subject": "construction"
+    },
+    {
+      "caption": "22 June 2025 Courtesy of Jesse Cottam",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61548.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61548-thumb.jpg",
+      "credit": "22 June 2025 | Jesse Cottam",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "22 June 2025 Courtesy of Jesse Cottam",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61549-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61549.jpg",
+      "credit": "22 June 2025 | Jesse Cottam"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61535.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61535-thumb.jpg",
+      "type": "photograph",
+      "credit": "21 June 2025 | Tyler Lloyd",
+      "subject": "construction",
+      "caption": "21 June 2025 Courtesy of Tyler Lloyd"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61536-thumb.jpg",
+      "credit": "21 June 2025 | Tyler Lloyd",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61536.jpg",
+      "caption": "21 June 2025 Courtesy of Tyler Lloyd",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "caption": "21 June 2025 Courtesy of Tyler Lloyd",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61537.jpg",
+      "credit": "21 June 2025 | Tyler Lloyd",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61537-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "21 June 2025 Courtesy of Tyler Lloyd",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61538-thumb.jpg",
+      "credit": "21 June 2025 | Tyler Lloyd",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61538.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "14 June 2025 | Jonathan Elliott",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61259.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61259-thumb.jpg",
+      "caption": "14 June 2025 Courtesy of Jonathan Elliott Reflections of lights from the Celestial Room windows are visible in puddles from recent heavy rains in front of a typically beautiful Kansas sky just after sunset",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61260.jpg",
+      "subject": "construction",
+      "credit": "14 June 2025 | Jonathan Elliott",
+      "caption": "14 June 2025 Courtesy of Jonathan Elliott Reflections of lights from the Celestial Room windows are visible in puddles from recent heavy rains in front of a typically beautiful Kansas sky just after sunset",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61260-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61261.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61261-thumb.jpg",
+      "type": "photograph",
+      "caption": "14 June 2025 Courtesy of Jonathan Elliott The inscription panels have arrived by truck and are awaiting installation",
+      "credit": "14 June 2025 | Jonathan Elliott"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61107-thumb.jpg",
+      "caption": "11 June 2025 Courtesy of Lynda Held",
+      "credit": "11 June 2025 | Lynda Held",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61107.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61108.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61108-thumb.jpg",
+      "credit": "11 June 2025 | Lynda Held",
+      "caption": "11 June 2025 Courtesy of Lynda Held Trees delivered",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "credit": "11 June 2025 | Lynda Held",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61109-thumb.jpg",
+      "subject": "construction",
+      "caption": "11 June 2025 Courtesy of Lynda Held",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61109.jpg"
+    },
+    {
+      "credit": "10 June 2025 | Michael Dawson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61213-thumb.jpg",
+      "caption": "10 June 2025 Courtesy of Michael Dawson",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61213.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61214.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61214-thumb.jpg",
+      "caption": "10 June 2025 Courtesy of Michael Dawson",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "10 June 2025 | Michael Dawson"
+    },
+    {
+      "subject": "construction",
+      "credit": "10 June 2025 | Michael Dawson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61215.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61215-thumb.jpg",
+      "caption": "10 June 2025 Courtesy of Michael Dawson",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61216-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61216.jpg",
+      "credit": "10 June 2025 | Michael Dawson",
+      "caption": "10 June 2025 Courtesy of Michael Dawson",
+      "subject": "construction"
+    },
+    {
+      "credit": "10 June 2025 | Michael Dawson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61217.jpg",
+      "caption": "10 June 2025 Courtesy of Michael Dawson",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61217-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "10 June 2025 | Michael Dawson",
+      "caption": "10 June 2025 Courtesy of Michael Dawson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61218-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61218.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61219-thumb.jpg",
+      "subject": "construction",
+      "caption": "10 June 2025 Courtesy of Michael Dawson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-61219.jpg",
+      "type": "photograph",
+      "credit": "10 June 2025 | Michael Dawson"
+    },
+    {
+      "type": "photograph",
+      "caption": "25 May 2025 Courtesy of Cj Bibens",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-60708-thumb.jpg",
+      "credit": "25 May 2025 | Cj Bibens",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-60708.jpg"
+    },
+    {
+      "caption": "19 May 2025 Courtesy of Michael Dawson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-60460-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-60460.jpg",
+      "credit": "19 May 2025 | Michael Dawson"
+    },
+    {
+      "credit": "19 May 2025 | Michael Dawson",
+      "type": "photograph",
+      "caption": "19 May 2025 Courtesy of Michael Dawson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-60461-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-60461.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-60462.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-60462-thumb.jpg",
+      "caption": "19 May 2025 Courtesy of Michael Dawson",
+      "subject": "construction",
+      "credit": "19 May 2025 | Michael Dawson",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-60163.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-60163-thumb.jpg",
+      "subject": "construction",
+      "credit": "11 May 2025 | Jonathan Elliott",
+      "caption": "11 May 2025 Courtesy of Jonathan Elliott",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-60164.jpg",
+      "caption": "11 May 2025 Courtesy of Jonathan Elliott",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-60164-thumb.jpg",
+      "subject": "construction",
+      "credit": "11 May 2025 | Jonathan Elliott"
+    },
+    {
+      "subject": "construction",
+      "credit": "11 May 2025 | Jonathan Elliott",
+      "caption": "11 May 2025 Courtesy of Jonathan Elliott",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-60165.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-60165-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-59515.jpg",
+      "credit": "Late April 2025 | Wichita Kansas Temple Facebook page",
+      "caption": "Late April 2025 Courtesy of Wichita Kansas Temple Facebook page",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-59515-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "Late April 2025 | Wichita Kansas Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-59516.jpg",
+      "caption": "Late April 2025 Courtesy of Wichita Kansas Temple Facebook page",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-59516-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-59517-thumb.jpg",
+      "caption": "Late April 2025 Courtesy of Wichita Kansas Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-59517.jpg",
+      "type": "photograph",
+      "credit": "Late April 2025 | Wichita Kansas Temple Facebook page"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-59510.jpg",
+      "credit": "22 April 2025 | Gary Lee Fischer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-59510-thumb.jpg",
+      "caption": "22 April 2025 Courtesy of Gary Lee Fischer",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "credit": "12 April 2025 | Jonathan Elliott",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-59166-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-59166.jpg",
+      "caption": "12 April 2025 Courtesy of Jonathan Elliott",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-59167.jpg",
+      "caption": "12 April 2025 Courtesy of Jonathan Elliott",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-59167-thumb.jpg",
+      "credit": "12 April 2025 | Jonathan Elliott"
+    },
+    {
+      "credit": "12 April 2025 | Jonathan Elliott",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "12 April 2025 Courtesy of Jonathan Elliott",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-59168.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-59168-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/wichita-kansas-temple/wichita-kansas-temple-50775-main.jpg",
+      "subject": "unofficial",
+      "type": "photograph",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "caption": null,
+      "thumb": null
+    }
+  ]
+}

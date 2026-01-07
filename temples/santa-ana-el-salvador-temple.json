@@ -1,0 +1,65 @@
+{
+  "id": "santa-ana-el-salvador-temple",
+  "name": "Santa Ana El Salvador Temple",
+  "description": "The Santa Ana El Salvador Temple is in the planning phase, with no groundbreaking date or site location announced yet. President Russell M. Nelson revealed the plans for this temple during the 194th Semiannual General Conference on October 6, 2024. This temple will be the second in El Salvador, following the dedication of the San Salvador El Salvador Temple in August 2011. Santa Ana, located in the northwestern part of the country, is the second-largest city in El Salvador. The nation has nearly 130,000 members of The Church of Jesus Christ of Latter-day Saints across approximately 55 congregations.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:32.029930Z",
+  "__createTime": "2025-10-17T01:24:32.029930Z",
+  "location": {
+    "state": null,
+    "country": "El Salvador",
+    "address": null,
+    "phone": null,
+    "latitude": null,
+    "postalCode": null,
+    "city": "Santa Ana",
+    "officialLocation": "El Salvador",
+    "longitude": null
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/santa-ana-el-salvador-temple?lang=eng",
+    "dedicatoryPrayer": null,
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/santa-ana-el-salvador-temple/"
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "October 6, 2024"
+    }
+  ],
+  "more": {
+    "nativeName": "Templo de Santa Ana, El Salvador (Spanish)",
+    "FHECode": "SANTA",
+    "flag": "🇸🇻"
+  },
+  "closures": {},
+  "services": {
+    "cafeteria": false,
+    "templeClothing": false,
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "distributionCenter": false
+  },
+  "dedicatoryPrayer": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-ana-el-salvador-temple/santa-ana-el-salvador-temple-53828.jpg",
+      "caption": "Santa Ana El Salvador Temple",
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-ana-el-salvador-temple/santa-ana-el-salvador-temple-53828.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santa-ana-el-salvador-temple/santa-ana-el-salvador-temple-53828-thumb.jpg",
+      "subject": "construction",
+      "caption": "7 May 2023 Courtesy of Google",
+      "type": "photograph",
+      "credit": "7 May 2023 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santa-ana-el-salvador-temple/santa-ana-el-salvador-temple-53828.jpg"
+    }
+  ]
+}

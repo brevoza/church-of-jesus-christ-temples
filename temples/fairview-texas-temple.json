@@ -1,0 +1,148 @@
+{
+  "id": "fairview-texas-temple",
+  "name": "Fairview Texas Temple",
+  "description": "The Fairview Texas Temple is currently in the planning phase, with no groundbreaking date set. An official exterior rendering was made public on February 26, 2024. The temple will be situated on an 8.16-acre site along Stacy Road, just east of an existing meetinghouse at 651 East Stacy Road in Fairview, Texas, as announced on December 4, 2023. Originally proposed for Prosper, Texas, the temple will be the eighth in the state, joining seven others, including the Dallas Texas Temple and the Houston Texas Temple. Texas has a significant Latter-day Saint community, with over 370,000 members across 737 congregations.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:10.981807Z",
+  "__createTime": "2025-10-17T01:24:10.981807Z",
+  "info": {
+    "rooms": {
+      "sealing": 2,
+      "instruction": 2,
+      "baptistry": 1
+    },
+    "totalfloorarea": "30,742 square feet",
+    "height": "120 feet",
+    "site": "8.16 acres",
+    "elevation": "656 feet"
+  },
+  "location": {
+    "country": "United States",
+    "postalCode": "75069",
+    "phone": null,
+    "longitude": -96.6310637,
+    "state": "Texas",
+    "city": "Fairview",
+    "officialLocation": "Texas, United States",
+    "address": "641 E Stacy Road",
+    "latitude": 33.13031793
+  },
+  "links": {
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/fairview-texas-temple?lang=eng",
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/fairview-texas-temple/"
+  },
+  "dedicatoryPrayer": {},
+  "services": {
+    "cafeteria": false,
+    "distributionCenter": false,
+    "templeClothing": false,
+    "templeHousing": false,
+    "arrivalCenter": false
+  },
+  "more": {
+    "flag": "🇺🇸",
+    "nativeName": "Fairview Texas Temple (English)",
+    "FHECode": "FAIRV"
+  },
+  "closures": {},
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "October 2, 2022"
+    }
+  ],
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "caption": "Fairview Texas Temple",
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/c66jiqlxro0bwyup9ajaf9y6bmq7pv9pc049eanu/full/800%2C/0/default",
+      "type": "photograph",
+      "full": "https://www.churchofjesuschrist.org/imgs/c66jiqlxro0bwyup9ajaf9y6bmq7pv9pc049eanu/full/1600%2C/0/default"
+    },
+    {
+      "type": "photograph",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairview-texas-temple/fairview-texas-temple-59526.jpg",
+      "caption": "© 2025, Intellectual Reserve, Inc. South Elevation",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairview-texas-temple/fairview-texas-temple-59526-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairview-texas-temple/fairview-texas-temple-58609-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairview-texas-temple/fairview-texas-temple-58609.jpg",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "caption": "© 2025, Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairview-texas-temple/fairview-texas-temple-55099-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairview-texas-temple/fairview-texas-temple-55099.jpg",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc. East elevation for originally proposed temple design",
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "caption": "© 2024, Intellectual Reserve, Inc. Lighting plans for originally proposed temple design",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairview-texas-temple/fairview-texas-temple-55100.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairview-texas-temple/fairview-texas-temple-55100-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc. Site plan for originally proposed temple design",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairview-texas-temple/fairview-texas-temple-55102-thumb.jpg",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairview-texas-temple/fairview-texas-temple-55102.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairview-texas-temple/fairview-texas-temple-45436.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairview-texas-temple/fairview-texas-temple-45436-thumb.jpg",
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc. Exterior rendering of originally proposed temple design"
+    },
+    {
+      "type": "photograph",
+      "caption": "13 June 2025 Courtesy of Daniel C Cook Temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairview-texas-temple/fairview-texas-temple-61566.jpg",
+      "credit": "13 June 2025 | Daniel C Cook",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairview-texas-temple/fairview-texas-temple-61566-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "14 December 2023 | Terry K Dalton",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairview-texas-temple/fairview-texas-temple-47034.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairview-texas-temple/fairview-texas-temple-47034-thumb.jpg",
+      "caption": "14 December 2023 Courtesy of Terry K Dalton View of the temple site pre-construction (taken from the east parking lot of the Fairview meetinghouse)",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairview-texas-temple/fairview-texas-temple-43343-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "4 December 2023 Courtesy of Google Temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairview-texas-temple/fairview-texas-temple-43343.jpg",
+      "credit": "4 December 2023 | Google"
+    },
+    {
+      "thumb": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairview-texas-temple/fairview-texas-temple-58609-main.jpg",
+      "type": "photograph",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "caption": null,
+      "subject": "unofficial"
+    }
+  ]
+}

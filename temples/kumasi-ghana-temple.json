@@ -1,0 +1,126 @@
+{
+  "id": "kumasi-ghana-temple",
+  "name": "Kumasi Ghana Temple",
+  "description": "The Kumasi Ghana Temple will have its groundbreaking ceremony presided over by Elder Isaac K. Morrison, Second Counselor in the Africa West Area Presidency, on Saturday, October 18, 2025. The temple will be located on a 2.08-acre site at Y11 Suntreso Road, sharing the area with the Bantama meetinghouse. Plans include a two-story structure of approximately 22,750 square feet, along with an arrival center. The announcement for the temple's construction was made by President Russell M. Nelson during the 191st Annual General Conference on April 4, 2021. This temple will be the second in Ghana, following the Accra Ghana Temple, which was dedicated in 2004.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:16.955027Z",
+  "__createTime": "2025-10-17T01:24:16.955027Z",
+  "info": {
+    "totalfloorarea": "22,750 square feet",
+    "elevation": "917 feet",
+    "site": "2.08 acres"
+  },
+  "location": {
+    "latitude": 6.70235776,
+    "state": null,
+    "city": "Kumasi",
+    "country": "Ghana",
+    "address": "Y11 Suntreso Rd Bantama",
+    "phone": null,
+    "longitude": -1.64114052,
+    "officialLocation": "Ghana",
+    "postalCode": null
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/kumasi-ghana-temple?lang=eng",
+    "appointment": null,
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/kumasi-ghana-temple/"
+  },
+  "more": {
+    "FHECode": "KUMAS",
+    "nativeName": "Templo de Kumasi, Ghana (English)",
+    "flag": "🇬🇭"
+  },
+  "dedicatoryPrayer": {},
+  "timeline": [
+    {
+      "date": "April 4, 2021",
+      "milestone": "Announced"
+    }
+  ],
+  "closures": {},
+  "services": {
+    "cafeteria": false,
+    "distributionCenter": false,
+    "templeHousing": false,
+    "arrivalCenter": false,
+    "templeClothing": false
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kumasi-ghana-temple/kumasi-ghana-temple-64610.jpg",
+      "caption": "Kumasi Ghana Temple",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kumasi-ghana-temple/kumasi-ghana-temple-64610.jpg",
+      "type": "photograph",
+      "subject": "cover"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kumasi-ghana-temple/kumasi-ghana-temple-64610-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kumasi-ghana-temple/kumasi-ghana-temple-64610.jpg",
+      "type": "photograph",
+      "credit": "2025 | Intellectual Reserve, Inc.",
+      "caption": "© 2025, Intellectual Reserve, Inc. Exterior rendering",
+      "subject": "official"
+    },
+    {
+      "caption": "29 October 2022 Courtesy of Google Temple site",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kumasi-ghana-temple/kumasi-ghana-temple-36305.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kumasi-ghana-temple/kumasi-ghana-temple-36305-thumb.jpg",
+      "credit": "29 October 2022 | Google"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kumasi-ghana-temple/kumasi-ghana-temple-23818.jpg",
+      "subject": "construction",
+      "caption": "26 November 2021 Courtesy of Intellectual Reserve, Inc. Church leaders visit with His Royal Majesty, Otumfuo Osei Tutu II to announce the building of the temple and a commitment to help digitize records",
+      "type": "photograph",
+      "credit": "26 November 2021 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kumasi-ghana-temple/kumasi-ghana-temple-23818-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "26 November 2021 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kumasi-ghana-temple/kumasi-ghana-temple-23819.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kumasi-ghana-temple/kumasi-ghana-temple-23819-thumb.jpg",
+      "caption": "26 November 2021 Courtesy of Intellectual Reserve, Inc. Church leaders visit with His Royal Majesty, Otumfuo Osei Tutu II to announce the building of the temple and a commitment to help digitize records"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kumasi-ghana-temple/kumasi-ghana-temple-23820.jpg",
+      "type": "photograph",
+      "caption": "26 November 2021 Courtesy of Intellectual Reserve, Inc. Church leaders visit with His Royal Majesty, Otumfuo Osei Tutu II to announce the building of the temple and a commitment to help digitize records",
+      "credit": "26 November 2021 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kumasi-ghana-temple/kumasi-ghana-temple-23820-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kumasi-ghana-temple/kumasi-ghana-temple-23821.jpg",
+      "credit": "26 November 2021 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kumasi-ghana-temple/kumasi-ghana-temple-23821-thumb.jpg",
+      "caption": "26 November 2021 Courtesy of Intellectual Reserve, Inc. Church leaders visit with His Royal Majesty, Otumfuo Osei Tutu II to announce the building of the temple and a commitment to help digitize records"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kumasi-ghana-temple/kumasi-ghana-temple-37136.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/kumasi-ghana-temple/kumasi-ghana-temple-37136-thumb.jpg",
+      "caption": "May 2018 Courtesy of John Paul",
+      "subject": "construction",
+      "credit": "May 2018 | John Paul",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "caption": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/kumasi-ghana-temple/kumasi-ghana-temple-64610-main.jpg",
+      "subject": "unofficial"
+    }
+  ]
+}

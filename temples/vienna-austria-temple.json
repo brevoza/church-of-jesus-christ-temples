@@ -1,0 +1,126 @@
+{
+  "id": "vienna-austria-temple",
+  "name": "Vienna Austria Temple",
+  "description": "The Vienna Austria Temple is currently in the planning phase, with no date set for groundbreaking. The temple will be situated on a 0.80-acre site at Silbergasse 2 in Vienna, as announced on October 30, 2023. It is designed to be a multi-story structure, approximately 15,300 square feet in size. President Russell M. Nelson revealed plans for the temple during the 191st Annual General Conference on April 4, 2021. This will be the first temple for the Church in Austria, which is home to around 5,000 Latter-day Saints.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:37.993496Z",
+  "__createTime": "2025-10-17T01:24:37.993496Z",
+  "info": {
+    "elevation": "616 feet",
+    "totalfloorarea": "15,300 square feet",
+    "site": "0.8 acres"
+  },
+  "location": {
+    "latitude": 48.24312657,
+    "longitude": 16.3493719,
+    "phone": null,
+    "officialLocation": "Austria",
+    "address": "Silbergasse 2",
+    "country": "Austria",
+    "city": "Vienna",
+    "state": null,
+    "postalCode": null
+  },
+  "closures": {},
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 4, 2021"
+    }
+  ],
+  "services": {
+    "distributionCenter": false,
+    "templeHousing": false,
+    "arrivalCenter": false,
+    "cafeteria": false,
+    "templeClothing": false
+  },
+  "links": {
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/vienna-austria-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/vienna-austria-temple?lang=eng",
+    "appointment": null
+  },
+  "dedicatoryPrayer": {},
+  "more": {
+    "flag": "🇦🇹",
+    "nativeName": "Wiener Tempel (German)",
+    "FHECode": "VIENN"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vienna-austria-temple/vienna-austria-temple-47344.jpg",
+      "caption": "Vienna Austria Temple",
+      "subject": "cover",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vienna-austria-temple/vienna-austria-temple-47344.jpg",
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vienna-austria-temple/vienna-austria-temple-47344.jpg",
+      "caption": "21 April 2024 Courtesy of Corrado Hess Grass has been sown over the boreholes; the international ward in Vienna will need to be relocated before a groundbreaking ceremony is held",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vienna-austria-temple/vienna-austria-temple-47344-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "21 April 2024 | Corrado Hess"
+    },
+    {
+      "type": "photograph",
+      "credit": "21 April 2024 | Corrado Hess",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vienna-austria-temple/vienna-austria-temple-47345.jpg",
+      "caption": "21 April 2024 Courtesy of Corrado Hess Grass has been sown over the boreholes; the international ward in Vienna will need to be relocated before a groundbreaking ceremony is held",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vienna-austria-temple/vienna-austria-temple-47345-thumb.jpg"
+    },
+    {
+      "caption": "4 February 2024 Courtesy of Tempelseite Pfahl Wien-Österreich Facebook page Measuring the groundwater level at the temple site",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vienna-austria-temple/vienna-austria-temple-46551.jpg",
+      "credit": "4 February 2024 | Tempelseite Pfahl Wien-Österreich Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vienna-austria-temple/vienna-austria-temple-46551-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vienna-austria-temple/vienna-austria-temple-46552-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vienna-austria-temple/vienna-austria-temple-46552.jpg",
+      "caption": "4 February 2024 Courtesy of Tempelseite Pfahl Wien-Österreich Facebook page Measuring the groundwater level at the temple site",
+      "credit": "4 February 2024 | Tempelseite Pfahl Wien-Österreich Facebook page"
+    },
+    {
+      "credit": "19 January 2024 | Tempelseite Pfahl Wien-Österreich Facebook page",
+      "caption": "19 January 2024 Courtesy of Tempelseite Pfahl Wien-Österreich Facebook page Activities begin at the temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vienna-austria-temple/vienna-austria-temple-46553.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vienna-austria-temple/vienna-austria-temple-46553-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vienna-austria-temple/vienna-austria-temple-46554-thumb.jpg",
+      "type": "photograph",
+      "caption": "19 January 2024 Courtesy of Tempelseite Pfahl Wien-Österreich Facebook page Activities begin at the temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vienna-austria-temple/vienna-austria-temple-46554.jpg",
+      "subject": "construction",
+      "credit": "19 January 2024 | Tempelseite Pfahl Wien-Österreich Facebook page"
+    },
+    {
+      "credit": "19 January 2024 | Tempelseite Pfahl Wien-Österreich Facebook page",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vienna-austria-temple/vienna-austria-temple-46555.jpg",
+      "subject": "construction",
+      "caption": "19 January 2024 Courtesy of Tempelseite Pfahl Wien-Österreich Facebook page Activities begin at the temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vienna-austria-temple/vienna-austria-temple-46555-thumb.jpg"
+    },
+    {
+      "credit": "May 2023 | Google",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/vienna-austria-temple/vienna-austria-temple-42360.jpg",
+      "caption": "May 2023 Courtesy of Google Temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/vienna-austria-temple/vienna-austria-temple-42360-thumb.jpg",
+      "subject": "construction"
+    }
+  ]
+}

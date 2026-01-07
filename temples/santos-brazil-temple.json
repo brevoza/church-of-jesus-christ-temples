@@ -1,0 +1,85 @@
+{
+  "id": "santos-brazil-temple",
+  "name": "Santos Brazil Temple",
+  "description": "The Santos Brazil Temple is in the planning phase, with no groundbreaking date announced yet. The temple will cover 23,000 square feet and will be built at the site of the Jabaquara Ward meetinghouse, located at Avenida Doutor Waldemar Leão, 305, in Santos' Jabaquara neighborhood. The location was revealed on November 28, 2022, following President Russell M. Nelson's announcement of the temple's construction during the April 2022 General Conference. This temple will be the 16th in Brazil, where there are approximately 1.5 million Latter-day Saints across more than 2,100 congregations. At the time of the announcement, several other temples were either completed or under construction in various Brazilian cities.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:32.589957Z",
+  "__createTime": "2025-10-17T01:24:32.589957Z",
+  "info": {
+    "totalfloorarea": "23,000 square feet",
+    "elevation": "11 feet"
+  },
+  "location": {
+    "address": "Avenida Doutor Waldemar Leão 305 Jabaquara",
+    "city": "Santos",
+    "longitude": -46.334198,
+    "officialLocation": "Brazil",
+    "country": "Brazil",
+    "phone": null,
+    "postalCode": null,
+    "latitude": -23.94286335,
+    "state": "São Paulo"
+  },
+  "more": {
+    "FHECode": "SANBR",
+    "flag": "🇧🇷",
+    "nativeName": "Templo de Santos, Brasil (Portuguese)"
+  },
+  "services": {
+    "cafeteria": false,
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "templeClothing": false,
+    "distributionCenter": false
+  },
+  "timeline": [
+    {
+      "date": "April 3, 2022",
+      "milestone": "Announced"
+    }
+  ],
+  "dedicatoryPrayer": {},
+  "closures": {},
+  "links": {
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/santos-brazil-temple/",
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/santos-brazil-temple?lang=eng"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santos-brazil-temple/santos-brazil-temple-38921.jpg",
+      "credit": "churchofjesuschrist.org",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santos-brazil-temple/santos-brazil-temple-38921.jpg",
+      "subject": "cover",
+      "caption": "Santos Brazil Temple"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santos-brazil-temple/santos-brazil-temple-38921.jpg",
+      "credit": "April 2023 | Leonel Matos",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santos-brazil-temple/santos-brazil-temple-38921-thumb.jpg",
+      "subject": "construction",
+      "caption": "April 2023 Courtesy of Leonel Matos",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santos-brazil-temple/santos-brazil-temple-32398-thumb.jpg",
+      "caption": "December 2021 Courtesy of Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santos-brazil-temple/santos-brazil-temple-32398.jpg",
+      "credit": "December 2021 | Google"
+    },
+    {
+      "credit": "26 August 2020 | Google",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santos-brazil-temple/santos-brazil-temple-38923-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santos-brazil-temple/santos-brazil-temple-38923.jpg",
+      "type": "photograph",
+      "caption": "26 August 2020 Courtesy of Google"
+    }
+  ]
+}

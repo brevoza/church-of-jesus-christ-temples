@@ -1,0 +1,65 @@
+{
+  "id": "cape-coast-ghana-temple",
+  "name": "Cape Coast Ghana Temple",
+  "description": "The Cape Coast Ghana Temple is in the planning phase, with no groundbreaking date or official site location announced yet. President Russell M. Nelson revealed the intention to build this temple during the October 2023 General Conference. Cape Coast, located in south-central Ghana, is recognized as one of the nation's historic areas. This temple will be the third in Ghana, following the Accra Ghana Temple, dedicated in 2004, and the Kumasi Ghana Temple, announced in April 2021. The country is home to over 100,000 Latter-day Saints across more than 350 congregations.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:04.840748Z",
+  "__createTime": "2025-10-17T01:24:04.840748Z",
+  "location": {
+    "longitude": null,
+    "phone": null,
+    "state": null,
+    "postalCode": null,
+    "city": "Cape Coast",
+    "latitude": null,
+    "officialLocation": "Ghana",
+    "address": null,
+    "country": "Ghana"
+  },
+  "closures": {},
+  "links": {
+    "dedicatoryPrayer": null,
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/cape-coast-ghana-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/cape-coast-ghana-temple?lang=eng"
+  },
+  "dedicatoryPrayer": {},
+  "timeline": [
+    {
+      "date": "October 1, 2023",
+      "milestone": "Announced"
+    }
+  ],
+  "services": {
+    "distributionCenter": false,
+    "arrivalCenter": false,
+    "cafeteria": false,
+    "templeClothing": false,
+    "templeHousing": false
+  },
+  "more": {
+    "nativeName": "Templo de Cape Coast, Gana (English)",
+    "flag": "🇬🇭",
+    "FHECode": "CAPEC"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "subject": "cover",
+      "type": "photograph",
+      "caption": "Cape Coast Ghana Temple",
+      "credit": "churchofjesuschrist.org",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cape-coast-ghana-temple/cape-coast-ghana-temple-41353.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cape-coast-ghana-temple/cape-coast-ghana-temple-41353.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cape-coast-ghana-temple/cape-coast-ghana-temple-41353-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cape-coast-ghana-temple/cape-coast-ghana-temple-41353.jpg",
+      "credit": "20 March 2023 | Google",
+      "caption": "20 March 2023 Courtesy of Google"
+    }
+  ]
+}

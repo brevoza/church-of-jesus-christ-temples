@@ -1,0 +1,155 @@
+{
+  "id": "cincinnati-ohio-temple",
+  "name": "Cincinnati Ohio Temple",
+  "description": "The Cincinnati Ohio Temple is currently in the planning phase, with no groundbreaking date set. The temple's location was announced on April 29, 2024, as a 35-acre site at the intersection of Mason-Montgomery Road and Cedar Village Drive in Mason. An official exterior rendering was made public on December 23, 2024. The temple will be a single-story structure, approximately 29,630 square feet in size. Once completed, it will be one of three operating temples in Ohio, joining the Columbus Ohio Temple and the Cleveland Ohio Temple.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:06.385279Z",
+  "__createTime": "2025-10-17T01:24:06.385279Z",
+  "info": {
+    "totalfloorarea": "29,630 square feet",
+    "elevation": "883 feet",
+    "rooms": {
+      "sealing": 2,
+      "baptistry": 1,
+      "instruction": 2
+    },
+    "site": "35 acres"
+  },
+  "location": {
+    "postalCode": "45040",
+    "longitude": -84.3168764,
+    "city": "Mason",
+    "state": "Ohio",
+    "address": "Mason-Montgomery Road and Cedar Village Drive",
+    "phone": null,
+    "officialLocation": "Ohio, United States",
+    "country": "United States",
+    "latitude": 39.32725034
+  },
+  "more": {
+    "FHECode": "CINCI",
+    "flag": "🇺🇸",
+    "nativeName": "Cincinnati Ohio Temple (English)"
+  },
+  "services": {
+    "templeClothing": false,
+    "templeHousing": false,
+    "cafeteria": false,
+    "arrivalCenter": false,
+    "distributionCenter": false
+  },
+  "dedicatoryPrayer": {},
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "April 7, 2024"
+    }
+  ],
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/cincinnati-ohio-temple/",
+    "dedicatoryPrayer": null,
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/cincinnati-ohio-temple?lang=eng"
+  },
+  "closures": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "caption": "Cincinnati Ohio Temple",
+      "type": "photograph",
+      "full": "https://www.churchofjesuschrist.org/imgs/8fcpmndjpg1q017due17ifobeiuwv7d2ovduvgk7/full/1600%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "subject": "cover",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/8fcpmndjpg1q017due17ifobeiuwv7d2ovduvgk7/full/800%2C/0/default"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cincinnati-ohio-temple/cincinnati-ohio-temple-56186.jpg",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cincinnati-ohio-temple/cincinnati-ohio-temple-56186-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "11 September 2025 | Paul S. Cook",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cincinnati-ohio-temple/cincinnati-ohio-temple-64171.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cincinnati-ohio-temple/cincinnati-ohio-temple-64171-thumb.jpg",
+      "caption": "11 September 2025 Courtesy of Paul S. Cook M/I Homes development on 50 acres west of the temple site; no activity at the temple site"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cincinnati-ohio-temple/cincinnati-ohio-temple-61220-thumb.jpg",
+      "caption": "12 June 2025 Courtesy of Paul S. Cook Aerial view of temple site (looking west)",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cincinnati-ohio-temple/cincinnati-ohio-temple-61220.jpg",
+      "credit": "12 June 2025 | Paul S. Cook",
+      "type": "photograph"
+    },
+    {
+      "credit": "12 June 2025 | Paul S. Cook",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cincinnati-ohio-temple/cincinnati-ohio-temple-61221-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cincinnati-ohio-temple/cincinnati-ohio-temple-61221.jpg",
+      "subject": "construction",
+      "caption": "12 June 2025 Courtesy of Paul S. Cook Aerial view of temple site (looking east); residential development underway on 10.5 acres west of temple site"
+    },
+    {
+      "credit": "24 August 2024 | Paul Cook",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cincinnati-ohio-temple/cincinnati-ohio-temple-51870-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cincinnati-ohio-temple/cincinnati-ohio-temple-51870.jpg",
+      "subject": "construction",
+      "caption": "24 August 2024 Courtesy of Paul Cook Aerial view of temple site (looking east)",
+      "type": "photograph"
+    },
+    {
+      "credit": "24 August 2024 | Paul Cook",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cincinnati-ohio-temple/cincinnati-ohio-temple-51871.jpg",
+      "caption": "24 August 2024 Courtesy of Paul Cook Aerial view of temple site (looking west)",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cincinnati-ohio-temple/cincinnati-ohio-temple-51871-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cincinnati-ohio-temple/cincinnati-ohio-temple-50562-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cincinnati-ohio-temple/cincinnati-ohio-temple-50562.jpg",
+      "credit": "13 July 2024 | Roger D. Gibb",
+      "caption": "13 July 2024 Courtesy of Roger D. Gibb Morning view of the temple site"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cincinnati-ohio-temple/cincinnati-ohio-temple-49412-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cincinnati-ohio-temple/cincinnati-ohio-temple-49412.jpg",
+      "credit": "30 May 2024 | Paul Cook",
+      "caption": "30 May 2024 Courtesy of Paul Cook Aerial view of temple site (looking west)"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "30 May 2024 | Paul Cook",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cincinnati-ohio-temple/cincinnati-ohio-temple-49413-thumb.jpg",
+      "caption": "30 May 2024 Courtesy of Paul Cook Aerial view of temple site (looking east)",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cincinnati-ohio-temple/cincinnati-ohio-temple-49413.jpg"
+    },
+    {
+      "caption": "May 2019 Courtesy of Google Temple site",
+      "credit": "May 2019 | Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/cincinnati-ohio-temple/cincinnati-ohio-temple-46873-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cincinnati-ohio-temple/cincinnati-ohio-temple-46873.jpg"
+    },
+    {
+      "subject": "unofficial",
+      "caption": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "thumb": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/cincinnati-ohio-temple/cincinnati-ohio-temple-56186-main.jpg",
+      "type": "photograph"
+    }
+  ]
+}

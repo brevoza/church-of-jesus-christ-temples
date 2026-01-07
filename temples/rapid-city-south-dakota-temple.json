@@ -1,0 +1,65 @@
+{
+  "id": "rapid-city-south-dakota-temple",
+  "name": "Rapid City South Dakota Temple",
+  "description": "The Rapid City South Dakota Temple is in the planning phase, with no groundbreaking date or official site location announced. President Russell M. Nelson revealed the plans for this temple during the 195th Annual General Conference on April 6, 2025. It will be the first temple in South Dakota, serving over 11,500 members across approximately 30 congregations. Rapid City, the second-largest city in the state, has a population exceeding 80,000 and is near the famous Mount Rushmore National Memorial. An official rendering of the temple has not yet been made public.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:28.926087Z",
+  "__createTime": "2025-10-17T01:24:28.926087Z",
+  "location": {
+    "address": null,
+    "latitude": null,
+    "country": "United States",
+    "state": "South Dakota",
+    "postalCode": null,
+    "longitude": null,
+    "city": "Rapid City",
+    "phone": null,
+    "officialLocation": "South Dakota, United States"
+  },
+  "services": {
+    "cafeteria": false,
+    "distributionCenter": false,
+    "templeClothing": false,
+    "arrivalCenter": false,
+    "templeHousing": false
+  },
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/rapid-city-south-dakota-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/rapid-city-south-dakota-temple/",
+    "appointment": null,
+    "dedicatoryPrayer": null
+  },
+  "dedicatoryPrayer": {},
+  "timeline": [
+    {
+      "date": "April 6, 2025",
+      "milestone": "Announced"
+    }
+  ],
+  "more": {
+    "flag": "🇺🇸",
+    "FHECode": "RAPSD",
+    "nativeName": "Rapid City South Dakota Temple (English)"
+  },
+  "closures": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "caption": "Rapid City South Dakota Temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rapid-city-south-dakota-temple/rapid-city-south-dakota-temple-59012.jpg",
+      "type": "photograph",
+      "subject": "cover",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rapid-city-south-dakota-temple/rapid-city-south-dakota-temple-59012.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/rapid-city-south-dakota-temple/rapid-city-south-dakota-temple-59012-thumb.jpg",
+      "credit": "27 September 2024 | Google",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/rapid-city-south-dakota-temple/rapid-city-south-dakota-temple-59012.jpg",
+      "subject": "construction",
+      "caption": "27 September 2024 Courtesy of Google"
+    }
+  ]
+}

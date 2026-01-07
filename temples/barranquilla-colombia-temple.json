@@ -1,0 +1,581 @@
+{
+  "id": "barranquilla-colombia-temple",
+  "name": "Barranquilla Colombia Temple",
+  "description": "The Barranquilla Colombia Temple is located in the scenic coastal area of Puerto Colombia, about two kilometers west of Barranquilla, near Colegio Alemán. Situated on a hillside along the highway to Cartagena, it offers stunning views of the Magdalena River and the ocean. This temple, the second in Colombia after the Bogotá Colombia Temple, was announced by President Thomas S. Monson during the October 2011 General Conference. The groundbreaking ceremony occurred on February 20, 2016, marking the Church's 50th anniversary in Colombia, with Elder Juan A. Uceda presiding. The temple was dedicated on December 9, 2018, by President Dallin H. Oaks, who emphasized blessings for the nation and its leaders in his dedicatory prayer.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:23:59.858519Z",
+  "__createTime": "2025-10-17T01:23:59.858519Z",
+  "info": {
+    "elevation": "174 feet",
+    "totalfloorarea": "25,349 square feet",
+    "site": "5.93 acres",
+    "height": "107 feet",
+    "numberDedicated": 161,
+    "rooms": {
+      "sealing": 1,
+      "baptistry": 1,
+      "instruction": 2
+    }
+  },
+  "location": {
+    "country": "Colombia",
+    "phone": "(+57) 605-310-0200",
+    "address": "Carrera 46 via Al Mar PR 107 Sentido",
+    "state": "Atlantico",
+    "postalCode": null,
+    "latitude": 11.016798,
+    "city": "Barranquilla",
+    "longitude": -74.86261,
+    "officialLocation": "Barranquilla, Colombia"
+  },
+  "services": {
+    "templeClothing": false,
+    "templeHousing": false,
+    "visitorsCenter": true,
+    "arrivalCenter": false,
+    "distributionCenter": true
+  },
+  "timeline": [
+    {
+      "date": "October 1, 2011",
+      "milestone": "Announced"
+    },
+    {
+      "by": "Juan A. Uceda",
+      "milestone": "Groundbreaking",
+      "date": "February 20, 2016"
+    },
+    {
+      "by": "Dallin H. Oaks",
+      "date": "December 9, 2018",
+      "milestone": "Dedicated"
+    },
+    {
+      "date": "3–24 November 2018",
+      "milestone": "Open House"
+    }
+  ],
+  "dedicatoryPrayer": {
+    "text": "Our Father in Heaven: We come to thee in prayer on this great occasion when we will dedicate this Barranquilla Colombia Temple unto thee and Thy beloved Son, for Thy work and Thy glory. We thank Thee for Thy many blessings.\nWe thank Thee for the plan Thou hast established for the eternal life of Thy children. We thank thee for Thy Only Begotten Son, the Lord Jesus Christ. We thank Thee for His Atonement for our repented sins, His resurrection for our immortality, and His experiencing our pains and infirmities that He may succor us in those infirmities. We thank Thee for the Holy Ghost, who testifies of Thee and Thy Son and who leads us into truth.\nWe thank thee for the restoration of the gospel, which began with Thy appearance and Thine only Begotten Son to the Prophet Joseph Smith. We thank thee for the Book of Mormon, the second witness of Thy Son Jesus Christ. We thank thee for restoring the authority and keys of the Holy Priesthood by which we teach Thy word and perform the ordinances of salvation. We thank thee for the pioneers of faith and devotion who established Thy work in Colombia.\nWe thank thee for the members of Thy Church whose faithful payment of tithes has made possible the construction of this beautiful temple. We pray for the members of Thy Church who reside in this nation. We pray for Thy blessings to prosper them in every way as they are faithful to the covenants they will make in this holy temple. We pray for the children and youth that they will be drawn to this sacred temple. We pray that through the work in thy temples the ordinances and covenants of salvation and exaltation will be provided to all thy righteous children on both sides of the veil.\nPlease bless the leaders of this great nation of Colombia. Inspire their minds and motives as they lead. Please bless the citizens of this nation and its neighboring nations that they may enjoy freedom and be prospered in their spiritual and temporal activities.\nPlease bless the presidents of Thy temples who hold the keys for Thy sacred temple work. And please bless the counselors and matrons and assistant matrons and all who work under their direction as they exercise the authority of Thy holy priesthood in the sacred ordinances and covenants of Thy house. Please bless all who come within the walls of Thy holy temples that they may come in worthiness and participate with joy and understanding in these great teachings and covenants and blessings, that thy work will go forward in power to fulfill Thy purposes for all Thy children.\nWe give Thee thanks for Thy prophet, President Russell M. Nelson. Bless him in every way and continue to reveal to him Thy will pertaining to the advancement of Thy work among Thy children.\nNow, Beloved Father in Heaven, by the authority of the holy Melchizedek Priesthood, we dedicate unto Thee this Barranquilla Colombia Temple of the Church of Jesus Christ of Latter-day Saints. We dedicate unto Thee every part of this sacred structure and its surroundings, including the grounds and ancillary facilities and the landscaping and decorations. We dedicate all of this temple’s structural parts from its foundations to its crowning steeple. We dedicate the baptismal font, the ordinance rooms, the sealing rooms, the beautiful Celestial room, and all the other locations in this Holy House. We pray that Thy Spirit will always be present in these holy spaces to enlighten and guide and bless those who are here and what is said and done here. We pray that Thou wilt protect this Temple and its surrounding facilities from every destructive influence of any kind.\nAnd now we renew our expressions of love and thanks to Thee as we dedicate this Temple unto Thee and thy sacred work and pray for these blessings in the sacred name of Jesus Christ, amen.",
+    "heading": "Dedicated 9 December 2018 by Dallin H. Oaks"
+  },
+  "more": {
+    "flag": "🇨🇴",
+    "nativeName": "Templo de Barranquilla Colombia (Spanish)",
+    "FHECode": "BARRA"
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Monday, October 13, 2025 - Monday, October 27, 2025",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025 - Thursday, January 1, 2026"
+    ],
+    "2026": [
+      "Friday, February 6, 2026 (Limited Operations)",
+      "Thursday, April 2, 2026 - Friday, April 3, 2026 (Limited Operations)",
+      "Saturday, April 4, 2026",
+      "Monday, April 13, 2026 - Monday, April 27, 2026",
+      "Friday, May 1, 2026",
+      "Monday, July 20, 2026",
+      "Friday, August 7, 2026",
+      "Saturday, October 3, 2026",
+      "Monday, October 12, 2026 - Monday, October 26, 2026",
+      "Thursday, December 24, 2026 - Friday, December 25, 2026",
+      "Thursday, December 31, 2026 - Friday, January 1, 2027"
+    ]
+  },
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/barranquilla-colombia-temple/",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4012420",
+    "official": "https://www.churchofjesuschrist.org/temples/details/barranquilla-colombia-temple?lang=eng",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/barranquilla-colombia-temple/2018-12-09?lang=eng"
+  },
+  "presidents": [
+    {
+      "matron": "Claudia Ines Suarez Cepeda de Camargo",
+      "president": "Hernando Camargo Pedraza",
+      "years": "2024–2024"
+    },
+    {
+      "years": "2021–2024",
+      "matron": "Kathryn Thelma Hayes Carter",
+      "president": "Bruce Frederick Carter"
+    },
+    {
+      "years": "2018–2021",
+      "president": "César Augusto Dávila Peñaloza",
+      "matron": "Miryam Hernández Cruz de Dávila"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Barranquilla Colombia El Carmen Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Barranquilla Colombia Hipodromo Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Barranquilla Colombia Paraiso Stake"
+    },
+    {
+      "name": "Cartagena Colombia Los Alpes Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Cartagena Colombia Stake"
+    },
+    {
+      "name": "Montería Colombia Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Santa Marta Colombia District",
+      "type": "district"
+    },
+    {
+      "type": "district",
+      "name": "Sincelejo Colombia District"
+    },
+    {
+      "name": "Valledupar Colombia Stake",
+      "type": "stake"
+    }
+  ],
+  "media": [
+    {
+      "thumb": "https://www.churchofjesuschrist.org/imgs/7e68e3b2ed30f817f91392968737f45a07e17e79/full/800%2C/0/default",
+      "full": "https://www.churchofjesuschrist.org/imgs/7e68e3b2ed30f817f91392968737f45a07e17e79/full/1600%2C/0/default",
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org",
+      "subject": "cover",
+      "caption": "Barranquilla Colombia Temple"
+    },
+    {
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1843.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2018, Intellectual Reserve, Inc. Baptistry",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1843-thumb.jpg"
+    },
+    {
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1844.jpg",
+      "caption": "© 2018, Intellectual Reserve, Inc. Doorway to Celestial Room",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1844-thumb.jpg",
+      "subject": "official"
+    },
+    {
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "caption": "© 2018, Intellectual Reserve, Inc. Celestial Room",
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1845-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1845.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1846.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1846-thumb.jpg",
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2018, Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2018, Intellectual Reserve, Inc. Window Detail",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1847-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1847.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "credit": "2018 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2018, Intellectual Reserve, Inc. Holiness to the Lord Inscription",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1848-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1848.jpg"
+    },
+    {
+      "caption": "© 2018, Intellectual Reserve, Inc.",
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1849.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1849-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1850-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1850.jpg",
+      "caption": "© 2018, Intellectual Reserve, Inc.",
+      "credit": "2018 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1851.jpg",
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1851-thumb.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2018, Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2018, Intellectual Reserve, Inc. Bride's Room Rug Detail",
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1852.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1852-thumb.jpg",
+      "subject": "official",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1853.jpg",
+      "caption": "© 2018, Intellectual Reserve, Inc. Bride's Room Chandelier",
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1853-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1854.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1854-thumb.jpg",
+      "caption": "© 2018, Intellectual Reserve, Inc. Cabinet Detail",
+      "subject": "official",
+      "type": "photograph",
+      "credit": "2018 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1855-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1855.jpg",
+      "subject": "official",
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "caption": "© 2018, Intellectual Reserve, Inc. Cabinet Detail",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 2018, Intellectual Reserve, Inc. Cupola",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1856-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1856.jpg",
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "caption": "© 2018, Intellectual Reserve, Inc. Bride's Room",
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1857-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1857.jpg"
+    },
+    {
+      "caption": "© 2018, Intellectual Reserve, Inc. Instruction Room",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1858.jpg",
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1858-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1859-thumb.jpg",
+      "caption": "© 2018, Intellectual Reserve, Inc. Foyer",
+      "type": "photograph",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1859.jpg"
+    },
+    {
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1860-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1860.jpg",
+      "subject": "official",
+      "caption": "© 2018, Intellectual Reserve, Inc. Welcome Desk"
+    },
+    {
+      "caption": "© 2018, Intellectual Reserve, Inc. Sealing Room",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1861-thumb.jpg",
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1861.jpg",
+      "subject": "official"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1862-thumb.jpg",
+      "caption": "© 2018, Intellectual Reserve, Inc. Waiting Area",
+      "type": "photograph",
+      "credit": "2018 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1862.jpg",
+      "subject": "official"
+    },
+    {
+      "type": "photograph",
+      "credit": "2015 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-43-thumb.jpg",
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-43.jpg",
+      "caption": "© 2015, Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-62209-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 26 June 2025, Adriana Ramirez Gallo.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-62209.jpg",
+      "credit": "26 June 2025 | Adriana Ramirez Gallo"
+    },
+    {
+      "credit": "26 June 2025 | Adriana Ramirez Gallo",
+      "caption": "© 26 June 2025, Adriana Ramirez Gallo.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-62210.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-62210-thumb.jpg"
+    },
+    {
+      "caption": "© 26 June 2025, Adriana Ramirez Gallo.",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "26 June 2025 | Adriana Ramirez Gallo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-62211.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-62211-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "26 June 2025 | Adriana Ramirez Gallo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-61991.jpg",
+      "caption": "© 26 June 2025, Adriana Ramirez Gallo.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-61991-thumb.jpg"
+    },
+    {
+      "credit": "26 June 2025 | Adriana Ramirez Gallo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-61992.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-61992-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 26 June 2025, Adriana Ramirez Gallo."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-61993-thumb.jpg",
+      "caption": "© 26 June 2025, Adriana Ramirez Gallo.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-61993.jpg",
+      "credit": "26 June 2025 | Adriana Ramirez Gallo",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-39103-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 30 June 2021, Juan P. Zapata.",
+      "credit": "30 June 2021 | Juan P. Zapata",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-39103.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-4804-thumb.jpg",
+      "credit": "December 2018 | John R. Lewis",
+      "caption": "© December 2018, John R. Lewis.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-4804.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© December 2018, John R. Lewis.",
+      "type": "photograph",
+      "credit": "December 2018 | John R. Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-4805.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-4805-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-4806.jpg",
+      "credit": "December 2018 | John R. Lewis",
+      "subject": "gallery",
+      "caption": "© December 2018, John R. Lewis.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-4806-thumb.jpg"
+    },
+    {
+      "caption": "© November 2018, Erick Pacheco Rojas.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-6095-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-6095.jpg",
+      "credit": "November 2018 | Erick Pacheco Rojas"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1076-thumb.jpg",
+      "caption": "© 2018, John R Lewis.",
+      "credit": "2018 | John R Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1076.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-2365.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-2365-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "3 December 2018 Courtesy of Aaron Allen Cleaning the exterior for the dedication",
+      "credit": "3 December 2018 | Aaron Allen"
+    },
+    {
+      "credit": "24 November 2018 | Miguel Angel Garcia Lopez",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-2331-thumb.jpg",
+      "caption": "24 November 2018 Courtesy of Miguel Angel Garcia Lopez",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-2331.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "5 November 2018 | Wilson Bonett",
+      "caption": "5 November 2018 Courtesy of Wilson Bonett",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-2159-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-2159.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-2160.jpg",
+      "subject": "construction",
+      "credit": "5 November 2018 | Wilson Bonett",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-2160-thumb.jpg",
+      "caption": "5 November 2018 Courtesy of Wilson Bonett"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1635.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1635-thumb.jpg",
+      "credit": "18 October 2018 | Wilson Perez",
+      "caption": "18 October 2018 Courtesy of Wilson Perez"
+    },
+    {
+      "caption": "12 October 2018 Courtesy of Hernando Camargo Pedraza",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1401.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1401-thumb.jpg",
+      "credit": "12 October 2018 | Hernando Camargo Pedraza"
+    },
+    {
+      "type": "photograph",
+      "caption": "2 October 2018 Courtesy of Aaron Allen Final flowers being planted in preparation for open house",
+      "credit": "2 October 2018 | Aaron Allen",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-135-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-135.jpg"
+    },
+    {
+      "credit": "2 October 2018 | Aaron Allen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-136-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "2 October 2018 Courtesy of Aaron Allen Final flowers being planted in preparation for open house",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-136.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-138.jpg",
+      "caption": "25 September 2018 Courtesy of Aaron Allen",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-138-thumb.jpg",
+      "credit": "25 September 2018 | Aaron Allen",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-2219-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-2219.jpg",
+      "type": "photograph",
+      "credit": "2 August 2018 | Templos Mormones Facebook page",
+      "subject": "construction",
+      "caption": "2 August 2018 Courtesy of Templos Mormones Facebook page"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-2220-thumb.jpg",
+      "type": "photograph",
+      "caption": "2 August 2018 Courtesy of Templos Mormones Facebook page",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-2220.jpg",
+      "credit": "2 August 2018 | Templos Mormones Facebook page"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-2221-thumb.jpg",
+      "subject": "construction",
+      "credit": "2 August 2018 | Templos Mormones Facebook page",
+      "type": "photograph",
+      "caption": "2 August 2018 Courtesy of Templos Mormones Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-2221.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-2223.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-2223-thumb.jpg",
+      "credit": "2 August 2018 | Templos Mormones Facebook page",
+      "caption": "2 August 2018 Courtesy of Templos Mormones Facebook page",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-2226.jpg",
+      "caption": "2 August 2018 Courtesy of Templos Mormones Facebook page",
+      "credit": "2 August 2018 | Templos Mormones Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-2226-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "credit": "2 August 2018 | Templos Mormones Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-2227-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-2227.jpg",
+      "type": "photograph",
+      "caption": "2 August 2018 Courtesy of Templos Mormones Facebook page",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/barranquilla-colombia-temple/barranquilla-colombia-temple-1846-main.jpg",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "caption": null,
+      "subject": "unofficial",
+      "type": "photograph",
+      "thumb": null
+    },
+    {
+      "caption": "3D Model created by Brian Olson",
+      "type": "video",
+      "youtubeID": "a86P5n9arks",
+      "subject": "3d model"
+    },
+    {
+      "subject": "virtual tour",
+      "type": "video",
+      "youtubeID": "sBe3_pseXH8",
+      "caption": "Virtual Tour created by Daniel Smith"
+    },
+    {
+      "caption": "Cornerstone ceremony video created by The Church of Jesus Christ of Latter-day Saints",
+      "type": "video",
+      "subject": "other",
+      "youtubeID": "wGIPaT_ifBc"
+    },
+    {
+      "subject": "other",
+      "youtubeID": "cSkATs5FEKw",
+      "type": "video",
+      "caption": "Open house invitation video created by The Church of Jesus Christ of Latter-day Saints"
+    },
+    {
+      "youtubeID": "7SIrT_1GILs",
+      "type": "video",
+      "subject": "other",
+      "caption": "Construction update video created by Dronatics Channel"
+    }
+  ]
+}

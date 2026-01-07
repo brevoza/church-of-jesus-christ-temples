@@ -1,0 +1,75 @@
+{
+  "id": "culiacan-mexico-temple",
+  "name": "Culiacán Mexico Temple",
+  "description": "The Culiacán Mexico Temple is in the planning phase, with no groundbreaking date set yet. The temple will be situated on a 5-acre site near the Culiacán River, off Avenida Milenium, between Miguel Tamayo Espinoza de los Monteros and Boulevard José María Figueroa Díaz. It is designed to be a one-story structure of approximately 10,000 square feet, accompanied by a patron housing facility. President Russell M. Nelson announced the construction plans during the October 2021 General Conference, marking it as the 17th temple in Mexico. Culiacán, officially known as Culiacán Rosales, is located in northwestern Mexico and has a population of around 850,000.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:08.686251Z",
+  "__createTime": "2025-10-17T01:24:08.686251Z",
+  "info": {
+    "elevation": "97 feet",
+    "rooms": {
+      "instruction": 1,
+      "sealing": 1,
+      "baptistry": 1
+    },
+    "totalfloorarea": "10,000 square feet",
+    "site": "5 acres"
+  },
+  "location": {
+    "state": "Sinaloa",
+    "longitude": -107.44189,
+    "latitude": 24.79184902,
+    "phone": null,
+    "address": "Avenida Milenium",
+    "postalCode": null,
+    "officialLocation": "Mexico",
+    "city": "Culiacán",
+    "country": "Mexico"
+  },
+  "more": {
+    "flag": "🇲🇽",
+    "nativeName": "Templo de Culiacán, México (Spanish)",
+    "FHECode": "CULIA"
+  },
+  "closures": {},
+  "dedicatoryPrayer": {},
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/culiacan-mexico-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/culiacan-mexico-temple/",
+    "appointment": null,
+    "dedicatoryPrayer": null
+  },
+  "services": {
+    "distributionCenter": false,
+    "cafeteria": false,
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "templeClothing": false
+  },
+  "timeline": [
+    {
+      "date": "October 3, 2021",
+      "milestone": "Announced"
+    }
+  ],
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/culiacan-mexico-temple/culiacan-mexico-temple-57612.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/culiacan-mexico-temple/culiacan-mexico-temple-57612.jpg",
+      "caption": "Culiacán Mexico Temple",
+      "type": "photograph",
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/culiacan-mexico-temple/culiacan-mexico-temple-57612.jpg",
+      "caption": "September 2023 Courtesy of Google Temple site",
+      "type": "photograph",
+      "credit": "September 2023 | Google",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/culiacan-mexico-temple/culiacan-mexico-temple-57612-thumb.jpg"
+    }
+  ]
+}

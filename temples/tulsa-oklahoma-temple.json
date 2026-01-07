@@ -1,0 +1,78 @@
+{
+  "id": "tulsa-oklahoma-temple",
+  "name": "Tulsa Oklahoma Temple",
+  "description": "The Tulsa Oklahoma Temple is currently in the planning phase, with no groundbreaking date set. The temple will be situated on a 25.7-acre site in southeast Tulsa, near Broken Arrow, as announced on August 12, 2024. It is designed to be a single-story structure covering approximately 29,600 square feet. This temple will be the second in Oklahoma, following the Oklahoma City Oklahoma Temple, which was dedicated in 2000. Plans for the Tulsa Oklahoma Temple were revealed by President Russell M. Nelson during the October 2023 General Conference.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:36.837429Z",
+  "__createTime": "2025-10-17T01:24:36.837429Z",
+  "info": {
+    "totalfloorarea": "29,600 square feet",
+    "site": "25.7 acres",
+    "elevation": "727 feet"
+  },
+  "location": {
+    "latitude": 36.09186775,
+    "officialLocation": "Oklahoma, United States",
+    "country": "United States",
+    "phone": null,
+    "state": "Oklahoma",
+    "address": "51st St and 136th E Avenue",
+    "longitude": -95.826161,
+    "postalCode": null,
+    "city": "Tulsa"
+  },
+  "dedicatoryPrayer": {},
+  "more": {
+    "FHECode": "TULSA",
+    "nativeName": "Tulsa Oklahoma Temple (English)",
+    "flag": "🇺🇸"
+  },
+  "timeline": [
+    {
+      "date": "October 1, 2023",
+      "milestone": "Announced"
+    }
+  ],
+  "services": {
+    "distributionCenter": false,
+    "templeClothing": false,
+    "cafeteria": false,
+    "arrivalCenter": false,
+    "templeHousing": false
+  },
+  "closures": {},
+  "links": {
+    "appointment": null,
+    "unofficial": "https://churchofjesuschristtemples.org/tulsa-oklahoma-temple/",
+    "dedicatoryPrayer": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/tulsa-oklahoma-temple?lang=eng"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tulsa-oklahoma-temple/tulsa-oklahoma-temple-53903.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tulsa-oklahoma-temple/tulsa-oklahoma-temple-53903.jpg",
+      "caption": "Tulsa Oklahoma Temple",
+      "credit": "churchofjesuschrist.org",
+      "subject": "cover"
+    },
+    {
+      "credit": "9 October 2024 | bluewater",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tulsa-oklahoma-temple/tulsa-oklahoma-temple-53903.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tulsa-oklahoma-temple/tulsa-oklahoma-temple-53903-thumb.jpg",
+      "type": "photograph",
+      "caption": "9 October 2024 Courtesy of bluewater View of the temple site with the upper Tulsa skyline in the distance"
+    },
+    {
+      "type": "photograph",
+      "caption": "February 2023 Courtesy of Google Temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tulsa-oklahoma-temple/tulsa-oklahoma-temple-51444-thumb.jpg",
+      "subject": "construction",
+      "credit": "February 2023 | Google",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tulsa-oklahoma-temple/tulsa-oklahoma-temple-51444.jpg"
+    }
+  ]
+}

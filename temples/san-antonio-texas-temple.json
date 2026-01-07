@@ -1,0 +1,754 @@
+{
+  "id": "san-antonio-texas-temple",
+  "name": "San Antonio Texas Temple",
+  "description": "The San Antonio Texas Temple is the fourth temple established in Texas, following the Dallas Texas Temple (1984), Houston Texas Temple (2000), and Lubbock Texas Temple (2002). The groundbreaking took place on March 29, 2003, coinciding with the Helsinki Finland Temple's groundbreaking. A 13-foot gold-leafed statue of the angel Moroni was installed atop the temple on September 21, 2004, marking the 181st anniversary of Moroni's first appearance to Joseph Smith. During its open house, over 50,000 visitors toured the temple, including missionaries from San Antonio-based Evidence Ministries. The dedication festivities included a cultural celebration at the Alamodome, attended by 20,000 people, featuring performances that highlighted Texas history and family values.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:31.213468Z",
+  "__createTime": "2025-10-17T01:24:31.213468Z",
+  "info": {
+    "site": "5.5 acres",
+    "totalfloorarea": "16,800 square feet",
+    "rooms": {
+      "instruction": 2,
+      "baptistry": 1,
+      "sealing": 2
+    },
+    "numberDedicated": 120,
+    "elevation": "1,225 feet"
+  },
+  "location": {
+    "longitude": -98.488789,
+    "city": "San Antonio",
+    "country": "United States",
+    "address": "20080 Stone Oak Pkwy",
+    "phone": "(+1) 210-538-0034",
+    "state": "Texas",
+    "postalCode": "78258-6920",
+    "officialLocation": "San Antonio, Texas, United States",
+    "latitude": 29.641481
+  },
+  "services": {
+    "distributionCenter": true,
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "templeClothing": false,
+    "visitorsCenter": false
+  },
+  "dedicatoryPrayer": {
+    "heading": "Dedicated 22 May 2005 by Gordon B. Hinckley",
+    "text": "O God our Eternal Father, Thou great Elohim, we bow in reverence before Thee as we dedicate this Thy holy house.\nThou art the great God of the Universe, all-wise and omnipotent. Thou art also our Father, and we are Thy children. We come unto Thee in solemn supplication, with love and gratitude.\nThou hast revealed unto Thy servant Joseph Smith the ordinances of Thy house. Thou hast bestowed the fulness of the everlasting priesthood to be exercised herein. How thankful we are for these marvelous blessings so generously given.\nAnd now, dear Father, acting in the authority of the holy priesthood in us vested, we dedicate and consecrate to Thee and to Thy Beloved Son this beautiful San Antonio Texas Temple of The Church of Jesus Christ of Latter-day Saints. We dedicate this choice plot of ground on which it stands, with its flowers, shrubbery, and lawns. We dedicate the footings, the foundation, the walls with their doors and windows. We dedicate the roof and the tower with the crowning figure of Moroni. We dedicate all of the interior facilities, the Baptistry, the fixtures and areas for the administration of initiatory ordinances, the rooms where instruction pertinent to the endowment will be given and covenants made, the magnificent Celestial room, the sealing rooms with their sacred altars, the offices, halls and other spaces.\nWilt Thou, dear Father, accept of this our offering unto Thee. Wilt Thou smile upon it and crown this dedication with Thy benediction. Hallow it as Thy house. Wilt Thou deign to visit it and cause that Thy Holy Spirit may dwell here. The faithful and obedient will gather here to accomplish the singular, eternal work in their own behalf and in behalf of those beyond the veil of death. May no one who is unworthy cross the threshold of this house. Stay the hand of any who may be inclined to deface or vandalize it in any way. May all who pass this way reflect on the beauty of this edifice and look upon it as a sanctified and holy structure.\nMany not of our faith have gone through the building. We pray that they may ponder what they have seen and be inclined to investigate the doctrines of Thy Church and eventually come to enjoy the privileges of this Thy house.\nEndow with power from on high those who go forth from here as messengers of truth to the nations of the earth. May Thy watchcare be over them and Thy Holy Spirit speak through them to the convincing of many. May they be led to those seeking the truth.\nWe pray for the temple president and his counselors, the matron and her assistants, that they may be blessed with strength and vitality to do all that is expected of them. May their associates serve faithfully and well, finding great joy in their labors.\nBless all who come as patrons that they may be made to feel welcome and rejoice in the opportunity to further this great work of salvation and exaltation.\nMay the work done here be added to all that is done in the other temples in bringing to pass the \"immortality and eternal life of man\" (Moses 1:39).\nWe pray, dear Father, for Thine ordained servants whom Thou hast called to preside in Thy Church. Give them strength and revelation to lead Thy people in the paths in which Thou wouldst have them walk.\nWe remember Thy covenant people wherever they may be. Open the windows of heaven and shower down blessings upon the heads of the faithful of Thy kingdom throughout the earth.\nWe pray for the youth of Thy Church. Save them from the destroying elements which confront them. Give them the strength to shun the evils of the world. Cause them to grow in righteousness, to walk in Thy ways, and, in due time, to be joined in marriage for eternity in the house of the Lord.\nWe invoke Thy blessings upon the citizens of this community and state and pray that Thou wilt bless this nation of which we are all a part. May it ever remain free from bondage and be recognized as an ensign of peace and strength before the entire world. Prosper its people as they walk in righteousness before Thee.\nNow, our beloved Father, we commit ourselves, and all that we have and are, to the onrolling of Thy glorious work. May it never fail. May its critics and enemies be confounded. May its light shine over the earth as a glorious beacon, inviting all to come and worship Thee in Spirit and in truth.\nWe so pray with love, faith, and thanksgiving in the sacred name of our Redeemer, even the Lord Jesus Christ, amen."
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "June 24, 2001"
+    },
+    {
+      "date": "March 29, 2003",
+      "by": "H. Bruce Stucki",
+      "milestone": "Groundbreaking"
+    },
+    {
+      "milestone": "Dedicated",
+      "by": "Gordon B. Hinckley",
+      "date": "May 22, 2005"
+    },
+    {
+      "milestone": "Open House",
+      "date": "16 April–7 May 2005"
+    }
+  ],
+  "closures": {
+    "2025": [
+      "Monday, June 2, 2025 - Monday, October 20, 2025",
+      "Wednesday, November 26, 2025 (Limited Operations)",
+      "Thursday, November 27, 2025",
+      "Wednesday, December 24, 2025",
+      "Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025"
+    ],
+    "2026": [
+      "Thursday, January 1, 2026",
+      "Monday, April 6, 2026 - Monday, April 20, 2026",
+      "Monday, October 5, 2026 - Monday, October 19, 2026"
+    ]
+  },
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/san-antonio-texas-temple/",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/san-antonio-texas-temple/2005-05-22?lang=eng",
+    "official": "https://www.churchofjesuschrist.org/temples/details/san-antonio-texas-temple?lang=eng",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=46179"
+  },
+  "more": {
+    "nativeName": "San Antonio Texas Temple (English)",
+    "flag": "🇺🇸",
+    "FHECode": "SANTO"
+  },
+  "presidents": [
+    {
+      "years": "2023–2023",
+      "president": "Rodney James Larsen",
+      "matron": "Diane Bernice Bywater Larsen"
+    },
+    {
+      "president": "Randall F Baum",
+      "years": "2020–2023",
+      "matron": "Robin Havard Baum"
+    },
+    {
+      "president": "Terry Jackson Orgill",
+      "years": "2017–2020",
+      "matron": "La Dell Irene Crouch Orgill"
+    },
+    {
+      "matron": "Joyce Cheryl Olsen Sprouse",
+      "president": "Larry Dale Sprouse",
+      "years": "2014–2017"
+    },
+    {
+      "years": "2011–2014",
+      "president": "Kim Burton Beckstead",
+      "matron": "Ginger Ann Adams Beckstead"
+    },
+    {
+      "president": "Marion Darryl Woods",
+      "years": "2008–2011",
+      "matron": "Anne Rees Woods"
+    },
+    {
+      "years": "2005–2008",
+      "president": "Alfred Ray Otte",
+      "matron": "Sonya Shipman Otte"
+    }
+  ],
+  "districts": [
+    {
+      "type": "stake",
+      "name": "Amistad Texas Stake"
+    },
+    {
+      "name": "Austin Texas Oak Hills Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Austin Texas Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Austin Texas West Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Cedar Park Texas Stake"
+    },
+    {
+      "name": "Killeen Texas Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Kyle Texas Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Round Rock Texas East Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Round Rock Texas Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "San Antonio Texas Cibolo Valley Stake"
+    },
+    {
+      "type": "stake",
+      "name": "San Antonio Texas East Stake"
+    },
+    {
+      "name": "San Antonio Texas Hill Country Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "San Antonio Texas La Cantera Stake"
+    },
+    {
+      "name": "San Antonio Texas North Stake",
+      "type": "stake"
+    },
+    {
+      "name": "San Antonio Texas Pecan Valley Stake",
+      "type": "stake"
+    },
+    {
+      "name": "San Antonio Texas Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "San Antonio Texas West Stake"
+    }
+  ],
+  "media": [
+    {
+      "thumb": "https://www.churchofjesuschrist.org/imgs/1dc0b8602087f0f95c062dd122dd45e080d25432/full/800%2C/0/default",
+      "full": "https://www.churchofjesuschrist.org/imgs/1dc0b8602087f0f95c062dd122dd45e080d25432/full/1600%2C/0/default",
+      "credit": "churchofjesuschrist.org",
+      "caption": "San Antonio Texas Temple",
+      "type": "photograph",
+      "subject": "cover"
+    },
+    {
+      "caption": "© 2005, Intellectual Reserve, Inc. Baptistry",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-5096.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-5096-thumb.jpg",
+      "credit": "2005 | Intellectual Reserve, Inc."
+    },
+    {
+      "caption": "© 2005, Intellectual Reserve, Inc. Celestial Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-5097.jpg",
+      "subject": "official",
+      "credit": "2005 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-5097-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2005, Intellectual Reserve, Inc. Instruction Room",
+      "credit": "2005 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-5098.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-5098-thumb.jpg"
+    },
+    {
+      "credit": "2005 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2005, Intellectual Reserve, Inc. Instruction Room",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-5099.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-5099-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-5101.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-5101-thumb.jpg",
+      "caption": "© 2005, Intellectual Reserve, Inc. Sealing Room",
+      "credit": "2005 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "credit": "2005 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-5102.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-5102-thumb.jpg",
+      "caption": "© 2005, Intellectual Reserve, Inc. Waiting Area",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "caption": "© 23 April 2005, Intellectual Reserve, Inc. Stained-Glass Window",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-5103-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-5103.jpg",
+      "credit": "23 April 2005 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "subject": "official",
+      "credit": "2003 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-34787.jpg",
+      "caption": "© 2003, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-34787-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-55647.jpg",
+      "caption": "© 10 November 2024, Greg Farley.",
+      "credit": "10 November 2024 | Greg Farley",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-55647-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-51637.jpg",
+      "caption": "© 18 August 2024, Noy Ugay.",
+      "credit": "18 August 2024 | Noy Ugay",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-51637-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-50681.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-50681-thumb.jpg",
+      "credit": "18 July 2024 | Derek Johnson",
+      "type": "photograph",
+      "caption": "© 18 July 2024, Derek Johnson."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-55730.jpg",
+      "type": "photograph",
+      "credit": "9 March 2024 | Moroni Villarreal",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-55730-thumb.jpg",
+      "caption": "© 9 March 2024, Moroni Villarreal .",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-60586.jpg",
+      "type": "photograph",
+      "credit": "2 November 2023 | Christine Larson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-60586-thumb.jpg",
+      "caption": "© 2 November 2023, Christine Larson. View from the lower parking lot"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-42302-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 28 October 2023, Mary Susan Scott. Stained-glass window and pansies",
+      "credit": "28 October 2023 | Mary Susan Scott",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-42302.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "28 October 2023 | Greg Farley",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-42453.jpg",
+      "caption": "© 28 October 2023, Greg Farley.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-42453-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 27 October 2023, Aaron Nuffer.",
+      "type": "photograph",
+      "credit": "27 October 2023 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-48058.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-48058-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-48059.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-48059-thumb.jpg",
+      "caption": "© 27 October 2023, Aaron Nuffer.",
+      "subject": "gallery",
+      "credit": "27 October 2023 | Aaron Nuffer"
+    },
+    {
+      "credit": "26 October 2023 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-48062.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-48062-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 26 October 2023, Aaron Nuffer.",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 23 October 2023, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-48057.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-48057-thumb.jpg",
+      "credit": "23 October 2023 | Aaron Nuffer"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 23 October 2023, Aaron Nuffer.",
+      "credit": "23 October 2023 | Aaron Nuffer",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-48060.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-48060-thumb.jpg"
+    },
+    {
+      "credit": "23 October 2023 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-48061-thumb.jpg",
+      "caption": "© 23 October 2023, Aaron Nuffer.",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-48061.jpg"
+    },
+    {
+      "caption": "© October 2023, Aaron Nuffer.",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-43378.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-43378-thumb.jpg",
+      "credit": "October 2023 | Aaron Nuffer"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-28421.jpg",
+      "caption": "© 30 June 2022, Christine Larson. Beautiful summer evening",
+      "credit": "30 June 2022 | Christine Larson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-28421-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "credit": "17 July 2021 | Jeremy Hunt",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20489.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20489-thumb.jpg",
+      "caption": "© 17 July 2021, Jeremy Hunt.",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "credit": "29 September 2020 | Melissa Moon",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46237.jpg",
+      "caption": "© 29 September 2020, Melissa Moon.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46237-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 29 September 2020, Melissa Moon.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46238.jpg",
+      "credit": "29 September 2020 | Melissa Moon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46238-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 29 September 2020, Melissa Moon.",
+      "credit": "29 September 2020 | Melissa Moon",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46239-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46239.jpg"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 29 September 2020, Melissa Moon.",
+      "type": "photograph",
+      "credit": "29 September 2020 | Melissa Moon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46240.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46240-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46241.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46241-thumb.jpg",
+      "credit": "29 September 2020 | Melissa Moon",
+      "caption": "© 29 September 2020, Melissa Moon."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46242.jpg",
+      "credit": "29 September 2020 | Melissa Moon",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46242-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 29 September 2020, Melissa Moon."
+    },
+    {
+      "credit": "23 August 2019 | Bryon Barney",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-6484.jpg",
+      "caption": "© 23 August 2019, Bryon Barney.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-6484-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-47687-thumb.jpg",
+      "caption": "© 26 January 2019, Melissa Moon.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-47687.jpg",
+      "subject": "gallery",
+      "credit": "26 January 2019 | Melissa Moon"
+    },
+    {
+      "credit": "26 January 2019 | Melissa Moon",
+      "caption": "© 26 January 2019, Melissa Moon.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46220.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46220-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46221-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 26 January 2019, Melissa Moon.",
+      "credit": "26 January 2019 | Melissa Moon",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46221.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46223-thumb.jpg",
+      "caption": "© 26 January 2019, Melissa Moon.",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "26 January 2019 | Melissa Moon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46223.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46225-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 26 January 2019, Melissa Moon.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46225.jpg",
+      "credit": "26 January 2019 | Melissa Moon",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46226-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46226.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "26 January 2019 | Melissa Moon",
+      "caption": "© 26 January 2019, Melissa Moon."
+    },
+    {
+      "caption": "© 26 January 2019, Melissa Moon.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46227.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46227-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "26 January 2019 | Melissa Moon"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46231-thumb.jpg",
+      "credit": "26 January 2019 | Melissa Moon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46231.jpg",
+      "caption": "© 26 January 2019, Melissa Moon.",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 26 January 2019, Melissa Moon.",
+      "credit": "26 January 2019 | Melissa Moon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46232-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46232.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "credit": "26 January 2019 | Melissa Moon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46233-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 26 January 2019, Melissa Moon.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46233.jpg"
+    },
+    {
+      "credit": "26 January 2019 | Melissa Moon",
+      "caption": "© 26 January 2019, Melissa Moon.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46234.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46234-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46235.jpg",
+      "caption": "© 26 January 2019, Melissa Moon.",
+      "subject": "gallery",
+      "credit": "26 January 2019 | Melissa Moon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46235-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46236.jpg",
+      "credit": "26 January 2019 | Melissa Moon",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-46236-thumb.jpg",
+      "caption": "© 26 January 2019, Melissa Moon."
+    },
+    {
+      "credit": "2018 | Michael Provard",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-322.jpg",
+      "subject": "gallery",
+      "caption": "© 2018, Michael Provard.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-322-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "credit": "22 May 2018 | Cleber T. de Souza",
+      "caption": "© 22 May 2018, Cleber T. de Souza.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-19819.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-19819-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-301-thumb.jpg",
+      "subject": "gallery",
+      "credit": "March 2018 | Bryon Barney",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-301.jpg",
+      "caption": "© March 2018, Bryon Barney. Photograph of the San Antonio Texas Temple.",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-6562.jpg",
+      "caption": "© 8 December 2017, Christine Larson. Snow-covered trees",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-6562-thumb.jpg",
+      "subject": "gallery",
+      "credit": "8 December 2017 | Christine Larson",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20496-thumb.jpg",
+      "credit": "1 February 2014 | Aaron Nuffer",
+      "subject": "gallery",
+      "caption": "© 1 February 2014, Aaron Nuffer.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20496.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 1 February 2014, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20497-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20497.jpg",
+      "credit": "1 February 2014 | Aaron Nuffer"
+    },
+    {
+      "credit": "1 February 2014 | Aaron Nuffer",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20498.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20498-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 1 February 2014, Aaron Nuffer."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20499.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20499-thumb.jpg",
+      "caption": "© 1 February 2014, Aaron Nuffer.",
+      "subject": "gallery",
+      "credit": "1 February 2014 | Aaron Nuffer",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20500.jpg",
+      "subject": "gallery",
+      "caption": "© 1 February 2014, Aaron Nuffer.",
+      "credit": "1 February 2014 | Aaron Nuffer",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20500-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20501-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 1 February 2014, Aaron Nuffer.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20501.jpg",
+      "credit": "1 February 2014 | Aaron Nuffer"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20502-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20502.jpg",
+      "type": "photograph",
+      "caption": "© 1 February 2014, Aaron Nuffer.",
+      "credit": "1 February 2014 | Aaron Nuffer",
+      "subject": "gallery"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20503.jpg",
+      "caption": "© 1 February 2014, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20503-thumb.jpg",
+      "credit": "1 February 2014 | Aaron Nuffer",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20504-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 1 February 2014, Aaron Nuffer.",
+      "type": "photograph",
+      "credit": "1 February 2014 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20504.jpg"
+    },
+    {
+      "credit": "1 February 2014 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20505-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20505.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 1 February 2014, Aaron Nuffer."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20506.jpg",
+      "type": "photograph",
+      "credit": "1 February 2014 | Aaron Nuffer",
+      "caption": "© 1 February 2014, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20506-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 1 February 2014, Aaron Nuffer.",
+      "credit": "1 February 2014 | Aaron Nuffer",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20507-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20507.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20508.jpg",
+      "type": "photograph",
+      "caption": "© 1 February 2014, Aaron Nuffer.",
+      "credit": "1 February 2014 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20508-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20509-thumb.jpg",
+      "caption": "© 1 February 2014, Aaron Nuffer.",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20509.jpg",
+      "credit": "1 February 2014 | Aaron Nuffer"
+    },
+    {
+      "caption": "© 9 September 2013, Tad Davis. Water feature at temple entrance",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-2549-thumb.jpg",
+      "credit": "9 September 2013 | Tad Davis",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-2549.jpg"
+    },
+    {
+      "credit": "24 April 2008 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20492-thumb.jpg",
+      "caption": "© 24 April 2008, Aaron Nuffer.",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20492.jpg"
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20493.jpg",
+      "type": "photograph",
+      "caption": "© 24 April 2008, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20493-thumb.jpg",
+      "credit": "24 April 2008 | Aaron Nuffer"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20494-thumb.jpg",
+      "caption": "© 24 April 2008, Aaron Nuffer.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20494.jpg",
+      "subject": "gallery",
+      "credit": "24 April 2008 | Aaron Nuffer"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 24 April 2008, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20495.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-20495-thumb.jpg",
+      "subject": "gallery",
+      "credit": "24 April 2008 | Aaron Nuffer"
+    },
+    {
+      "type": "photograph",
+      "credit": "© Greg Farley. All rights reserved.",
+      "subject": "unofficial",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/san-antonio-texas-temple/san-antonio-texas-temple-55647-main.jpg",
+      "caption": null,
+      "thumb": null
+    },
+    {
+      "youtubeID": "qIN_SkbM6bI",
+      "subject": "3d model",
+      "type": "video",
+      "caption": "3D Model created by Brian Olson"
+    }
+  ]
+}

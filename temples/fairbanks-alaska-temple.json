@@ -1,0 +1,288 @@
+{
+  "id": "fairbanks-alaska-temple",
+  "name": "Fairbanks Alaska Temple",
+  "description": "The Fairbanks Alaska Temple will have its groundbreaking ceremony presided over by Elder Peter M. Johnson, First Counselor in the North America West Area Presidency, on September 27, 2025. This temple will be approximately 10,000 square feet and will include a meetinghouse and an ancillary building on a 7.59-acre site along Geist Road. The announcement for the temple's construction was made by President Russell M. Nelson during the October 2023 General Conference. The Fairbanks Alaska Temple will be the second temple in Alaska, following the Anchorage Alaska Temple, and will be the northernmost temple of the Church. As of the announcement, Alaska had around 35,000 Latter-day Saints across more than 80 congregations.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:10.923104Z",
+  "__createTime": "2025-10-17T01:24:10.923104Z",
+  "info": {
+    "rooms": {
+      "instruction": 1,
+      "sealing": 1,
+      "baptistry": 1
+    },
+    "totalfloorarea": "10,000 square feet",
+    "site": "7.59 acres",
+    "elevation": "445 feet"
+  },
+  "location": {
+    "phone": null,
+    "postalCode": null,
+    "country": "United States",
+    "latitude": 64.84835925,
+    "city": "Fairbanks",
+    "state": "Alaska",
+    "longitude": -147.85293,
+    "address": "Geist Road",
+    "officialLocation": "Alaska, United States"
+  },
+  "more": {
+    "flag": "🇺🇸",
+    "FHECode": "FAIRB",
+    "nativeName": "Fairbanks Alaska Temple (English)"
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "October 1, 2023"
+    },
+    {
+      "by": "Peter M. Johnson",
+      "date": "September 27, 2025",
+      "milestone": "Groundbreaking"
+    }
+  ],
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/fairbanks-alaska-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/fairbanks-alaska-temple/",
+    "appointment": null,
+    "dedicatoryPrayer": null
+  },
+  "closures": {},
+  "services": {
+    "distributionCenter": false,
+    "templeClothing": false,
+    "cafeteria": false,
+    "arrivalCenter": false,
+    "templeHousing": false
+  },
+  "dedicatoryPrayer": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-55375.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-55375.jpg",
+      "caption": "Fairbanks Alaska Temple",
+      "type": "photograph",
+      "subject": "cover"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2024, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-55375-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-55375.jpg",
+      "credit": "2024 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-64680-thumb.jpg",
+      "credit": "27 September 2025 | Intellectual Reserve, Inc.",
+      "caption": "27 September 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-64680.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-64681.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-64681-thumb.jpg",
+      "subject": "construction",
+      "caption": "27 September 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "27 September 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-64682-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "27 September 2025 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-64682.jpg",
+      "caption": "27 September 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-64683-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-64683.jpg",
+      "subject": "construction",
+      "caption": "27 September 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "27 September 2025 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-64684.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-64684-thumb.jpg",
+      "subject": "construction",
+      "credit": "27 September 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "27 September 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "credit": "27 September 2025 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "caption": "27 September 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-64685.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-64685-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "27 September 2025 | Intellectual Reserve, Inc.",
+      "caption": "27 September 2025 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-64686.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-64686-thumb.jpg"
+    },
+    {
+      "caption": "13 September 2025 Courtesy of Milt & Shauna Wright",
+      "type": "photograph",
+      "credit": "13 September 2025 | Milt & Shauna Wright",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-64298.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-64298-thumb.jpg"
+    },
+    {
+      "caption": "30 August 2025 Courtesy of Curtis Magnuson Preparing the temple site for groundbreaking",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "30 August 2025 | Curtis Magnuson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-63741.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-63741-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "30 August 2025 | Curtis Magnuson",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-63742-thumb.jpg",
+      "caption": "30 August 2025 Courtesy of Curtis Magnuson Preparing the temple site for groundbreaking",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-63742.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-60852.jpg",
+      "caption": "27 May 2025 Courtesy of Dale A Parkes Entrance to the Fairbanks Alaska Temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-60852-thumb.jpg",
+      "credit": "27 May 2025 | Dale A Parkes",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-60853.jpg",
+      "caption": "27 May 2025 Courtesy of Dale A Parkes Entrance to the Fairbanks Alaska Temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-60853-thumb.jpg",
+      "credit": "27 May 2025 | Dale A Parkes"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-60854.jpg",
+      "credit": "27 May 2025 | Dale A Parkes",
+      "subject": "construction",
+      "caption": "27 May 2025 Courtesy of Dale A Parkes Entrance to the Fairbanks Alaska Temple site",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-60854-thumb.jpg"
+    },
+    {
+      "credit": "27 May 2025 | Dale A Parkes",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-60855.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-60855-thumb.jpg",
+      "caption": "27 May 2025 Courtesy of Dale A Parkes Entrance to the Fairbanks Alaska Temple site"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-57088.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-57088-thumb.jpg",
+      "caption": "27 January 2025 Courtesy of Dale A Parkes The temple site on a frosty afternoon",
+      "subject": "construction",
+      "credit": "27 January 2025 | Dale A Parkes",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-57089.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-57089-thumb.jpg",
+      "subject": "construction",
+      "caption": "27 January 2025 Courtesy of Dale A Parkes The temple site on a frosty afternoon",
+      "credit": "27 January 2025 | Dale A Parkes"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-57085-thumb.jpg",
+      "caption": "27 January 2025 Courtesy of Dale A Parkes The temple site on a frosty afternoon",
+      "subject": "construction",
+      "credit": "27 January 2025 | Dale A Parkes",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-57085.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "27 January 2025 Courtesy of Dale A Parkes The temple site on a frosty afternoon",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-57086.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-57086-thumb.jpg",
+      "credit": "27 January 2025 | Dale A Parkes",
+      "subject": "construction"
+    },
+    {
+      "caption": "27 January 2025 Courtesy of Dale A Parkes University of Alaska campus buildings located just up the hill from the temple site",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "27 January 2025 | Dale A Parkes",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-57087-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-57087.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "23 November 2024 Courtesy of Intellectual Reserve, Inc. Temple site",
+      "credit": "23 November 2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-55372.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-55372-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-55370-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-55370.jpg",
+      "caption": "22 November 2024 Courtesy of Intellectual Reserve, Inc. Temple site",
+      "credit": "22 November 2024 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "22 November 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-55371.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-55371-thumb.jpg",
+      "caption": "22 November 2024 Courtesy of Intellectual Reserve, Inc. Temple site"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-49002-thumb.jpg",
+      "caption": "13 October 2016 Courtesy of Travis Lewis Temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-49002.jpg",
+      "credit": "13 October 2016 | Travis Lewis"
+    },
+    {
+      "credit": "13 October 2016 | Travis Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-49003.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-49003-thumb.jpg",
+      "type": "photograph",
+      "caption": "13 October 2016 Courtesy of Travis Lewis Temple site",
+      "subject": "construction"
+    },
+    {
+      "credit": "13 October 2016 | Travis Lewis",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-49004.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-49004-thumb.jpg",
+      "caption": "13 October 2016 Courtesy of Travis Lewis Temple site"
+    },
+    {
+      "caption": null,
+      "subject": "unofficial",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/fairbanks-alaska-temple/fairbanks-alaska-temple-55375-main.jpg",
+      "thumb": null,
+      "type": "photograph"
+    }
+  ]
+}

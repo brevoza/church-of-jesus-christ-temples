@@ -1,0 +1,746 @@
+{
+  "id": "bacolod-philippines-temple",
+  "name": "Bacolod Philippines Temple",
+  "description": "The Bacolod Philippines Temple will be built on a 12.3-acre site at the intersection of Bacolod Airport Access Road and Buri Road. The groundbreaking ceremony took place on December 11, 2021, led by Elder Taniela B. Wakolo, president of the Philippines Area, alongside his counselors and local dignitaries. This single-story temple will cover approximately 26,700 square feet, with an additional 18,000-square-foot ancillary building for patron housing, an arrival center, and a distribution center. Announced by President Russell M. Nelson on October 5, 2019, this temple is the seventh in the Philippines and the second in the Visayas region, following the Cebu City Philippines Temple. Currently, members from Negros Island travel to Cebu for temple ordinances, making this new temple a significant addition for the local Church community.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:23:59.100128Z",
+  "__createTime": "2025-10-17T01:23:59.100128Z",
+  "info": {
+    "site": "12.3 acres",
+    "rooms": {
+      "sealing": 2,
+      "baptistry": 1,
+      "instruction": 2
+    },
+    "elevation": "93 feet",
+    "totalfloorarea": "26,700 square feet"
+  },
+  "location": {
+    "longitude": 122.989455,
+    "state": null,
+    "city": "Bacolod",
+    "latitude": 10.696648,
+    "postalCode": null,
+    "country": "Philippines",
+    "officialLocation": "Lanao Del Norte, Philippines",
+    "address": "Bacolod Airport Access Road",
+    "phone": null
+  },
+  "links": {
+    "dedicatoryPrayer": null,
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/bacolod-philippines-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/bacolod-philippines-temple/"
+  },
+  "closures": {},
+  "dedicatoryPrayer": {},
+  "services": {
+    "distributionCenter": false,
+    "arrivalCenter": false,
+    "templeClothing": false,
+    "cafeteria": false,
+    "templeHousing": false
+  },
+  "more": {
+    "flag": null,
+    "nativeName": "Templo de Bacolod, Filipinas (Spanish)",
+    "FHECode": "BACOL"
+  },
+  "timeline": [
+    {
+      "date": "October 5, 2019",
+      "milestone": "Announced"
+    },
+    {
+      "by": "Taniela B. Wakolo",
+      "date": "December 11, 2021",
+      "milestone": "Groundbreaking"
+    }
+  ],
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "subject": "cover",
+      "full": "https://churchofjesuschrist.org/imgs/35152aa82a8f11ec8410eeeeac1e04a24c1edfef/full/1600%2C/0/default",
+      "thumb": "https://churchofjesuschrist.org/imgs/35152aa82a8f11ec8410eeeeac1e04a24c1edfef/full/800%2C/0/default",
+      "caption": "Bacolod Philippines Temple"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-24089-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2021, Intellectual Reserve, Inc.",
+      "credit": "2021 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-24089.jpg",
+      "subject": "official"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-64762-thumb.jpg",
+      "type": "photograph",
+      "credit": "29 September 2025 | Charlize Bactong",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-64762.jpg",
+      "subject": "construction",
+      "caption": "29 September 2025 Courtesy of Charlize Bactong"
+    },
+    {
+      "credit": "14 September 2025 | Angelie Bontilao Tunda-an",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-64355.jpg",
+      "type": "photograph",
+      "caption": "14 September 2025 Courtesy of Angelie Bontilao Tunda-an",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-64355-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-64356.jpg",
+      "caption": "14 September 2025 Courtesy of Angelie Bontilao Tunda-an",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-64356-thumb.jpg",
+      "credit": "14 September 2025 | Angelie Bontilao Tunda-an",
+      "subject": "construction"
+    },
+    {
+      "caption": "14 September 2025 Courtesy of Angelie Bontilao Tunda-an",
+      "type": "photograph",
+      "credit": "14 September 2025 | Angelie Bontilao Tunda-an",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-64357-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-64357.jpg"
+    },
+    {
+      "caption": "14 September 2025 Courtesy of Angelie Bontilao Tunda-an",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "14 September 2025 | Angelie Bontilao Tunda-an",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-64358-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-64358.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-64360-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-64360.jpg",
+      "caption": "14 September 2025 Courtesy of Angelie Bontilao Tunda-an",
+      "credit": "14 September 2025 | Angelie Bontilao Tunda-an",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-63999.jpg",
+      "caption": "5 September 2025 Courtesy of Moroni Channel",
+      "credit": "5 September 2025 | Moroni Channel",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-63999-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "28 August 2025 Courtesy of Moses Venture Bargo",
+      "credit": "28 August 2025 | Moses Venture Bargo",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-63998.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-63998-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-63996.jpg",
+      "caption": "21 August 2025 Courtesy of Metmet Yuson",
+      "type": "photograph",
+      "credit": "21 August 2025 | Metmet Yuson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-63996-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-63997.jpg",
+      "subject": "construction",
+      "caption": "21 August 2025 Courtesy of Metmet Yuson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-63997-thumb.jpg",
+      "type": "photograph",
+      "credit": "21 August 2025 | Metmet Yuson"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-63370-thumb.jpg",
+      "subject": "construction",
+      "caption": "17 August 2025 Courtesy of Ja Son Amon",
+      "credit": "17 August 2025 | Ja Son Amon",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-63370.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-63372.jpg",
+      "subject": "construction",
+      "caption": "17 August 2025 Courtesy of Ja Son Amon",
+      "credit": "17 August 2025 | Ja Son Amon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-63372-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "10 August 2025 Courtesy of SkyscraperCity Bacolod",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-63264.jpg",
+      "credit": "10 August 2025 | SkyscraperCity Bacolod",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-63264-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-63266.jpg",
+      "caption": "10 August 2025 Courtesy of SkyscraperCity Bacolod",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-63266-thumb.jpg",
+      "subject": "construction",
+      "credit": "10 August 2025 | SkyscraperCity Bacolod"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-63268.jpg",
+      "caption": "10 August 2025 Courtesy of SkyscraperCity Bacolod",
+      "credit": "10 August 2025 | SkyscraperCity Bacolod",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-63268-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-62924-thumb.jpg",
+      "credit": "6 August 2025 | Jude Articulo Lipata",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-62924.jpg",
+      "subject": "construction",
+      "caption": "6 August 2025 Courtesy of Jude Articulo Lipata"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "6 August 2025 Courtesy of Jude Articulo Lipata",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-62925-thumb.jpg",
+      "credit": "6 August 2025 | Jude Articulo Lipata",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-62925.jpg"
+    },
+    {
+      "credit": "6 August 2025 | Jude Articulo Lipata",
+      "caption": "6 August 2025 Courtesy of Jude Articulo Lipata",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-62926-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-62926.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-62927-thumb.jpg",
+      "credit": "6 August 2025 | Jude Articulo Lipata",
+      "subject": "construction",
+      "caption": "6 August 2025 Courtesy of Jude Articulo Lipata",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-62927.jpg"
+    },
+    {
+      "caption": "3 August 2025 Courtesy of Jeah Cabalquinto",
+      "type": "photograph",
+      "credit": "3 August 2025 | Jeah Cabalquinto",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-63267.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-63267-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "27 July 2025 Courtesy of ArkyPila Go",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-62790-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-62790.jpg",
+      "credit": "27 July 2025 | ArkyPila Go"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-62325.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-62325-thumb.jpg",
+      "caption": "1 July 2025 Courtesy of Random Life Observer",
+      "subject": "construction",
+      "credit": "1 July 2025 | Random Life Observer",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-62326-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-62326.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "1 July 2025 | Random Life Observer",
+      "caption": "1 July 2025 Courtesy of Random Life Observer"
+    },
+    {
+      "credit": "1 July 2025 | Random Life Observer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-62327-thumb.jpg",
+      "type": "photograph",
+      "caption": "1 July 2025 Courtesy of Random Life Observer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-62327.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-61694.jpg",
+      "subject": "construction",
+      "caption": "27 June 2025 Courtesy of Ja Son Amon",
+      "type": "photograph",
+      "credit": "27 June 2025 | Ja Son Amon",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-61694-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-61427.jpg",
+      "caption": "11 June 2025 Courtesy of Florenil S. Bornales",
+      "credit": "11 June 2025 | Florenil S. Bornales",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-61427-thumb.jpg"
+    },
+    {
+      "caption": "3 June 2025 Courtesy of Gilbor Camporazo Jr.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-61591.jpg",
+      "credit": "3 June 2025 | Gilbor Camporazo Jr.",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-61591-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-61191-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "1 June 2025 Courtesy of Random Life Observer",
+      "credit": "1 June 2025 | Random Life Observer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-61191.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-61192-thumb.jpg",
+      "caption": "1 June 2025 Courtesy of Random Life Observer",
+      "credit": "1 June 2025 | Random Life Observer",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-61192.jpg"
+    },
+    {
+      "caption": "1 June 2025 Courtesy of Random Life Observer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-61193-thumb.jpg",
+      "type": "photograph",
+      "credit": "1 June 2025 | Random Life Observer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-61193.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-61194-thumb.jpg",
+      "caption": "1 June 2025 Courtesy of Random Life Observer",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-61194.jpg",
+      "credit": "1 June 2025 | Random Life Observer"
+    },
+    {
+      "credit": "25 May 2025 | Jason Amonares",
+      "subject": "construction",
+      "caption": "25 May 2025 Courtesy of Jason Amonares",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-60735.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-60735-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-60736-thumb.jpg",
+      "caption": "25 May 2025 Courtesy of Jason Amonares",
+      "type": "photograph",
+      "credit": "25 May 2025 | Jason Amonares",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-60736.jpg"
+    },
+    {
+      "caption": "25 May 2025 Courtesy of Jason Amonares",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-60737-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-60737.jpg",
+      "type": "photograph",
+      "credit": "25 May 2025 | Jason Amonares",
+      "subject": "construction"
+    },
+    {
+      "caption": "25 May 2025 Courtesy of Jason Amonares",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "25 May 2025 | Jason Amonares",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-60738.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-60738-thumb.jpg"
+    },
+    {
+      "credit": "25 May 2025 | Jason Amonares",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-60739-thumb.jpg",
+      "subject": "construction",
+      "caption": "25 May 2025 Courtesy of Jason Amonares",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-60739.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-60472.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-60472-thumb.jpg",
+      "subject": "construction",
+      "credit": "19 May 2025 | Jhanella Kim",
+      "caption": "19 May 2025 Courtesy of Jhanella Kim"
+    },
+    {
+      "caption": "1 May 2025 Courtesy of Random Life Observer",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-60507-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-60507.jpg",
+      "credit": "1 May 2025 | Random Life Observer"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-60508-thumb.jpg",
+      "type": "photograph",
+      "credit": "1 May 2025 | Random Life Observer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-60508.jpg",
+      "caption": "1 May 2025 Courtesy of Random Life Observer"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "1 May 2025 | Random Life Observer",
+      "caption": "1 May 2025 Courtesy of Random Life Observer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-60509-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-60509.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-60510-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-60510.jpg",
+      "caption": "1 May 2025 Courtesy of Random Life Observer",
+      "credit": "1 May 2025 | Random Life Observer"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-60511-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-60511.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "1 May 2025 Courtesy of Random Life Observer",
+      "credit": "1 May 2025 | Random Life Observer"
+    },
+    {
+      "subject": "construction",
+      "caption": "24 April 2025 Courtesy of Gomer Estribor",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-60081-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-60081.jpg",
+      "credit": "24 April 2025 | Gomer Estribor"
+    },
+    {
+      "caption": "9 April 2025 Courtesy of Marc Vincent Tan",
+      "type": "photograph",
+      "credit": "9 April 2025 | Marc Vincent Tan",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-59155-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-59155.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-59156.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-59156-thumb.jpg",
+      "credit": "9 April 2025 | Marc Vincent Tan",
+      "caption": "9 April 2025 Courtesy of Marc Vincent Tan",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "9 April 2025 | Marc Vincent Tan",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-59157-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-59157.jpg",
+      "caption": "9 April 2025 Courtesy of Marc Vincent Tan"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-59158-thumb.jpg",
+      "credit": "9 April 2025 | Marc Vincent Tan",
+      "subject": "construction",
+      "caption": "9 April 2025 Courtesy of Marc Vincent Tan",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-59158.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-59160-thumb.jpg",
+      "caption": "9 April 2025 Courtesy of Marc Vincent Tan",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-59160.jpg",
+      "credit": "9 April 2025 | Marc Vincent Tan",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-59154.jpg",
+      "credit": "8 April 2025 | Jason Amonares",
+      "caption": "8 April 2025 Courtesy of Jason Amonares",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-59154-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-59275.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-59275-thumb.jpg",
+      "subject": "construction",
+      "credit": "1 April 2025 | Random Life Observer",
+      "caption": "1 April 2025 Courtesy of Random Life Observer"
+    },
+    {
+      "caption": "1 April 2025 Courtesy of Random Life Observer",
+      "credit": "1 April 2025 | Random Life Observer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-59276.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-59276-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-59277-thumb.jpg",
+      "credit": "1 April 2025 | Random Life Observer",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-59277.jpg",
+      "caption": "1 April 2025 Courtesy of Random Life Observer",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-59278.jpg",
+      "caption": "1 April 2025 Courtesy of Random Life Observer",
+      "credit": "1 April 2025 | Random Life Observer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-59278-thumb.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "credit": "1 April 2025 | Random Life Observer",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-59279.jpg",
+      "caption": "1 April 2025 Courtesy of Random Life Observer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-59279-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "1 April 2025 Courtesy of Random Life Observer",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-59280-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-59280.jpg",
+      "credit": "1 April 2025 | Random Life Observer"
+    },
+    {
+      "subject": "construction",
+      "credit": "1 April 2025 | Random Life Observer",
+      "caption": "1 April 2025 Courtesy of Random Life Observer",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-59281-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-59281.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-59282.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "1 April 2025 | Random Life Observer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-59282-thumb.jpg",
+      "caption": "1 April 2025 Courtesy of Random Life Observer"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-59283.jpg",
+      "caption": "1 April 2025 Courtesy of Random Life Observer",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-59283-thumb.jpg",
+      "credit": "1 April 2025 | Random Life Observer"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-58495.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-58495-thumb.jpg",
+      "caption": "16 March 2025 Courtesy of Jude Articulo Lipata",
+      "credit": "16 March 2025 | Jude Articulo Lipata",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-58497.jpg",
+      "credit": "16 March 2025 | Jude Articulo Lipata",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-58497-thumb.jpg",
+      "caption": "16 March 2025 Courtesy of Jude Articulo Lipata",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "credit": "16 March 2025 | Jude Articulo Lipata",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-58498.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "16 March 2025 Courtesy of Jude Articulo Lipata",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-58498-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-58499-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-58499.jpg",
+      "credit": "16 March 2025 | Jude Articulo Lipata",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "16 March 2025 Courtesy of Jude Articulo Lipata"
+    },
+    {
+      "subject": "construction",
+      "credit": "16 March 2025 | Jude Articulo Lipata",
+      "caption": "16 March 2025 Courtesy of Jude Articulo Lipata",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-58500-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-58500.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "5 March 2025 | Beth Lepasana",
+      "caption": "5 March 2025 Courtesy of Beth Lepasana",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-58065.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-58065-thumb.jpg"
+    },
+    {
+      "credit": "1 February 2025 | Random Life Observer",
+      "type": "photograph",
+      "caption": "1 February 2025 Courtesy of Random Life Observer",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-57491-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-57491.jpg"
+    },
+    {
+      "credit": "1 February 2025 | Random Life Observer",
+      "caption": "1 February 2025 Courtesy of Random Life Observer",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-57492.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-57492-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "1 February 2025 | Random Life Observer",
+      "type": "photograph",
+      "caption": "1 February 2025 Courtesy of Random Life Observer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-57493.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-57493-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-57494-thumb.jpg",
+      "type": "photograph",
+      "caption": "1 February 2025 Courtesy of Random Life Observer",
+      "credit": "1 February 2025 | Random Life Observer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-57494.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "1 February 2025 | Random Life Observer",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-57495.jpg",
+      "caption": "1 February 2025 Courtesy of Random Life Observer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-57495-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-57496.jpg",
+      "credit": "1 February 2025 | Random Life Observer",
+      "subject": "construction",
+      "caption": "1 February 2025 Courtesy of Random Life Observer",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-57496-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "1 February 2025 Courtesy of Random Life Observer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-57497-thumb.jpg",
+      "subject": "construction",
+      "credit": "1 February 2025 | Random Life Observer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-57497.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-57498-thumb.jpg",
+      "caption": "1 February 2025 Courtesy of Random Life Observer",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "1 February 2025 | Random Life Observer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-57498.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-57499.jpg",
+      "subject": "construction",
+      "caption": "1 February 2025 Courtesy of Random Life Observer",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-57499-thumb.jpg",
+      "credit": "1 February 2025 | Random Life Observer"
+    },
+    {
+      "credit": "25 January 2025 | Franklin is Lost",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-57125-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-57125.jpg",
+      "caption": "25 January 2025 Courtesy of Franklin is Lost",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-57126-thumb.jpg",
+      "credit": "25 January 2025 | Franklin is Lost",
+      "subject": "construction",
+      "caption": "25 January 2025 Courtesy of Franklin is Lost",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-57126.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "25 January 2025 | Franklin is Lost",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-57127.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-57127-thumb.jpg",
+      "caption": "25 January 2025 Courtesy of Franklin is Lost",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-57128.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-57128-thumb.jpg",
+      "type": "photograph",
+      "credit": "25 January 2025 | Franklin is Lost",
+      "caption": "25 January 2025 Courtesy of Franklin is Lost"
+    },
+    {
+      "caption": "16 January 2025 Courtesy of Arcodais Arcodai",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-56793.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-56793-thumb.jpg",
+      "credit": "16 January 2025 | Arcodais Arcodai"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-56794.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-56794-thumb.jpg",
+      "caption": "1 January 2025 Courtesy of Gleen A. Poblador Jr.",
+      "credit": "1 January 2025 | Gleen A. Poblador Jr.",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "caption": "1 January 2025 Courtesy of Gleen A. Poblador Jr.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-56795.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-56795-thumb.jpg",
+      "credit": "1 January 2025 | Gleen A. Poblador Jr."
+    },
+    {
+      "thumb": null,
+      "subject": "unofficial",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/bacolod-philippines-temple/bacolod-philippines-temple-24089-main.jpg",
+      "caption": null,
+      "type": "photograph"
+    },
+    {
+      "caption": "3D Model created by Brian Olson",
+      "subject": "3d model",
+      "youtubeID": "rEkQ8OmChYg",
+      "type": "video"
+    },
+    {
+      "subject": "other",
+      "youtubeID": "FmbQIABTeLU",
+      "caption": "Groundbreaking video created by The Church of Jesus Christ of Latter-day Saints",
+      "type": "video"
+    },
+    {
+      "subject": "other",
+      "caption": "Groundbreaking highlights video created by The Church of Jesus Christ of Latter-day Saints",
+      "youtubeID": "y0_X_8FSYoI",
+      "type": "video"
+    }
+  ]
+}

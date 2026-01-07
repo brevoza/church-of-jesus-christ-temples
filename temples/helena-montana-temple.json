@@ -1,0 +1,1546 @@
+{
+  "id": "helena-montana-temple",
+  "name": "Helena Montana Temple",
+  "description": "The Helena Montana Temple is the second temple established in Montana, following the Billings Montana Temple, which was completed in 1999. It is notable for being the first temple constructed using modular methods. The temple was announced on April 4, 2021, by President Russell M. Nelson during the 191st Annual General Conference, serving over 50,000 Latter-day Saints in the central region of Montana. The temple, located on a 4.8-acre site at 1230 Otter Road, was dedicated on June 18, 2023, by Elder Gary E. Stevenson of the Quorum of the Twelve Apostles. Its design incorporates local natural elements and Native American geometric patterns, with a focus on creating a harmonious connection to the surrounding landscape.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:14.172815Z",
+  "__createTime": "2025-10-17T01:24:14.172815Z",
+  "info": {
+    "site": "4.75 acres",
+    "elevation": "3,768 feet",
+    "rooms": {
+      "instruction": 1,
+      "sealing": 1,
+      "baptistry": 1
+    },
+    "totalfloorarea": "9,794 square feet",
+    "height": "96 feet 9 inches",
+    "numberDedicated": 178
+  },
+  "location": {
+    "longitude": -112.01924,
+    "city": "Helena",
+    "state": "Montana",
+    "address": "1260 Otter Road",
+    "phone": "(+1) 406-389-4520",
+    "officialLocation": "Helena, Montana, United States",
+    "country": "United States",
+    "postalCode": "59602",
+    "latitude": 46.63372488
+  },
+  "dedicatoryPrayer": {
+    "text": "Our beloved Father in Heaven, we bow our heads before Thee in reverence and humility to dedicate this holy house unto Thee, for its sacred work of salvation and exaltation. Gathered as members of the restored Church of Jesus Christ of Latter-day Saints, our hearts are full of gratitude and awe to participate in the dedication of the Helena Montana Temple. \nHow joyful we are to inhabit the earth in the dispensation of the fullness of times with all its attendant blessings. We are thankful for the divine visitation of Thee and Thy Son, Jesus Christ, to Joseph Smith in a sacred grove, followed by Moroni, leading to the coming forth of the Book of Mormon. We thank Thee for additional heavenly messengers, John the Baptist and Peter, James, and John, who respectively restored the Aaronic and Melchizedek priesthoods. And we thank Thee for Moses, Elias and Elijah, who restored priesthood keys to commence the gathering of Israel, to renew Thy covenant made with Abraham and to restore the sealing keys that bind us to both our kindred dead and our posterity for generations to come.\nWe are grateful for each latter-day prophet from Joseph Smith to our dear Prophet, President Russell M. Nelson, whom we love, honor and sustain, and under whose direction the dedication of this holy temple takes place. We ask Thee to bless him.\nThe early Church pioneers who established Thy kingdom in this rugged and beautiful place that is now Montana, did so with great labor and devotion. As we observe the hastening of the work that is taking place here now, our hearts are filled with gratitude acknowledging their broad shoulders of sacrifice upon which we stand. May we always remember and honor them. \nWe are mindful of and thankful for the generous endowment of resources allowing the construction of this temple. We express gratitude for Latter-day Saints who faithfully contribute tithes and offerings enabling the construction of this temple and others throughout the world so they may be dedicated unto Thee.   \nWe pray that the close proximity of this temple will be a blessing to those who reside in the stakes of this temple district, and that Thou wilt bless these individuals and families, including the rising generation, as they worship here often. We pray that they will be led down the covenant path to this, Thy holy house. We pray that as they participate in Thy ordinances, the power of godliness will be manifest unto them. (See Doctrine and Covenants 84:21.)\nPlease bless the members of the Church who reside here to find joy in living the gospel of Jesus Christ, instilling in them a desire to “love, share and invite” friends in their neighborhoods and communities, that Thy work may spread throughout this land. May those many family, friends and neighbors who visited the temple open house maintain a remembrance of what they saw and how they felt. May the Spirit instill in their hearts a desire to return to this, Thy holy house.\nDear Father, bless those who enter this temple, that their selfless patronage be consecrated for their gain, strengthen their faith in Jesus Christ and His Atonement, and affirm their knowledge that this is Thy work and this is Thy house. We ask Thee to bless the president and matron of this temple, the counselors, and assistants to the matron, and all those who will serve in these roles in the future. Bless the temple workers in their sacred duties, which lead to the gathering of Israel on both sides of the veil.\nNow, our beloved Father, as Thy servants, in the authority of the holy Melchizedek Priesthood and in the sacred name of Jesus Christ, we dedicate and consecrate unto Thee and Thy holy Son this, the Helena Montana Temple. We dedicate every element and detail of its structure from its spire above to its footing and foundation below and the space around it. We dedicate each room for its respective sacred purpose: the baptistry, the instruction room, the celestial room, and the sealing room and its sacred altar. We dedicate the furnishings and fixtures of this holy house. We dedicate the grounds upon which this temple stands, and the recently constructed adjacent meetinghouse. May it be a center of worship and gathering of Latter-day Saints and friends in accomplishing the two great commandments of loving the Lord and loving our neighbors. Bless every element of the landscaping of this site, including the trees and flowers, grass and shrubs. We ask Thee to bless that these premises be protected from ravages of nature, time and the hands of those who would do it harm. We dedicate all that occupies this sacred place to become as is engraved on the transom above its entrance, the house of the Lord, with holiness to the Lord.\nWe dedicate ourselves to more fully strive to fulfill divinely appointed responsibilities to live and share the gospel of Jesus Christ, to unite our families for eternity and to care for those in need.  \nWe close with an expression of our love, gratitude and devotion to Thee, as we dedicate this, the Helena Montana Temple, in the sacred name of Jesus Christ, amen.",
+    "heading": "Dedicated 18 June 2023 by Gary E. Stevenson"
+  },
+  "timeline": [
+    {
+      "date": "April 4, 2021",
+      "milestone": "Announced"
+    },
+    {
+      "milestone": "Groundbreaking",
+      "by": "Vern P. Stanfill",
+      "date": "June 26, 2021"
+    },
+    {
+      "by": "Gary E. Stevenson",
+      "date": "June 18, 2023",
+      "milestone": "Dedicated"
+    },
+    {
+      "milestone": "Open House",
+      "date": "18 May–3 June 2023"
+    }
+  ],
+  "services": {
+    "distributionCenter": false,
+    "arrivalCenter": false,
+    "visitorsCenter": false,
+    "templeHousing": false,
+    "templeClothing": false
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Monday, October 20, 2025 - Monday, November 3, 2025",
+      "Wednesday, November 26, 2025 - Thursday, November 27, 2025",
+      "Wednesday, December 24, 2025 - Friday, December 26, 2025",
+      "Wednesday, December 31, 2025 (Limited Operations)"
+    ],
+    "2026": [
+      "Thursday, January 1, 2026",
+      "Monday, April 20, 2026 - Monday, May 4, 2026",
+      "Saturday, July 4, 2026",
+      "Monday, October 19, 2026 - Monday, November 2, 2026",
+      "Wednesday, November 25, 2026 - Thursday, November 26, 2026",
+      "Thursday, December 24, 2026 - Saturday, December 26, 2026",
+      "Thursday, December 31, 2026 (Limited Operations)"
+    ]
+  },
+  "links": {
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=4138361",
+    "unofficial": "https://churchofjesuschristtemples.org/helena-montana-temple/",
+    "official": "https://www.churchofjesuschrist.org/temples/details/helena-montana-temple?lang=eng",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/helena-montana-temple/2023-06-18?lang=eng"
+  },
+  "more": {
+    "flag": "🇺🇸",
+    "FHECode": "HELEN",
+    "nativeName": "Helena Montana Temple (English)"
+  },
+  "presidents": [
+    {
+      "years": "2023–2023",
+      "president": "David Shayne Heap",
+      "matron": "Mary Weston Heap"
+    }
+  ],
+  "districts": [
+    {
+      "type": "stake",
+      "name": "Bozeman Montana Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Butte Montana Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Great Falls Montana East Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Great Falls Montana Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Helena Montana Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Missoula Montana Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Ronan Montana Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Stevensville Montana Stake"
+    },
+    {
+      "name": "Three Forks Montana Stake",
+      "type": "stake"
+    }
+  ],
+  "media": [
+    {
+      "thumb": "https://www.churchofjesuschrist.org/imgs/12b539bbeb6e11eda7c9eeeeac1eac0a8ada7139/full/800%2C/0/default",
+      "subject": "cover",
+      "full": "https://www.churchofjesuschrist.org/imgs/12b539bbeb6e11eda7c9eeeeac1eac0a8ada7139/full/1600%2C/0/default",
+      "caption": "Helena Montana Temple",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph"
+    },
+    {
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38088-thumb.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38088.jpg"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-37746.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-37746-thumb.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "caption": "© 2023, Intellectual Reserve, Inc. Baptistry",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-37747.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-37747-thumb.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Baptistry",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "caption": "© 2023, Intellectual Reserve, Inc. Celestial Room",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-37748-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-37748.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-37749.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-37749-thumb.jpg",
+      "type": "photograph",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "caption": "© 2023, Intellectual Reserve, Inc. Door Handle Detail",
+      "subject": "official"
+    },
+    {
+      "caption": "© 2023, Intellectual Reserve, Inc. Foyer",
+      "subject": "official",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-37750.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-37750-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-37751.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-37751-thumb.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "caption": "© 2023, Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "caption": "© 2023, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-37752.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-37752-thumb.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-37753-thumb.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Artwork",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-37753.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-37754.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-37754-thumb.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Instruction Room"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-37755.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-37755-thumb.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "caption": "© 2023, Intellectual Reserve, Inc. Sealing Room",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "caption": "© 2023, Intellectual Reserve, Inc. Sealing Room Wall Detail",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-37756.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-37756-thumb.jpg"
+    },
+    {
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "caption": "© 2023, Intellectual Reserve, Inc. Stained Glass Detail",
+      "subject": "official",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-36801.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-36801-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-36802-thumb.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-36802.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "caption": "© 2023, Intellectual Reserve, Inc. Welcome Desk Detail",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-36803-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-36803.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-36804-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-36804.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Portico",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "subject": "official"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2023, Intellectual Reserve, Inc.",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-36805-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-36805.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-36806.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-36806-thumb.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Steeple Stained Glass",
+      "subject": "official"
+    },
+    {
+      "subject": "official",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-36807.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Steeple",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-36807-thumb.jpg"
+    },
+    {
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "caption": "© 2023, Intellectual Reserve, Inc. Hallway",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-36808-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-36808.jpg",
+      "subject": "official"
+    },
+    {
+      "subject": "official",
+      "caption": "© 2023, Intellectual Reserve, Inc. Celestial Room",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-36809-thumb.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-36809.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-36810.jpg",
+      "subject": "official",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-36810-thumb.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Waiting Area"
+    },
+    {
+      "subject": "official",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-36811.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Baptismal Font Oxen",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-36811-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-36812-thumb.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "caption": "© 2023, Intellectual Reserve, Inc. Celestial Room Wall Detail",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-36812.jpg"
+    },
+    {
+      "caption": "© 2023, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-36818.jpg",
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-36818-thumb.jpg",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "type": "photograph"
+    },
+    {
+      "credit": "2021 | Intellectual Reserve, Inc.",
+      "caption": "© 2021, Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-18367.jpg",
+      "subject": "official",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-18367-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-61390.jpg",
+      "caption": "© 19 June 2025, Mike Petersen.",
+      "credit": "19 June 2025 | Mike Petersen",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-61390-thumb.jpg"
+    },
+    {
+      "caption": "© 19 June 2025, Mike Petersen.",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-61391-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-61391.jpg",
+      "credit": "19 June 2025 | Mike Petersen"
+    },
+    {
+      "type": "photograph",
+      "credit": "19 June 2025 | Mike Petersen",
+      "caption": "© 19 June 2025, Mike Petersen.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-61392-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-61392.jpg",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-61393-thumb.jpg",
+      "subject": "gallery",
+      "credit": "19 June 2025 | Mike Petersen",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-61393.jpg",
+      "caption": "© 19 June 2025, Mike Petersen.",
+      "type": "photograph"
+    },
+    {
+      "credit": "4 June 2025 | Rick Satterfield",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-61616.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-61616-thumb.jpg",
+      "caption": "© 4 June 2025, Rick Satterfield."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56266-thumb.jpg",
+      "type": "photograph",
+      "credit": "25 September 2024 | Bryce Schoenfeld",
+      "caption": "© 25 September 2024, Bryce Schoenfeld.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56266.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56943.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "23 June 2024 | Aaron Nuffer",
+      "caption": "© 23 June 2024, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56943-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 23 June 2024, Aaron Nuffer.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56944.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56944-thumb.jpg",
+      "credit": "23 June 2024 | Aaron Nuffer"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56945-thumb.jpg",
+      "subject": "gallery",
+      "credit": "23 June 2024 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56945.jpg",
+      "type": "photograph",
+      "caption": "© 23 June 2024, Aaron Nuffer."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56908.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56908-thumb.jpg",
+      "caption": "© 22 June 2024, Aaron Nuffer.",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "22 June 2024 | Aaron Nuffer"
+    },
+    {
+      "type": "photograph",
+      "credit": "22 June 2024 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56909-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56909.jpg",
+      "caption": "© 22 June 2024, Aaron Nuffer.",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56910.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "22 June 2024 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56910-thumb.jpg",
+      "caption": "© 22 June 2024, Aaron Nuffer."
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56911.jpg",
+      "caption": "© 22 June 2024, Aaron Nuffer.",
+      "credit": "22 June 2024 | Aaron Nuffer",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56911-thumb.jpg"
+    },
+    {
+      "credit": "22 June 2024 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56912-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56912.jpg",
+      "type": "photograph",
+      "caption": "© 22 June 2024, Aaron Nuffer."
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56913.jpg",
+      "caption": "© 22 June 2024, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56913-thumb.jpg",
+      "type": "photograph",
+      "credit": "22 June 2024 | Aaron Nuffer"
+    },
+    {
+      "caption": "© 22 June 2024, Aaron Nuffer.",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56914.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56914-thumb.jpg",
+      "credit": "22 June 2024 | Aaron Nuffer"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56915.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 22 June 2024, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56915-thumb.jpg",
+      "credit": "22 June 2024 | Aaron Nuffer"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 22 June 2024, Aaron Nuffer.",
+      "credit": "22 June 2024 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56916-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56916.jpg",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56917-thumb.jpg",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56917.jpg",
+      "credit": "22 June 2024 | Aaron Nuffer",
+      "type": "photograph",
+      "caption": "© 22 June 2024, Aaron Nuffer."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56918.jpg",
+      "type": "photograph",
+      "caption": "© 22 June 2024, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56918-thumb.jpg",
+      "subject": "gallery",
+      "credit": "22 June 2024 | Aaron Nuffer"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56919-thumb.jpg",
+      "caption": "© 22 June 2024, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56919.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "22 June 2024 | Aaron Nuffer"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56920-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56920.jpg",
+      "caption": "© 22 June 2024, Aaron Nuffer.",
+      "credit": "22 June 2024 | Aaron Nuffer",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 22 June 2024, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56921.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56921-thumb.jpg",
+      "credit": "22 June 2024 | Aaron Nuffer"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 22 June 2024, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56922-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56922.jpg",
+      "type": "photograph",
+      "credit": "22 June 2024 | Aaron Nuffer"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56923.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56923-thumb.jpg",
+      "credit": "22 June 2024 | Aaron Nuffer",
+      "subject": "gallery",
+      "caption": "© 22 June 2024, Aaron Nuffer."
+    },
+    {
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56924.jpg",
+      "credit": "22 June 2024 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56924-thumb.jpg",
+      "caption": "© 22 June 2024, Aaron Nuffer.",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56925.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56925-thumb.jpg",
+      "caption": "© 22 June 2024, Aaron Nuffer.",
+      "subject": "gallery",
+      "credit": "22 June 2024 | Aaron Nuffer"
+    },
+    {
+      "credit": "22 June 2024 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56926.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56926-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 22 June 2024, Aaron Nuffer.",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 22 June 2024, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56927-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56927.jpg",
+      "type": "photograph",
+      "credit": "22 June 2024 | Aaron Nuffer"
+    },
+    {
+      "caption": "© 22 June 2024, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56928-thumb.jpg",
+      "credit": "22 June 2024 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56928.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 22 June 2024, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56929-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56929.jpg",
+      "credit": "22 June 2024 | Aaron Nuffer",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56930-thumb.jpg",
+      "credit": "22 June 2024 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56930.jpg",
+      "caption": "© 22 June 2024, Aaron Nuffer.",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "caption": "© 22 June 2024, Aaron Nuffer.",
+      "credit": "22 June 2024 | Aaron Nuffer",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56931-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56931.jpg",
+      "type": "photograph",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56932-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 22 June 2024, Aaron Nuffer.",
+      "credit": "22 June 2024 | Aaron Nuffer",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56932.jpg"
+    },
+    {
+      "caption": "© 22 June 2024, Aaron Nuffer.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56933.jpg",
+      "credit": "22 June 2024 | Aaron Nuffer",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56933-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56934-thumb.jpg",
+      "caption": "© 22 June 2024, Aaron Nuffer.",
+      "credit": "22 June 2024 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56934.jpg",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56935.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56935-thumb.jpg",
+      "caption": "© 22 June 2024, Aaron Nuffer.",
+      "credit": "22 June 2024 | Aaron Nuffer",
+      "subject": "gallery"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56936.jpg",
+      "credit": "22 June 2024 | Aaron Nuffer",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56936-thumb.jpg",
+      "caption": "© 22 June 2024, Aaron Nuffer."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56937-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56937.jpg",
+      "subject": "gallery",
+      "caption": "© 22 June 2024, Aaron Nuffer.",
+      "credit": "22 June 2024 | Aaron Nuffer"
+    },
+    {
+      "type": "photograph",
+      "credit": "22 June 2024 | Aaron Nuffer",
+      "caption": "© 22 June 2024, Aaron Nuffer.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56938.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56938-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56939.jpg",
+      "caption": "© 22 June 2024, Aaron Nuffer.",
+      "credit": "22 June 2024 | Aaron Nuffer",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56939-thumb.jpg"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56940-thumb.jpg",
+      "credit": "22 June 2024 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56940.jpg",
+      "type": "photograph",
+      "caption": "© 22 June 2024, Aaron Nuffer."
+    },
+    {
+      "credit": "22 June 2024 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56941.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 22 June 2024, Aaron Nuffer.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56941-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "© 22 June 2024, Aaron Nuffer.",
+      "credit": "22 June 2024 | Aaron Nuffer",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56942.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-56942-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-41523.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-41523-thumb.jpg",
+      "caption": "© 4 October 2023, Dixie Zinn.",
+      "credit": "4 October 2023 | Dixie Zinn"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-42797.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-42797-thumb.jpg",
+      "caption": "© 20 September 2023, Jonathan E West .",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "20 September 2023 | Jonathan E West"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-42798-thumb.jpg",
+      "credit": "20 September 2023 | Jonathan E West",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-42798.jpg",
+      "caption": "© 20 September 2023, Jonathan E West .",
+      "subject": "gallery"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-51799-thumb.jpg",
+      "credit": "20 September 2023 | Seth Royer",
+      "caption": "© 20 September 2023, Seth Royer.",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-51799.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-40002.jpg",
+      "caption": "© 25 August 2023, Don Savage.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-40002-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "credit": "25 August 2023 | Don Savage"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-40009-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-40009.jpg",
+      "subject": "gallery",
+      "credit": "25 August 2023 | Rick Satterfield",
+      "type": "photograph",
+      "caption": "© 25 August 2023, Rick Satterfield."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-40010-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-40010.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "25 August 2023 | Rick Satterfield",
+      "caption": "© 25 August 2023, Rick Satterfield."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-40011-thumb.jpg",
+      "credit": "25 August 2023 | Rick Satterfield",
+      "type": "photograph",
+      "subject": "gallery",
+      "caption": "© 25 August 2023, Rick Satterfield.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-40011.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-40012-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "25 August 2023 | Rick Satterfield",
+      "caption": "© 25 August 2023, Rick Satterfield.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-40012.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-40013.jpg",
+      "type": "photograph",
+      "caption": "© 25 August 2023, Rick Satterfield.",
+      "credit": "25 August 2023 | Rick Satterfield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-40013-thumb.jpg",
+      "subject": "gallery"
+    },
+    {
+      "subject": "gallery",
+      "credit": "25 August 2023 | Rick Satterfield",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-40014-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-40014.jpg",
+      "type": "photograph",
+      "caption": "© 25 August 2023, Rick Satterfield."
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-40015-thumb.jpg",
+      "credit": "25 August 2023 | Rick Satterfield",
+      "caption": "© 25 August 2023, Rick Satterfield.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-40015.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-40016.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-40016-thumb.jpg",
+      "caption": "© 25 August 2023, Rick Satterfield.",
+      "credit": "25 August 2023 | Rick Satterfield"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-40017-thumb.jpg",
+      "type": "photograph",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-40017.jpg",
+      "caption": "© 25 August 2023, Rick Satterfield.",
+      "credit": "25 August 2023 | Rick Satterfield"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-40018.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-40018-thumb.jpg",
+      "caption": "© 25 August 2023, Rick Satterfield.",
+      "credit": "25 August 2023 | Rick Satterfield"
+    },
+    {
+      "credit": "25 August 2023 | Rick Satterfield",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-40019.jpg",
+      "caption": "© 25 August 2023, Rick Satterfield.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-40019-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 25 August 2023, Rick Satterfield.",
+      "credit": "25 August 2023 | Rick Satterfield",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-40020.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-40020-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "gallery",
+      "type": "photograph",
+      "caption": "© 18 June 2023, Don Savage. Dedication day",
+      "credit": "18 June 2023 | Don Savage",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38104.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38104-thumb.jpg"
+    },
+    {
+      "caption": "© 18 June 2023, Don Savage.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38107-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "credit": "18 June 2023 | Don Savage",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38107.jpg"
+    },
+    {
+      "caption": "© 18 June 2023, Don Savage. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38108-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38108.jpg",
+      "credit": "18 June 2023 | Don Savage"
+    },
+    {
+      "credit": "18 June 2023 | Don Savage",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38110-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 18 June 2023, Don Savage. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38110.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38070-thumb.jpg",
+      "type": "photograph",
+      "credit": "18 June 2023 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38070.jpg",
+      "caption": "18 June 2023 Courtesy of Intellectual Reserve, Inc. Dedication day"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38071.jpg",
+      "subject": "construction",
+      "caption": "18 June 2023 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38071-thumb.jpg",
+      "type": "photograph",
+      "credit": "18 June 2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38072-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38072.jpg",
+      "type": "photograph",
+      "caption": "18 June 2023 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "credit": "18 June 2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38073-thumb.jpg",
+      "credit": "18 June 2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38073.jpg",
+      "caption": "18 June 2023 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction"
+    },
+    {
+      "caption": "18 June 2023 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "credit": "18 June 2023 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38074-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38074.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "caption": "18 June 2023 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "credit": "18 June 2023 | Intellectual Reserve, Inc.",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38075-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38075.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "18 June 2023 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "credit": "18 June 2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38076.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38076-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "credit": "18 June 2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38077.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38077-thumb.jpg",
+      "caption": "18 June 2023 Courtesy of Intellectual Reserve, Inc. Dedication day"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38078-thumb.jpg",
+      "credit": "18 June 2023 | Intellectual Reserve, Inc.",
+      "caption": "18 June 2023 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38078.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38079-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38079.jpg",
+      "caption": "18 June 2023 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "credit": "18 June 2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "18 June 2023 | Intellectual Reserve, Inc.",
+      "caption": "18 June 2023 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38080-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38080.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "18 June 2023 | Intellectual Reserve, Inc.",
+      "caption": "18 June 2023 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38081.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38081-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38082.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38082-thumb.jpg",
+      "credit": "18 June 2023 | Intellectual Reserve, Inc.",
+      "caption": "18 June 2023 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "18 June 2023 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38083-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38083.jpg",
+      "caption": "18 June 2023 Courtesy of Intellectual Reserve, Inc. Dedication day"
+    },
+    {
+      "caption": "18 June 2023 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38084.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38084-thumb.jpg",
+      "credit": "18 June 2023 | Intellectual Reserve, Inc.",
+      "subject": "construction"
+    },
+    {
+      "credit": "18 June 2023 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38085-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38085.jpg",
+      "type": "photograph",
+      "caption": "18 June 2023 Courtesy of Intellectual Reserve, Inc. Dedication day"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38086.jpg",
+      "caption": "18 June 2023 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "subject": "construction",
+      "credit": "18 June 2023 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38086-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38087.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38087-thumb.jpg",
+      "subject": "construction",
+      "caption": "18 June 2023 Courtesy of Intellectual Reserve, Inc. Dedication day",
+      "credit": "18 June 2023 | Intellectual Reserve, Inc."
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38105.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38105-thumb.jpg",
+      "caption": "18 June 2023 Courtesy of Don Savage Dedication day",
+      "credit": "18 June 2023 | Don Savage",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "caption": "18 June 2023 Courtesy of Don Savage Dedication day",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38106.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38106-thumb.jpg",
+      "credit": "18 June 2023 | Don Savage",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38109.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38109-thumb.jpg",
+      "caption": "18 June 2023 Courtesy of Don Savage Dedication day",
+      "credit": "18 June 2023 | Don Savage"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-37963.jpg",
+      "caption": "27 May 2023 Courtesy of Daniel C Urry",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-37963-thumb.jpg",
+      "credit": "27 May 2023 | Daniel C Urry"
+    },
+    {
+      "credit": "27 May 2023 | Daniel C Urry",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-37964.jpg",
+      "caption": "27 May 2023 Courtesy of Daniel C Urry",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-37964-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-37965-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-37965.jpg",
+      "caption": "27 May 2023 Courtesy of Daniel C Urry",
+      "credit": "27 May 2023 | Daniel C Urry",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38089-thumb.jpg",
+      "caption": "19 May 2023 Courtesy of Karel Beranek Open house",
+      "credit": "19 May 2023 | Karel Beranek",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-38089.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "3 May 2023 | Liz Herrera",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-36680.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-36680-thumb.jpg",
+      "caption": "3 May 2023 Courtesy of Liz Herrera"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-35595-thumb.jpg",
+      "subject": "construction",
+      "caption": "8 April 2023 Courtesy of Helena Montana Stake",
+      "credit": "8 April 2023 | Helena Montana Stake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-35595.jpg"
+    },
+    {
+      "caption": "8 April 2023 Courtesy of Helena Montana Stake",
+      "credit": "8 April 2023 | Helena Montana Stake",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-35596-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-35596.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "8 April 2023 Courtesy of Helena Montana Stake",
+      "credit": "8 April 2023 | Helena Montana Stake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-35597.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-35597-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-35598.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-35598-thumb.jpg",
+      "type": "photograph",
+      "caption": "8 April 2023 Courtesy of Helena Montana Stake",
+      "credit": "8 April 2023 | Helena Montana Stake"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-35599.jpg",
+      "credit": "8 April 2023 | Helena Montana Stake",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-35599-thumb.jpg",
+      "caption": "8 April 2023 Courtesy of Helena Montana Stake"
+    },
+    {
+      "credit": "8 April 2023 | Helena Montana Stake",
+      "caption": "8 April 2023 Courtesy of Helena Montana Stake",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-35600-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-35600.jpg"
+    },
+    {
+      "credit": "8 April 2023 | Helena Montana Stake",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-35601.jpg",
+      "caption": "8 April 2023 Courtesy of Helena Montana Stake",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-35601-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-35602.jpg",
+      "caption": "8 April 2023 Courtesy of Helena Montana Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-35602-thumb.jpg",
+      "type": "photograph",
+      "credit": "8 April 2023 | Helena Montana Stake",
+      "subject": "construction"
+    },
+    {
+      "caption": "31 March 2023 Courtesy of Helena Montana Stake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-35441.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-35441-thumb.jpg",
+      "type": "photograph",
+      "credit": "31 March 2023 | Helena Montana Stake",
+      "subject": "construction"
+    },
+    {
+      "credit": "31 March 2023 | Helena Montana Stake",
+      "type": "photograph",
+      "caption": "31 March 2023 Courtesy of Helena Montana Stake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-35442.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-35442-thumb.jpg"
+    },
+    {
+      "caption": "31 March 2023 Courtesy of Helena Montana Stake",
+      "subject": "construction",
+      "credit": "31 March 2023 | Helena Montana Stake",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-35443-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-35443.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "31 March 2023 | Helena Montana Stake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-35444.jpg",
+      "caption": "31 March 2023 Courtesy of Helena Montana Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-35444-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "4 March 2023 Courtesy of Lee Holmes Planters around the temple are tented to regulate conditions for plants and flowers to be established ahead of the open house",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-34427-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-34427.jpg",
+      "credit": "4 March 2023 | Lee Holmes"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-34428.jpg",
+      "caption": "4 March 2023 Courtesy of Lee Holmes Planters around the temple are tented to regulate conditions for plants and flowers to be established ahead of the open house",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-34428-thumb.jpg",
+      "subject": "construction",
+      "credit": "4 March 2023 | Lee Holmes"
+    },
+    {
+      "credit": "4 March 2023 | Lee Holmes",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-34429-thumb.jpg",
+      "subject": "construction",
+      "caption": "4 March 2023 Courtesy of Lee Holmes Planters around the temple are tented to regulate conditions for plants and flowers to be established ahead of the open house",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-34429.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "4 March 2023 | Helena Montana Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-34485-thumb.jpg",
+      "caption": "4 March 2023 Courtesy of Helena Montana Stake",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-34485.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-34486.jpg",
+      "caption": "4 March 2023 Courtesy of Helena Montana Stake",
+      "type": "photograph",
+      "credit": "4 March 2023 | Helena Montana Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-34486-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "4 March 2023 | Helena Montana Stake",
+      "caption": "4 March 2023 Courtesy of Helena Montana Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-34487-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-34487.jpg"
+    },
+    {
+      "credit": "4 March 2023 | Helena Montana Stake",
+      "caption": "4 March 2023 Courtesy of Helena Montana Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-34488-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-34488.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "4 March 2023 | Helena Montana Stake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-34489.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-34489-thumb.jpg",
+      "subject": "construction",
+      "caption": "4 March 2023 Courtesy of Helena Montana Stake"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-34490.jpg",
+      "type": "photograph",
+      "caption": "4 March 2023 Courtesy of Helena Montana Stake",
+      "subject": "construction",
+      "credit": "4 March 2023 | Helena Montana Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-34490-thumb.jpg"
+    },
+    {
+      "caption": "4 March 2023 Courtesy of Helena Montana Stake",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-34491-thumb.jpg",
+      "credit": "4 March 2023 | Helena Montana Stake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-34491.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "4 March 2023 | Helena Montana Stake",
+      "subject": "construction",
+      "caption": "4 March 2023 Courtesy of Helena Montana Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-34492-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-34492.jpg"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-34229.jpg",
+      "type": "photograph",
+      "caption": "25 February 2023 Courtesy of Helena Montana Stake",
+      "credit": "25 February 2023 | Helena Montana Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-34229-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "6 February 2023 | Thom Bridge | Independent Record",
+      "type": "photograph",
+      "caption": "6 February 2023 Courtesy of Thom Bridge | Independent Record",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33787-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33787.jpg"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "4 February 2023 Courtesy of Helena Montana Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33709-thumb.jpg",
+      "credit": "4 February 2023 | Helena Montana Stake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33709.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33707-thumb.jpg",
+      "credit": "4 February 2023 | Helena Montana Stake",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33707.jpg",
+      "caption": "4 February 2023 Courtesy of Helena Montana Stake Inscription stones and steeple"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33705-thumb.jpg",
+      "caption": "4 February 2023 Courtesy of Helena Montana Stake Entrance plaza with circular flower bed",
+      "credit": "4 February 2023 | Helena Montana Stake",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33705.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33706.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33706-thumb.jpg",
+      "credit": "4 February 2023 | Helena Montana Stake",
+      "caption": "4 February 2023 Courtesy of Helena Montana Stake Portico",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33708.jpg",
+      "subject": "construction",
+      "credit": "4 February 2023 | Helena Montana Stake",
+      "caption": "4 February 2023 Courtesy of Helena Montana Stake Stained glass detail",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33708-thumb.jpg"
+    },
+    {
+      "caption": "4 February 2023 Courtesy of Mishel Stovall",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33916-thumb.jpg",
+      "subject": "construction",
+      "credit": "4 February 2023 | Mishel Stovall",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33916.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "4 February 2023 | Mishel Stovall",
+      "subject": "construction",
+      "caption": "4 February 2023 Courtesy of Mishel Stovall",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33917-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33917.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "4 February 2023 | Helena Montana Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33704-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33704.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "4 February 2023 Courtesy of Helena Montana Stake Installing exterior door stop"
+    },
+    {
+      "type": "photograph",
+      "credit": "31 January 2023 | Helena Montana Stake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33637.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33637-thumb.jpg",
+      "caption": "31 January 2023 Courtesy of Helena Montana Stake",
+      "subject": "construction"
+    },
+    {
+      "credit": "31 January 2023 | Helena Montana Stake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33638.jpg",
+      "caption": "31 January 2023 Courtesy of Helena Montana Stake",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33638-thumb.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33382-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33382.jpg",
+      "caption": "13 January 2023 Courtesy of Mishel Stovall",
+      "credit": "13 January 2023 | Mishel Stovall",
+      "subject": "construction"
+    },
+    {
+      "credit": "12 January 2023 | Helena Montana Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33311-thumb.jpg",
+      "subject": "construction",
+      "caption": "12 January 2023 Courtesy of Helena Montana Stake",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33311.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33312.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33312-thumb.jpg",
+      "subject": "construction",
+      "caption": "12 January 2023 Courtesy of Helena Montana Stake",
+      "type": "photograph",
+      "credit": "12 January 2023 | Helena Montana Stake"
+    },
+    {
+      "type": "photograph",
+      "caption": "12 January 2023 Courtesy of Helena Montana Stake",
+      "credit": "12 January 2023 | Helena Montana Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33313-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33313.jpg",
+      "subject": "construction"
+    },
+    {
+      "subject": "construction",
+      "credit": "12 January 2023 | Helena Montana Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33314-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33314.jpg",
+      "type": "photograph",
+      "caption": "12 January 2023 Courtesy of Helena Montana Stake"
+    },
+    {
+      "caption": "12 January 2023 Courtesy of Helena Montana Stake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33315.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "12 January 2023 | Helena Montana Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33315-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "12 January 2023 Courtesy of Helena Montana Stake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33316.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33316-thumb.jpg",
+      "type": "photograph",
+      "credit": "12 January 2023 | Helena Montana Stake"
+    },
+    {
+      "credit": "9 January 2023 | H. Lee Holmes",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33250-thumb.jpg",
+      "caption": "9 January 2023 Courtesy of H. Lee Holmes Night view of the temple",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33250.jpg",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33108-thumb.jpg",
+      "caption": "3 January 2023 Courtesy of Helena Montana Stake",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33108.jpg",
+      "type": "photograph",
+      "credit": "3 January 2023 | Helena Montana Stake"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33109-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33109.jpg",
+      "credit": "3 January 2023 | Helena Montana Stake",
+      "subject": "construction",
+      "caption": "3 January 2023 Courtesy of Helena Montana Stake"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33110-thumb.jpg",
+      "type": "photograph",
+      "caption": "3 January 2023 Courtesy of Helena Montana Stake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33110.jpg",
+      "credit": "3 January 2023 | Helena Montana Stake"
+    },
+    {
+      "subject": "construction",
+      "caption": "3 January 2023 Courtesy of Helena Montana Stake",
+      "type": "photograph",
+      "credit": "3 January 2023 | Helena Montana Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33111-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-33111.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-32875-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-32875.jpg",
+      "subject": "construction",
+      "caption": "20 December 2022 Courtesy of Helena Montana Stake",
+      "credit": "20 December 2022 | Helena Montana Stake"
+    },
+    {
+      "caption": "16 December 2022 Courtesy of Helena Montana Stake",
+      "credit": "16 December 2022 | Helena Montana Stake",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-32801-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-32801.jpg"
+    },
+    {
+      "caption": "16 December 2022 Courtesy of Helena Montana Stake",
+      "credit": "16 December 2022 | Helena Montana Stake",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-32802.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-32802-thumb.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-32803.jpg",
+      "subject": "construction",
+      "caption": "16 December 2022 Courtesy of Helena Montana Stake",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-32803-thumb.jpg",
+      "type": "photograph",
+      "credit": "16 December 2022 | Helena Montana Stake"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "15 December 2022 | Helena Montana Stake",
+      "caption": "15 December 2022 Courtesy of Helena Montana Stake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-32756.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-32756-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "caption": "15 December 2022 Courtesy of Helena Montana Stake",
+      "credit": "15 December 2022 | Helena Montana Stake",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-32757.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-32757-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-32758-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-32758.jpg",
+      "credit": "15 December 2022 | Helena Montana Stake",
+      "subject": "construction",
+      "type": "photograph",
+      "caption": "15 December 2022 Courtesy of Helena Montana Stake"
+    },
+    {
+      "type": "photograph",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "caption": null,
+      "thumb": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/helena-montana-temple/helena-montana-temple-37751-main.jpg",
+      "subject": "unofficial"
+    },
+    {
+      "type": "video",
+      "subject": "3d model",
+      "caption": "3D Model created by Brian Olson",
+      "youtubeID": "hsQsz8N6l6g"
+    },
+    {
+      "subject": "other",
+      "youtubeID": "MgqaoKwD-aM",
+      "caption": "Temple background video created by The Church of Jesus Christ of Latter-day Saints",
+      "type": "video"
+    },
+    {
+      "caption": "News report video created by KPAX-TV",
+      "type": "video",
+      "subject": "other",
+      "youtubeID": "5G2Z_hHOVkk"
+    },
+    {
+      "subject": "other",
+      "caption": "Groundbreaking video created by The Church of Jesus Christ of Latter-day Saints",
+      "youtubeID": "wCnsIRZ-v8w",
+      "type": "video"
+    }
+  ]
+}

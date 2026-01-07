@@ -1,0 +1,85 @@
+{
+  "id": "maceio-brazil-temple",
+  "name": "Maceió Brazil Temple",
+  "description": "The Maceió Brazil Temple is currently in the planning phase, with no groundbreaking date set. The official exterior rendering was made public on May 13, 2024, following the announcement of its location on March 6, 2023. This 19,000-square-foot temple will be situated on Avenida Durval de Góes Monteiro in the Jardim Petropolis neighborhood of Maceió. President Russell M. Nelson announced the construction plans during the April 2022 General Conference. The Maceió Brazil Temple will be the 15th temple in Brazil, joining others in cities such as Campinas, Curitiba, and São Paulo.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:19.449153Z",
+  "__createTime": "2025-10-17T01:24:19.449153Z",
+  "info": {
+    "elevation": "229 feet",
+    "totalfloorarea": "19,000 square feet"
+  },
+  "location": {
+    "city": "Maceió",
+    "longitude": -35.744046,
+    "state": "Alagoas",
+    "phone": null,
+    "address": "Av. Durval de Góes Monteiro Jardim Petropolis",
+    "postalCode": null,
+    "officialLocation": "Brazil",
+    "latitude": -9.60334597,
+    "country": "Brazil"
+  },
+  "timeline": [
+    {
+      "date": "April 3, 2022",
+      "milestone": "Announced"
+    }
+  ],
+  "services": {
+    "arrivalCenter": false,
+    "distributionCenter": false,
+    "templeClothing": false,
+    "templeHousing": false,
+    "cafeteria": false
+  },
+  "closures": {},
+  "more": {
+    "nativeName": "Templo de Maceió (Portuguese)",
+    "FHECode": "MACEI",
+    "flag": "🇧🇷"
+  },
+  "links": {
+    "unofficial": "https://churchofjesuschristtemples.org/maceio-brazil-temple/",
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/maceio-brazil-temple?lang=eng",
+    "dedicatoryPrayer": null
+  },
+  "dedicatoryPrayer": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "thumb": "https://www.churchofjesuschrist.org/imgs/c4bd3d9a13a611efbf27eeeeac1ed41dbaccc990/full/800%2C/0/default",
+      "subject": "cover",
+      "caption": "Maceió Brazil Temple",
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org",
+      "full": "https://www.churchofjesuschrist.org/imgs/c4bd3d9a13a611efbf27eeeeac1ed41dbaccc990/full/1600%2C/0/default"
+    },
+    {
+      "credit": "2024 | Intellectual Reserve, Inc.",
+      "subject": "official",
+      "type": "photograph",
+      "caption": "© 2024, Intellectual Reserve, Inc. Exterior rendering",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/maceio-brazil-temple/maceio-brazil-temple-48800-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/maceio-brazil-temple/maceio-brazil-temple-48800.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/maceio-brazil-temple/maceio-brazil-temple-34462.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/maceio-brazil-temple/maceio-brazil-temple-34462-thumb.jpg",
+      "caption": "October 2022 Courtesy of Google",
+      "subject": "construction",
+      "credit": "October 2022 | Google",
+      "type": "photograph"
+    },
+    {
+      "subject": "unofficial",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/maceio-brazil-temple/maceio-brazil-temple-48800-main.jpg",
+      "thumb": null,
+      "type": "photograph",
+      "caption": null
+    }
+  ]
+}

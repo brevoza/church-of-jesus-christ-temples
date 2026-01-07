@@ -1,0 +1,571 @@
+{
+  "id": "santiago-chile-temple",
+  "name": "Santiago Chile Temple",
+  "description": "The Santiago Chile Temple is located in the Providencia district of Santiago, known locally as \"Temple Square.\" The site includes a meetinghouse, area offices, a distribution center, mission headquarters, and patron housing, all surrounded by mature trees and beautiful gardens featuring a central water fountain. Notable aspects of the temple are the hand-carved wainscoting, copíhue motifs on door handles and art-glass windows, and the use of inlaid Chilean marble and lapislázuli in the baptistry and entryway. Dedicated on September 15, 1983, by President Gordon B. Hinckley, it was the first temple built in Chile and the first in a Spanish-speaking country, serving 140,000 members at that time. Following extensive renovations, the temple was rededicated in 2006, with attendance surpassing expectations, and it now serves over 535,000 members.",
+  "status": "Dedicated",
+  "__updateTime": "2025-10-17T01:24:32.202316Z",
+  "__createTime": "2025-10-17T01:24:32.202316Z",
+  "info": {
+    "numberDedicated": 24,
+    "site": "2.61 acres",
+    "elevation": "1,950 feet",
+    "totalfloorarea": "20,831 square feet",
+    "rooms": {
+      "instruction": 2,
+      "sealing": 3,
+      "baptistry": 1
+    },
+    "height": "76 feet"
+  },
+  "location": {
+    "latitude": -33.436174,
+    "country": "Chile",
+    "postalCode": "6641404",
+    "phone": "(+56) 22-340-5070",
+    "city": "Santiago",
+    "longitude": -70.609521,
+    "officialLocation": "Providencia, Santiago, Chile",
+    "address": "Pocuro #1940 Providencia",
+    "state": "Region Metropolitana (Santiago)"
+  },
+  "closures": {
+    "2025": [
+      "Saturday, October 4, 2025",
+      "Friday, October 31, 2025 (Limited Operations)",
+      "Wednesday, December 24, 2025 - Thursday, December 25, 2025",
+      "Wednesday, December 31, 2025 - Thursday, January 1, 2026"
+    ],
+    "2026": [
+      "Monday, February 9, 2026 - Monday, February 23, 2026",
+      "Saturday, April 4, 2026",
+      "Friday, May 1, 2026",
+      "Thursday, May 21, 2026",
+      "Monday, August 10, 2026 - Monday, August 24, 2026",
+      "Friday, September 18, 2026 - Saturday, September 19, 2026",
+      "Saturday, October 3, 2026",
+      "Thursday, December 24, 2026 - Friday, December 25, 2026"
+    ]
+  },
+  "timeline": [
+    {
+      "date": "April 2, 1980",
+      "milestone": "Announced"
+    },
+    {
+      "milestone": "Groundbreaking",
+      "date": "May 30, 1981",
+      "by": "Spencer W. Kimball"
+    },
+    {
+      "milestone": "Dedicated",
+      "date": "September 15, 1983",
+      "by": "Gordon B. Hinckley"
+    },
+    {
+      "by": "Gordon B. Hinckley",
+      "date": "March 12, 2006",
+      "milestone": "Rededicated"
+    },
+    {
+      "date": "21 January–11 February 2006",
+      "milestone": "Open House"
+    }
+  ],
+  "links": {
+    "official": "https://www.churchofjesuschrist.org/temples/details/santiago-chile-temple?lang=eng",
+    "dedicatoryPrayer": "https://www.churchofjesuschrist.org/temples/dedicatory-prayer/santiago-chile-temple/1983-09-15?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/santiago-chile-temple/",
+    "appointment": "https://www.churchofjesuschrist.org/temples/schedule/appointment?lang=eng&templeOrgId=50"
+  },
+  "services": {
+    "distributionCenter": true,
+    "templeHousing": true,
+    "visitorsCenter": false,
+    "arrivalCenter": true,
+    "templeClothing": false
+  },
+  "dedicatoryPrayer": {
+    "text": "Dedicatory Prayer\n12 March 2006\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tO God, our Eternal Father, hallowed be Thy name. Thou art the great Elohim whom we honor and love. We solemnly bow our heads before Thee and come unto Thee in the name of Thy Beloved Son, our glorious Redeemer, the Lord Jesus Christ. We are gathered to dedicate this sacred house, and to praise Thee and Thine Only Begotten Son.\nWe thank Thee for this day when Thy house has been completed. We thank Thee for all who have contributed to its erection to Thy prophet who, under inspiration, determined that a temple should stand in this land, to the Saints here who have sacrificed much and contributed generously of their substance, and to faithful tithe payers throughout the world, from all of whom have come the means to erect this structure. To those who designed it and built it, and to all who have in any way assisted in this sacred undertaking, we express our gratitude.\nWe thank Thee for Thy chosen prophet, Joseph Smith, and for the Restoration through him of Thy work in this the dispensation of the fulness of times, with all of the gifts and authority related thereto.\nWe are grateful for those who laid the foundation of Thy Church in this nation and for all who with devotion have followed them.\nWe thank Thee for the magnificent flowering of Thy work in this part of the earth and for the stature to which it has grown. We thank Thee for the faith and loyalty of Thy Saints here and throughout the world. Bless them, Father. Shield them from the darts of the adversary and fortify them against the storms that may threaten.\nAs we contemplate the marvelous blessings which will come through the exercise of the holy priesthood in this Thy house, our hearts are filled with gratitude unto Thee. The ordinances to be performed herein will bless Thy sons and daughters forever.\nAnd now, in the name of Jesus Christ and in the authority of the holy priesthood in us vested, and under assignment from Thy prophet in this day, we dedicate unto Thee, our Father and our God, and unto Thy Beloved Son, our Savior and our Redeemer, this the Santiago Chile Temple of the Church of Jesus Christ of Latter-day Saints. We dedicate the ground on which it stands, the vegetation that beautifies it, the building in every part and all of its facilities and equipment, as a temple of God, a house of holiness to which Thee and Thy Son may come as to Thine own abode. May Thy Spirit abide here always, and may all who enter feel of that Spirit.\nWe dedicate it also for the performance of the sacred ordinances which have come through revelation from Thee for the blessing of both the living and those of the great multitudes of the dead.\nWilt thou accept this Thy holy sanctuary. We pray that thou wilt honor it with Thy presence. Wilt thou watch over it and by the power of Thy might preserve it from any who would defile it or seek to damage or destroy it. Rebuke the elements that it may be protected against any catastrophe of nature, and frustrate the evil designs of the wicked and ungodly who would mock the sacred purposes for which it has been constructed. May it be a haven for Thy people, a house of peace, a house of prayer, a house of love. May all who enter its portals do so with reverence and respect unto Thee. May they here be refreshed in their spirits and strengthened in their faith.\nFather, we unite our hearts and voices in behalf of Thy chosen servant who is absent from us this day, even Thy prophet Spencer W. Kimball. Thy faithful Saints throughout the earth love him. We pray that thou wilt bless him and extend his life according to Thy divine will.\nBless Thy work upon this great continent of South America which is part of the land of Zion. Bless Thy work in this nation of Chile. May all that has been done in the past be but a prologue to a far greater work in the future. May there be an ever-growing number of wards and stakes. May Thy people be recognized for the virtue of their lives. Bless the land with peace and righteousness, and bless all who govern that Thy sons and daughters may rejoice in the nation of which they are a part.\nNow, Almighty God, we pray that Thy Saints may find favor in Thy sight, that faith shall grow in the hearts of Thy people, that love shall abound in their homes, that the spirit of Zion may be found among them and that they shall be a blessed and happy people. Prosper them in their labors. Open the windows of heaven and pour out blessings upon the faithful that there shall not be room enough to receive them.\nMay the hearts of the fathers be turned to the children, and the hearts of the children to the fathers in a great labor of salvation reaching from mortal life and beyond the veil through the eternities to come.\nWe express unto Thee our love for Thee and for Thy Son Jesus Christ. We honor him and thank him as the Redeemer of mankind. We know that His is the only \"name under heaven given among men, whereby we must be saved\" (Acts 4:12).\nAccept of our thanks and hear our prayer, and be pleased to look with favor upon us, we humbly ask in the name of Thine Only Begotten, the Savior of the world, the Lord Jesus Christ, amen.",
+    "heading": "Dedicated 15–17 September 1983 by Gordon B. Hinckley"
+  },
+  "more": {
+    "flag": "🇨🇱",
+    "FHECode": "SANTI",
+    "nativeName": "Templo de Santiago, Chile (Spanish)"
+  },
+  "presidents": [
+    {
+      "years": "2022–2022",
+      "matron": "Rosa Safira Marin Palominos de Herrera",
+      "president": "Hernan Isaias Herrera Carmona"
+    },
+    {
+      "president": "Juan Armando Urra Gómez",
+      "years": "2019–2022",
+      "matron": "Soledad Patricia Pérez Gallardo de Urra"
+    },
+    {
+      "matron": "Silvia Emilia de Caamaño Venegas de Wilhelm",
+      "president": "Gerardo José Wilhelm Kretschmar",
+      "years": "2016–2019"
+    },
+    {
+      "matron": "Darlene Jean Belnap Alder",
+      "years": "2013–2016",
+      "president": "Francis Call Alder"
+    },
+    {
+      "matron": "Elena De Navarro Ampuero de Otay",
+      "president": "Julio Enrique Otay Gómez",
+      "years": "2010–2013"
+    },
+    {
+      "president": "Thomas Edgar Lyon Jr.",
+      "matron": "Cheryl Elma Larsen Lyon",
+      "years": "2007–2010"
+    },
+    {
+      "matron": "Maria de las Mercedes Meza C. de Jaramillo",
+      "years": "2004–2007",
+      "president": "Julio Humberto Jaramillo Bichet"
+    },
+    {
+      "president": "Donnell Walker Hunter",
+      "years": "2001–2004",
+      "matron": "Nita Deon Kearsley Hunter"
+    },
+    {
+      "matron": "Helen Walser Wells",
+      "years": "1998–2001",
+      "president": "Robert Earl Wells"
+    },
+    {
+      "matron": "Blanca Ester Espinoza de Ayala",
+      "years": "1995–1998",
+      "president": "Eduardo Ayala"
+    },
+    {
+      "years": "1992–1995",
+      "matron": "Marita Nevada Owen Clark",
+      "president": "David Gleave Clark"
+    },
+    {
+      "matron": "Amy Luella Erickson Willis",
+      "years": "1989–1992",
+      "president": "Max Lynn Willis"
+    },
+    {
+      "president": "David Gerardo Díaz Pinchot",
+      "matron": "Eulalia Henriquez Urzua de Díaz",
+      "years": "1986–1989"
+    },
+    {
+      "matron": "Nedra Heward Strong",
+      "president": "Arthur Hobson Strong",
+      "years": "1985–1986"
+    },
+    {
+      "years": "1983–1985",
+      "president": "Eugene Foss Olsen",
+      "matron": "Rae Stephens Jones Olsen"
+    }
+  ],
+  "districts": [
+    {
+      "name": "Aconcagua Chile Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Buín Chile Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Colina Chile Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Coquimbo Chile Stake"
+    },
+    {
+      "name": "Curicó Chile Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "El Belloto Chile Stake"
+    },
+    {
+      "name": "Illapel Chile District",
+      "type": "district"
+    },
+    {
+      "name": "La Serena Chile Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Ovalle Chile District",
+      "type": "district"
+    },
+    {
+      "type": "stake",
+      "name": "Peñaflor Chile Stake"
+    },
+    {
+      "name": "Quillota Chile Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Quilpué Chile Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Rancagua Chile Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Rancagua Chile Tupahue Stake"
+    },
+    {
+      "name": "San Antonio Chile Stake",
+      "type": "stake"
+    },
+    {
+      "name": "San Fernando Chile District",
+      "type": "district"
+    },
+    {
+      "name": "Santa Cruz Chile District",
+      "type": "district"
+    },
+    {
+      "name": "Santiago Chile Alicahue Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Santiago Chile Cinco de Abril Stake"
+    },
+    {
+      "name": "Santiago Chile Conchalí Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Santiago Chile Cordillera Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Santiago Chile Gabriela Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Santiago Chile Huelén Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Santiago Chile Independencia Stake"
+    },
+    {
+      "name": "Santiago Chile Javiera Carrera Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Santiago Chile La Cisterna Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Santiago Chile La Florida Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Santiago Chile La Reina Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Santiago Chile Las Condes Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Santiago Chile Los Alerces Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Santiago Chile Los Aviadores Stake"
+    },
+    {
+      "name": "Santiago Chile Los Cerrillos Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Santiago Chile Maipú Stake"
+    },
+    {
+      "name": "Santiago Chile Ñuñoa Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Santiago Chile Ochagavía Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Santiago Chile Olimpo Stake"
+    },
+    {
+      "name": "Santiago Chile Puente Alto Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Santiago Chile Quilicura Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Santiago Chile Renca Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Santiago Chile República Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Santiago Chile San Bernardo Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Santiago Chile San Miguel Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Santiago Chile San Pablo Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Santiago Chile Vicuña Mackenna Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Santiago Chile Zapadores Stake"
+    },
+    {
+      "name": "Talagante Chile Stake",
+      "type": "stake"
+    },
+    {
+      "type": "district",
+      "name": "Vallenar Chile District"
+    },
+    {
+      "type": "stake",
+      "name": "Valparaíso Chile Stake"
+    },
+    {
+      "type": "stake",
+      "name": "Valparaíso Chile West Stake"
+    },
+    {
+      "name": "Villa Alemana Chile Stake",
+      "type": "stake"
+    },
+    {
+      "type": "stake",
+      "name": "Villa Alemana Chile West Stake"
+    },
+    {
+      "name": "Viña del Mar Chile Achupallas Stake",
+      "type": "stake"
+    },
+    {
+      "name": "Viña del Mar Chile Stake",
+      "type": "stake"
+    }
+  ],
+  "media": [
+    {
+      "type": "photograph",
+      "subject": "cover",
+      "credit": "churchofjesuschrist.org",
+      "full": "https://www.churchofjesuschrist.org/imgs/b6becb4ca0c60a52ad5dc57a90ec69fe5fe7ec63/full/1600%2C/0/default",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/b6becb4ca0c60a52ad5dc57a90ec69fe5fe7ec63/full/800%2C/0/default",
+      "caption": "Santiago Chile Temple"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-42982-thumb.jpg",
+      "credit": "16 November 2023 | Santiago Garcia",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-42982.jpg",
+      "type": "photograph",
+      "caption": "© 16 November 2023, Santiago Garcia."
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-30856.jpg",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-30856-thumb.jpg",
+      "caption": "© 28 April 2022, Jonas Jorgensen.",
+      "credit": "28 April 2022 | Jonas Jorgensen"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-45812-thumb.jpg",
+      "caption": "© 22 February 2022, Daniel Fernández Gárate .",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-45812.jpg",
+      "credit": "22 February 2022 | Daniel Fernández Gárate"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-8265-thumb.jpg",
+      "credit": "February 2020 | John R. Lewis",
+      "caption": "© February 2020, John R. Lewis.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-8265.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-8266.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-8266-thumb.jpg",
+      "credit": "February 2020 | John R. Lewis",
+      "caption": "© February 2020, John R. Lewis.",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "credit": "June 2018 | Pedro Aguillon",
+      "caption": "© June 2018, Pedro Aguillon.",
+      "type": "photograph",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-4822-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-4822.jpg"
+    },
+    {
+      "caption": "© 27 May 2012, Fredrick Lee.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-7571-thumb.jpg",
+      "credit": "27 May 2012 | Fredrick Lee",
+      "subject": "gallery",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-7571.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-7572.jpg",
+      "credit": "27 May 2012 | Fredrick Lee",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-7572-thumb.jpg",
+      "caption": "© 27 May 2012, Fredrick Lee.",
+      "subject": "gallery"
+    },
+    {
+      "credit": "6 May 2012 | Fredrick Lee",
+      "caption": "© 6 May 2012, Fredrick Lee.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-7569.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-7569-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-7570.jpg",
+      "credit": "6 May 2012 | Fredrick Lee",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-7570-thumb.jpg",
+      "subject": "gallery",
+      "caption": "© 6 May 2012, Fredrick Lee."
+    },
+    {
+      "subject": "gallery",
+      "caption": "© 12 March 2012, Fredrick Lee.",
+      "credit": "12 March 2012 | Fredrick Lee",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-7565-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-7565.jpg"
+    },
+    {
+      "caption": "© 12 March 2012, Fredrick Lee.",
+      "credit": "12 March 2012 | Fredrick Lee",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-7566.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-7566-thumb.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 12 March 2012, Fredrick Lee.",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-7567.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-7567-thumb.jpg",
+      "credit": "12 March 2012 | Fredrick Lee"
+    },
+    {
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-7568-thumb.jpg",
+      "credit": "12 March 2012 | Fredrick Lee",
+      "caption": "© 12 March 2012, Fredrick Lee.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-7568.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-7564.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-7564-thumb.jpg",
+      "caption": "© 1 December 2011, Fredrick Lee.",
+      "subject": "gallery",
+      "credit": "1 December 2011 | Fredrick Lee"
+    },
+    {
+      "credit": "30 November 2011 | Fredrick Lee",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-7562.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-7562-thumb.jpg",
+      "caption": "© 30 November 2011, Fredrick Lee.",
+      "subject": "gallery"
+    },
+    {
+      "credit": "30 November 2011 | Fredrick Lee",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-7563.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-7563-thumb.jpg",
+      "caption": "© 30 November 2011, Fredrick Lee.",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-7561.jpg",
+      "credit": "28 November 2011 | Fredrick Lee",
+      "subject": "gallery",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-7561-thumb.jpg",
+      "caption": "© 28 November 2011, Fredrick Lee.",
+      "type": "photograph"
+    },
+    {
+      "caption": "© 23 October 2011, Fredrick J Lee.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-7559-thumb.jpg",
+      "credit": "23 October 2011 | Fredrick J Lee",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-7559.jpg",
+      "subject": "gallery",
+      "type": "photograph"
+    },
+    {
+      "credit": "23 October 2011 | Fredrick J Lee",
+      "subject": "gallery",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-7560.jpg",
+      "type": "photograph",
+      "caption": "© 23 October 2011, Fredrick J Lee.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/santiago-chile-temple/santiago-chile-temple-7560-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": null,
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/_temp/024-Santiago-Chile-Temple.jpg",
+      "credit": "© 2010. All rights reserved.",
+      "thumb": null,
+      "subject": "unofficial"
+    },
+    {
+      "youtubeID": "gr4c23qAtrU",
+      "subject": "3d model",
+      "caption": "3D Model created by Brian Olson",
+      "type": "video"
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "id": "tarawa-kiribati-temple",
+  "name": "Tarawa Kiribati Temple",
+  "description": "The Tarawa Kiribati Temple's groundbreaking ceremony took place on November 2, 2024, led by Elder Jeremy R. Jaggi, a General Authority Seventy. The event was attended by His Excellency Taneti Maamau, President of Kiribati, and First Lady Madam Teiraeng Maamau, and was broadcast live to allow member participation. The temple will be a single-story structure of about 10,000 square feet, featuring a single spire, with additional facilities planned 450 meters west of the site. Announced during the 190th Semiannual General Conference, this temple will be the first in Kiribati and the second in Micronesia, following the Yigo Guam Temple. Currently, nearly 21,000 Latter-day Saints in Kiribati travel over 1,000 miles to the Suva Fiji Temple for ordinance work.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:35.380672Z",
+  "__createTime": "2025-10-17T01:24:35.380672Z",
+  "info": {
+    "elevation": "25 feet",
+    "totalfloorarea": "10,000 square feet",
+    "site": "0.8 acres",
+    "rooms": {
+      "instruction": 1,
+      "sealing": 1,
+      "baptistry": 1
+    }
+  },
+  "location": {
+    "longitude": 173.040061,
+    "latitude": 1.34948484,
+    "officialLocation": "Kiribati",
+    "address": "Ambo",
+    "country": "Kiribati",
+    "city": "Tarawa",
+    "postalCode": null,
+    "state": null,
+    "phone": null
+  },
+  "services": {
+    "arrivalCenter": false,
+    "templeClothing": false,
+    "templeHousing": false,
+    "distributionCenter": false,
+    "cafeteria": false
+  },
+  "links": {
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/tarawa-kiribati-temple?lang=eng",
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/tarawa-kiribati-temple/"
+  },
+  "more": {
+    "nativeName": "Tarawa Kiribati Temple (English)",
+    "FHECode": "TARAW",
+    "flag": "🇰🇮"
+  },
+  "closures": {},
+  "dedicatoryPrayer": {},
+  "timeline": [
+    {
+      "date": "October 4, 2020",
+      "milestone": "Announced"
+    },
+    {
+      "by": "Jeremy R. Jaggi",
+      "milestone": "Groundbreaking",
+      "date": "November 2, 2024"
+    }
+  ],
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "thumb": "https://www.churchofjesuschrist.org/imgs/b203df5594958d85bb012c35ba1e9abc5875e2da/full/800%2C/0/default",
+      "type": "photograph",
+      "credit": "churchofjesuschrist.org",
+      "full": "https://www.churchofjesuschrist.org/imgs/b203df5594958d85bb012c35ba1e9abc5875e2da/full/1600%2C/0/default",
+      "caption": "Tarawa Kiribati Temple",
+      "subject": "cover"
+    },
+    {
+      "credit": "2021 | Intellectual Reserve, Inc.",
+      "caption": "© 2021, Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-19083-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-19083.jpg",
+      "type": "photograph",
+      "subject": "official"
+    },
+    {
+      "subject": "construction",
+      "credit": "30 January 2025 | Ann Woods",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-57361-thumb.jpg",
+      "caption": "30 January 2025 Courtesy of Ann Woods",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-57361.jpg"
+    },
+    {
+      "credit": "2 November 2024 | Intellectual Reserve, Inc.",
+      "caption": "2 November 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-54889-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-54889.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "credit": "2 November 2024 | Intellectual Reserve, Inc.",
+      "caption": "2 November 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-54890.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-54890-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "2 November 2024 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-54891-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-54891.jpg",
+      "caption": "2 November 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "credit": "2 November 2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-54892.jpg",
+      "type": "photograph",
+      "caption": "2 November 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-54892-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "2 November 2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-54893.jpg",
+      "caption": "2 November 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-54893-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-54894-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "2 November 2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-54894.jpg",
+      "caption": "2 November 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-54895-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-54895.jpg",
+      "subject": "construction",
+      "credit": "2 November 2024 | Intellectual Reserve, Inc.",
+      "caption": "2 November 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-54896-thumb.jpg",
+      "type": "photograph",
+      "caption": "2 November 2024 Courtesy of Intellectual Reserve, Inc. Groundbreaking day",
+      "credit": "2 November 2024 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-54896.jpg",
+      "subject": "construction"
+    },
+    {
+      "caption": "2 November 2024 Courtesy of Bwebwe Tutu Groundbreaking day",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-54814-thumb.jpg",
+      "credit": "2 November 2024 | Bwebwe Tutu",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-54814.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-54815.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-54815-thumb.jpg",
+      "credit": "2 November 2024 | Kamboua B Eneri",
+      "type": "photograph",
+      "caption": "2 November 2024 Courtesy of Kamboua B Eneri Groundbreaking day"
+    },
+    {
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-54816-thumb.jpg",
+      "caption": "2 November 2024 Courtesy of Kamboua B Eneri Groundbreaking day",
+      "credit": "2 November 2024 | Kamboua B Eneri",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-54816.jpg"
+    },
+    {
+      "credit": "2 November 2024 | Kamboua B Eneri",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-54817.jpg",
+      "subject": "construction",
+      "caption": "2 November 2024 Courtesy of Kamboua B Eneri Groundbreaking day",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-54817-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-54818.jpg",
+      "caption": "2 November 2024 Courtesy of Kamboua B Eneri Groundbreaking day",
+      "credit": "2 November 2024 | Kamboua B Eneri",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-54818-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-54872.jpg",
+      "caption": "2 November 2024 Courtesy of Embassy of The People's Republic of China in Kiribati Groundbreaking day",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-54872-thumb.jpg",
+      "credit": "2 November 2024 | Embassy of The People's Republic of China in Kiribati",
+      "type": "photograph"
+    },
+    {
+      "credit": "2 November 2024 | Embassy of The People's Republic of China in Kiribati",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-54873-thumb.jpg",
+      "caption": "2 November 2024 Courtesy of Embassy of The People's Republic of China in Kiribati Groundbreaking day",
+      "subject": "construction",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-54873.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "2 November 2024 Courtesy of Embassy of The People's Republic of China in Kiribati Groundbreaking day",
+      "credit": "2 November 2024 | Embassy of The People's Republic of China in Kiribati",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-54874-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-54874.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-40526.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-40526-thumb.jpg",
+      "credit": "9 June 2023 | Google",
+      "caption": "9 June 2023 Courtesy of Google Structures removed from temple site"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-40574.jpg",
+      "credit": "20 May 2021 | Radio Kiribati News",
+      "caption": "20 May 2021 Courtesy of Radio Kiribati News Temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-40574-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-19080.jpg",
+      "caption": "20 June 2019 Courtesy of Google",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-19080-thumb.jpg",
+      "credit": "20 June 2019 | Google"
+    },
+    {
+      "subject": "unofficial",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/tarawa-kiribati-temple/tarawa-kiribati-temple-19083-main.jpg",
+      "caption": null,
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "thumb": null
+    },
+    {
+      "youtubeID": "f3-rwCggatY",
+      "type": "video",
+      "caption": "3D Model created by Brian Olson",
+      "subject": "3d model"
+    },
+    {
+      "youtubeID": "cYql2D0aWSY",
+      "type": "video",
+      "subject": "other",
+      "caption": "Groundbreaking video created by The Church of Jesus Christ of Latter-day Saints"
+    }
+  ]
+}

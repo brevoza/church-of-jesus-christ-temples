@@ -1,0 +1,557 @@
+{
+  "id": "heber-valley-utah-temple",
+  "name": "Heber Valley Utah Temple",
+  "description": "The Heber Valley Utah Temple is being constructed under the direction of President Russell M. Nelson, leader of The Church of Jesus Christ of Latter-day Saints. The groundbreaking took place on October 8, 2022, for this 88,000-square-foot temple, which will occupy a 17.9-acre site southeast of 1400 East Center Street in Heber City, Utah. President Nelson announced the temple during the October 2021 General Conference. The official exterior rendering was revealed on September 19, 2022. This temple will be the 28th in Utah and the first in Wasatch County.",
+  "status": "Under Construction",
+  "__updateTime": "2025-10-17T01:24:14.034334Z",
+  "__createTime": "2025-10-17T01:24:14.034334Z",
+  "info": {
+    "site": "18.17 acres",
+    "elevation": "5,711 feet",
+    "rooms": {
+      "sealing": 4,
+      "baptistry": 1,
+      "instruction": 4
+    },
+    "height": "210 feet",
+    "totalfloorarea": "87,626 square feet"
+  },
+  "location": {
+    "latitude": 40.5066327,
+    "address": "1400 E Center St",
+    "longitude": -111.389452,
+    "state": "Utah",
+    "postalCode": null,
+    "phone": null,
+    "city": "Heber City",
+    "officialLocation": "Utah, United States",
+    "country": "United States"
+  },
+  "services": {
+    "arrivalCenter": false,
+    "templeHousing": false,
+    "templeClothing": false,
+    "distributionCenter": false,
+    "cafeteria": false
+  },
+  "closures": {},
+  "dedicatoryPrayer": {},
+  "timeline": [
+    {
+      "date": "October 3, 2021",
+      "milestone": "Announced"
+    },
+    {
+      "by": "Russell M. Nelson",
+      "date": "October 8, 2022",
+      "milestone": "Groundbreaking"
+    }
+  ],
+  "links": {
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/heber-valley-utah-temple?lang=eng",
+    "dedicatoryPrayer": null,
+    "unofficial": "https://churchofjesuschristtemples.org/heber-valley-utah-temple/"
+  },
+  "more": {
+    "flag": "🇺🇸",
+    "nativeName": "Heber Valley Utah Temple (English)",
+    "FHECode": "HEBER"
+  },
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "caption": "Heber Valley Utah Temple",
+      "credit": "churchofjesuschrist.org",
+      "type": "photograph",
+      "thumb": "https://www.churchofjesuschrist.org/imgs/109f7de1f38211ee9eb8eeeeac1ebfe98ee5fc84/full/800%2C/0/default",
+      "subject": "cover",
+      "full": "https://www.churchofjesuschrist.org/imgs/109f7de1f38211ee9eb8eeeeac1ebfe98ee5fc84/full/1600%2C/0/default"
+    },
+    {
+      "subject": "official",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-42649.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-42649-thumb.jpg",
+      "caption": "© 2023, Intellectual Reserve, Inc. Concept site plan"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-42650.jpg",
+      "type": "photograph",
+      "subject": "official",
+      "credit": "2023 | Intellectual Reserve, Inc.",
+      "caption": "© 2023, Intellectual Reserve, Inc. Architectural lighting rendering",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-42650-thumb.jpg"
+    },
+    {
+      "subject": "official",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-30547-thumb.jpg",
+      "type": "photograph",
+      "caption": "© 2022, Intellectual Reserve, Inc.",
+      "credit": "2022 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-30547.jpg"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "12 September 2025 | Brent R.",
+      "caption": "12 September 2025 Courtesy of Brent R. Looking east across the temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-64260.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-64260-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "12 September 2025 Courtesy of Brent R. Looking east across the temple site",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-64261-thumb.jpg",
+      "credit": "12 September 2025 | Brent R.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-64261.jpg"
+    },
+    {
+      "type": "photograph",
+      "caption": "12 September 2025 Courtesy of Brent R. Looking north with Center Street at the top",
+      "credit": "12 September 2025 | Brent R.",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-64262.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-64262-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-64263-thumb.jpg",
+      "caption": "12 September 2025 Courtesy of Brent R. Looking west across the temple site",
+      "credit": "12 September 2025 | Brent R.",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-64263.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-64082-thumb.jpg",
+      "credit": "7 September 2025 | Joshua Dobbins",
+      "type": "photograph",
+      "caption": "7 September 2025 Courtesy of Joshua Dobbins Extracting groundwater",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-64082.jpg"
+    },
+    {
+      "caption": "29 August 2025 Courtesy of Brayden Barney Red and white ribbons adorn the fence at the temple site",
+      "subject": "construction",
+      "credit": "29 August 2025 | Brayden Barney",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-63665-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-63665.jpg",
+      "type": "photograph"
+    },
+    {
+      "caption": "29 August 2025 Courtesy of Brayden Barney Mounds of gravel and rock moved to the temple site",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-63666-thumb.jpg",
+      "credit": "29 August 2025 | Brayden Barney",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-63666.jpg"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-63667.jpg",
+      "subject": "construction",
+      "credit": "29 August 2025 | Brayden Barney",
+      "type": "photograph",
+      "caption": "29 August 2025 Courtesy of Brayden Barney Heavy equipment at the temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-63667-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "29 August 2025 | Brayden Barney",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-63668-thumb.jpg",
+      "caption": "29 August 2025 Courtesy of Brayden Barney A new machine arrives at the temple site",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-63668.jpg"
+    },
+    {
+      "credit": "25 August 2025 | Joshua Dobbins",
+      "caption": "25 August 2025 Courtesy of Joshua Dobbins Construction activity at temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-63544.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-63544-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction"
+    },
+    {
+      "caption": "25 August 2025 Courtesy of Joshua Dobbins Excavation at temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-63545.jpg",
+      "subject": "construction",
+      "credit": "25 August 2025 | Joshua Dobbins",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-63545-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-63546.jpg",
+      "credit": "25 August 2025 | Joshua Dobbins",
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-63546-thumb.jpg",
+      "caption": "25 August 2025 Courtesy of Joshua Dobbins Construction signage at temple site"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-57280-thumb.jpg",
+      "credit": "1 February 2025 | Heber Valley Temple Progress Facebook page",
+      "type": "photograph",
+      "subject": "construction",
+      "caption": "1 February 2025 Courtesy of Heber Valley Temple Progress Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-57280.jpg"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-57279-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-57279.jpg",
+      "caption": "14 December 2024 Courtesy of Heber Valley Temple Progress Facebook page",
+      "credit": "14 December 2024 | Heber Valley Temple Progress Facebook page"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-51262.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "4 August 2024 | Heber Valley Temple Progress Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-51262-thumb.jpg",
+      "caption": "4 August 2024 Courtesy of Heber Valley Temple Progress Facebook page"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-44215-thumb.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "1 January 2024 | Heber Valley Temple Progress Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-44215.jpg",
+      "caption": "1 January 2024 Courtesy of Heber Valley Temple Progress Facebook page"
+    },
+    {
+      "caption": "6 July 2023 Courtesy of David Jackson | Park Record",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-38575.jpg",
+      "credit": "6 July 2023 | David Jackson | Park Record",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-38575-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-38855.jpg",
+      "caption": "6 July 2023 Courtesy of David Jackson | Park Record",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-38855-thumb.jpg",
+      "subject": "construction",
+      "credit": "6 July 2023 | David Jackson | Park Record"
+    },
+    {
+      "caption": "7 March 2023 Courtesy of Ben Lasseter | KPCW Neighborhood information open house",
+      "subject": "construction",
+      "credit": "7 March 2023 | Ben Lasseter | KPCW",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-34523.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-34523-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "type": "photograph",
+      "credit": "7 February 2023 | Heber Valley Utah Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-33792-thumb.jpg",
+      "caption": "7 February 2023 Courtesy of Heber Valley Utah Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-33792.jpg",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "caption": "7 February 2023 Courtesy of Heber Valley Utah Temple Facebook page",
+      "subject": "construction",
+      "credit": "7 February 2023 | Heber Valley Utah Temple Facebook page",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-33793-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-33793.jpg"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-33794-thumb.jpg",
+      "type": "photograph",
+      "credit": "7 February 2023 | Heber Valley Utah Temple Facebook page",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-33794.jpg",
+      "caption": "7 February 2023 Courtesy of Heber Valley Utah Temple Facebook page",
+      "subject": "construction"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-34269-thumb.jpg",
+      "caption": "26 January 2023 Courtesy of Trent Nelson | The Salt Lake Tribune",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-34269.jpg",
+      "subject": "construction",
+      "credit": "26 January 2023 | Trent Nelson | The Salt Lake Tribune"
+    },
+    {
+      "caption": "8 January 2023 Courtesy of Keith R Welch",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-33169.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-33169-thumb.jpg",
+      "credit": "8 January 2023 | Keith R Welch"
+    },
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31797-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31797.jpg",
+      "credit": "31 October 2022 | Chad James L. Fournier",
+      "type": "photograph",
+      "caption": "31 October 2022 Courtesy of Chad James L. Fournier",
+      "subject": "construction"
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31798-thumb.jpg",
+      "credit": "31 October 2022 | Chad James L. Fournier",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31798.jpg",
+      "caption": "31 October 2022 Courtesy of Chad James L. Fournier"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31799.jpg",
+      "caption": "31 October 2022 Courtesy of Chad James L. Fournier",
+      "credit": "31 October 2022 | Chad James L. Fournier",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31799-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "17 October 2022 | Jason Ramsay",
+      "caption": "17 October 2022 Courtesy of Jason Ramsay",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-32054-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-32054.jpg"
+    },
+    {
+      "caption": "17 October 2022 Courtesy of Kay N Dale Cherrington",
+      "subject": "construction",
+      "credit": "17 October 2022 | Kay N Dale Cherrington",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31423-thumb.jpg",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31423.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31424.jpg",
+      "subject": "construction",
+      "caption": "17 October 2022 Courtesy of Kay N Dale Cherrington",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31424-thumb.jpg",
+      "type": "photograph",
+      "credit": "17 October 2022 | Kay N Dale Cherrington"
+    },
+    {
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31425-thumb.jpg",
+      "credit": "17 October 2022 | Kay N Dale Cherrington",
+      "caption": "17 October 2022 Courtesy of Kay N Dale Cherrington",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31425.jpg"
+    },
+    {
+      "caption": "8 October 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking ceremony",
+      "type": "photograph",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31067.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31067-thumb.jpg",
+      "credit": "8 October 2022 | Intellectual Reserve, Inc."
+    },
+    {
+      "type": "photograph",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31068-thumb.jpg",
+      "credit": "8 October 2022 | Intellectual Reserve, Inc.",
+      "caption": "8 October 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking ceremony",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31068.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31069.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31069-thumb.jpg",
+      "caption": "8 October 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking ceremony",
+      "credit": "8 October 2022 | Intellectual Reserve, Inc."
+    },
+    {
+      "credit": "8 October 2022 | Intellectual Reserve, Inc.",
+      "caption": "8 October 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking ceremony",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31070-thumb.jpg",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31070.jpg"
+    },
+    {
+      "credit": "8 October 2022 | Intellectual Reserve, Inc.",
+      "caption": "8 October 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking ceremony",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31071.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31071-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "8 October 2022 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31072.jpg",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31072-thumb.jpg",
+      "caption": "8 October 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking ceremony"
+    },
+    {
+      "type": "photograph",
+      "caption": "8 October 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking ceremony",
+      "credit": "8 October 2022 | Intellectual Reserve, Inc.",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31073.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31073-thumb.jpg"
+    },
+    {
+      "subject": "construction",
+      "credit": "8 October 2022 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31074.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31074-thumb.jpg",
+      "type": "photograph",
+      "caption": "8 October 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking ceremony"
+    },
+    {
+      "subject": "construction",
+      "credit": "8 October 2022 | Intellectual Reserve, Inc.",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31075-thumb.jpg",
+      "caption": "8 October 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking ceremony",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31075.jpg",
+      "type": "photograph"
+    },
+    {
+      "credit": "8 October 2022 | Intellectual Reserve, Inc.",
+      "caption": "8 October 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking ceremony",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31076-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31076.jpg"
+    },
+    {
+      "type": "photograph",
+      "credit": "8 October 2022 | Intellectual Reserve, Inc.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31077.jpg",
+      "caption": "8 October 2022 Courtesy of Intellectual Reserve, Inc. Groundbreaking ceremony",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-31077-thumb.jpg",
+      "subject": "construction"
+    },
+    {
+      "credit": "3 October 2022 | Robert Patterson",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-30944.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-30944-thumb.jpg",
+      "caption": "3 October 2022 Courtesy of Robert Patterson Preparing the temple site for groundbreaking",
+      "subject": "construction",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-30945.jpg",
+      "caption": "3 October 2022 Courtesy of Robert Patterson Preparing the temple site for groundbreaking",
+      "credit": "3 October 2022 | Robert Patterson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-30945-thumb.jpg",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-30946.jpg",
+      "type": "photograph",
+      "credit": "3 October 2022 | Robert Patterson",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-30946-thumb.jpg",
+      "caption": "3 October 2022 Courtesy of Robert Patterson Preparing the temple site for groundbreaking",
+      "subject": "construction"
+    },
+    {
+      "caption": "3 October 2022 Courtesy of Robert Patterson Preparing the temple site for groundbreaking",
+      "credit": "3 October 2022 | Robert Patterson",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-30947.jpg",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-30947-thumb.jpg"
+    },
+    {
+      "credit": "19 September 2022 | Chad James L. Fournier",
+      "caption": "19 September 2022 Courtesy of Chad James L. Fournier Aerial view of the temple site",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-30553.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-30553-thumb.jpg"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-30556.jpg",
+      "caption": "19 September 2022 Courtesy of Chad James L. Fournier Aerial view of the temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-30556-thumb.jpg",
+      "subject": "construction",
+      "credit": "19 September 2022 | Chad James L. Fournier"
+    },
+    {
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-30557.jpg",
+      "credit": "19 September 2022 | Chad James L. Fournier",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-30557-thumb.jpg",
+      "caption": "19 September 2022 Courtesy of Chad James L. Fournier Aerial view of the temple site",
+      "subject": "construction"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-30552.jpg",
+      "type": "photograph",
+      "subject": "construction",
+      "credit": "19 September 2022 | Chad James L. Fournier",
+      "caption": "19 September 2022 Courtesy of Chad James L. Fournier Meetinghouse across the street from the temple site",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-30552-thumb.jpg"
+    },
+    {
+      "caption": "19 September 2022 Courtesy of Chad James L. Fournier View of Center Street and the surrounding developments near the temple site",
+      "subject": "construction",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-30554-thumb.jpg",
+      "type": "photograph",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-30554.jpg",
+      "credit": "19 September 2022 | Chad James L. Fournier"
+    },
+    {
+      "credit": "24 July 2022 | Michael S",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-30625-thumb.jpg",
+      "caption": "24 July 2022 Courtesy of Michael S View of temple site from Center Street",
+      "subject": "construction",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-30625.jpg",
+      "type": "photograph"
+    },
+    {
+      "subject": "construction",
+      "credit": "24 July 2022 | Michael S",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-30626.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-30626-thumb.jpg",
+      "caption": "24 July 2022 Courtesy of Michael S View of temple site from Center Street",
+      "type": "photograph"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-30627.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-30627-thumb.jpg",
+      "subject": "construction",
+      "credit": "24 July 2022 | Michael S",
+      "caption": "24 July 2022 Courtesy of Michael S View of temple site from Center Street",
+      "type": "photograph"
+    },
+    {
+      "caption": "24 July 2022 Courtesy of Michael S View of temple site from Center Street",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-30628.jpg",
+      "subject": "construction",
+      "type": "photograph",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-30628-thumb.jpg",
+      "credit": "24 July 2022 | Michael S"
+    },
+    {
+      "subject": "unofficial",
+      "thumb": null,
+      "caption": null,
+      "type": "photograph",
+      "credit": "© Intellectual Reserve, Inc. All rights reserved.",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/heber-valley-utah-temple/heber-valley-utah-temple-30547-main.jpg"
+    },
+    {
+      "subject": "3d model",
+      "caption": "3D Model created by Brian Olson",
+      "type": "video",
+      "youtubeID": "ttGNiVKAI14"
+    },
+    {
+      "youtubeID": "4Jc9NHbjff0",
+      "subject": "other",
+      "caption": "Groundbreaking video created by The Church of Jesus Christ of Latter-day Saints",
+      "type": "video"
+    }
+  ]
+}

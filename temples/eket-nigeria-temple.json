@@ -1,0 +1,70 @@
+{
+  "id": "eket-nigeria-temple",
+  "name": "Eket Nigeria Temple",
+  "description": "The Eket Nigeria Temple is currently in the planning phase, with no groundbreaking date set. The temple will be situated on a 7-acre site along Eket/Oron Road in Ikot Ibiok, within the Eket local government area of Akwa Ibom State. Announced by President Russell M. Nelson on October 2, 2022, the temple will feature a single-story design of approximately 18,850 square feet, along with an on-site meetinghouse. This temple will be the fourth in Nigeria, joining the operational Aba Nigeria Temple and the planned Benin City and Lagos Nigeria Temples. Nigeria is home to over 211,000 Latter-day Saints across more than 750 congregations.",
+  "status": "Announced",
+  "__updateTime": "2025-10-17T01:24:10.539425Z",
+  "__createTime": "2025-10-17T01:24:10.539425Z",
+  "info": {
+    "elevation": "80 feet",
+    "site": "7 acres",
+    "totalfloorarea": "18,850 square feet"
+  },
+  "location": {
+    "officialLocation": "Nigeria",
+    "phone": null,
+    "postalCode": null,
+    "state": "Akwa Ibom",
+    "city": "Ikot Ibiok",
+    "longitude": 7.96820663,
+    "latitude": 4.65805213,
+    "country": "Nigeria",
+    "address": "Eket/Oron Road"
+  },
+  "services": {
+    "arrivalCenter": false,
+    "cafeteria": false,
+    "templeHousing": false,
+    "distributionCenter": false,
+    "templeClothing": false
+  },
+  "more": {
+    "FHECode": "EKET",
+    "nativeName": "Eket Nigeria Temple (English)",
+    "flag": "🇳🇬"
+  },
+  "links": {
+    "dedicatoryPrayer": null,
+    "appointment": null,
+    "official": "https://www.churchofjesuschrist.org/temples/details/eket-nigeria-temple?lang=eng",
+    "unofficial": "https://churchofjesuschristtemples.org/eket-nigeria-temple/"
+  },
+  "timeline": [
+    {
+      "milestone": "Announced",
+      "date": "October 2, 2022"
+    }
+  ],
+  "closures": {},
+  "dedicatoryPrayer": {},
+  "presidents": [],
+  "districts": [],
+  "media": [
+    {
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/eket-nigeria-temple/eket-nigeria-temple-59416.jpg",
+      "type": "photograph",
+      "subject": "cover",
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/eket-nigeria-temple/eket-nigeria-temple-59416.jpg",
+      "credit": "churchofjesuschrist.org",
+      "caption": "Eket Nigeria Temple"
+    },
+    {
+      "full": "https://churchofjesuschristtemples.org/assets/img/temples/eket-nigeria-temple/eket-nigeria-temple-59416.jpg",
+      "thumb": "https://churchofjesuschristtemples.org/assets/img/temples/eket-nigeria-temple/eket-nigeria-temple-59416-thumb.jpg",
+      "subject": "construction",
+      "credit": "July 2024 | Google",
+      "type": "photograph",
+      "caption": "July 2024 Courtesy of Google Temple site"
+    }
+  ]
+}
